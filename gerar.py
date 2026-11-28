@@ -20,6 +20,7 @@ d.pop("gerado_em", None)
 notas = []
 
 # histórico do YouTube (para calcular variações)
+os.makedirs("data", exist_ok=True)
 hp = "data/youtube_historico.json"
 hist = json.load(open(hp)) if os.path.exists(hp) else {}
 
@@ -51,6 +52,10 @@ try:
         d["destaque"] = f"YouTube: {subs} inscritos; mais visto: {t} ({vs[0]['statistics'].get('viewCount',0)} views)."
     notas.append("YouTube lido pela API do Google." + ("" if a1 else " Variações a partir de amanhã."))
 except Exception as e:
+    det = ""
+    try: det = e.read().decode()[:300]
+    except Exception: det = str(e)[:200]
+    print("ERRO YouTube:", type(e).__name__, det.replace(KEY, "***") if KEY else det)
     notas.append(f"YouTube não atualizado ({type(e).__name__}).")
 
 d["youtube_nota"] = " ".join(notas) + " TikTok e Instagram: último dado do Metricool (" + base["date"][:5] + ")."

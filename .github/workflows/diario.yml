@@ -30,7 +30,8 @@ jobs:
       - name: Salvar no repositório
         run: |
           git config user.name "Claude"; git config user.email "noreply@anthropic.com"
-          git add relatorios data
+          git add relatorios
+          [ -d data ] && git add data || true
           git commit -m "Relatório diário automático" || echo "nada novo"
           git push
 

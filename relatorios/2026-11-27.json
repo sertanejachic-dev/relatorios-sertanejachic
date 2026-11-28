@@ -1,0 +1,17 @@
+{
+ "date":"27/11/2026",
+ "followers":{"tiktok":{"now":2084,"d1":0,"d7":-1},"instagram":{"now":219,"d1":0,"d7":1},"youtube":{"now":12,"d1":0,"d7":8}},
+ "videos":[
+  {"nome":"Protetor","data":"20/11","tiktok":99,"instagram":13},
+  {"nome":"Panelas","data":"21/11","tiktok":66,"instagram":5},
+  {"nome":"Potes","data":"22/11","tiktok":69,"instagram":17},
+  {"nome":"Cortina","data":"23/11","tiktok":71,"instagram":10},
+  {"nome":"Luz Natal","data":"25/11","tiktok":59,"instagram":4},
+  {"nome":"Escova","data":"26/11","tiktok":45,"instagram":4}],
+ "youtube_dia":[{"d":"20/11","views":2496},{"d":"21/11","views":740},{"d":"22/11","views":490},{"d":"23/11","views":966},{"d":"24/11","views":275}],
+ "youtube_nota":"Metricool sem dados de views por vídeo e de 25 a 27/11 ainda.",
+ "destaque":"Protetor de colchão: mais views (99) e maior tempo assistido (9 s) no TikTok.",
+ "alerta":"Nenhum vídeo passou de 100 views no TikTok; tempo assistido de 4 a 9 s em vídeos de 23 a 30 s.",
+ "acao":"Ouvir o áudio dos próximos vídeos, responder comentários na 1ª hora e adicionar o carrinho no TikTok.",
+ "agenda":["28/11 19:30 vaso","29/11 19:30 air fryer","30/11 19:30 guirlanda"]
+}

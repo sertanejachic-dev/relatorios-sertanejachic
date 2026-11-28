@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "relatorios/*.md"
+      - "relatorios/*.json"
   workflow_dispatch:
 
 jobs:
@@ -15,28 +15,29 @@ jobs:
         with:
           fetch-depth: 2
 
-      - name: Montar mensagem
+      - name: Instalar gráficos
+        run: pip install matplotlib
+
+      - name: Gerar imagem do relatório
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            f=$(ls -1 relatorios/*.md 2>/dev/null | sort | tail -n 1 || true)
+            f=$(ls -1 relatorios/*.json | sort | tail -n 1)
           else
-            f=$(git diff --name-only HEAD~1 HEAD -- 'relatorios/*.md' | sort | tail -n 1)
+            f=$(git diff --name-only HEAD~1 HEAD -- 'relatorios/*.json' | sort | tail -n 1)
           fi
-          if [ -z "$f" ]; then
-            echo "Teste: o envio automático do relatório diário da Sertaneja Chic está funcionando." > msg.txt
-          else
-            head -c 3900 "$f" > msg.txt
-          fi
+          echo "Arquivo: $f"
+          python3 render.py "$f" painel.png
+          python3 -c "import json,sys;print('Relatório Sertaneja Chic - '+json.load(open('$f',encoding='utf-8'))['date'])" > legenda.txt
 
       - name: Enviar para o Telegram
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: o segredo TELEGRAM_TOKEN esta vazio ou nao existe neste repositorio (Settings > Secrets and variables > Actions > Repository secrets)."; exit 1; fi
-          if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: o segredo TELEGRAM_CHAT_ID esta vazio ou nao existe neste repositorio."; exit 1; fi
-          code=$(curl -s -o resp.json -w "%{http_code}" -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
-            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
-            --data-urlencode "text@msg.txt" \
-            --data-urlencode "disable_web_page_preview=true")
-          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;d=json.load(open('resp.json'));print(d.get('description'))"; exit 1; fi
+          if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: segredo TELEGRAM_TOKEN vazio ou inexistente."; exit 1; fi
+          if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: segredo TELEGRAM_CHAT_ID vazio ou inexistente."; exit 1; fi
+          code=$(curl -s -o resp.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
+            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
+            --form-string "caption=$(cat legenda.txt)" \
+            -F "photo=@painel.png")
+          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp.json')).get('description'))"; exit 1; fi

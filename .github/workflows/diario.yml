@@ -1,0 +1,43 @@
+name: Relatório diário (automático)
+
+on:
+  schedule:
+    - cron: "50 9 * * *"   # 06:50 em Fortaleza
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  diario:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar gráficos
+        run: pip install matplotlib
+
+      - name: Gerar o relatório do dia
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python3 gerar.py
+          f=$(ls -1 relatorios/*.json | sort | tail -n 1)
+          python3 render.py "$f" painel.png
+          if python3 -c "import json,sys;sys.exit(0 if json.load(open('$f',encoding='utf-8')).get('inspiracao') else 1)"; then python3 render2.py "$f" painel2.png; fi
+          python3 -c "import json;print('Relatório Sertaneja Chic - '+json.load(open('$f',encoding='utf-8'))['date'])" > legenda.txt
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add relatorios data
+          git commit -m "Relatório diário automático" || echo "nada novo"
+          git push
+
+      - name: Enviar ao Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -sf "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" --form-string "caption=$(cat legenda.txt)" -F "photo=@painel.png" -o /dev/null && echo "Painel enviado"
+          if [ -f painel2.png ]; then curl -sf "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" --form-string "caption=Inspiração do nicho (casa, cozinha e organização)" -F "photo=@painel2.png" -o /dev/null && echo "Inspiração enviada"; fi

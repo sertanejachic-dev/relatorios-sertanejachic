@@ -21,7 +21,7 @@
   {
    "nome": "Protetor",
    "data": "20/11",
-   "tiktok": 99,
+   "tiktok": 101,
    "instagram": 13
   },
   {
@@ -33,36 +33,92 @@
   {
    "nome": "Potes",
    "data": "22/11",
-   "tiktok": 69,
-   "instagram": 17
+   "tiktok": 71,
+   "instagram": 18
   },
   {
    "nome": "Cortina",
    "data": "23/11",
-   "tiktok": 71,
-   "instagram": 10
+   "tiktok": 72,
+   "instagram": 12
   },
   {
    "nome": "Luz Natal",
    "data": "25/11",
    "tiktok": 59,
-   "instagram": 4
+   "instagram": 7
   },
   {
    "nome": "Escova",
    "data": "26/11",
-   "tiktok": 45,
-   "instagram": 4
+   "tiktok": 67,
+   "instagram": 15
+  },
+  {
+   "nome": "Porta-talheres",
+   "data": "27/11",
+   "tiktok": 52,
+   "instagram": 40
   }
  ],
  "youtube_dia": [],
- "youtube_nota": "YouTube lido pela API do Google. Variações a partir de amanhã. TikTok e Instagram: último dado do Metricool (27/11).",
- "destaque": "YouTube: 13 inscritos; mais visto: O porta-talheres com 5 divisórias é perf (1262 views).",
- "alerta": "TikTok e Instagram ainda não atualizam sozinhos; números do último relatório.",
- "acao": "Ouvir o áudio dos próximos vídeos, responder comentários na 1ª hora e adicionar o carrinho no TikTok.",
+ "youtube_nota": "YouTube lido pela API do Google. TikTok e Instagram: Metricool, atualizado em 28/11 às 14h30 (seguidores do último relatório).",
+ "destaque": "Porta-talheres (27/11) foi o melhor do Instagram: 40 visualizações, o triplo do Protetor (13). No TikTok nenhum vídeo passou de 101; o YouTube segue com 13 inscritos e o porta-talheres lá tem 1262 views.",
+ "alerta": "TikTok sem salto: 52 a 101 visualizações por vídeo, 0 a 1 comentário. Início dos vídeos com o novo formato (resultado no 1º segundo) a partir do 15.",
+ "acao": "Todos os vídeos às 17h; vídeo 15 (pote de geladeira) agendado para 06/12. Ouvir o áudio dos vídeos 11 a 15, adicionar o carrinho no TikTok em cada dia e responder comentários na 1ª hora.",
  "agenda": [
-  "28/11 19:30 vaso",
-  "29/11 19:30 air fryer",
-  "30/11 19:30 guirlanda"
- ]
+  "28/11 vaso",
+  "29/11 airfryer",
+  "30/11 guirlanda",
+  "01/12 abajur",
+  "02/12 liquid.",
+  "03/12 mop",
+  "04/12 armário",
+  "05/12 facas",
+  "06/12 pote"
+ ],
+ "inspiracao": {
+  "fonte": "Hashtag #organizacaodecozinha no TikTok, lida em 28/11/2026 com o Sort Feed (amostras públicas)",
+  "hashtags": [
+   {
+    "tag": "#organizacaodecozinha",
+    "views": "31,2 mi (topo)",
+    "cresc": "vídeos de 8 a 23 s"
+   },
+   {
+    "tag": "#casaorganizada",
+    "views": "alto",
+    "cresc": "longos rendem menos"
+   },
+   {
+    "tag": "#decoracaodesala",
+    "views": "19,7 mi (topo)",
+    "cresc": "vídeo de 8 s"
+   },
+   {
+    "tag": "#mopgiratorio",
+    "views": "saturado",
+    "cresc": "maioria <100 mil"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Panelas organizadas (ASMR)",
+    "criador": "@kellie_atkinson",
+    "views": "31,2 mi",
+    "porque": "Visto em 28/11: ASMR sem voz, mão guardando uma panela por vez em armário real, loop; 18 s, 345 mil salvamentos, 295 mil compartilhamentos, 6,09% de curtidas.",
+    "ideia": "Pote de geladeira: mão abre e organiza, som natural, pergunta só em texto.",
+    "link": "tiktok.com/@kellie_atkinson/video/7277976535422766366"
+   },
+   {
+    "tema": "Despensa dos sonhos",
+    "criador": "@hanginthere",
+    "views": "2 mi",
+    "porque": "Hipótese (não assistido): 9 s, antes e depois rápido, 6,73% de curtidas.",
+    "ideia": "Gaveta organizada, texto curto e pergunta final.",
+    "link": "tiktok.com/tag/organizacaodecozinha"
+   }
+  ],
+  "sugeridas": "#publi #organizacaodecozinha #casaorganizada #geladeiraorganizada #achadinhos"
+ }
 }

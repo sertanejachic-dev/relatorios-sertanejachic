@@ -33,8 +33,10 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          resp=$(curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+          if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: o segredo TELEGRAM_TOKEN esta vazio ou nao existe neste repositorio (Settings > Secrets and variables > Actions > Repository secrets)."; exit 1; fi
+          if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: o segredo TELEGRAM_CHAT_ID esta vazio ou nao existe neste repositorio."; exit 1; fi
+          code=$(curl -s -o resp.json -w "%{http_code}" -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
             --data-urlencode "text@msg.txt" \
             --data-urlencode "disable_web_page_preview=true")
-          echo "$resp" | grep -q '"ok":true' && echo "Enviado." || { echo "Falha no envio: $resp" | sed "s/${TELEGRAM_TOKEN}/***/g"; exit 1; }
+          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;d=json.load(open('resp.json'));print(d.get('description'))"; exit 1; fi

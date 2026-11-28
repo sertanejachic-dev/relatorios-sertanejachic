@@ -1,0 +1,133 @@
+{
+ "date": "28/11/2026",
+ "followers": {
+  "tiktok": {
+   "now": 2084,
+   "d1": 0,
+   "d7": -1
+  },
+  "instagram": {
+   "now": 219,
+   "d1": 0,
+   "d7": 1
+  },
+  "youtube": {
+   "now": 12,
+   "d1": 0,
+   "d7": 8
+  }
+ },
+ "videos": [
+  {
+   "nome": "Protetor",
+   "data": "20/11",
+   "tiktok": 99,
+   "instagram": 13
+  },
+  {
+   "nome": "Panelas",
+   "data": "21/11",
+   "tiktok": 66,
+   "instagram": 5
+  },
+  {
+   "nome": "Potes",
+   "data": "22/11",
+   "tiktok": 69,
+   "instagram": 17
+  },
+  {
+   "nome": "Cortina",
+   "data": "23/11",
+   "tiktok": 71,
+   "instagram": 10
+  },
+  {
+   "nome": "Luz Natal",
+   "data": "25/11",
+   "tiktok": 59,
+   "instagram": 4
+  },
+  {
+   "nome": "Escova",
+   "data": "26/11",
+   "tiktok": 45,
+   "instagram": 4
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "20/11",
+   "views": 2496
+  },
+  {
+   "d": "21/11",
+   "views": 740
+  },
+  {
+   "d": "22/11",
+   "views": 490
+  },
+  {
+   "d": "23/11",
+   "views": 966
+  },
+  {
+   "d": "24/11",
+   "views": 275
+  }
+ ],
+ "youtube_nota": "Metricool sem dados de views por vídeo e de 25 a 27/11 ainda.",
+ "destaque": "Protetor de colchão segue com mais views (99) no TikTok; dados de 27 e 28/11 ainda não chegaram.",
+ "alerta": "Nenhum vídeo passou de 100 views no TikTok; tempo assistido de 4 a 9 s em vídeos de 23 a 30 s.",
+ "acao": "Próximos vídeos de 15 s: resultado no 1º segundo, texto de 4 a 6 palavras e pergunta final falada.",
+ "agenda": [
+  "28/11 17:00 vaso âmbar",
+  "29/11 17:00 air fryer",
+  "30/11 17:00 guirlanda"
+ ],
+ "inspiracao": {
+  "fonte": "Hashtags do TikTok lidas em 28/11/2026 com o plugin Sort Feed (amostras públicas)",
+  "hashtags": [
+   {
+    "tag": "#organizacaodecozinha",
+    "views": "31,2 mi (topo)",
+    "cresc": "vídeos de 9 a 18 s"
+   },
+   {
+    "tag": "#decoracaodesala",
+    "views": "19,7 mi (topo)",
+    "cresc": "vídeo de 8 s"
+   },
+   {
+    "tag": "#casaorganizada",
+    "views": "alto",
+    "cresc": "longos rendem menos"
+   },
+   {
+    "tag": "#mopgiratorio",
+    "views": "saturado",
+    "cresc": "maioria <100 mil"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Panelas organizadas",
+    "criador": "@kellieatkinson",
+    "views": "31,2 mi",
+    "porque": "Hipótese: resultado arrumado logo no início, 18 s, 6,09% de curtidas e 345 mil salvamentos.",
+    "ideia": "Rack organizador: bancada bagunçada vira arrumada em 15 s, pergunta final falada.",
+    "link": "tiktok.com/tag/organizacaodecozinha"
+   },
+   {
+    "tema": "Despensa dos sonhos",
+    "criador": "@hanginthere",
+    "views": "2 mi",
+    "porque": "Hipótese: 9 s, antes e depois rápido, 6,73% de curtidas.",
+    "ideia": "Gaveta de facas com tábua: de bagunçada a organizada, texto curto e pergunta final.",
+    "link": "tiktok.com/tag/organizacaodecozinha"
+   }
+  ],
+  "sugeridas": "#publi #organizacaodecozinha #casaorganizada #cozinha #achadinhos"
+ }
+}

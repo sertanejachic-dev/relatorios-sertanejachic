@@ -1,2 +1,3 @@
-# relatorios-sertanejachic
-Rotina de relatórios diários das redes sociais
+# Relatórios diários da Sertaneja Chic
+
+Os arquivos em `relatorios/` são enviados ao Telegram por `.github/workflows/telegram.yml`.

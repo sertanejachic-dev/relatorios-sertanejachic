@@ -1,0 +1,23 @@
+name: Diagnóstico do Telegram
+
+on:
+  push:
+    paths:
+      - ".github/workflows/diagnostico.yml"
+  workflow_dispatch:
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Quem é o bot e qual é o chat
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          echo "== bot =="
+          curl -s "https://api.telegram.org/bot${TELEGRAM_TOKEN}/getMe" | python3 -c "import sys,json;d=json.load(sys.stdin);r=d.get('result',{});print('ok:',d.get('ok'),'| bot: @'+str(r.get('username')))"
+          echo "== chat =="
+          curl -s "https://api.telegram.org/bot${TELEGRAM_TOKEN}/getChat" --form-string "chat_id=${TELEGRAM_CHAT_ID}" | python3 -c "import sys,json;d=json.load(sys.stdin);r=d.get('result',{});print('ok:',d.get('ok'),'| tipo:',r.get('type'),'| nome:',r.get('title') or r.get('first_name'),'|',d.get('description',''))"
+          echo "== teste de texto =="
+          curl -s "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" --form-string "chat_id=${TELEGRAM_CHAT_ID}" --form-string "text=Teste de diagnóstico Sertaneja Chic: se você leu isto, o envio funciona." | python3 -c "import sys,json;d=json.load(sys.stdin);print('enviado:',d.get('ok'),d.get('description',''))"

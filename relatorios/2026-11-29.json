@@ -2,14 +2,14 @@
  "date": "29/11/2026",
  "followers": {
   "tiktok": {
-   "now": 2084,
-   "d1": 0,
-   "d7": -1
+   "now": 2086,
+   "d1": 2,
+   "d7": 1
   },
   "instagram": {
-   "now": 219,
-   "d1": 0,
-   "d7": 1
+   "now": 222,
+   "d1": 2,
+   "d7": 4
   },
   "youtube": {
    "now": 13,
@@ -19,60 +19,85 @@
  },
  "videos": [
   {
-   "nome": "Protetor",
-   "data": "20/11",
-   "tiktok": 101,
-   "instagram": 13
-  },
-  {
    "nome": "Panelas",
    "data": "21/11",
    "tiktok": 66,
-   "instagram": 5
+   "instagram": 8
   },
   {
    "nome": "Potes",
    "data": "22/11",
-   "tiktok": 71,
-   "instagram": 18
+   "tiktok": 73,
+   "instagram": 23
   },
   {
    "nome": "Cortina",
    "data": "23/11",
-   "tiktok": 72,
-   "instagram": 12
+   "tiktok": 73,
+   "instagram": 13
   },
   {
    "nome": "Luz Natal",
    "data": "25/11",
    "tiktok": 59,
-   "instagram": 7
+   "instagram": 9
   },
   {
    "nome": "Escova",
    "data": "26/11",
-   "tiktok": 67,
-   "instagram": 15
+   "tiktok": 75,
+   "instagram": 18
   },
   {
    "nome": "Porta-talheres",
    "data": "27/11",
-   "tiktok": 52,
-   "instagram": 40
+   "tiktok": 65,
+   "instagram": 122
+  },
+  {
+   "nome": "Vaso âmbar",
+   "data": "28/11",
+   "tiktok": 57,
+   "instagram": 199
   }
  ],
  "youtube_dia": [
   {
-   "d": "29/11",
-   "views": 1388
+   "d": "20/11",
+   "views": 2496
+  },
+  {
+   "d": "21/11",
+   "views": 740
+  },
+  {
+   "d": "22/11",
+   "views": 490
+  },
+  {
+   "d": "23/11",
+   "views": 962
+  },
+  {
+   "d": "24/11",
+   "views": 272
+  },
+  {
+   "d": "25/11",
+   "views": 63
+  },
+  {
+   "d": "26/11",
+   "views": 1194
   }
  ],
- "youtube_nota": "YouTube lido pela API do Google. TikTok e Instagram: último dado do Metricool (28/11).",
- "destaque": "YouTube: 13 inscritos; mais visto: O porta-talheres com 5 divisórias é perf (1278 views).",
- "alerta": "TikTok e Instagram ainda não atualizam sozinhos; números do último relatório.",
- "acao": "Todos os vídeos às 17h; vídeo 15 (pote de geladeira) agendado para 06/12. Ouvir o áudio dos vídeos 11 a 15, adicionar o carrinho no TikTok em cada dia e responder comentários na 1ª hora.",
+ "youtube_nota": "Atualizado em 29/11 às 11h: TikTok e YouTube pelo Windsor (YouTube por dia só até 26/11, o Google atrasa 2 dias); Instagram pelo Metricool, dados até 28/11.",
+ "destaque": "Vaso âmbar (28/11) foi o melhor recente: 199 views no Instagram (média anterior 15), 297 no YouTube em 15 h e 4 comentários no TikTok.",
+ "alerta": "TikTok parado: 57 a 103 views por vídeo e só +2 seguidores no dia. YouTube tem 13 inscritos, sem ganho na semana.",
+ "acao": "Hoje: garrafão às 12h (Instagram e YouTube) e air fryer às 17h. Repetir a pergunta final com opções (A, B ou C), que gerou comentários.",
  "agenda": [
-  "29/11 airfryer",
+  "29/11 12h garrafão",
+  "29/11 17h airfryer",
   "30/11 guirlanda",
   "01/12 abajur",
   "02/12 liquid.",

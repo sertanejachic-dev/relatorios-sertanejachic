@@ -36,3 +36,4 @@ jobs:
           git add data/tiktok_comentarios_vistos.json
           git diff --cached --quiet || (git commit -m "Comentários TikTok vistos" && git pull --rebase -q && git push)
 # teste 02:43
+# teste2 02:50

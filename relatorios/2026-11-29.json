@@ -13,8 +13,8 @@
   },
   "youtube": {
    "now": 13,
-   "d1": 0,
-   "d7": 1
+   "d1": 1,
+   "d7": 4
   },
   "pinterest": {
    "now": 0,
@@ -96,23 +96,19 @@
    "views": 1194
   }
  ],
- "youtube_nota": "Lido em 29/11 às 11h30: TikTok e YouTube pelo Windsor (cache, plano trial sem refresh), Instagram pelo Metricool. YouTube por dia só até 26/11 (Google atrasa 2 dias); d1 do YouTube vs relatório de 28/11, d7 = dias 22 a 26/11. Instagram seguidores até 28/11; d7 estimado pelos ganhos e perdas diários. TikTok de 28/11 veio 0 e foi ignorado.",
- "destaque": "Vaso âmbar (28/11): 199 views no Instagram (média ~15), 297 no YouTube e 5 comentários lá; porta-talheres fez 122 no Instagram.",
- "alerta": "TikTok com 57 a 75 views por vídeo; o porta-talheres de 28/11 teve 0 curtidas e 3,4 s de tempo assistido.",
- "acao": "Hoje: garrafão às 12h e air fryer às 17h; manter a pergunta final com opções A, B ou C, que gerou comentários.",
+ "youtube_nota": "Lido em 29/11 às 13h: TikTok (cache Windsor das 11h30) e YouTube (Windsor, 13h03); Instagram e Pinterest pelo Metricool. YouTube por dia só até 26/11 (Google atrasa ~2 dias): d1 = 26/11, d7 = 20 a 26/11. Instagram até 28/11 (d7 estimado); TikTok de 28/11 veio 0 e foi ignorado; garrafão de hoje ainda sem views medidas.",
+ "destaque": "Vaso âmbar (199 views) e porta-talheres (122) lideram no Instagram, onde a média é ~15; garrafão foi ao ar às 12h.",
+ "alerta": "TikTok parado em 57 a 75 views por vídeo, sem posts novos; Pinterest ainda sem métrica dos 3 pins de hoje.",
+ "acao": "Air fryer segue agendada para 17h; manter a pergunta final com opções, que rendeu 5 comentários no YouTube.",
  "agenda": [
-  "29/11 12h garrafão",
-  "29/11 17h airfryer",
-  "30/11 guirlanda",
-  "01/12 abajur",
-  "02/12 liquid.",
-  "03/12 mop",
-  "04/12 armário",
-  "05/12 facas",
-  "06/12 pote"
+  "29/11 12:00 garrafão (publicado)",
+  "29/11 17:00 airfryer",
+  "30/11 17:00 guirlanda",
+  "01/12 17:00 abajur",
+  "02/12 17:00 liquidificador"
  ],
  "inspiracao": {
-  "fonte": "Cópia do relatório de 28/11 (Sort Feed, #organizacaodecozinha); ShortsIntel indisponível em 29/11 (acesso à página não liberado)",
+  "fonte": "Cópia do relatório de 28/11 (Sort Feed, #organizacaodecozinha); ShortsIntel recusado em 29/11 (permissão da página não liberada)",
   "hashtags": [
    {
     "tag": "#organizacaodecozinha",
@@ -156,13 +152,13 @@
   "sugeridas": "#publi #organizacaodecozinha #casaorganizada #geladeiraorganizada #achadinhos"
  },
  "pinterest": {
-  "periodo": "conta conectada hoje",
+  "periodo": "últimos 7 dias",
   "pins": 0,
   "impressoes": 0,
   "saves": 0,
   "cliques": 0,
   "saida": 0,
   "lista": [],
-  "nota": "Pinterest conectado em 29/11. Primeiro pin (garrafão) agendado para 12:20; números a partir de amanhã."
+  "nota": "Conta nova: Metricool sem métricas ainda; 3 pins publicados hoje (garrafão, vaso, porta-talheres)."
  }
 }

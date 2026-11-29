@@ -1,0 +1,128 @@
+{
+ "date": "29/11/2026",
+ "followers": {
+  "tiktok": {
+   "now": 2084,
+   "d1": 0,
+   "d7": -1
+  },
+  "instagram": {
+   "now": 219,
+   "d1": 0,
+   "d7": 1
+  },
+  "youtube": {
+   "now": 13,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Protetor",
+   "data": "20/11",
+   "tiktok": 101,
+   "instagram": 13
+  },
+  {
+   "nome": "Panelas",
+   "data": "21/11",
+   "tiktok": 66,
+   "instagram": 5
+  },
+  {
+   "nome": "Potes",
+   "data": "22/11",
+   "tiktok": 71,
+   "instagram": 18
+  },
+  {
+   "nome": "Cortina",
+   "data": "23/11",
+   "tiktok": 72,
+   "instagram": 12
+  },
+  {
+   "nome": "Luz Natal",
+   "data": "25/11",
+   "tiktok": 59,
+   "instagram": 7
+  },
+  {
+   "nome": "Escova",
+   "data": "26/11",
+   "tiktok": 67,
+   "instagram": 15
+  },
+  {
+   "nome": "Porta-talheres",
+   "data": "27/11",
+   "tiktok": 52,
+   "instagram": 40
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "29/11",
+   "views": 1359
+  }
+ ],
+ "youtube_nota": "YouTube lido pela API do Google. TikTok e Instagram: último dado do Metricool (28/11).",
+ "destaque": "YouTube: 13 inscritos; mais visto: O porta-talheres com 5 divisórias é perf (1277 views).",
+ "alerta": "TikTok e Instagram ainda não atualizam sozinhos; números do último relatório.",
+ "acao": "Todos os vídeos às 17h; vídeo 15 (pote de geladeira) agendado para 06/12. Ouvir o áudio dos vídeos 11 a 15, adicionar o carrinho no TikTok em cada dia e responder comentários na 1ª hora.",
+ "agenda": [
+  "29/11 airfryer",
+  "30/11 guirlanda",
+  "01/12 abajur",
+  "02/12 liquid.",
+  "03/12 mop",
+  "04/12 armário",
+  "05/12 facas",
+  "06/12 pote"
+ ],
+ "inspiracao": {
+  "fonte": "Hashtag #organizacaodecozinha no TikTok, lida em 28/11/2026 com o Sort Feed (amostras públicas)",
+  "hashtags": [
+   {
+    "tag": "#organizacaodecozinha",
+    "views": "31,2 mi (topo)",
+    "cresc": "vídeos de 8 a 23 s"
+   },
+   {
+    "tag": "#casaorganizada",
+    "views": "alto",
+    "cresc": "longos rendem menos"
+   },
+   {
+    "tag": "#decoracaodesala",
+    "views": "19,7 mi (topo)",
+    "cresc": "vídeo de 8 s"
+   },
+   {
+    "tag": "#mopgiratorio",
+    "views": "saturado",
+    "cresc": "maioria <100 mil"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Panelas organizadas (ASMR)",
+    "criador": "@kellie_atkinson",
+    "views": "31,2 mi",
+    "porque": "Visto em 28/11: ASMR sem voz, mão guardando uma panela por vez em armário real, loop; 18 s, 345 mil salvamentos, 295 mil compartilhamentos, 6,09% de curtidas.",
+    "ideia": "Pote de geladeira: mão abre e organiza, som natural, pergunta só em texto.",
+    "link": "tiktok.com/@kellie_atkinson/video/7277976535422766366"
+   },
+   {
+    "tema": "Despensa dos sonhos",
+    "criador": "@hanginthere",
+    "views": "2 mi",
+    "porque": "Hipótese (não assistido): 9 s, antes e depois rápido, 6,73% de curtidas.",
+    "ideia": "Gaveta organizada, texto curto e pergunta final.",
+    "link": "tiktok.com/tag/organizacaodecozinha"
+   }
+  ],
+  "sugeridas": "#publi #organizacaodecozinha #casaorganizada #geladeiraorganizada #achadinhos"
+ }
+}

@@ -15,6 +15,11 @@
    "now": 13,
    "d1": 0,
    "d7": 1
+  },
+  "pinterest": {
+   "now": 0,
+   "d1": 0,
+   "d7": 0
   }
  },
  "videos": [
@@ -96,11 +101,15 @@
  "alerta": "TikTok com 57 a 75 views por vídeo; o porta-talheres de 28/11 teve 0 curtidas e 3,4 s de tempo assistido.",
  "acao": "Hoje: garrafão às 12h e air fryer às 17h; manter a pergunta final com opções A, B ou C, que gerou comentários.",
  "agenda": [
-  "29/11 12:00 garrafão",
-  "29/11 17:00 airfryer",
-  "30/11 17:00 guirlanda",
-  "01/12 17:00 abajur",
-  "02/12 17:00 liquid."
+  "29/11 12h garrafão",
+  "29/11 17h airfryer",
+  "30/11 guirlanda",
+  "01/12 abajur",
+  "02/12 liquid.",
+  "03/12 mop",
+  "04/12 armário",
+  "05/12 facas",
+  "06/12 pote"
  ],
  "inspiracao": {
   "fonte": "Cópia do relatório de 28/11 (Sort Feed, #organizacaodecozinha); ShortsIntel indisponível em 29/11 (acesso à página não liberado)",
@@ -145,5 +154,15 @@
    }
   ],
   "sugeridas": "#publi #organizacaodecozinha #casaorganizada #geladeiraorganizada #achadinhos"
+ },
+ "pinterest": {
+  "periodo": "conta conectada hoje",
+  "pins": 0,
+  "impressoes": 0,
+  "saves": 0,
+  "cliques": 0,
+  "saida": 0,
+  "lista": [],
+  "nota": "Pinterest conectado em 29/11. Primeiro pin (garrafão) agendado para 12:20; números a partir de amanhã."
  }
 }

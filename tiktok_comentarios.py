@@ -42,7 +42,7 @@ def main():
         return
     for r in novos:
         texto = r.get("comment_text") or ""
-        tipo, resp = classify(texto)
+        tipo, resp = classify(texto, r.get("comment_id"))
         link = f"https://www.tiktok.com/@{EU}/video/{r.get('comment_video_id')}"
         linhas = [f"💬 Novo comentário no TikTok ({tipo})", f"{r.get('comment_username')}: {texto[:500]}", link]
         linhas.append("Resposta sugerida: " + resp if resp else "Sem resposta automática: veja e responda você.")

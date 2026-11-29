@@ -1,0 +1,20 @@
+{
+  "pergunta": [
+    "Oi! 💛 O link do produto está na vitrine, no link do nosso perfil: {VITRINE}",
+    "Olá! 😊 Você encontra esse produto na nossa vitrine, é só abrir o link do perfil: {VITRINE}",
+    "Oi, tudo bem? 💛 Deixamos o link na vitrine do nosso perfil: {VITRINE} Qualquer dúvida, pode perguntar por aqui!",
+    "Que bom o seu interesse! 🛒 O produto está na vitrine, no link do nosso perfil: {VITRINE}"
+  ],
+  "elogio": [
+    "Que bom que você gostou! 💛 Obrigada pelo carinho, volte sempre!",
+    "Ficamos muito felizes com o seu comentário! 🥰 Obrigada!",
+    "Obrigada pelo carinho! 💛 Tem mais ideias para a casa e a cozinha por aqui.",
+    "Que alegria ler isso! 😊 Obrigada por acompanhar a Sertaneja Chic!"
+  ],
+  "outro": [
+    "Obrigada pelo comentário! 💛 Conta pra gente o que você achou!",
+    "Oi! 😊 Obrigada por comentar. Conta pra gente o que você achou!",
+    "Obrigada por passar por aqui! 💛 Se tiver dúvida, pode perguntar.",
+    "Valeu pela visita! 🥰 Conta pra gente se você usaria no seu dia a dia."
+  ]
+}

@@ -44,18 +44,26 @@ POS = re.compile(r"amei|ador|lind|top\b|ótim|otim|show|maravilh|perfeit|gostei|
 ASK = re.compile(r"\?|onde|link|comprar|compra|tem em|qual|como |quanto|valor|pre[cç]o|frete", re.I)
 
 
-def classify(text):
+def _variacao(tipo, seed):
+    try:
+        lista = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "respostas.json")))[tipo]
+    except Exception:
+        return None
+    i = sum(ord(c) for c in str(seed)) % len(lista)
+    return lista[i].replace("{VITRINE}", VITRINE)
+
+
+def classify(text, seed=""):
     t = text.strip()
     if SPAM.search(t):
         return "spam", None
     if NEG.search(t):
         return "negativo", None
     if ASK.search(t):
-        return "pergunta", ("Oi! 💛 O link do produto está na vitrine, no link do nosso perfil: " + VITRINE +
-                            " Qualquer dúvida, pergunte por aqui!")
+        return "pergunta", _variacao("pergunta", seed)
     if POS.search(t):
-        return "elogio", "Que bom que você gostou! 💛 Obrigada pelo carinho, volte sempre!"
-    return "outro", "Obrigada pelo comentário! 💛 Conta pra gente o que você achou!"
+        return "elogio", _variacao("elogio", seed)
+    return "outro", _variacao("outro", seed)
 
 
 def access_token():
@@ -108,7 +116,7 @@ def main():
         return
     token = None
     for vid, cid, nome, texto in novos:
-        tipo, resp = classify(texto)
+        tipo, resp = classify(texto, cid)
         link = f"https://www.youtube.com/watch?v={vid}&lc={cid}"
         linhas = [f"💬 Novo comentário ({tipo})", f"{nome}: {texto[:500]}", link]
         if resp and AUTO and CID and CSEC and RTOK:

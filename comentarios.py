@@ -125,7 +125,14 @@ def main():
                 reply(cid, resp, token)
                 linhas.append("✅ Respondi: " + resp)
             except Exception as e:
-                linhas.append(f"⚠️ Não consegui responder ({type(e).__name__}). Sugestão: {resp}")
+                det = type(e).__name__
+                if hasattr(e, "code"):
+                    try:
+                        det += f" {e.code}: " + e.read().decode()[:300].replace("\n", " ")
+                    except Exception:
+                        det += f" {e.code}"
+                token = None
+                linhas.append(f"⚠️ Não consegui responder ({det}). Sugestão: {resp}")
         elif resp:
             linhas.append("Resposta sugerida: " + resp)
         else:

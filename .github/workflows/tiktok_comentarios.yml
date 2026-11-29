@@ -1,0 +1,37 @@
+name: Monitor de comentários do TikTok
+
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "tiktok_comentarios.py"
+      - ".github/workflows/tiktok_comentarios.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok-comentarios
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ler comentários novos do TikTok
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 tiktok_comentarios.py
+
+      - name: Guardar comentários já vistos
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/tiktok_comentarios_vistos.json
+          git diff --cached --quiet || (git commit -m "Comentários TikTok vistos" && git pull --rebase -q && git push)

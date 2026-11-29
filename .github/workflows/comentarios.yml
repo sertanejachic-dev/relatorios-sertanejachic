@@ -39,3 +39,4 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git add data/comentarios_vistos.json
           git diff --cached --quiet || (git commit -m "Comentários vistos" && git pull --rebase -q && git push)
+# teste auto 03:59

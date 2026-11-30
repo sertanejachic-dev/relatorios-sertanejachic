@@ -13,8 +13,8 @@
   },
   "youtube": {
    "now": 13,
-   "d1": 1,
-   "d7": 3
+   "d1": 0,
+   "d7": 2
   },
   "pinterest": {
    "now": 3,
@@ -23,12 +23,6 @@
   }
  },
  "videos": [
-  {
-   "nome": "Cortina",
-   "data": "23/11",
-   "tiktok": 74,
-   "instagram": 13
-  },
   {
    "nome": "Luz Natal",
    "data": "25/11",
@@ -44,7 +38,7 @@
   {
    "nome": "Porta-talheres",
    "data": "27/11",
-   "tiktok": 78,
+   "tiktok": 80,
    "instagram": 124
   },
   {
@@ -56,21 +50,23 @@
   {
    "nome": "Garrafão",
    "data": "29/11",
-   "tiktok": 89,
+   "tiktok": 100,
    "instagram": 126
   },
   {
    "nome": "Air fryer",
    "data": "29/11",
-   "tiktok": 59,
+   "tiktok": 95,
    "instagram": 87
+  },
+  {
+   "nome": "Guirlanda",
+   "data": "30/11",
+   "tiktok": 15,
+   "instagram": 0
   }
  ],
  "youtube_dia": [
-  {
-   "d": "21/11",
-   "views": 740
-  },
   {
    "d": "22/11",
    "views": 490
@@ -94,9 +90,13 @@
   {
    "d": "27/11",
    "views": 1387
+  },
+  {
+   "d": "28/11",
+   "views": 351
   }
  ],
- "youtube_nota": "Lido em 30/11 às 06h41: TikTok e YouTube via Windsor (hora do cache não informada); Instagram e Pinterest via Metricool. YouTube por dia só até 27/11 (d1 = 27/11, d7 = 21 a 27/11). TikTok d1 usa 28/11 (29/11 veio 0); Instagram seguidores até 29/11, d7 = ganhos menos perdidos.",
+ "youtube_nota": "Lido em 30/11 às 19h44: TikTok e YouTube via Windsor (cache, hora não informada; plano Trial); Instagram e Pinterest via Metricool. YouTube por dia só até 28/11 (d1 = 28/11, d7 = 22 a 28/11). Guirlanda: YouTube 102 views, mas Instagram e Pinterest ainda sem dado no Metricool.",
  "pinterest": {
   "periodo": "últimos 7 dias",
   "pins": 6,
@@ -127,19 +127,19 @@
     "cliques": 0
    }
   ],
-  "nota": "Metricool às 06h41: 6 pins, tudo 0 (conta nova); seguidores 3 lidos em 28/11, sem variação medida."
+  "nota": "Metricool às 19h44: 6 pins com 0 em tudo (conta nova); guirlanda de hoje publicada, sem métrica ainda. Seguidores 3."
  },
- "destaque": "Vaso âmbar lidera o Instagram (204); garrafão fez 126 no Instagram e 1.173 no YouTube.",
- "alerta": "Pinterest segue com 6 pins e 0 impressões; TikTok (fora da agenda) fica em 59 a 89 views por vídeo.",
- "acao": "Manter pergunta final com opções (vaso âmbar teve 5 comentários no YouTube); guirlanda sai hoje 17h.",
+ "destaque": "Vaso âmbar segue líder no Instagram (204); garrafão tem 126 no Instagram e 1.178 no YouTube.",
+ "alerta": "Pinterest: 6 pins e 0 impressões; guirlanda de hoje ainda sem dado no Instagram (Metricool atrasa).",
+ "acao": "Manter pergunta final com opções A, B ou C (vaso âmbar teve 5 comentários no YouTube e 6 no TikTok).",
  "agenda": [
-  "30/11 17:00 guirlanda",
+  "30/11 17:00 guirlanda (publicado)",
   "01/12 17:00 abajur",
   "02/12 17:00 liquidificador",
   "03/12 17:00 mop giratório"
  ],
  "inspiracao": {
-  "fonte": "Copiada do relatório de 29/11 (ShortsIntel, lido em 29/11); ShortsIntel não carregou hoje (30/11)",
+  "fonte": "ShortsIntel, #cozinha e #achadinhos (amostra de 21/11), lido em 30/11 às 19h",
   "hashtags": [
    {
     "tag": "#cozinha",
@@ -157,39 +157,39 @@
     "cresc": "+14%"
    },
    {
-    "tag": "#jardim",
-    "views": "12,9 mi",
-    "cresc": "+41%"
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
    },
    {
-    "tag": "#achadinhosdodia",
-    "views": "4,1 mi",
-    "cresc": "sem dado"
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
    },
    {
-    "tag": "#paracasa",
-    "views": "1,3 mi",
+    "tag": "#natal",
+    "views": "4,8 mi",
     "cresc": "sem dado"
    }
   ],
   "videos": [
    {
-    "tema": "Dicas de dona de casa na cozinha",
-    "criador": "@jhennifervargass",
-    "views": "933,7 mil",
-    "porque": "Hipótese: promete lista de dicas úteis e fala direto à dona de casa; descrição marca *publi.",
-    "ideia": "Nosso: 15 s, resultado no 1º segundo, 1 utilidade de cozinha, texto de 4 a 6 palavras e pergunta A, B ou C.",
-    "link": "https://www.tiktok.com/@jhennifervargass/video/7699633562705792264"
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; descrição curta, tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio de cozinha em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
    },
    {
-    "tema": "Detalhes que transformaram a cozinha",
-    "criador": "@investigueiofertaoficial",
-    "views": "560,6 mil",
-    "porque": "Hipótese: sugere antes e depois e mistura decoração com utilidade, tema amplo.",
-    "ideia": "Nosso: gaveta antes e depois em 15 s, resultado primeiro, pergunta final falada e escrita.",
-    "link": "https://www.tiktok.com/@investigueiofertaoficial/video/7679868916868582676"
+    "tema": "Limpeza na cozinha da roça",
+    "criador": "@angelicacadan",
+    "views": "480,8 mil",
+    "porque": "Hipótese: rotina real de limpeza e cenário caseiro; legenda diz que tudo que usa está na bio.",
+    "ideia": "Nosso: pia suja e depois limpa em 15 s, resultado primeiro, pergunta final falada e escrita.",
+    "link": "https://www.tiktok.com/@angelicacadan/video/7688502063814167816"
    }
   ],
-  "sugeridas": "#publi #cozinha #achadinhos #cozinhaorganizada #utilidadesdomesticas"
+  "sugeridas": "#publi #achadinhos #decoracao #abajurled #casabonita"
  }
 }

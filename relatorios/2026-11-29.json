@@ -1,164 +1,81 @@
 {
  "date": "29/11/2026",
  "followers": {
-  "tiktok": {
-   "now": 2086,
-   "d1": 2,
-   "d7": 1
-  },
-  "instagram": {
-   "now": 222,
-   "d1": 2,
-   "d7": 4
-  },
-  "youtube": {
-   "now": 13,
-   "d1": 1,
-   "d7": 4
-  },
-  "pinterest": {
-   "now": 0,
-   "d1": 0,
-   "d7": 0
-  }
+  "tiktok": {"now": 2086, "d1": 0, "d7": 1},
+  "instagram": {"now": 222, "d1": 2, "d7": 4},
+  "youtube": {"now": 13, "d1": 1, "d7": 3},
+  "pinterest": {"now": 3, "d1": 0, "d7": 0}
  },
  "videos": [
-  {
-   "nome": "Panelas",
-   "data": "21/11",
-   "tiktok": 66,
-   "instagram": 8
-  },
-  {
-   "nome": "Potes",
-   "data": "22/11",
-   "tiktok": 73,
-   "instagram": 23
-  },
-  {
-   "nome": "Cortina",
-   "data": "23/11",
-   "tiktok": 73,
-   "instagram": 13
-  },
-  {
-   "nome": "Luz Natal",
-   "data": "25/11",
-   "tiktok": 59,
-   "instagram": 9
-  },
-  {
-   "nome": "Escova",
-   "data": "26/11",
-   "tiktok": 75,
-   "instagram": 18
-  },
-  {
-   "nome": "Porta-talheres",
-   "data": "27/11",
-   "tiktok": 66,
-   "instagram": 122
-  },
-  {
-   "nome": "Vaso âmbar",
-   "data": "28/11",
-   "tiktok": 57,
-   "instagram": 199
-  }
+  {"nome": "Cortina", "data": "23/11", "tiktok": 74, "instagram": 13},
+  {"nome": "Luz Natal", "data": "25/11", "tiktok": 59, "instagram": 9},
+  {"nome": "Escova", "data": "26/11", "tiktok": 75, "instagram": 18},
+  {"nome": "Porta-talheres", "data": "27/11", "tiktok": 78, "instagram": 122},
+  {"nome": "Vaso âmbar", "data": "28/11", "tiktok": 67, "instagram": 199},
+  {"nome": "Garrafão", "data": "29/11", "tiktok": 84, "instagram": 0},
+  {"nome": "Air fryer", "data": "29/11", "tiktok": 50, "instagram": 0}
  ],
  "youtube_dia": [
-  {
-   "d": "20/11",
-   "views": 2496
-  },
-  {
-   "d": "21/11",
-   "views": 740
-  },
-  {
-   "d": "22/11",
-   "views": 490
-  },
-  {
-   "d": "23/11",
-   "views": 962
-  },
-  {
-   "d": "24/11",
-   "views": 272
-  },
-  {
-   "d": "25/11",
-   "views": 63
-  },
-  {
-   "d": "26/11",
-   "views": 1194
-  }
+  {"d": "21/11", "views": 740},
+  {"d": "22/11", "views": 490},
+  {"d": "23/11", "views": 962},
+  {"d": "24/11", "views": 272},
+  {"d": "25/11", "views": 63},
+  {"d": "26/11", "views": 1194},
+  {"d": "27/11", "views": 1387}
  ],
- "youtube_nota": "Lido em 29/11 às 13h10: TikTok (cache Windsor das 11h30) e YouTube (Windsor, 13h03); Instagram e Pinterest pelo Metricool. YouTube por dia só até 26/11 (Google atrasa ~2 dias): d1 = 26/11, d7 = 20 a 26/11. Instagram até 28/11 (d7 estimado); TikTok de 28/11 veio 0 e foi ignorado; garrafão de hoje ainda sem views medidas.",
- "destaque": "Vaso âmbar (199 views) e porta-talheres (122) lideram no Instagram, onde a média é ~15; garrafão foi ao ar às 12h.",
- "alerta": "Pinterest segue sem métrica às 13h10 (3 pins publicados hoje); TikTok parado em 57 a 75 views por vídeo.",
- "acao": "Air fryer segue agendada para 17h; manter a pergunta final com opções, que rendeu 5 comentários no YouTube.",
+ "youtube_nota": "Lido em 29/11 às 23h39: TikTok e YouTube via Windsor (coleta 23h38); Instagram e Pinterest via Metricool. YouTube por dia só até 27/11 (Google atrasa ~2 dias): d1 = 27/11, d7 = 21 a 27/11. Instagram até 28/11 (d7 estimado); Reels de hoje sem views no Metricool (0).",
+ "pinterest": {
+  "periodo": "últimos 7 dias",
+  "pins": 6,
+  "impressoes": 0,
+  "saves": 0,
+  "cliques": 0,
+  "saida": 0,
+  "lista": [
+   {"nome": "Air fryer", "data": "29/11", "impressoes": 0, "saves": 0, "cliques": 0},
+   {"nome": "Porta-talheres", "data": "29/11", "impressoes": 0, "saves": 0, "cliques": 0},
+   {"nome": "Vaso âmbar", "data": "29/11", "impressoes": 0, "saves": 0, "cliques": 0}
+  ],
+  "nota": "Metricool às 23h39: 0 impressões nos pins de hoje (conta nova); seguidores 3 lidos em 28/11, sem variação medida."
+ },
+ "destaque": "Vaso âmbar (199) e porta-talheres (122) lideram no Instagram; garrafão já tem 1.111 views no YouTube.",
+ "alerta": "Pinterest: 6 pins e 0 impressões; TikTok segue em 50 a 84 views por vídeo.",
+ "acao": "Manter a pergunta final com opções A, B ou C (vaso âmbar rendeu 7 comentários no TikTok); guirlanda sai 30/11 às 17h.",
  "agenda": [
-  "29/11 12:00 garrafão (publicado)",
-  "29/11 17:00 airfryer",
+  "29/11 17:00 airfryer (publicado)",
   "30/11 17:00 guirlanda",
   "01/12 17:00 abajur",
   "02/12 17:00 liquidificador"
  ],
  "inspiracao": {
-  "fonte": "Cópia do relatório de 28/11 (Sort Feed, #organizacaodecozinha); ShortsIntel recusado em 29/11 (permissão da página não liberada)",
+  "fonte": "ShortsIntel, #cozinha e #achadinhos (amostra de 21/11), lido em 29/11",
   "hashtags": [
-   {
-    "tag": "#organizacaodecozinha",
-    "views": "31,2 mi (topo)",
-    "cresc": "vídeos de 8 a 23 s"
-   },
-   {
-    "tag": "#casaorganizada",
-    "views": "alto",
-    "cresc": "longos rendem menos"
-   },
-   {
-    "tag": "#decoracaodesala",
-    "views": "19,7 mi (topo)",
-    "cresc": "vídeo de 8 s"
-   },
-   {
-    "tag": "#mopgiratorio",
-    "views": "saturado",
-    "cresc": "maioria <100 mil"
-   }
+   {"tag": "#cozinha", "views": "29,7 mi", "cresc": "+40%"},
+   {"tag": "#achadinhos", "views": "24,5 mi", "cresc": "+20%"},
+   {"tag": "#tempero", "views": "23,6 mi", "cresc": "+14%"},
+   {"tag": "#jardim", "views": "12,9 mi", "cresc": "+41%"},
+   {"tag": "#achadinhosdodia", "views": "4,1 mi", "cresc": "sem dado"},
+   {"tag": "#paracasa", "views": "1,3 mi", "cresc": "sem dado"}
   ],
   "videos": [
    {
-    "tema": "Panelas organizadas (ASMR)",
-    "criador": "@kellie_atkinson",
-    "views": "31,2 mi",
-    "porque": "Visto em 28/11: ASMR sem voz, mão guardando uma panela por vez em armário real, loop; 18 s, 345 mil salvamentos, 295 mil compartilhamentos, 6,09% de curtidas.",
-    "ideia": "Pote de geladeira: mão abre e organiza, som natural, pergunta só em texto.",
-    "link": "tiktok.com/@kellie_atkinson/video/7277976535422766366"
+    "tema": "Dicas de dona de casa na cozinha",
+    "criador": "@jhennifervargass",
+    "views": "933,7 mil",
+    "porque": "Hipótese: promete lista de dicas úteis e fala direto à dona de casa; descrição marca *publi.",
+    "ideia": "Nosso: 15 s, resultado no 1º segundo, 1 utilidade de cozinha, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@jhennifervargass/video/7699633562705792264"
    },
    {
-    "tema": "Despensa dos sonhos",
-    "criador": "@hanginthere",
-    "views": "2 mi",
-    "porque": "Hipótese (não assistido): 9 s, antes e depois rápido, 6,73% de curtidas.",
-    "ideia": "Gaveta organizada, texto curto e pergunta final.",
-    "link": "tiktok.com/tag/organizacaodecozinha"
+    "tema": "Detalhes que transformaram a cozinha",
+    "criador": "@investigueiofertaoficial",
+    "views": "560,6 mil",
+    "porque": "Hipótese: sugere antes e depois e mistura decoração com utilidade, tema amplo.",
+    "ideia": "Nosso: gaveta antes e depois em 15 s, resultado primeiro, pergunta final falada e escrita.",
+    "link": "https://www.tiktok.com/@investigueiofertaoficial/video/7679868916868582676"
    }
   ],
-  "sugeridas": "#publi #organizacaodecozinha #casaorganizada #geladeiraorganizada #achadinhos"
- },
- "pinterest": {
-  "periodo": "últimos 7 dias",
-  "pins": 0,
-  "impressoes": 0,
-  "saves": 0,
-  "cliques": 0,
-  "saida": 0,
-  "lista": [],
-  "nota": "Metricool reconsultado às 13h10: ainda 0 impressões e sem lista dos 3 pins de hoje (conta nova, atraso do Pinterest)."
+  "sugeridas": "#publi #cozinha #achadinhos #cozinhaorganizada #utilidadesdomesticas"
  }
 }

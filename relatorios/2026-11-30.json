@@ -1,0 +1,195 @@
+{
+ "date": "30/11/2026",
+ "followers": {
+  "tiktok": {
+   "now": 2085,
+   "d1": -1,
+   "d7": 0
+  },
+  "instagram": {
+   "now": 222,
+   "d1": 0,
+   "d7": 4
+  },
+  "youtube": {
+   "now": 13,
+   "d1": 1,
+   "d7": 3
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Cortina",
+   "data": "23/11",
+   "tiktok": 74,
+   "instagram": 13
+  },
+  {
+   "nome": "Luz Natal",
+   "data": "25/11",
+   "tiktok": 59,
+   "instagram": 9
+  },
+  {
+   "nome": "Escova",
+   "data": "26/11",
+   "tiktok": 75,
+   "instagram": 18
+  },
+  {
+   "nome": "Porta-talheres",
+   "data": "27/11",
+   "tiktok": 78,
+   "instagram": 124
+  },
+  {
+   "nome": "Vaso âmbar",
+   "data": "28/11",
+   "tiktok": 67,
+   "instagram": 204
+  },
+  {
+   "nome": "Garrafão",
+   "data": "29/11",
+   "tiktok": 89,
+   "instagram": 126
+  },
+  {
+   "nome": "Air fryer",
+   "data": "29/11",
+   "tiktok": 59,
+   "instagram": 87
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "21/11",
+   "views": 740
+  },
+  {
+   "d": "22/11",
+   "views": 490
+  },
+  {
+   "d": "23/11",
+   "views": 962
+  },
+  {
+   "d": "24/11",
+   "views": 272
+  },
+  {
+   "d": "25/11",
+   "views": 63
+  },
+  {
+   "d": "26/11",
+   "views": 1194
+  },
+  {
+   "d": "27/11",
+   "views": 1387
+  }
+ ],
+ "youtube_nota": "Lido em 30/11 às 06h41: TikTok e YouTube via Windsor (hora do cache não informada); Instagram e Pinterest via Metricool. YouTube por dia só até 27/11 (d1 = 27/11, d7 = 21 a 27/11). TikTok d1 usa 28/11 (29/11 veio 0); Instagram seguidores até 29/11, d7 = ganhos menos perdidos.",
+ "pinterest": {
+  "periodo": "últimos 7 dias",
+  "pins": 6,
+  "impressoes": 0,
+  "saves": 0,
+  "cliques": 0,
+  "saida": 0,
+  "lista": [
+   {
+    "nome": "Air fryer",
+    "data": "29/11",
+    "impressoes": 0,
+    "saves": 0,
+    "cliques": 0
+   },
+   {
+    "nome": "Porta-talheres",
+    "data": "29/11",
+    "impressoes": 0,
+    "saves": 0,
+    "cliques": 0
+   },
+   {
+    "nome": "Vaso âmbar",
+    "data": "29/11",
+    "impressoes": 0,
+    "saves": 0,
+    "cliques": 0
+   }
+  ],
+  "nota": "Metricool às 06h41: 6 pins, tudo 0 (conta nova); seguidores 3 lidos em 28/11, sem variação medida."
+ },
+ "destaque": "Vaso âmbar lidera o Instagram (204); garrafão fez 126 no Instagram e 1.173 no YouTube.",
+ "alerta": "Pinterest segue com 6 pins e 0 impressões; TikTok (fora da agenda) fica em 59 a 89 views por vídeo.",
+ "acao": "Manter pergunta final com opções (vaso âmbar teve 5 comentários no YouTube); guirlanda sai hoje 17h.",
+ "agenda": [
+  "30/11 17:00 guirlanda",
+  "01/12 17:00 abajur",
+  "02/12 17:00 liquidificador",
+  "03/12 17:00 mop giratório"
+ ],
+ "inspiracao": {
+  "fonte": "Copiada do relatório de 29/11 (ShortsIntel, lido em 29/11); ShortsIntel não carregou hoje (30/11)",
+  "hashtags": [
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#jardim",
+    "views": "12,9 mi",
+    "cresc": "+41%"
+   },
+   {
+    "tag": "#achadinhosdodia",
+    "views": "4,1 mi",
+    "cresc": "sem dado"
+   },
+   {
+    "tag": "#paracasa",
+    "views": "1,3 mi",
+    "cresc": "sem dado"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Dicas de dona de casa na cozinha",
+    "criador": "@jhennifervargass",
+    "views": "933,7 mil",
+    "porque": "Hipótese: promete lista de dicas úteis e fala direto à dona de casa; descrição marca *publi.",
+    "ideia": "Nosso: 15 s, resultado no 1º segundo, 1 utilidade de cozinha, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@jhennifervargass/video/7699633562705792264"
+   },
+   {
+    "tema": "Detalhes que transformaram a cozinha",
+    "criador": "@investigueiofertaoficial",
+    "views": "560,6 mil",
+    "porque": "Hipótese: sugere antes e depois e mistura decoração com utilidade, tema amplo.",
+    "ideia": "Nosso: gaveta antes e depois em 15 s, resultado primeiro, pergunta final falada e escrita.",
+    "link": "https://www.tiktok.com/@investigueiofertaoficial/video/7679868916868582676"
+   }
+  ],
+  "sugeridas": "#publi #cozinha #achadinhos #cozinhaorganizada #utilidadesdomesticas"
+ }
+}

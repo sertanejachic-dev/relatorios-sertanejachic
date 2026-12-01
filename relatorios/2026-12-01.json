@@ -1,0 +1,195 @@
+{
+ "date": "01/12/2026",
+ "followers": {
+  "tiktok": {
+   "now": 2085,
+   "d1": -1,
+   "d7": 0
+  },
+  "instagram": {
+   "now": 222,
+   "d1": 0,
+   "d7": 3
+  },
+  "youtube": {
+   "now": 13,
+   "d1": 0,
+   "d7": 2
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Luz Natal",
+   "data": "25/11",
+   "tiktok": 59,
+   "instagram": 9
+  },
+  {
+   "nome": "Escova",
+   "data": "26/11",
+   "tiktok": 75,
+   "instagram": 18
+  },
+  {
+   "nome": "Porta-talheres",
+   "data": "27/11",
+   "tiktok": 80,
+   "instagram": 124
+  },
+  {
+   "nome": "Vaso âmbar",
+   "data": "28/11",
+   "tiktok": 68,
+   "instagram": 204
+  },
+  {
+   "nome": "Garrafão",
+   "data": "29/11",
+   "tiktok": 100,
+   "instagram": 126
+  },
+  {
+   "nome": "Air fryer",
+   "data": "29/11",
+   "tiktok": 109,
+   "instagram": 87
+  },
+  {
+   "nome": "Guirlanda",
+   "data": "30/11",
+   "tiktok": 76,
+   "instagram": 0
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "22/11",
+   "views": 490
+  },
+  {
+   "d": "23/11",
+   "views": 962
+  },
+  {
+   "d": "24/11",
+   "views": 272
+  },
+  {
+   "d": "25/11",
+   "views": 63
+  },
+  {
+   "d": "26/11",
+   "views": 1194
+  },
+  {
+   "d": "27/11",
+   "views": 1387
+  },
+  {
+   "d": "28/11",
+   "views": 351
+  }
+ ],
+ "youtube_nota": "Lido em 01/12 às 06h46 (Fortaleza). TikTok/YouTube: Windsor (cache de 01/12 06h40); IG/Pinterest: Metricool. YouTube por dia só até 28/11; IG sem seguidores em 30/11 (d7 desde 26/11) e sem Reel da guirlanda.",
+ "pinterest": {
+  "periodo": "últimos 7 dias",
+  "pins": 6,
+  "impressoes": 0,
+  "saves": 0,
+  "cliques": 0,
+  "saida": 0,
+  "lista": [
+   {
+    "nome": "Air fryer",
+    "data": "29/11",
+    "impressoes": 0,
+    "saves": 0,
+    "cliques": 0
+   },
+   {
+    "nome": "Porta-talheres",
+    "data": "29/11",
+    "impressoes": 0,
+    "saves": 0,
+    "cliques": 0
+   },
+   {
+    "nome": "Vaso âmbar",
+    "data": "29/11",
+    "impressoes": 0,
+    "saves": 0,
+    "cliques": 0
+   }
+  ],
+  "nota": "Metricool 01/12: 6 pins com 0 em tudo (conta nova); seguidores 3. Guirlanda sem pin no Metricool."
+ },
+ "destaque": "Porta-talheres (1.299) e escova (1.248) lideram o YouTube; vaso âmbar lidera o Instagram (204).",
+ "alerta": "Pinterest: 6 pins e 0 impressões; Reel da guirlanda (30/11) sem dado no Instagram (Metricool atrasa).",
+ "acao": "Manter pergunta final com opções A, B ou C (vaso âmbar: 5 comentários no YouTube, 6 no TikTok); abajur hoje.",
+ "agenda": [
+  "01/12 17:00 abajur",
+  "02/12 17:00 liquidificador",
+  "03/12 17:00 mop giratório",
+  "04/12 17:00 kit organizador armário"
+ ],
+ "inspiracao": {
+  "fonte": "ShortsIntel, amostra de 21/11 (cópia do relatório de 30/11); leitura de 01/12 indisponível",
+  "hashtags": [
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
+   },
+   {
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
+   },
+   {
+    "tag": "#natal",
+    "views": "4,8 mi",
+    "cresc": "sem dado"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; descrição curta, tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio de cozinha em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+   },
+   {
+    "tema": "Limpeza na cozinha da roça",
+    "criador": "@angelicacadan",
+    "views": "480,8 mil",
+    "porque": "Hipótese: rotina real de limpeza e cenário caseiro; legenda diz que tudo que usa está na bio.",
+    "ideia": "Nosso: pia suja e depois limpa em 15 s, resultado primeiro, pergunta final falada e escrita.",
+    "link": "https://www.tiktok.com/@angelicacadan/video/7688502063814167816"
+   }
+  ],
+  "sugeridas": "#publi #achadinhos #decoracao #abajurled #casabonita"
+ }
+}

@@ -7,9 +7,9 @@
    "d7": 1
   },
   "instagram": {
-   "now": 221,
-   "d1": -1,
-   "d7": 2
+   "now": 223,
+   "d1": 2,
+   "d7": 4
   },
   "youtube": {
    "now": 14,
@@ -24,16 +24,10 @@
  },
  "videos": [
   {
-   "nome": "Escova",
-   "data": "26/11",
-   "tiktok": 75,
-   "instagram": 19
-  },
-  {
    "nome": "Porta-talheres",
    "data": "27/11",
-   "tiktok": 83,
-   "instagram": 125
+   "tiktok": 86,
+   "instagram": 127
   },
   {
    "nome": "Vaso âmbar",
@@ -44,25 +38,31 @@
   {
    "nome": "Garrafão",
    "data": "29/11",
-   "tiktok": 104,
+   "tiktok": 105,
    "instagram": 129
   },
   {
    "nome": "Air fryer",
    "data": "29/11",
-   "tiktok": 184,
+   "tiktok": 247,
    "instagram": 111
   },
   {
    "nome": "Guirlanda",
    "data": "30/11",
-   "tiktok": 113,
-   "instagram": 85
+   "tiktok": 126,
+   "instagram": 96
   },
   {
    "nome": "Abajur",
    "data": "01/12",
-   "tiktok": 60,
+   "tiktok": 70,
+   "instagram": 10
+  },
+  {
+   "nome": "Liquidificador",
+   "data": "02/12",
+   "tiktok": 1,
    "instagram": 0
   }
  ],
@@ -96,44 +96,44 @@
    "views": 1611
   }
  ],
- "youtube_nota": "Lido em 02/12 às 06h50 (Fortaleza). TikTok/YouTube: Windsor (coleta 06h41); IG/Pinterest: Metricool. YouTube por dia só até 29/11; IG seguidores até 30/11 (d7 desde 26/11); Reel do abajur (01/12) sem views no Metricool (0).",
+ "youtube_nota": "Lido em 02/12 às 18h45 (Fortaleza). TikTok: Windsor (coleta 18h41); IG/Pinterest/agenda: Metricool ao vivo. YouTube: Windsor travou (timeout), valores da leitura das 06h41, defasados; por dia só até 29/11. Reel de hoje ainda sem views (0).",
  "pinterest": {
   "periodo": "últimos 7 dias",
-  "pins": 7,
-  "impressoes": 79,
+  "pins": 8,
+  "impressoes": 93,
   "saves": 0,
-  "cliques": 18,
+  "cliques": 23,
   "saida": 0,
   "lista": [
    {
-    "nome": "Guirlanda",
-    "data": "30/11",
+    "nome": "Abajur",
+    "data": "01/12",
     "impressoes": 0,
     "saves": 0,
     "cliques": 0
    },
    {
-    "nome": "Air fryer",
-    "data": "29/11",
-    "impressoes": 4,
+    "nome": "Guirlanda",
+    "data": "30/11",
+    "impressoes": 1,
     "saves": 0,
     "cliques": 1
    },
    {
-    "nome": "Porta-talheres",
+    "nome": "Air fryer",
     "data": "29/11",
-    "impressoes": 14,
+    "impressoes": 6,
     "saves": 0,
-    "cliques": 5
+    "cliques": 2
    }
   ],
-  "nota": "Soma dos pins (Metricool 06h50); a evolução diária ainda mostra 0. Melhor: garrafão (15 impressões, 5 cliques). Seguidores 3."
+  "nota": "Soma dos pins (Metricool 18h45); pin de hoje (liquidificador) ainda sem dados. Melhores: garrafão e porta-talheres (6 cliques cada). Seguidores 3."
  },
- "destaque": "Vaso âmbar lidera o Instagram (207); air fryer lidera o TikTok (184); guirlanda fez 912 views no YouTube em 2 dias.",
- "alerta": "Abajur (01/12) foi o mais fraco: 60 no TikTok e 73 no YouTube; Instagram caiu 1 seguidor; Pinterest 0 saves.",
+ "destaque": "Vaso âmbar lidera o Instagram (207); air fryer lidera o TikTok (247); Instagram subiu para 223 seguidores (+2).",
+ "alerta": "Abajur (01/12) foi o mais fraco: 10 views no Instagram e 70 no TikTok; Pinterest segue com 0 saves.",
  "acao": "Repetir pergunta com opções A, B ou C (vaso âmbar: 207 views); #mopgiratorio é saturado, rever no post de 03/12.",
  "agenda": [
-  "02/12 17:00 liquidificador",
+  "02/12 17:00 liquidificador (publicado em IG, Pinterest e YouTube)",
   "03/12 17:00 mop giratório",
   "04/12 17:00 kit organizador armário"
  ],

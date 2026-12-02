@@ -1,0 +1,49 @@
+name: Vendas do TikTok Shop (Telegram)
+
+# Não grava nada no repositório (ele é público). Os valores vão direto ao Telegram.
+# Nunca imprima o conteúdo de vendas.json nos logs.
+
+on:
+  schedule:
+    - cron: "20 10 * * *"   # 07:20 em Fortaleza
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  vendas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Buscar vendas no Worker
+        id: buscar
+        env:
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          SYNC_KEY: ${{ secrets.WORKER_SYNC_KEY }}
+        run: |
+          code=$(curl -sS -o vendas.json -w "%{http_code}" -H "Authorization: Bearer $SYNC_KEY" "$WORKER_URL/vendas?dias=30" || echo 000)
+          echo "status=$code" >> "$GITHUB_OUTPUT"
+          echo "HTTP $code"
+
+      - name: Montar mensagem
+        if: steps.buscar.outputs.status == '200'
+        run: python3 vendas_msg.py vendas.json > msg.txt
+
+      - name: Aviso de falha
+        if: steps.buscar.outputs.status != '200'
+        run: |
+          if [ "${{ steps.buscar.outputs.status }}" = "409" ]; then
+            echo "Vendas TikTok Shop: falta autorizar o app (abra /auth no Worker)." > msg.txt
+          else
+            echo "Vendas TikTok Shop: não consegui ler os dados (HTTP ${{ steps.buscar.outputs.status }})." > msg.txt
+          fi
+
+      - name: Enviar ao Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -sS -o /dev/null -w "telegram HTTP %{http_code}\n" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+            --form-string "chat_id=${TELEGRAM_CHAT_ID}" --form-string "text=$(cat msg.txt)"

@@ -1,0 +1,221 @@
+// Sertaneja Chic - coletor de vendas do TikTok Shop (Affiliate Creator API)
+// Cloudflare Worker. Segredos (Settings > Variables and secrets): APP_KEY, APP_SECRET, SYNC_KEY
+// Cofre KV (binding): TOKENS
+// Rotas: /auth?k=SYNC_KEY  /callback  /status  /vendas?dias=30
+// Nunca registra tokens, chaves nem URLs com segredos.
+
+const API = "https://open-api.tiktokglobalshop.com";
+const AUTH = "https://auth.tiktok-shops.com";
+const CREATOR_AUTH = "https://shop.tiktok.com/alliance/creator/auth";
+const ORDERS_PATH = "/affiliate_creator/202410/orders/search";
+
+// ---------- utilidades ----------
+export function parseMoney(s) {
+  if (s === null || s === undefined) return 0;
+  if (typeof s === "number") return s;
+  let t = String(s).replace(/[^0-9,.\-]/g, "");
+  if (!t) return 0;
+  const lc = t.lastIndexOf(","), ld = t.lastIndexOf(".");
+  if (lc >= 0 && ld >= 0) {
+    // o separador que aparece por último é o decimal
+    if (lc > ld) t = t.replace(/\./g, "").replace(",", ".");
+    else t = t.replace(/,/g, "");
+  } else if (lc >= 0) {
+    t = /,\d{1,2}$/.test(t) ? t.replace(",", ".") : t.replace(/,/g, "");
+  } else if (ld >= 0) {
+    if (!/\.\d{1,2}$/.test(t)) t = t.replace(/\./g, "");
+  }
+  const n = parseFloat(t);
+  return Number.isFinite(n) ? n : 0;
+}
+
+const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+
+// Assinatura: segredo + caminho + (chave+valor dos parâmetros em ordem, sem sign/access_token) + corpo + segredo, HMAC-SHA256.
+export async function sign(path, params, body, secret) {
+  const keys = Object.keys(params).filter((k) => k !== "sign" && k !== "access_token").sort();
+  let str = path + keys.map((k) => k + params[k]).join("");
+  if (body) str += body;
+  str = secret + str + secret;
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return hex(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(str)));
+}
+
+function autorizado(request, env) {
+  const h = request.headers.get("Authorization") || "";
+  const tok = h.startsWith("Bearer ") ? h.slice(7) : "";
+  return !!env.SYNC_KEY && tok.length === env.SYNC_KEY.length && tok === env.SYNC_KEY;
+}
+
+const json = (obj, status = 200) =>
+  new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+const html = (txt, status = 200) =>
+  new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><body style="font-family:sans-serif;padding:24px"><p>${txt}</p>`, { status, headers: { "content-type": "text/html; charset=utf-8" } });
+
+// ---------- tokens ----------
+async function trocarCodigo(env, code) {
+  const u = new URL(AUTH + "/api/v2/token/get");
+  u.search = new URLSearchParams({ app_key: env.APP_KEY, app_secret: env.APP_SECRET, auth_code: code, grant_type: "authorized_code" });
+  const r = await fetch(u, { method: "GET" });
+  return r.json();
+}
+async function renovar(env, refresh) {
+  const u = new URL(AUTH + "/api/v2/token/refresh");
+  u.search = new URLSearchParams({ app_key: env.APP_KEY, app_secret: env.APP_SECRET, refresh_token: refresh, grant_type: "refresh_token" });
+  const r = await fetch(u, { method: "GET" });
+  return r.json();
+}
+async function salvar(env, d) {
+  const antigo = JSON.parse((await env.TOKENS.get("tokens")) || "{}");
+  const t = {
+    access_token: d.access_token,
+    access_expire: d.access_token_expire_in,
+    refresh_token: d.refresh_token || antigo.refresh_token,
+    refresh_expire: d.refresh_token_expire_in || antigo.refresh_expire,
+    user_type: d.user_type ?? antigo.user_type,
+    scopes: d.granted_scopes || antigo.scopes || [],
+    salvo_em: Math.floor(Date.now() / 1000),
+  };
+  await env.TOKENS.put("tokens", JSON.stringify(t));
+  return t;
+}
+export async function tokenValido(env, margemSeg = 12 * 3600) {
+  const raw = await env.TOKENS.get("tokens");
+  if (!raw) throw new Error("sem_autorizacao");
+  let t = JSON.parse(raw);
+  const agora = Math.floor(Date.now() / 1000);
+  if (t.access_expire - agora < margemSeg) {
+    const r = await renovar(env, t.refresh_token);
+    if (r.code !== 0 || !r.data) throw new Error("falha_renovar:" + r.code + ":" + (r.message || ""));
+    t = await salvar(env, r.data);
+  }
+  return t;
+}
+
+// ---------- pedidos ----------
+async function buscarPedidos(env, accessToken, de, ate) {
+  const orders = [];
+  let pageToken = "";
+  for (let i = 0; i < 50; i++) {
+    const params = { app_key: env.APP_KEY, timestamp: String(Math.floor(Date.now() / 1000)), page_size: "100" };
+    if (pageToken) params.page_token = pageToken;
+    const body = JSON.stringify({ create_time_ge: de, create_time_lt: ate });
+    params.sign = await sign(ORDERS_PATH, params, body, env.APP_SECRET);
+    const u = new URL(API + ORDERS_PATH);
+    u.search = new URLSearchParams(params);
+    const r = await fetch(u, { method: "POST", headers: { "content-type": "application/json", "x-tts-access-token": accessToken }, body });
+    const j = await r.json();
+    if (j.code !== 0) throw new Error("api:" + j.code + ":" + (j.message || ""));
+    orders.push(...(j.data?.orders || []));
+    pageToken = j.data?.next_page_token || "";
+    if (!pageToken) break;
+  }
+  return orders;
+}
+
+const r2 = (n) => Math.round(n * 100) / 100;
+
+export function agregar(orders, desde) {
+  const lista = orders.filter((o) => (o.create_time || 0) >= desde);
+  const porStatus = {};
+  const prod = new Map();
+  let un = 0, est = 0, real = 0, moeda = "";
+  for (const o of lista) {
+    porStatus[o.status] = (porStatus[o.status] || 0) + 1;
+    for (const s of o.skus || []) {
+      const q = s.quantity || 0;
+      const e = parseMoney(s.estimated_commission?.amount);
+      const a = parseMoney(s.actual_commission?.amount);
+      moeda = moeda || s.estimated_commission?.currency || s.price?.currency || "";
+      un += q; est += e; real += a;
+      const k = s.product_id || s.product_name;
+      const p = prod.get(k) || { nome: s.product_name, product_id: s.product_id, pedidos: 0, unidades: 0, devolvidas: 0, comissao_estimada: 0, comissao_real: 0, origens: {}, conteudos: new Set() };
+      p.pedidos += 1; p.unidades += q; p.devolvidas += (s.returned_quantity || 0) + (s.refunded_quantity || 0);
+      p.comissao_estimada += e; p.comissao_real += a;
+      const ct = s.content_type || "DESCONHECIDO";
+      p.origens[ct] = (p.origens[ct] || 0) + 1;
+      if (s.content_id) p.conteudos.add(s.content_id);
+      prod.set(k, p);
+    }
+  }
+  return {
+    pedidos: lista.length, unidades: un, moeda,
+    comissao_estimada: r2(est), comissao_real: r2(real), por_status: porStatus,
+    produtos: [...prod.values()].map((p) => ({ ...p, comissao_estimada: r2(p.comissao_estimada), comissao_real: r2(p.comissao_real), conteudos: [...p.conteudos].slice(0, 10) }))
+      .sort((a, b) => b.unidades - a.unidades),
+  };
+}
+
+// ---------- rotas ----------
+async function rotaAuth(request, env) {
+  const url = new URL(request.url);
+  const k = url.searchParams.get("k") || "";
+  if (!env.SYNC_KEY || k !== env.SYNC_KEY) return html("Acesso negado.", 403);
+  const state = crypto.randomUUID().replace(/-/g, "");
+  await env.TOKENS.put("state:" + state, "1", { expirationTtl: 600 });
+  const dest = new URL(CREATOR_AUTH);
+  dest.search = new URLSearchParams({ app_key: env.APP_KEY, state });
+  return Response.redirect(dest.toString(), 302);
+}
+
+async function rotaCallback(request, env) {
+  const url = new URL(request.url);
+  const code = url.searchParams.get("code");
+  const state = url.searchParams.get("state") || "";
+  if (!code || code === "null") return html("Autorização negada ou sem código. Tente de novo.", 400);
+  const okState = state && (await env.TOKENS.get("state:" + state));
+  if (!okState) return html("Link expirado ou inválido. Comece de novo em /auth.", 400);
+  await env.TOKENS.delete("state:" + state);
+  const r = await trocarCodigo(env, code);
+  if (r.code !== 0 || !r.data) return html("A TikTok recusou a troca do código (erro " + Number(r.code) + "). Tente de novo.", 502);
+  if (r.data.user_type !== 1) return html("A autorização não veio de uma conta de criadora (tipo " + Number(r.data.user_type) + "). Nada foi salvo.", 400);
+  const t = await salvar(env, r.data);
+  return html("Autorizado com sucesso. Escopos: " + (t.scopes || []).map((s) => String(s).replace(/[<>&]/g, "")).join(", ") + ". Pode fechar esta página.");
+}
+
+async function rotaStatus(request, env) {
+  if (!autorizado(request, env)) return json({ erro: "nao_autorizado" }, 401);
+  const raw = await env.TOKENS.get("tokens");
+  if (!raw) return json({ autorizado: false });
+  const t = JSON.parse(raw);
+  return json({ autorizado: true, acesso_expira: new Date(t.access_expire * 1000).toISOString(), renovacao_expira: new Date(t.refresh_expire * 1000).toISOString(), escopos: t.scopes });
+}
+
+async function rotaVendas(request, env) {
+  if (!autorizado(request, env)) return json({ erro: "nao_autorizado" }, 401);
+  const url = new URL(request.url);
+  const dias = Math.min(Math.max(parseInt(url.searchParams.get("dias") || "30", 10) || 30, 1), 90);
+  try {
+    const t = await tokenValido(env);
+    const agora = Math.floor(Date.now() / 1000);
+    const orders = await buscarPedidos(env, t.access_token, agora - dias * 86400, agora);
+    const out = {
+      gerado_em: new Date().toISOString(), dias,
+      ultimos_7_dias: agregar(orders, agora - 7 * 86400),
+      periodo: agregar(orders, agora - dias * 86400),
+    };
+    if (url.searchParams.get("debug") === "1" && orders[0]?.skus?.[0]) {
+      const s = orders[0].skus[0];
+      out.amostra_formato = { estimada: s.estimated_commission?.amount, real: s.actual_commission?.amount, preco: s.price?.amount, moeda: s.price?.currency, status: orders[0].status };
+    }
+    return json(out);
+  } catch (e) {
+    const msg = String(e.message || e);
+    return json({ erro: msg.startsWith("sem_autorizacao") ? "sem_autorizacao" : msg.slice(0, 200) }, msg.startsWith("sem_autorizacao") ? 409 : 502);
+  }
+}
+
+export default {
+  async fetch(request, env) {
+    const p = new URL(request.url).pathname;
+    if (p === "/auth") return rotaAuth(request, env);
+    if (p === "/callback") return rotaCallback(request, env);
+    if (p === "/status") return rotaStatus(request, env);
+    if (p === "/vendas") return rotaVendas(request, env);
+    return html("Sertaneja Chic - coletor de vendas.");
+  },
+  // Gatilho diário: mantém o token renovado (renova se faltar menos de 2 dias).
+  async scheduled(event, env) {
+    try { await tokenValido(env, 2 * 86400); } catch (e) { /* sem log de segredos */ }
+  },
+};

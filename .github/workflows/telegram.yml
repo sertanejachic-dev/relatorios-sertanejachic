@@ -31,6 +31,9 @@ jobs:
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('$f',encoding='utf-8')).get('inspiracao') else 1)"; then
             python3 render2.py "$f" painel2.png && echo "Painel de inspiração gerado."
           fi
+          if python3 -c "import json,sys;sys.exit(0 if json.load(open('$f',encoding='utf-8')).get('vendas') else 1)"; then
+            python3 render3.py "$f" painel3.png && echo "Painel de vendas gerado."
+          fi
           python3 -c "import json,sys;print('Relatório Sertaneja Chic - '+json.load(open('$f',encoding='utf-8'))['date'])" > legenda.txt
 
       - name: Enviar para o Telegram
@@ -57,3 +60,15 @@ jobs:
             --form-string "caption=Inspiração do nicho (casa, cozinha e organização)" \
             -F "photo=@painel2.png")
           if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp2.json')).get('description'))"; exit 1; fi
+
+      - name: Enviar vendas e campeões
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ ! -f painel3.png ]; then echo "Sem seção de vendas hoje."; exit 0; fi
+          code=$(curl -s -o resp3.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
+            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
+            --form-string "caption=Vendas e produtos campeões" \
+            -F "photo=@painel3.png")
+          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp3.json')).get('description'))"; exit 1; fi

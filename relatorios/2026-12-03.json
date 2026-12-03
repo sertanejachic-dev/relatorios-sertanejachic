@@ -1,0 +1,221 @@
+{
+ "date": "03/12/2026",
+ "followers": {
+  "tiktok": {
+   "now": 2085,
+   "d1": 0,
+   "d7": 1
+  },
+  "instagram": {
+   "now": 223,
+   "d1": 0,
+   "d7": 4
+  },
+  "youtube": {
+   "now": 14,
+   "d1": 0,
+   "d7": 1
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Porta-talheres",
+   "data": "27/11",
+   "tiktok": 88,
+   "instagram": 127
+  },
+  {
+   "nome": "Vaso âmbar",
+   "data": "28/11",
+   "tiktok": 69,
+   "instagram": 207
+  },
+  {
+   "nome": "Garrafão",
+   "data": "29/11",
+   "tiktok": 108,
+   "instagram": 129
+  },
+  {
+   "nome": "Air fryer",
+   "data": "29/11",
+   "tiktok": 290,
+   "instagram": 111
+  },
+  {
+   "nome": "Guirlanda",
+   "data": "30/11",
+   "tiktok": 139,
+   "instagram": 96
+  },
+  {
+   "nome": "Abajur",
+   "data": "01/12",
+   "tiktok": 76,
+   "instagram": 10
+  },
+  {
+   "nome": "Liquidificador",
+   "data": "02/12",
+   "tiktok": 21,
+   "instagram": 0
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "23/11",
+   "views": 966
+  },
+  {
+   "d": "24/11",
+   "views": 272
+  },
+  {
+   "d": "25/11",
+   "views": 63
+  },
+  {
+   "d": "26/11",
+   "views": 1172
+  },
+  {
+   "d": "27/11",
+   "views": 1379
+  },
+  {
+   "d": "28/11",
+   "views": 351
+  },
+  {
+   "d": "29/11",
+   "views": 1611
+  }
+ ],
+ "youtube_nota": "Lido em 03/12 às 00:23 (Fortaleza). TikTok: Windsor (coleta 00h17); IG, Pinterest e YouTube: Metricool. YouTube no Windsor sem cota (volta ~05h); inscritos de 02/12 e views por dia só até 29/11, defasados; Instagram até 01/12.",
+ "pinterest": {
+  "periodo": "últimos 7 dias",
+  "pins": 8,
+  "impressoes": 93,
+  "saves": 0,
+  "cliques": 23,
+  "saida": 0,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 0,
+    "saves": 0,
+    "cliques": 0
+   },
+   {
+    "nome": "Guirlanda",
+    "data": "30/11",
+    "impressoes": 1,
+    "saves": 0,
+    "cliques": 1
+   },
+   {
+    "nome": "Air fryer",
+    "data": "29/11",
+    "impressoes": 6,
+    "saves": 0,
+    "cliques": 2
+   }
+  ],
+  "nota": "Soma dos pins (Metricool). Melhores: garrafão e porta-talheres (6 cliques cada). Pin de 02/12 não aparece. Seguidores 3."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",
+  "periodo": "06/11 a 11/11/2026",
+  "pedidos": 16,
+  "itens": 16,
+  "reembolsos": 0,
+  "gmv": 482.28,
+  "comissao": 43.87,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha só cobre 06 a 11/11; envie uma nova para atualizar. Planilha com mais de 7 dias de atraso: envie uma nova (TikTok Shop Parceiros, Pedidos de afiliado, exportar)."
+ },
+ "vendas_destaque": "Capa de colchão (12 pedidos) tem Reel agendado 05/12 às 08:00; TikTok fora da agenda.",
+ "destaque": "Air fryer lidera o TikTok (290 views); vaso âmbar segue líder no Instagram (207).",
+ "alerta": "Reel e pin do liquidificador (02/12) não aparecem no Metricool; TikTok dele tem 21 views.",
+ "acao": "Trocar #mopgiratorio (saturada) no post de hoje 17:00; pergunta A, B ou C rende comentários.",
+ "agenda": [
+  "03/12 17:00 mop giratório",
+  "04/12 17:00 kit organizador de armário",
+  "05/12 08:00 protetor de colchão",
+  "05/12 17:00 kit de facas",
+  "06/12 17:00 pote organizador de geladeira"
+ ],
+ "inspiracao": {
+  "fonte": "ShortsIntel, amostra de 21/11 (copiada do relatório de 02/12); leitura de 03/12 indisponível (acesso negado)",
+  "hashtags": [
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
+   },
+   {
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
+   },
+   {
+    "tag": "#natal",
+    "views": "4,8 mi",
+    "cresc": "sem dado"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; descrição curta, tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio de cozinha em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+   },
+   {
+    "tema": "Limpeza na cozinha da roça",
+    "criador": "@angelicacadan",
+    "views": "480,8 mil",
+    "porque": "Hipótese: rotina real de limpeza e cenário caseiro; legenda diz que tudo que usa está na bio.",
+    "ideia": "Nosso: pia suja e depois limpa em 15 s, resultado primeiro, pergunta final falada e escrita.",
+    "link": "https://www.tiktok.com/@angelicacadan/video/7688502063814167816"
+   }
+  ],
+  "sugeridas": "#publi #cozinha #achadinhos #organizacaodecozinha #utilidadesdomesticas"
+ }
+}

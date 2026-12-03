@@ -1,0 +1,73 @@
+const $ = s => document.querySelector(s);
+const abas = ['Resumo', 'Vídeos', 'Vendas', 'Comentários', 'Agenda', 'Integrações'];
+let D = null, aba = 'Resumo';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fmt = n => Number(n || 0).toLocaleString('pt-BR');
+const brl = n => Number(n || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const delta = n => `<span class="${n > 0 ? 'up' : n < 0 ? 'dn' : 'mut'}">${n > 0 ? '+' : ''}${n || 0}</span>`;
+function linha(pontos, rot) {
+  if (!pontos.length) return '<p class="mut">Sem dados.</p>';
+  const w = 600, h = 140, max = Math.max(...pontos, 1);
+  const pts = pontos.map((v, i) => `${(i / Math.max(pontos.length - 1, 1)) * (w - 20) + 10},${h - 10 - (v / max) * (h - 30)}`).join(' ');
+  return `<svg viewBox="0 0 ${w} ${h}"><polyline fill="none" stroke="#b5651d" stroke-width="2.5" points="${pts}"/></svg><div class="mut">${esc(rot)} · máx ${fmt(max)}</div>`;
+}
+function ultimo() { return D.relatorios[D.relatorios.length - 1] || {}; }
+const telas = {
+  Resumo() {
+    const r = ultimo(), f = r.followers || {};
+    const cards = Object.entries(f).map(([k, v]) => `<div class="card"><div class="mut">${esc(k)}</div><div class="big">${fmt(v.now)}</div><div>1 dia ${delta(v.d1)} · 7 dias ${delta(v.d7)}</div></div>`).join('');
+    const serie = D.relatorios.map(x => x.followers?.tiktok?.now || 0);
+    return `<div class="grid">${cards}</div>
+    <div class="card"><b>Destaque</b><p>${esc(r.destaque)}</p><b>Alerta</b><p>${esc(r.alerta)}</p><b>Ação</b><p>${esc(r.acao)}</p></div>
+    <div class="card"><b>Seguidores TikTok (dias)</b>${linha(serie, 'relatórios diários')}</div>
+    <div class="card"><b>Views do YouTube por dia</b>${linha((r.youtube_dia || []).map(x => x.views), (r.youtube_dia || []).map(x => x.d).join(' ') )}</div>
+    <p class="mut">${esc(r.youtube_nota)}</p>`;
+  },
+  'Vídeos'() {
+    const v = ultimo().videos || [];
+    return `<div class="card"><table><tr><th>Vídeo</th><th>Data</th><th>TikTok</th><th>Instagram</th></tr>${v.map(x => `<tr><td>${esc(x.nome)}</td><td>${esc(x.data)}</td><td>${fmt(x.tiktok)}</td><td>${fmt(x.instagram)}</td></tr>`).join('')}</table></div>
+    <div class="card"><b>Pinterest (7 dias)</b><p>${(() => { const p = ultimo().pinterest; return p ? `Impressões ${fmt(p.impressoes)} · Saves ${fmt(p.saves)} · Cliques ${fmt(p.cliques)} · Saídas ${fmt(p.saida)}` : 'Sem dados'; })()}</p></div>`;
+  },
+  Vendas() {
+    const v = D.vendas; if (!v) return '<p>Sem dados de vendas.</p>';
+    return `<div class="grid"><div class="card"><div class="mut">Pedidos</div><div class="big">${fmt(v.pedidos)}</div></div>
+    <div class="card"><div class="mut">Valor vendido (GMV)</div><div class="big">${brl(v.gmv)}</div></div>
+    <div class="card"><div class="mut">Comissão</div><div class="big">${brl(v.comissao)}</div></div>
+    <div class="card"><div class="mut">Reembolsos</div><div class="big">${fmt(v.reembolsos)}</div></div></div>
+    <div class="card"><table><tr><th>Produto</th><th>Pedidos</th><th>Valor</th><th>Comissão</th></tr>${(v.produtos || []).map(p => `<tr><td>${esc(p.nome)}</td><td>${p.pedidos}</td><td>${brl(p.valor)}</td><td>${brl(p.comissao)}</td></tr>`).join('')}</table>
+    <p class="mut">${esc(v.fonte)} · período ${esc(v.periodo)}</p></div>`;
+  },
+  'Comentários'() {
+    const rs = [...D.respondidos].reverse();
+    return `<div class="grid"><div class="card"><div class="mut">Comentários lidos</div><div class="big">${fmt(D.vistos.length)}</div></div>
+    <div class="card"><div class="mut">Respondidos</div><div class="big">${fmt(D.respondidos.length)}</div></div></div>
+    <div class="card"><table><tr><th>Quando</th><th>Autor</th><th>Resposta</th></tr>${rs.map(x => `<tr><td>${esc(x.em)}</td><td>${esc(x.autor)}</td><td>${esc(x.resposta || '—')}</td></tr>`).join('')}</table></div>`;
+  },
+  Agenda() {
+    const r = ultimo();
+    return `<div class="card"><b>Próximos posts</b><ul>${(r.agenda || []).map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>
+    <div class="card"><b>Inspiração do nicho</b><p class="mut">${esc(r.inspiracao?.fonte)}</p><p>Hashtags sugeridas: ${esc(r.inspiracao?.sugeridas)}</p>
+    ${(r.inspiracao?.videos || []).map(v => `<p><b>${esc(v.tema)}</b> (${esc(v.criador)}, ${esc(v.views)})<br>${esc(v.ideia)}</p>`).join('')}</div>`;
+  },
+  'Integrações'() {
+    return `<div class="card"><ul><li>TikTok, YouTube: Windsor.ai</li><li>Instagram, Pinterest e agenda: Metricool</li><li>Vendas: planilha do TikTok Shop / Worker Cloudflare</li><li>Avisos: Telegram (GitHub Actions)</li><li>Respostas de comentários: tarefa agendada do Claude, de hora em hora</li></ul>
+    <p class="mut">Cliques nos links: ainda não são gravados no repositório, por isso não aparecem aqui.</p></div>`;
+  }
+};
+function desenhar() {
+  $('#nav').innerHTML = abas.map(a => `<button class="${a === aba ? 'on' : ''}" data-a="${a}">${a}</button>`).join('');
+  $('#nav').querySelectorAll('button').forEach(b => b.onclick = () => { aba = b.dataset.a; desenhar(); });
+  $('#main').innerHTML = D ? telas[aba]() : '';
+}
+async function carregar() {
+  $('#main').innerHTML = '<p>Carregando…</p>';
+  try { D = await window.api.dados(); $('#quando').textContent = 'Atualizado ' + new Date(D.atualizado).toLocaleTimeString('pt-BR'); desenhar(); }
+  catch (e) { pedirToken(String(e.message)); }
+}
+function pedirToken(err) {
+  $('#main').innerHTML = `<div class="card"><b>Acesso ao GitHub</b><p class="mut">${esc(err)}. Cole um token do GitHub (fine-grained, só leitura de "Contents" neste repositório). Ele fica guardado criptografado neste PC.</p><input id="tk" type="password" placeholder="github_pat_..."><p><button id="ok">Salvar e abrir</button></p></div>`;
+  $('#ok').onclick = async () => { await window.api.setToken($('#tk').value); carregar(); };
+}
+$('#atualizar').onclick = carregar;
+carregar();
+setInterval(carregar, 15 * 60 * 1000);

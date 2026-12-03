@@ -20,3 +20,21 @@ Base: https://sertaneja-tiktok.sertanejachic.workers.dev
 Cada clique é contado por dia, origem e destino (rota /go/ORIGEM/DESTINO). O relatório de cliques vai ao Telegram todo dia (cliques.yml).
 Origem: letras minúsculas, números, - e _ (até 40). Robôs e pré-visualizações não são contados.
 Limite: o clique mostra origem e destino, não a venda. Vendas vêm dos relatórios do TikTok Shop e da Shopee.
+
+## Links curtos (recomendado)
+Com domínio próprio apontado para o Worker (ex.: SEUDOMINIO.com.br), ou direto no workers.dev:
+
+| Lugar | Link curto | Origem contada | Vai para |
+|---|---|---|---|
+| Bio do Instagram | /ig | ig-bio | TikTok Shop |
+| Comentários no Instagram | /igc | ig-comentario | TikTok Shop |
+| Descrição no YouTube | /yt | yt-descricao | TikTok Shop |
+| Comentários no YouTube | /ytc | yt-comentario | TikTok Shop |
+| Pins do Pinterest | /pin | pin | TikTok Shop |
+| Bio do TikTok | /tt | tt-bio | TikTok Shop |
+| Comentários no TikTok | /ttc | tt-comentario | TikTok Shop |
+| WhatsApp (futuro) | /zap | whatsapp | TikTok Shop |
+| Shopee Vídeo (só aqui) | /shopee | shopee-video | Shopee |
+
+Domínio próprio: Cloudflare, Workers, sertaneja-tiktok, Settings, Domains & Routes, Add, Custom domain.
+O domínio precisa estar na Cloudflare (DNS). Os links longos (?o=) continuam funcionando.

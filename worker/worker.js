@@ -261,9 +261,19 @@ async function rotaCliques(request, env) {
   return json({ gerado_em: new Date().toISOString(), dias, desde, total_cliques: Object.values(porDia).reduce((a, b) => a + b, 0), por_origem: porOrigem, por_destino: porDestino, por_dia: porDia, detalhe: total });
 }
 
+// Links curtos: /ig, /yt, /pin... -> origem + destino. Tudo vai para o TikTok Shop, exceto /shopee (Shopee Vídeo).
+const CURTOS = {
+  ig: ["ig-bio", "tiktok"], igc: ["ig-comentario", "tiktok"],
+  yt: ["yt-descricao", "tiktok"], ytc: ["yt-comentario", "tiktok"],
+  pin: ["pin", "tiktok"], tt: ["tt-bio", "tiktok"], ttc: ["tt-comentario", "tiktok"],
+  zap: ["whatsapp", "tiktok"], shopee: ["shopee-video", "shopee"],
+};
+
 export default {
   async fetch(request, env) {
     const p = new URL(request.url).pathname;
+    const curto = CURTOS[p.slice(1).toLowerCase()];
+    if (curto) return rotaGo(request, env, `/go/${curto[0]}/${curto[1]}`);
     if (p === "/auth") return rotaAuth(request, env);
     if (p === "/callback") return rotaCallback(request, env);
     if (p === "/status") return rotaStatus(request, env);

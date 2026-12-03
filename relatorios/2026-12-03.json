@@ -8,13 +8,13 @@
   },
   "instagram": {
    "now": 223,
-   "d1": 0,
+   "d1": 2,
    "d7": 4
   },
   "youtube": {
    "now": 14,
    "d1": 0,
-   "d7": 1
+   "d7": 2
   },
   "pinterest": {
    "now": 3,
@@ -38,13 +38,13 @@
   {
    "nome": "Garrafão",
    "data": "29/11",
-   "tiktok": 108,
+   "tiktok": 109,
    "instagram": 129
   },
   {
    "nome": "Air fryer",
    "data": "29/11",
-   "tiktok": 290,
+   "tiktok": 311,
    "instagram": 111
   },
   {
@@ -56,21 +56,17 @@
   {
    "nome": "Abajur",
    "data": "01/12",
-   "tiktok": 76,
+   "tiktok": 82,
    "instagram": 10
   },
   {
    "nome": "Liquidificador",
    "data": "02/12",
-   "tiktok": 21,
+   "tiktok": 32,
    "instagram": 0
   }
  ],
  "youtube_dia": [
-  {
-   "d": "23/11",
-   "views": 966
-  },
   {
    "d": "24/11",
    "views": 272
@@ -81,22 +77,26 @@
   },
   {
    "d": "26/11",
-   "views": 1172
+   "views": 1194
   },
   {
    "d": "27/11",
-   "views": 1379
+   "views": 1387
   },
   {
    "d": "28/11",
-   "views": 351
+   "views": 346
   },
   {
    "d": "29/11",
    "views": 1611
+  },
+  {
+   "d": "30/11",
+   "views": 665
   }
  ],
- "youtube_nota": "Lido em 03/12 às 00:23 (Fortaleza). TikTok: Windsor (coleta 00h17); IG, Pinterest e YouTube: Metricool. YouTube no Windsor sem cota (volta ~05h); inscritos de 02/12 e views por dia só até 29/11, defasados; Instagram até 01/12.",
+ "youtube_nota": "Lido em 03/12 às 06h55 (Fortaleza). Windsor (cache das 06h41): TikTok e YouTube; Metricool: Instagram, Pinterest e agenda. YouTube por dia só até 30/11 (Google atrasa ~2 dias); inscritos do IG até 01/12; Reel de 02/12 não veio (0).",
  "pinterest": {
   "periodo": "últimos 7 dias",
   "pins": 8,
@@ -127,7 +127,7 @@
     "cliques": 2
    }
   ],
-  "nota": "Soma dos pins (Metricool). Melhores: garrafão e porta-talheres (6 cliques cada). Pin de 02/12 não aparece. Seguidores 3."
+  "nota": "Soma dos pins (Metricool 06h55); pin de 02/12 sem dados. Melhores: garrafão e porta-talheres (6 cliques cada). Seguidores 3."
  },
  "vendas": {
   "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",
@@ -151,21 +151,20 @@
     "comissao": 4.48
    }
   ],
-  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha só cobre 06 a 11/11; envie uma nova para atualizar. Planilha com mais de 7 dias de atraso: envie uma nova (TikTok Shop Parceiros, Pedidos de afiliado, exportar)."
+  "nota": "Todos os pedidos liquidados e sem reembolso. Planilha cobre só 06 a 11/11 (22 dias de atraso): envie uma nova (TikTok Shop Parceiros, Pedidos de afiliado, exportar)."
  },
- "vendas_destaque": "Capa de colchão (12 pedidos) tem Reel agendado 05/12 às 08:00; TikTok fora da agenda.",
- "destaque": "Air fryer lidera o TikTok (290 views); vaso âmbar segue líder no Instagram (207).",
- "alerta": "Reel e pin do liquidificador (02/12) não aparecem no Metricool; TikTok dele tem 21 views.",
- "acao": "Trocar #mopgiratorio (saturada) no post de hoje 17:00; pergunta A, B ou C rende comentários.",
+ "vendas_destaque": "Capa de colchão (12 pedidos) volta em vídeo 05/12 às 08:00; o de 20/11 no YouTube tem 1.262 views.",
+ "destaque": "Air fryer lidera o TikTok (311); vaso âmbar lidera o Instagram (207); guirlanda tem 988 views no YouTube.",
+ "alerta": "Abajur (01/12) segue o mais fraco: 10 views no Instagram; liquidificador tem 32 no TikTok; Pinterest com 0 saves.",
+ "acao": "Trocar #mopgiratorio (saturado) na legenda de hoje 17:00; repetir pergunta A, B ou C (vaso âmbar: 207 views).",
  "agenda": [
   "03/12 17:00 mop giratório",
   "04/12 17:00 kit organizador de armário",
   "05/12 08:00 protetor de colchão",
-  "05/12 17:00 kit de facas",
-  "06/12 17:00 pote organizador de geladeira"
+  "05/12 17:00 kit de facas"
  ],
  "inspiracao": {
-  "fonte": "ShortsIntel, amostra de 21/11 (copiada do relatório de 02/12); leitura de 03/12 indisponível (acesso negado)",
+  "fonte": "ShortsIntel, amostra de 21/11 (copiada do relatório de 02/12); leitura de 03/12 indisponível (página bloqueada)",
   "hashtags": [
    {
     "tag": "#cozinha",
@@ -216,6 +215,6 @@
     "link": "https://www.tiktok.com/@angelicacadan/video/7688502063814167816"
    }
   ],
-  "sugeridas": "#publi #cozinha #achadinhos #organizacaodecozinha #utilidadesdomesticas"
+  "sugeridas": "#publi #cozinha #achadinhos #organizacaodecozinha #armariodecozinha"
  }
 }

@@ -205,6 +205,62 @@ async function rotaVendas(request, env) {
   }
 }
 
+// ---------- links rastreados ----------
+const DESTINOS = {
+  tiktok: "https://vt.tiktok.com/ZS9fEq8Whwf8d-FSqml/",
+  shopee: "https://collshp.com/sertanejachic?view=storefront",
+};
+const ROTULOS = { tiktok: "TikTok Shop", shopee: "Shopee" };
+const BOT = /bot|crawl|spider|preview|facebookexternalhit|slurp|headless/i;
+const dataBR = (d = new Date()) => new Date(d.getTime() - 3 * 3600 * 1000).toISOString().slice(0, 10);
+
+async function rotaGo(request, env, p) {
+  const [, , origemRaw, destino] = p.split("/");
+  const origem = (origemRaw || "").toLowerCase();
+  const url = DESTINOS[destino];
+  if (!url || !/^[a-z0-9_-]{1,40}$/.test(origem)) return html("Link inválido.", 404);
+  const ua = request.headers.get("user-agent") || "";
+  if (request.method === "GET" && !BOT.test(ua) && env.TOKENS) {
+    try {
+      const k = `c:${dataBR()}:${origem}:${destino}`;
+      const n = parseInt((await env.TOKENS.get(k)) || "0", 10) || 0;
+      await env.TOKENS.put(k, String(n + 1), { expirationTtl: 400 * 86400 });
+    } catch (e) { /* contagem é opcional: nunca bloqueia o redirecionamento */ }
+  }
+  return new Response(null, { status: 302, headers: { location: url, "cache-control": "no-store" } });
+}
+
+function rotaVitrine() {
+  const botoes = Object.keys(DESTINOS).map((d) => `<a href="/go/vitrine/${d}">${ROTULOS[d]}</a>`).join("");
+  return new Response(`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sertaneja Chic</title>
+<body style="margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:system-ui,sans-serif;background:#faf3e8;color:#3b2a1a">
+<style>a{display:block;width:min(86vw,320px);padding:16px;border-radius:14px;background:#3b2a1a;color:#fff;text-align:center;text-decoration:none;font-weight:600}</style>
+<h1 style="margin:0 0 8px">Sertaneja Chic</h1><p style="margin:0 0 10px">Achadinhos para sua casa</p>${botoes}</body>`,
+    { headers: { "content-type": "text/html; charset=utf-8" } });
+}
+
+async function rotaCliques(request, env) {
+  if (!autorizado(request, env)) return json({ erro: "nao_autorizado" }, 401);
+  const dias = Math.min(Math.max(parseInt(new URL(request.url).searchParams.get("dias") || "7", 10) || 7, 1), 90);
+  const desde = dataBR(new Date(Date.now() - (dias - 1) * 86400000));
+  const total = {}, porOrigem = {}, porDestino = {}, porDia = {};
+  let cursor;
+  do {
+    const r = await env.TOKENS.list({ prefix: "c:", cursor });
+    for (const { name } of r.keys) {
+      const [, dia, origem, destino] = name.split(":");
+      if (dia < desde) continue;
+      const n = parseInt((await env.TOKENS.get(name)) || "0", 10) || 0;
+      porOrigem[origem] = (porOrigem[origem] || 0) + n;
+      porDestino[destino] = (porDestino[destino] || 0) + n;
+      porDia[dia] = (porDia[dia] || 0) + n;
+      total[`${origem}>${destino}`] = (total[`${origem}>${destino}`] || 0) + n;
+    }
+    cursor = r.list_complete ? undefined : r.cursor;
+  } while (cursor);
+  return json({ gerado_em: new Date().toISOString(), dias, desde, total_cliques: Object.values(porDia).reduce((a, b) => a + b, 0), por_origem: porOrigem, por_destino: porDestino, por_dia: porDia, detalhe: total });
+}
+
 export default {
   async fetch(request, env) {
     const p = new URL(request.url).pathname;
@@ -212,7 +268,10 @@ export default {
     if (p === "/callback") return rotaCallback(request, env);
     if (p === "/status") return rotaStatus(request, env);
     if (p === "/vendas") return rotaVendas(request, env);
-    return html("Sertaneja Chic - coletor de vendas.");
+    if (p === "/cliques") return rotaCliques(request, env);
+    if (p.startsWith("/go/")) return rotaGo(request, env, p);
+    if (p === "/") return rotaVitrine();
+    return html("Página não encontrada.", 404);
   },
   // Gatilho diário: mantém o token renovado (renova se faltar menos de 2 dias).
   async scheduled(event, env) {

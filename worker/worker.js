@@ -230,8 +230,11 @@ async function rotaGo(request, env, p) {
   return new Response(null, { status: 302, headers: { location: url, "cache-control": "no-store" } });
 }
 
-function rotaVitrine() {
-  const botoes = Object.keys(DESTINOS).map((d) => `<a href="/go/vitrine/${d}">${ROTULOS[d]}</a>`).join("");
+function rotaVitrine(request) {
+  // ?o=<origem> identifica de onde veio o clique (ex.: ig-bio, tt-comentario). Sem ?o=, conta como "vitrine".
+  const o = ((new URL(request.url).searchParams.get("o") || "vitrine").toLowerCase());
+  const origem = /^[a-z0-9_-]{1,40}$/.test(o) ? o : "vitrine";
+  const botoes = Object.keys(DESTINOS).map((d) => `<a href="/go/${origem}/${d}">${ROTULOS[d]}</a>`).join("");
   return new Response(`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sertaneja Chic</title>
 <body style="margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:system-ui,sans-serif;background:#faf3e8;color:#3b2a1a">
 <style>a{display:block;width:min(86vw,320px);padding:16px;border-radius:14px;background:#3b2a1a;color:#fff;text-align:center;text-decoration:none;font-weight:600}</style>
@@ -270,7 +273,7 @@ export default {
     if (p === "/vendas") return rotaVendas(request, env);
     if (p === "/cliques") return rotaCliques(request, env);
     if (p.startsWith("/go/")) return rotaGo(request, env, p);
-    if (p === "/") return rotaVitrine();
+    if (p === "/") return rotaVitrine(request);
     return html("Página não encontrada.", 404);
   },
   // Gatilho diário: mantém o token renovado (renova se faltar menos de 2 dias).

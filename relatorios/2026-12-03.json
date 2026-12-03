@@ -2,13 +2,13 @@
  "date": "03/12/2026",
  "followers": {
   "tiktok": {
-   "now": 2085,
-   "d1": 0,
-   "d7": 1
+   "now": 2087,
+   "d1": 2,
+   "d7": 3
   },
   "instagram": {
    "now": 223,
-   "d1": 2,
+   "d1": 0,
    "d7": 4
   },
   "youtube": {
@@ -24,12 +24,6 @@
  },
  "videos": [
   {
-   "nome": "Porta-talheres",
-   "data": "27/11",
-   "tiktok": 88,
-   "instagram": 127
-  },
-  {
    "nome": "Vaso âmbar",
    "data": "28/11",
    "tiktok": 69,
@@ -38,96 +32,102 @@
   {
    "nome": "Garrafão",
    "data": "29/11",
-   "tiktok": 109,
+   "tiktok": 0,
    "instagram": 129
   },
   {
    "nome": "Air fryer",
    "data": "29/11",
-   "tiktok": 311,
+   "tiktok": 469,
    "instagram": 111
   },
   {
    "nome": "Guirlanda",
    "data": "30/11",
-   "tiktok": 139,
-   "instagram": 96
+   "tiktok": 142,
+   "instagram": 98
   },
   {
    "nome": "Abajur",
    "data": "01/12",
-   "tiktok": 82,
-   "instagram": 10
+   "tiktok": 105,
+   "instagram": 11
   },
   {
    "nome": "Liquidificador",
    "data": "02/12",
-   "tiktok": 32,
+   "tiktok": 66,
+   "instagram": 6
+  },
+  {
+   "nome": "Mop giratório",
+   "data": "03/12",
+   "tiktok": 10,
    "instagram": 0
   }
  ],
  "youtube_dia": [
-  {
-   "d": "24/11",
-   "views": 272
-  },
   {
    "d": "25/11",
    "views": 63
   },
   {
    "d": "26/11",
-   "views": 1194
+   "views": 1172
   },
   {
    "d": "27/11",
-   "views": 1387
+   "views": 1379
   },
   {
    "d": "28/11",
-   "views": 346
+   "views": 351
   },
   {
    "d": "29/11",
-   "views": 1611
+   "views": 1607
   },
   {
    "d": "30/11",
    "views": 665
+  },
+  {
+   "d": "01/12",
+   "views": 614
   }
  ],
- "youtube_nota": "Lido em 03/12 às 06h55 (Fortaleza). Windsor (cache das 06h41): TikTok e YouTube; Metricool: Instagram, Pinterest e agenda. YouTube por dia só até 30/11 (Google atrasa ~2 dias); inscritos do IG até 01/12; Reel de 02/12 não veio (0).",
+ "youtube_nota": "Lido em 03/12 às 19h14 (Fortaleza). Windsor: TikTok e YouTube (hora do cache não informada); Metricool: IG, Pinterest, agenda. YouTube por dia só até 01/12; Reel do mop (03/12) e garrafão no TikTok sem dado.",
  "pinterest": {
   "periodo": "últimos 7 dias",
-  "pins": 8,
-  "impressoes": 93,
+  "pins": 9,
+  "impressoes": 114,
   "saves": 0,
-  "cliques": 23,
+  "cliques": 25,
   "saida": 0,
   "lista": [
    {
-    "nome": "Abajur",
-    "data": "01/12",
+    "nome": "Liquidificador",
+    "data": "02/12",
     "impressoes": 0,
     "saves": 0,
     "cliques": 0
    },
    {
-    "nome": "Guirlanda",
-    "data": "30/11",
-    "impressoes": 1,
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 2,
     "saves": 0,
     "cliques": 1
    },
    {
-    "nome": "Air fryer",
-    "data": "29/11",
-    "impressoes": 6,
+    "nome": "Guirlanda",
+    "data": "30/11",
+    "impressoes": 4,
     "saves": 0,
     "cliques": 2
    }
   ],
-  "nota": "Soma dos pins (Metricool 06h55); pin de 02/12 sem dados. Melhores: garrafão e porta-talheres (6 cliques cada). Seguidores 3."
+  "nota": "Soma dos pins (Metricool 19h14); evolução diária marca só 35 impressões. Melhores: porta-talheres e garrafão (6 cliques). Seguidores 3."
  },
  "vendas": {
   "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",
@@ -154,17 +154,18 @@
   "nota": "Todos os pedidos liquidados e sem reembolso. Planilha cobre só 06 a 11/11 (22 dias de atraso): envie uma nova (TikTok Shop Parceiros, Pedidos de afiliado, exportar)."
  },
  "vendas_destaque": "Capa de colchão (12 pedidos) volta em vídeo 05/12 às 08:00; o de 20/11 no YouTube tem 1.262 views.",
- "destaque": "Air fryer lidera o TikTok (311); vaso âmbar lidera o Instagram (207); guirlanda tem 988 views no YouTube.",
- "alerta": "Abajur (01/12) segue o mais fraco: 10 views no Instagram; liquidificador tem 32 no TikTok; Pinterest com 0 saves.",
- "acao": "Trocar #mopgiratorio (saturado) na legenda de hoje 17:00; repetir pergunta A, B ou C (vaso âmbar: 207 views).",
+ "destaque": "Air fryer lidera o TikTok (469 views); vaso âmbar lidera o Instagram (207); garrafão tem 1.194 no YouTube.",
+ "alerta": "Liquidificador e abajur têm só 6 e 11 views no Instagram; Pinterest segue com 0 saves.",
+ "acao": "Repetir pergunta A, B ou C do vaso âmbar (207 views no IG, contra 6 a 11 nos dois últimos) no vídeo de 04/12.",
  "agenda": [
-  "03/12 17:00 mop giratório",
+  "03/12 17:00 mop giratório (publicado)",
   "04/12 17:00 kit organizador de armário",
   "05/12 08:00 protetor de colchão",
-  "05/12 17:00 kit de facas"
+  "05/12 17:00 kit de facas",
+  "06/12 17:00 pote de geladeira"
  ],
  "inspiracao": {
-  "fonte": "ShortsIntel, amostra de 21/11 (copiada do relatório de 02/12); leitura de 03/12 indisponível (página bloqueada)",
+  "fonte": "ShortsIntel, amostra de 21/11 (copiada do relatório anterior); leitura de 03/12 bloqueada",
   "hashtags": [
    {
     "tag": "#cozinha",

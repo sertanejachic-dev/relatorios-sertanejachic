@@ -1,5 +1,5 @@
 const $ = s => document.querySelector(s);
-const abas = ['Resumo', 'Vídeos', 'Vendas', 'Comentários', 'Influencers', 'Agenda', 'Links', 'Integrações'];
+const abas = ['Resumo', 'Vídeos', 'Público', 'Vendas', 'Comentários', 'Influencers', 'Agenda', 'Links', 'Integrações'];
 let D = null, aba = 'Resumo';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmt = n => Number(n || 0).toLocaleString('pt-BR');
@@ -27,6 +27,19 @@ const telas = {
     const v = ultimo().videos || [];
     return `<div class="card"><table><tr><th>Vídeo</th><th>Data</th><th>TikTok</th><th>Instagram</th></tr>${v.map(x => `<tr><td>${esc(x.nome)}</td><td>${esc(x.data)}</td><td>${fmt(x.tiktok)}</td><td>${fmt(x.instagram)}</td></tr>`).join('')}</table></div>
     <div class="card"><b>Pinterest (7 dias)</b><p>${(() => { const p = ultimo().pinterest; return p ? `Impressões ${fmt(p.impressoes)} · Saves ${fmt(p.saves)} · Cliques ${fmt(p.cliques)} · Saídas ${fmt(p.saida)}` : 'Sem dados'; })()}</p></div>`;
+  },
+  'Público'() {
+    const A = D.audiencia; if (!A) return '<p>Sem dados de público.</p>';
+    const R = [['tiktok', 'TikTok', '#1f1f1f'], ['instagram', 'Instagram', '#c13584'], ['youtube', 'YouTube', '#d62828']];
+    const gen = R.map(([k, n]) => { const g = A.genero[k]; return `<div class="rw"><span class="rn">${n} <span class="mut">(${esc(g.rotulo)})</span></span><div class="bar"><i style="width:${g.f}%;background:#e5127d">${g.f}%</i><i style="width:${g.m}%;background:#43122a">${g.m}%</i><i style="width:${g.o || 0}%;background:#bbb"></i></div></div>`; }).join('');
+    const idade = R.map(([k, n, c]) => { const l = A.idade[k] || [], mx = Math.max(...l.map(x => x[1]), 1); return `<div class="card"><b style="color:${c}">${n}</b>${l.map(([f, v]) => `<div class="rw"><span class="rf">${esc(f)}</span><div class="bar1"><i style="width:${(v / mx) * 100}%;background:${v === mx ? c : '#f3c4dc'}"></i></div><span class="mut">${Math.round(v)}%</span></div>`).join('')}</div>`; }).join('');
+    const onde = R.map(([k, n, c]) => `<div class="card"><b style="color:${c}">${n}</b><p>${(A.paises[k] || []).slice(0, 3).map(x => `${esc(x[0])} ${Math.round(x[1])}%`).join('<br>')}</p><p class="mut">${A.cidades[k] ? A.cidades[k].map(x => `${esc(x[0])} ${String(x[1]).replace('.', ',')}%`).join('<br>') : 'Cidades: não informado'}</p></div>`).join('');
+    const horas = R.map(([k, n, c]) => { const h = A.horas[k] || [], top = h.map((v, i) => [v, i]).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => x[1]);
+      return `<div class="card"><b style="color:${c}">${n}: picos às ${top.sort((x, y) => x - y).map(x => x + 'h').join(', ')}</b><div class="hrs">${h.map((v, i) => `<div class="hc"><i style="height:${Math.max(v, 3)}%;background:${top.includes(i) ? c : '#f3c4dc'}"></i><span>${i % 3 === 0 ? i : ''}</span></div>`).join('')}</div></div>`; }).join('');
+    return `<div class="card"><b>Homens e mulheres</b><p class="mut"><span style="color:#e5127d">■</span> mulheres <span style="color:#43122a">■</span> homens</p>${gen}</div>
+    <div class="card"><b>O que isso mostra</b><p>${esc(A.leitura)}</p></div>
+    <h3>Faixas de idade</h3><div class="grid">${idade}</div><h3>De onde assistem</h3><div class="grid">${onde}</div><h3>Melhores horas</h3>${horas}
+    <p class="mut">${esc(A.fonte)}. ${esc(A.nota)} ${esc(A.horas_nota)}</p>`;
   },
   Vendas() {
     const v = D.vendas; if (!v) return '<p>Sem dados de vendas.</p>';

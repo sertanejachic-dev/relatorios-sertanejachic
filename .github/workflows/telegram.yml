@@ -38,6 +38,7 @@ jobs:
             else echo "Cliques indisponíveis (HTTP $code)."; fi
           fi
           python3 render_exec.py relatorio_tmp.json painel.png
+          if [ -f data/audiencia.json ]; then python3 render_publico.py data/audiencia.json painel_publico.png || echo 'Painel de público falhou'; fi
           python3 -c "
           import json
           d=json.load(open('relatorio_tmp.json',encoding='utf-8'))
@@ -82,3 +83,15 @@ jobs:
             --form-string "caption=Vendas e produtos campeões" \
             -F "photo=@painel3.png")
           if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp3.json')).get('description'))"; exit 1; fi
+
+      - name: Enviar público
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ ! -f painel_publico.png ]; then echo "Sem painel de público hoje."; exit 0; fi
+          code=$(curl -s -o resp4.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
+            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
+            --form-string "caption=Nosso público: homens e mulheres, idade, cidades e melhores horas" \
+            -F "photo=@painel_publico.png")
+          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp4.json')).get('description'))"; exit 1; fi

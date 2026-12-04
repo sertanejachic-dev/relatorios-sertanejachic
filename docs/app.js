@@ -1,6 +1,6 @@
 const $ = s => document.querySelector(s);
-const abas = ['Resumo', 'Vídeos', 'Nosso Público', 'Vendas', 'Comentários', 'Influencers', 'Agenda', 'Links', 'Integrações'];
-let D = null, aba = 'Resumo';
+const abas = ['Views', 'Vídeos', 'Cliques', 'Nosso Público', 'Vendas', 'Comentários', 'Nicho', 'Agenda', 'Links', 'Integrações'];
+let D = null, aba = 'Views';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmt = n => Number(n || 0).toLocaleString('pt-BR');
 const brl = n => Number(n || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -13,7 +13,7 @@ function linha(pontos, rot) {
 }
 function ultimo() { return D.relatorios[D.relatorios.length - 1] || {}; }
 const telas = {
-  Resumo() {
+  Views() {
     const r = ultimo(), f = r.followers || {};
     const cards = Object.entries(f).map(([k, v]) => `<div class="card"><div class="mut">${esc(k)}</div><div class="big">${fmt(v.now)}</div><div>1 dia ${delta(v.d1)} · 7 dias ${delta(v.d7)}</div></div>`).join('');
     const serie = D.relatorios.map(x => x.followers?.tiktok?.now || 0);
@@ -41,6 +41,31 @@ const telas = {
     <h3>Faixas de idade</h3><div class="grid">${idade}</div><h3>De onde assistem</h3><div class="grid">${onde}</div><h3>Melhores horas</h3>${horas}
     <p class="mut">${esc(A.fonte)}. ${esc(A.nota)} ${esc(A.horas_nota)}</p>`;
   },
+  Cliques() {
+    const C = D.cliques; if (!C) return '<p>Sem dados de cliques ainda. Eles são atualizados a cada hora.</p>';
+    const NOMES = { 'ig-bio': 'Instagram (bio)', 'ig-comentario': 'Instagram (comentários)', 'yt-descricao': 'YouTube (descrição)', 'yt-comentario': 'YouTube (comentários)', pin: 'Pinterest', 'tt-bio': 'TikTok (bio)', 'tt-comentario': 'TikTok (comentários)', vitrine: 'Link antigo / vitrine', shopee: 'Shopee Vídeo' };
+    const TESTE = ['teste', 'origem']; // cliques de teste ficam fora das contas
+    const limpa = o => Object.entries(o || {}).filter(([k]) => !TESTE.includes(k)).sort((x, y) => y[1] - x[1]);
+    const soma = l => l.reduce((s, x) => s + x[1], 0);
+    const hojeStr = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+    const ontemStr = new Date(Date.now() - 27 * 3600e3).toISOString().slice(0, 10);
+    const o7 = limpa(C.d7.por_origem), o30 = limpa(C.d30.por_origem);
+    const barras = (l, tot) => { const mx = Math.max(...l.map(x => x[1]), 1); return l.length ? l.map(([k, v]) => `<div class="rw"><span class="rn">${esc(NOMES[k] || k)}</span><div class="bar1"><i style="width:${(v / mx) * 100}%;background:#e5127d"></i></div><b>${fmt(v)}</b> <span class="mut">${tot ? Math.round((v / tot) * 100) : 0}%</span></div>`).join('') : '<p class="mut">Sem cliques.</p>'; };
+    const dias = Object.entries(C.d30.por_dia || {}).sort();
+    const serie = []; for (let i = 13; i >= 0; i--) { const d = new Date(Date.now() - 3 * 3600e3 - i * 864e5).toISOString().slice(0, 10); serie.push([d, (C.d30.por_dia || {})[d] || 0]); }
+    const mxd = Math.max(...serie.map(x => x[1]), 1);
+    const destino = Object.entries(C.d7.por_destino || {}).map(([k, v]) => `${k === 'tiktok' ? 'TikTok Shop' : k === 'shopee' ? 'Shopee' : esc(k)}: ${fmt(v)}`).join(' · ');
+    const quando = new Date(C.gerado_em).toLocaleString('pt-BR', { timeZone: 'America/Fortaleza' });
+    return `<div class="grid"><div class="card"><div class="mut">Hoje</div><div class="big">${fmt((C.d7.por_dia || {})[hojeStr] || 0)}</div></div>
+    <div class="card"><div class="mut">Ontem</div><div class="big">${fmt((C.d7.por_dia || {})[ontemStr] || 0)}</div></div>
+    <div class="card"><div class="mut">Últimos 7 dias</div><div class="big">${fmt(soma(o7))}</div></div>
+    <div class="card"><div class="mut">Últimos 30 dias</div><div class="big">${fmt(soma(o30))}</div></div></div>
+    <div class="card"><b>Cliques por dia (14 dias)</b><div class="hrs">${serie.map(([d, v]) => `<div class="hc"><i title="${d}: ${v}" style="height:${Math.max((v / mxd) * 100, 3)}%;background:${d === hojeStr ? '#e5127d' : '#f3c4dc'}"></i><span>${d.slice(8)}</span></div>`).join('')}</div></div>
+    <div class="card"><b>De onde vêm os cliques (7 dias)</b>${barras(o7, soma(o7))}</div>
+    <div class="card"><b>De onde vêm os cliques (30 dias)</b>${barras(o30, soma(o30))}</div>
+    <div class="card"><b>Destino (7 dias, inclui testes)</b><p>${destino || 'Sem dados'}</p></div>
+    <p class="mut">Atualizado em ${esc(quando)} (a cada hora). Cliques de teste ficam de fora. Cliques não são vendas: confira as vendas na aba Vendas.</p>`;
+  },
   Vendas() {
     const v = D.vendas; if (!v) return '<p>Sem dados de vendas.</p>';
     return `<div class="grid"><div class="card"><div class="mut">Pedidos</div><div class="big">${fmt(v.pedidos)}</div></div>
@@ -56,7 +81,7 @@ const telas = {
     <div class="card"><div class="mut">Respondidos</div><div class="big">${fmt(D.respondidos.length)}</div></div></div>
     <div class="card"><table><tr><th>Quando</th><th>Rede</th><th>Autor</th><th>Resposta</th></tr>${rs.map(x => `<tr><td>${esc(x.em)}</td><td>${esc(x.rede)}</td><td>${esc(x.autor)}</td><td>${esc(x.resposta || '—')}</td></tr>`).join('')}</table></div>`;
   },
-  Influencers() {
+  Nicho() {
     const r = ultimo(); const l = r.influencers || (r.inspiracao?.videos || []).map(x => ({ tema: x.tema, criador: x.criador, views: x.views, gancho: x.porque, aplicar: x.ideia, link: x.link }));
     return l.length ? l.map(x => `<div class="card"><b>${esc(x.tema)}</b> · ${esc(x.criador)} · ${esc(x.views)}<p><b>Gancho (3 primeiros segundos):</b> ${esc(x.gancho)}</p><p><b>Nosso uso:</b> ${esc(x.aplicar)}</p></div>`).join('') : '<p>Sem dados.</p>';
   },

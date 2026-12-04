@@ -1,5 +1,5 @@
 const $ = s => document.querySelector(s);
-const abas = ['Resumo', 'Vídeos', 'Vendas', 'Comentários', 'Agenda', 'Integrações'];
+const abas = ['Resumo', 'Vídeos', 'Vendas', 'Comentários', 'Influencers', 'Agenda', 'Links', 'Integrações'];
 let D = null, aba = 'Resumo';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmt = n => Number(n || 0).toLocaleString('pt-BR');
@@ -17,8 +17,8 @@ const telas = {
     const r = ultimo(), f = r.followers || {};
     const cards = Object.entries(f).map(([k, v]) => `<div class="card"><div class="mut">${esc(k)}</div><div class="big">${fmt(v.now)}</div><div>1 dia ${delta(v.d1)} · 7 dias ${delta(v.d7)}</div></div>`).join('');
     const serie = D.relatorios.map(x => x.followers?.tiktok?.now || 0);
-    return `<div class="grid">${cards}</div>
-    <div class="card"><b>Destaque</b><p>${esc(r.destaque)}</p><b>Alerta</b><p>${esc(r.alerta)}</p><b>Ação</b><p>${esc(r.acao)}</p></div>
+    const rs = r.resumo || [r.destaque, r.alerta, r.acao];
+    return `<div class="card"><b>Resumo executivo</b>${rs.filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('')}</div><div class="grid">${cards}</div>
     <div class="card"><b>Seguidores TikTok (dias)</b>${linha(serie, 'relatórios diários')}</div>
     <div class="card"><b>Views do YouTube por dia</b>${linha((r.youtube_dia || []).map(x => x.views), (r.youtube_dia || []).map(x => x.d).join(' ') )}</div>
     <p class="mut">${esc(r.youtube_nota)}</p>`;
@@ -41,7 +41,15 @@ const telas = {
     const rs = [...D.respondidos].reverse();
     return `<div class="grid"><div class="card"><div class="mut">Comentários lidos</div><div class="big">${fmt(D.vistos.length)}</div></div>
     <div class="card"><div class="mut">Respondidos</div><div class="big">${fmt(D.respondidos.length)}</div></div></div>
-    <div class="card"><table><tr><th>Quando</th><th>Autor</th><th>Resposta</th></tr>${rs.map(x => `<tr><td>${esc(x.em)}</td><td>${esc(x.autor)}</td><td>${esc(x.resposta || '—')}</td></tr>`).join('')}</table></div>`;
+    <div class="card"><table><tr><th>Quando</th><th>Rede</th><th>Autor</th><th>Resposta</th></tr>${rs.map(x => `<tr><td>${esc(x.em)}</td><td>${esc(x.rede)}</td><td>${esc(x.autor)}</td><td>${esc(x.resposta || '—')}</td></tr>`).join('')}</table></div>`;
+  },
+  Influencers() {
+    const r = ultimo(); const l = r.influencers || (r.inspiracao?.videos || []).map(x => ({ tema: x.tema, criador: x.criador, views: x.views, gancho: x.porque, aplicar: x.ideia, link: x.link }));
+    return l.length ? l.map(x => `<div class="card"><b>${esc(x.tema)}</b> · ${esc(x.criador)} · ${esc(x.views)}<p><b>Gancho (3 primeiros segundos):</b> ${esc(x.gancho)}</p><p><b>Nosso uso:</b> ${esc(x.aplicar)}</p></div>`).join('') : '<p>Sem dados.</p>';
+  },
+  Links() {
+    const t = [['Bio do Instagram', '/ig'], ['Comentários no Instagram', '/igc'], ['YouTube descrição', '/yt'], ['YouTube comentários', '/ytc'], ['Pinterest', '/pin'], ['Bio do TikTok', '/tt'], ['Comentários no TikTok', '/ttc'], ['Shopee Vídeo (só aqui)', '/shopee']];
+    return `<div class="card"><table><tr><th>Onde usar</th><th>Caminho no Worker</th></tr>${t.map(x => `<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join('')}</table><p class="mut">Tudo vai para a vitrine do TikTok Shop, exceto /shopee. Cliques por origem chegam no resumo do Telegram.</p></div>`;
   },
   Agenda() {
     const r = ultimo();

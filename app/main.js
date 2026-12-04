@@ -30,8 +30,12 @@ ipcMain.handle('dados', async () => {
   return {
     relatorios,
     vendas: await tentar('data/vendas.json'),
-    respondidos: (await tentar('data/tiktok_respondidos.json')) || [],
-    vistos: (await tentar('data/tiktok_comentarios_vistos.json')) || [],
+    respondidos: ((await tentar('data/tiktok_respondidos.json')) || []).map(x => ({ ...x, rede: 'TikTok' }))
+      .concat(((await tentar('data/instagram_respondidos.json')) || []).map(x => ({ ...x, rede: 'Instagram' })))
+      .concat(((await tentar('data/youtube_respondidos.json')) || []).map(x => ({ ...x, rede: 'YouTube' }))),
+    vistos: ((await tentar('data/tiktok_comentarios_vistos.json')) || [])
+      .concat((await tentar('data/instagram_comentarios_vistos.json')) || [])
+      .concat((await tentar('data/youtube_comentarios_vistos.json')) || []),
     atualizado: new Date().toISOString()
   };
 });

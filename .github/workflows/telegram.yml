@@ -18,7 +18,10 @@ jobs:
       - name: Instalar gráficos
         run: pip install matplotlib
 
-      - name: Gerar imagem do relatório
+      - name: Gerar relatório executivo
+        env:
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WORKER_SYNC_KEY: ${{ secrets.WORKER_SYNC_KEY }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             f=$(ls -1 relatorios/*.json | sort | tail -n 1)
@@ -26,15 +29,22 @@ jobs:
             f=$(git diff --name-only HEAD~1 HEAD -- 'relatorios/*.json' | sort | tail -n 1)
           fi
           echo "Arquivo: $f"
-          python3 render.py "$f" painel.png
-          echo "$f" > arquivo.txt
-          if python3 -c "import json,sys;sys.exit(0 if json.load(open('$f',encoding='utf-8')).get('inspiracao') else 1)"; then
-            python3 render2.py "$f" painel2.png && echo "Painel de inspiração gerado."
+          cp "$f" relatorio_tmp.json
+          # cliques por origem (7 dias), lidos do Worker; se falhar, o relatório sai sem esse bloco
+          if [ -n "$WORKER_URL" ] && [ -n "$WORKER_SYNC_KEY" ]; then
+            code=$(curl -s -o cliques.json -w "%{http_code}" -H "Authorization: Bearer $WORKER_SYNC_KEY" "$WORKER_URL/cliques?dias=7" || echo 000)
+            if [ "$code" = "200" ]; then
+              python3 -c "import json;d=json.load(open('relatorio_tmp.json',encoding='utf-8'));d['cliques']=json.load(open('cliques.json'));json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False)"
+            else echo "Cliques indisponíveis (HTTP $code)."; fi
           fi
-          if python3 -c "import json,sys;sys.exit(0 if json.load(open('$f',encoding='utf-8')).get('vendas') else 1)"; then
-            python3 render3.py "$f" painel3.png && echo "Painel de vendas gerado."
-          fi
-          python3 -c "import json,sys;print('Relatório Sertaneja Chic - '+json.load(open('$f',encoding='utf-8'))['date'])" > legenda.txt
+          python3 render_exec.py relatorio_tmp.json painel.png
+          python3 -c "
+          import json
+          d=json.load(open('relatorio_tmp.json',encoding='utf-8'))
+          r=d.get('resumo') or [d.get('destaque'),d.get('alerta'),d.get('acao')]
+          t='Sertaneja Chic - resumo '+d['date']+'\n'+'\n'.join('• '+x for x in r if x)
+          open('legenda.txt','w',encoding='utf-8').write(t[:1000])
+          "
 
       - name: Enviar para o Telegram
         env:

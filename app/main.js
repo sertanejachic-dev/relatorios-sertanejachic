@@ -7,25 +7,25 @@ const cfgFile = () => path.join(app.getPath('userData'), 'token.bin');
 function getToken() {
   try { return safeStorage.decryptString(fs.readFileSync(cfgFile())); } catch { return ''; }
 }
-async function gh(p) {
+async function raw(p) {
+  const url = 'https://raw.githubusercontent.com/' + REPO + '/main/' + p + '?t=' + Date.now();
+  const base = { 'User-Agent': 'sertaneja-painel' };
+  let r = await fetch(url, { headers: base, cache: 'no-store' });
   const t = getToken();
-  const h = { Accept: 'application/vnd.github+json', 'User-Agent': 'sertaneja-painel' };
-  if (t) h.Authorization = 'Bearer ' + t;
-  const r = await fetch('https://api.github.com/repos/' + REPO + p, { headers: h });
-  if (!r.ok) throw new Error('GitHub ' + r.status);
-  return r.json();
+  if (!r.ok && t) r = await fetch(url, { headers: { ...base, Authorization: 'Bearer ' + t }, cache: 'no-store' }); // repositório privado
+  if (!r.ok) throw new Error('GitHub ' + r.status + ' em ' + p);
+  return JSON.parse(await r.text());
 }
-async function arquivo(p) {
-  const j = await gh('/contents/' + p);
-  return JSON.parse(Buffer.from(j.content, 'base64').toString('utf8'));
-}
+const arquivo = raw;
 ipcMain.handle('token:set', (_e, t) => { fs.writeFileSync(cfgFile(), safeStorage.encryptString(t.trim())); return true; });
 ipcMain.handle('token:has', () => !!getToken());
 ipcMain.handle('dados', async () => {
-  const lista = await gh('/contents/relatorios');
-  const nomes = lista.map(x => x.name).filter(n => n.endsWith('.json')).sort().slice(-30);
-  const relatorios = [];
-  for (const n of nomes) relatorios.push(await arquivo('relatorios/' + n));
+  // sem a API do GitHub (que bloqueia após 60 consultas por hora): lê os últimos 30 dias direto pelos arquivos
+  const dias = [];
+  for (let i = 0; i < 30; i++) { const d = new Date(Date.now() - 3 * 3600e3 - i * 86400e3); dias.push(d.toISOString().slice(0, 10)); }
+  const lidos = await Promise.all(dias.map(d => raw('relatorios/' + d + '.json').catch(() => null)));
+  const relatorios = lidos.filter(Boolean).reverse();
+  if (!relatorios.length) throw new Error('Nenhum relatório encontrado (GitHub fora do ar ou sem acesso)');
   const tentar = async p => { try { return await arquivo(p); } catch { return null; } };
   return {
     relatorios,

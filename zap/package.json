@@ -1,0 +1,4 @@
+{ "name": "zap-chic", "version": "0.1.0", "private": true, "type": "module",
+  "description": "Automação de WhatsApp da Sertaneja Chic (código aberto, não oficial)",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "@whiskeysockets/baileys": "6.7.24", "express": "5.1.0", "pino": "9.5.0", "qrcode": "1.5.4" } }

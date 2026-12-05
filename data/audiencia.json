@@ -1,5 +1,5 @@
 {
- "fonte": "TikTok (seguidores e horas, Windsor, cache de 05/12 06h41), YouTube (espectadores, Windsor, 30 dias), Instagram (idade, gênero e países, Metricool); lido em 05/12/2026 às 10h28",
+ "fonte": "TikTok (seguidores, idade, gênero, países, cidades e horas, Windsor, 05/12 17h09), YouTube (espectadores 30 dias, Windsor, 05/12 17h), Instagram (idade, gênero e países, Metricool); lido em 05/12/2026 às 17h",
  "genero": {
   "tiktok": {
    "f": 26,
@@ -72,31 +72,31 @@
   "youtube": [
    [
     "13-17",
-    11.8
+    11.5
    ],
    [
     "18-24",
-    3.4
+    3.3
    ],
    [
     "25-34",
-    21.5
+    20.9
    ],
    [
     "35-44",
-    24.0
+    23.3
    ],
    [
     "45-54",
-    9.5
+    9.3
    ],
    [
     "55-64",
-    14.8
+    15.2
    ],
    [
     "65+",
-    14.9
+    16.5
    ]
   ]
  },
@@ -241,32 +241,32 @@
   ],
   "tiktok": [
    94,
-   75,
-   51,
+   76,
+   52,
    33,
-   18,
+   19,
    12,
-   10,
-   15,
-   28,
-   46,
+   11,
+   16,
+   29,
+   48,
    67,
    64,
    63,
-   69,
+   70,
    74,
+   82,
    81,
-   81,
-   74,
+   75,
    72,
    76,
-   76,
+   78,
    87,
-   95,
+   96,
    100
   ]
  },
  "horas_nota": "Instagram e YouTube: melhores horas do Metricool (07 a 13/12, horário de Fortaleza). TikTok: seguidores online por hora, fuso não informado.",
- "leitura": "Público do TikTok é 73% masculino e tem mais de 35 anos; Instagram e YouTube têm mais mulheres (YouTube 74%). Melhores horas: Instagram 10h a 12h e 18h, YouTube 16h e 10h, TikTok à noite.",
- "nota": "Instagram: 223 seguidores (amostra pequena); idade e gênero vieram com rótulos e batem com a leitura anterior; cidades do Instagram ficam como antes (Metricool não devolveu hoje). YouTube: Portugal 3,9% e México 2,9% das views."
+ "leitura": "Público do TikTok é 73% masculino e tem mais de 35 anos; Instagram é equilibrado e tem mais de 45; YouTube é 74% feminino. Melhores horas: Instagram 10h a 12h e 18h, YouTube 16h e 10h, TikTok à noite.",
+ "nota": "Instagram: 223 seguidores com dado (amostra pequena); idade, gênero e países iguais à leitura anterior; cidades do Instagram ficam como antes (Metricool não devolve). YouTube: idade e gênero atualizados; países ficam como antes (cota da API do Google esgotada hoje)."
 }

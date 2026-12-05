@@ -1,9 +1,9 @@
 {
  "date": "05/12/2026",
  "resumo": [
-  "Destaque: Melhor: air fryer, 573 views no TikTok e 113 no Instagram; pior: liquidificador, 76 e 10. No YouTube, o mop fez 1.176.",
-  "Atenção: Reels de 01 a 04/12 fazem só 10 a 19 views no IG; planilha de vendas parada em 11/11 (24 dias).",
-  "Ação de hoje: Protetor de colchão 05/12 11:00: resultado no 1º segundo e pergunta A, B ou C (vaso âmbar: 207 views no IG)."
+  "Destaque: Melhor, air fryer: 586 views no TikTok e 113 no IG; pior, liquidificador: 76 e 10.",
+  "Atenção: 4 dos 5 últimos Reels têm só 10 a 19 views; Pinterest com 0 em 3 pins novos; vendas paradas em 11/11.",
+  "Ação de hoje: Protetor 05/12 11:00: resultado no 1º segundo e pergunta A, B ou C (vaso âmbar fez 207 views no IG)."
  ],
  "followers": {
   "tiktok": {
@@ -17,7 +17,7 @@
    "d7": 4
   },
   "youtube": {
-   "now": 16,
+   "now": 17,
    "d1": 1,
    "d7": 3
   },
@@ -31,7 +31,7 @@
   {
    "nome": "Air fryer",
    "data": "29/11",
-   "tiktok": 573,
+   "tiktok": 586,
    "instagram": 113
   },
   {
@@ -61,32 +61,32 @@
   {
    "nome": "Garrafão",
    "data": "04/12",
-   "tiktok": 98,
+   "tiktok": 103,
    "instagram": 14
   },
   {
    "nome": "Kit organizador",
    "data": "04/12",
-   "tiktok": 81,
+   "tiktok": 85,
    "instagram": 0
   }
  ],
  "youtube_dia": [
   {
    "d": "26/11",
-   "views": 1172
+   "views": 1194
   },
   {
    "d": "27/11",
-   "views": 1379
+   "views": 1387
   },
   {
    "d": "28/11",
-   "views": 351
+   "views": 346
   },
   {
    "d": "29/11",
-   "views": 1607
+   "views": 1611
   },
   {
    "d": "30/11",
@@ -101,7 +101,7 @@
    "views": 302
   }
  ],
- "youtube_nota": "Lido em 05/12 às 06h45 (Fortaleza). Windsor: TikTok até 05/12 (cache 06h41); YouTube diário só até 02/12, d1/d7 = ganhos − perdas até lá. Metricool: IG até 03/12 (Reel do kit 04/12 sem número), Pinterest e agenda.",
+ "youtube_nota": "Lido 05/12 10h25 (Fortaleza). Windsor: TikTok (vídeos ao vivo; seguidores cache 06h41, dia 04/12 veio 0) e YouTube (inscritos 10h21; views por vídeo: mop 1.183, garrafão 917). Google diário só até 02/12, d1/d7 do YouTube até lá. Metricool: IG (seguidores até 03/12), Pinterest, agenda; Reel do kit (04/12) sem número.",
  "pinterest": {
   "periodo": "últimos 7 dias",
   "pins": 12,
@@ -132,7 +132,7 @@
     "cliques": 5
    }
   ],
-  "nota": "Soma dos pins (Metricool 06h45); lista mostra os 3 melhores. Pins de 03 e 04/12 ainda com 0. Seguidores 3."
+  "nota": "Soma dos pins (Metricool 10h25); evolução diária marca 55 impressões. Os 3 pins de 03 e 04/12 estão com 0. Seguidores 3, delta 0."
  },
  "vendas": {
   "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",
@@ -158,7 +158,7 @@
   ],
   "nota": "Todos os pedidos liquidados e sem reembolso. A planilha só cobre 06 a 11/11; envie uma nova para atualizar."
  },
- "vendas_destaque": "Capa de colchão (12 de 16 pedidos) volta hoje às 11:00; planilha parou em 11/11: envie nova no TikTok Shop.",
+ "vendas_destaque": "Capa de colchão (12 de 16 pedidos) volta hoje 11:00; planilha parou em 11/11: envie nova no TikTok Shop.",
  "agenda": [
   "05/12 11:00 protetor de colchão",
   "05/12 17:00 kit de facas",
@@ -169,6 +169,9 @@
   "08/12 11:00 banco baú",
   "08/12 17:00 gancho de guirlanda"
  ],
+ "destaque": "Melhor, air fryer: 586 views no TikTok e 113 no IG; pior, liquidificador: 76 e 10.",
+ "alerta": "4 dos 5 últimos Reels têm só 10 a 19 views; Pinterest com 0 em 3 pins novos; vendas paradas em 11/11.",
+ "acao": "Protetor 05/12 11:00: resultado no 1º segundo e pergunta A, B ou C (vaso âmbar fez 207 views no IG).",
  "influencers": [
   {
    "tema": "Achadinhos de cozinha",
@@ -188,7 +191,7 @@
   }
  ],
  "inspiracao": {
-  "fonte": "ShortsIntel, amostra de 21/11 (copiada de relatório anterior); busca de 05/12 06h45 não trouxe hashtags nem vídeos novos",
+  "fonte": "Copiada do relatório de 04/12 (ShortsIntel, amostra de 21/11); busca de 05/12 não trouxe vídeos nem números novos",
   "hashtags": [
    {
     "tag": "#cozinha",
@@ -240,8 +243,5 @@
    }
   ],
   "sugeridas": "#publi #natal #organizacao #casaorganizada #utilidadesdomesticas"
- },
- "destaque": "Melhor: air fryer, 573 views no TikTok e 113 no Instagram; pior: liquidificador, 76 e 10. No YouTube, o mop fez 1.176.",
- "alerta": "Reels de 01 a 04/12 fazem só 10 a 19 views no IG; planilha de vendas parada em 11/11 (24 dias).",
- "acao": "Protetor de colchão 05/12 11:00: resultado no 1º segundo e pergunta A, B ou C (vaso âmbar: 207 views no IG)."
+ }
 }

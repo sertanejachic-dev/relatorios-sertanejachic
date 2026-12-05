@@ -1,9 +1,9 @@
 {
  "date": "05/12/2026",
  "resumo": [
-  "Destaque: Melhor, air fryer: 558 views no TikTok e 113 no Instagram; pior, liquidificador: 72 e 10.",
-  "Atenção: 4 dos 5 últimos Reels têm só 10 a 19 views; planilha de vendas parou em 11/11 (24 dias).",
-  "Ação de hoje: Protetor 11:00: pergunta A, B ou C (vaso: 207 views). Air fryer Elgin está em 07/12 e 12/12; sem post às 11:00 de 09 a 11/12."
+  "Destaque: Melhor: air fryer, 573 views no TikTok e 113 no Instagram; pior: liquidificador, 76 e 10. No YouTube, o mop fez 1.176.",
+  "Atenção: Reels de 01 a 04/12 fazem só 10 a 19 views no IG; planilha de vendas parada em 11/11 (24 dias).",
+  "Ação de hoje: Protetor de colchão 05/12 11:00: resultado no 1º segundo e pergunta A, B ou C (vaso âmbar: 207 views no IG)."
  ],
  "followers": {
   "tiktok": {
@@ -31,62 +31,62 @@
   {
    "nome": "Air fryer",
    "data": "29/11",
-   "tiktok": 558,
+   "tiktok": 573,
    "instagram": 113
   },
   {
    "nome": "Guirlanda",
    "data": "30/11",
-   "tiktok": 152,
+   "tiktok": 155,
    "instagram": 100
   },
   {
    "nome": "Abajur",
    "data": "01/12",
-   "tiktok": 105,
+   "tiktok": 107,
    "instagram": 14
   },
   {
    "nome": "Liquidificador",
    "data": "02/12",
-   "tiktok": 72,
+   "tiktok": 76,
    "instagram": 10
   },
   {
    "nome": "Mop giratório",
    "data": "03/12",
-   "tiktok": 88,
+   "tiktok": 90,
    "instagram": 19
   },
   {
    "nome": "Garrafão",
    "data": "04/12",
-   "tiktok": 83,
+   "tiktok": 98,
    "instagram": 14
   },
   {
    "nome": "Kit organizador",
    "data": "04/12",
-   "tiktok": 26,
+   "tiktok": 81,
    "instagram": 0
   }
  ],
  "youtube_dia": [
   {
    "d": "26/11",
-   "views": 1194
+   "views": 1172
   },
   {
    "d": "27/11",
-   "views": 1387
+   "views": 1379
   },
   {
    "d": "28/11",
-   "views": 346
+   "views": 351
   },
   {
    "d": "29/11",
-   "views": 1611
+   "views": 1607
   },
   {
    "d": "30/11",
@@ -101,7 +101,7 @@
    "views": 302
   }
  ],
- "youtube_nota": "Lido em 05/12 às 00h10 (Fortaleza). Windsor (cache de 00h): TikTok até 05/12; YouTube diário só até 02/12, sem views por vídeo (cota Google). Metricool: IG até 03/12, Pinterest e agenda. Kit organizador sem número no IG. Cliques 7d (app): ig-bio 23, tt-bio 10, yt-descricao 8, vitrine 6, pin 2.",
+ "youtube_nota": "Lido em 05/12 às 06h45 (Fortaleza). Windsor: TikTok até 05/12 (cache 06h41); YouTube diário só até 02/12, d1/d7 = ganhos − perdas até lá. Metricool: IG até 03/12 (Reel do kit 04/12 sem número), Pinterest e agenda.",
  "pinterest": {
   "periodo": "últimos 7 dias",
   "pins": 12,
@@ -132,7 +132,7 @@
     "cliques": 5
    }
   ],
-  "nota": "Soma dos pins (Metricool 00h): 134 impressões e 26 cliques; evolução diária marca 55 impressões. Pins de 03 e 04/12 com 0. Seguidores 3."
+  "nota": "Soma dos pins (Metricool 06h45); lista mostra os 3 melhores. Pins de 03 e 04/12 ainda com 0. Seguidores 3."
  },
  "vendas": {
   "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",
@@ -158,7 +158,7 @@
   ],
   "nota": "Todos os pedidos liquidados e sem reembolso. A planilha só cobre 06 a 11/11; envie uma nova para atualizar."
  },
- "vendas_destaque": "Capa de colchão lidera (12 pedidos) e entra hoje 11:00; planilha parou em 11/11: envie nova no TikTok Shop.",
+ "vendas_destaque": "Capa de colchão (12 de 16 pedidos) volta hoje às 11:00; planilha parou em 11/11: envie nova no TikTok Shop.",
  "agenda": [
   "05/12 11:00 protetor de colchão",
   "05/12 17:00 kit de facas",
@@ -167,12 +167,7 @@
   "07/12 11:00 air fryer Elgin",
   "07/12 17:00 tampa de micro-ondas",
   "08/12 11:00 banco baú",
-  "08/12 17:00 gancho de guirlanda",
-  "09/12 17:00 porta-temperos giratório",
-  "10/12 17:00 caminho de mesa de Natal",
-  "11/12 17:00 régua de tomadas USB",
-  "12/12 11:00 air fryer Elgin (repetido)",
-  "12/12 17:00 escova de ventilador"
+  "08/12 17:00 gancho de guirlanda"
  ],
  "influencers": [
   {
@@ -193,7 +188,7 @@
   }
  ],
  "inspiracao": {
-  "fonte": "ShortsIntel, amostra de 21/11 (copiada de relatório anterior); busca de 05/12 não trouxe hashtags novas",
+  "fonte": "ShortsIntel, amostra de 21/11 (copiada de relatório anterior); busca de 05/12 06h45 não trouxe hashtags nem vídeos novos",
   "hashtags": [
    {
     "tag": "#cozinha",
@@ -246,7 +241,7 @@
   ],
   "sugeridas": "#publi #natal #organizacao #casaorganizada #utilidadesdomesticas"
  },
- "destaque": "Melhor, air fryer: 558 views no TikTok e 113 no Instagram; pior, liquidificador: 72 e 10.",
- "alerta": "4 dos 5 últimos Reels têm só 10 a 19 views; planilha de vendas parou em 11/11 (24 dias).",
- "acao": "rotetor 11:00: pergunta A, B ou C (vaso: 207 views). Air fryer Elgin está em 07/12 e 12/12; sem post às 11:00 de 09 a 11/12."
+ "destaque": "Melhor: air fryer, 573 views no TikTok e 113 no Instagram; pior: liquidificador, 76 e 10. No YouTube, o mop fez 1.176.",
+ "alerta": "Reels de 01 a 04/12 fazem só 10 a 19 views no IG; planilha de vendas parada em 11/11 (24 dias).",
+ "acao": "Protetor de colchão 05/12 11:00: resultado no 1º segundo e pergunta A, B ou C (vaso âmbar: 207 views no IG)."
 }

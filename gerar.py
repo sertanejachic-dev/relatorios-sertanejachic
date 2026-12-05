@@ -12,11 +12,11 @@ def get(path, **p):
     with urllib.request.urlopen(url, timeout=30) as r:
         return json.load(r)
 
-arqs = sorted(f for f in glob.glob("relatorios/*.json") if f != out)
-base = json.load(open(arqs[-1], encoding="utf-8"))
+arqs = sorted(glob.glob("relatorios/*.json"))
+base = json.load(open(arqs[-1], encoding="utf-8"))  # parte do mais recente (inclusive o de hoje, para não perder o conteúdo já feito)
 d = json.loads(json.dumps(base))
 d["date"] = dstr
-d.pop("gerado_em", None)
+d["gerado_em"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
 notas = []
 
 # histórico do YouTube (para calcular variações)

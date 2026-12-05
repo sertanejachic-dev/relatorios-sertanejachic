@@ -114,6 +114,38 @@ function pedirToken(err) {
   $('#main').innerHTML = `<div class="card"><b>Acesso ao GitHub</b><p class="mut">${esc(err)}. Cole um token do GitHub (fine-grained, só leitura de "Contents" neste repositório). Ele fica guardado criptografado neste PC.</p><input id="tk" type="password" placeholder="github_pat_..."><p><button id="ok">Salvar e abrir</button></p></div>`;
   $('#ok').onclick = async () => { await window.api.setToken($('#tk').value); carregar(); };
 }
-$('#atualizar').onclick = carregar;
+function guiaToken(motivo) {
+  $('#main').innerHTML = `<div class="card"><b>Falta uma permissão para pedir o relatório novo</b><p class="mut">${esc(motivo)}</p>
+  <p>Faça uma vez só (no navegador, logada no GitHub):</p>
+  <ol><li>Abra github.com/settings/personal-access-tokens/new</li><li>Nome: painel. Em "Repository access" escolha só o repositório relatorios-sertanejachic.</li>
+  <li>Em "Permissions" &gt; "Repository permissions": <b>Actions: Read and write</b> e <b>Contents: Read-only</b>.</li><li>Clique em Generate token, copie e cole abaixo.</li></ol>
+  <input id="tk" type="password" placeholder="github_pat_..."><p><button id="ok">Salvar e atualizar</button></p></div>`;
+  $('#ok').onclick = async () => { await window.api.setToken($('#tk').value); atualizar(); };
+}
+let ocupado = false;
+async function atualizar() {
+  if (ocupado) return; ocupado = true;
+  const bt = $('#atualizar'); bt.disabled = true;
+  try {
+    const antes = await window.api.geradoEm();
+    bt.textContent = 'Pedindo…';
+    const r = await window.api.disparar();
+    if (!r.ok) {
+      if (r.motivo === 'sem-token') return guiaToken('O app ainda não tem a chave do GitHub com permissão de gerar relatório.');
+      if (/http-(401|403|404)/.test(r.motivo)) return guiaToken('O GitHub recusou (' + r.motivo + '). A chave precisa de Actions: Read and write.');
+      $('#quando').textContent = 'Não consegui pedir (' + r.motivo + '). Mostrando o último relatório.'; return carregar();
+    }
+    const ini = Date.now();
+    while (Date.now() - ini < 4 * 60e3) {
+      bt.textContent = 'Gerando… ' + Math.round((Date.now() - ini) / 1000) + 's';
+      await new Promise(f => setTimeout(f, 10000));
+      const agora = await window.api.geradoEm();
+      if (agora && agora !== antes) { await carregar(); $('#quando').textContent = 'Relatório novo gerado ' + new Date().toLocaleTimeString('pt-BR'); return; }
+    }
+    await carregar(); $('#quando').textContent = 'Ainda gerando no GitHub; toque em Atualizar de novo em 1 minuto.';
+  } catch (e) { $('#quando').textContent = 'Erro: ' + e.message; }
+  finally { ocupado = false; bt.disabled = false; bt.textContent = 'Atualizar'; }
+}
+$('#atualizar').onclick = atualizar;
 carregar();
 setInterval(carregar, 15 * 60 * 1000);

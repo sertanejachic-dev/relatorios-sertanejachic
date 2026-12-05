@@ -18,6 +18,14 @@ async function raw(p) {
 }
 const arquivo = raw;
 ipcMain.handle('token:set', (_e, t) => { fs.writeFileSync(cfgFile(), safeStorage.encryptString(t.trim())); return true; });
+const hojeStr = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+ipcMain.handle('geradoEm', async () => { try { return (await raw('relatorios/' + hojeStr() + '.json')).gerado_em || ''; } catch { return ''; } });
+ipcMain.handle('disparar', async () => {
+  const t = getToken(); if (!t) return { ok: false, motivo: 'sem-token' };
+  const r = await fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/diario.yml/dispatches', { method: 'POST',
+    headers: { Authorization: 'Bearer ' + t, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json', 'User-Agent': 'sertaneja-painel' }, body: JSON.stringify({ ref: 'main' }) });
+  return r.status === 204 ? { ok: true } : { ok: false, motivo: 'http-' + r.status };
+});
 ipcMain.handle('token:has', () => !!getToken());
 ipcMain.handle('dados', async () => {
   // sem a API do GitHub (que bloqueia após 60 consultas por hora): lê os últimos 30 dias direto pelos arquivos

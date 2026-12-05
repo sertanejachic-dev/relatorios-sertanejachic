@@ -5,7 +5,12 @@ async function arquivo(p){const url='https://raw.githubusercontent.com/'+REPO+'/
  let r=await fetch(url,{cache:'no-store'});if(!r.ok&&tk())r=await fetch(url,{headers:{Authorization:'Bearer '+tk()},cache:'no-store'});
  if(!r.ok)throw new Error('GitHub '+r.status+' em '+p);return JSON.parse(await r.text())}
 const tentar=async p=>{try{return await arquivo(p)}catch{return null}};
-window.api={
+const hoje=()=>new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
+async function disparar(){const t=tk();if(!t)return{ok:false,motivo:'sem-token'};
+ const r=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/diario.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main'})});
+ return r.status===204?{ok:true}:{ok:false,motivo:'http-'+r.status}}
+async function geradoEm(){const r=await tentar('relatorios/'+hoje()+'.json');return r?(r.gerado_em||''):''}
+window.api={disparar,geradoEm,
  setToken:async t=>{localStorage.setItem('tk',t.trim());return true},hasToken:async()=>!!tk(),
  dados:async()=>{const dias=[];for(let i=0;i<30;i++)dias.push(new Date(Date.now()-3*3600e3-i*864e5).toISOString().slice(0,10));
   const relatorios=(await Promise.all(dias.map(d=>tentar('relatorios/'+d+'.json')))).filter(Boolean).reverse();

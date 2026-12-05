@@ -30,10 +30,11 @@ jobs:
         run: python3 tiktok_comentarios.py
 
       - name: Guardar comentários já vistos
+        if: always()
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add data/tiktok_comentarios_vistos.json
+          for f in data/tiktok_comentarios_vistos.json data/falhas_tiktok.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || (git commit -m "Comentários TikTok vistos" && git pull --rebase -q && git push)
 # teste 02:43
 # teste2 02:50

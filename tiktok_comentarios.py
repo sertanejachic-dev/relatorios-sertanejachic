@@ -2,7 +2,7 @@
 """Monitor de comentarios do TikTok (Sertaneja Chic), via API do Windsor.ai.
 So avisa no Telegram (nao publica respostas)."""
 import json, os, sys, time, urllib.parse
-from comentarios import classify, tg, http
+from comentarios import classify, tg, http, executar
 
 KEY = os.environ.get("WINDSOR_API_KEY", "")
 STATE = "data/tiktok_comentarios_vistos.json"
@@ -52,10 +52,4 @@ def main():
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception as e:
-        msg = f"⚠️ Monitor do TikTok falhou: {type(e).__name__} {getattr(e, 'code', '')}"
-        tg(msg)
-        print(msg)
-        sys.exit(1)
+    executar("tiktok", main)

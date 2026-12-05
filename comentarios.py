@@ -2,7 +2,7 @@
 """Monitor de comentarios do YouTube (Sertaneja Chic).
 Etapa 1: le comentarios novos (chave de API) e avisa no Telegram com resposta sugerida.
 Etapa 2: se AUTO_REPLY=true e houver credenciais OAuth, publica a resposta."""
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 KEY = os.environ.get("YOUTUBE_API_KEY", "")
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
@@ -16,10 +16,74 @@ VITRINE = "https://tinyurl.com/VitrineSertaneja"
 STATE = "data/comentarios_vistos.json"
 
 
-def http(url, data=None, headers=None, method=None):
-    req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode() or "{}")
+def http(url, data=None, headers=None, method=None, retry=True):
+    """Chamada HTTP. Repete ate 4 vezes (espera 2, 5 e 12 s) em erro passageiro
+    (400/429/5xx ou rede), SO quando retry=True. Nunca repetir envios (resposta, Telegram)."""
+    esperas = [2, 5, 12] if retry else []
+    for i in range(len(esperas) + 1):
+        req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read().decode() or "{}")
+        except urllib.error.HTTPError as e:
+            try:
+                e.body = e.read().decode("utf-8", "replace")[:400]
+            except Exception:
+                e.body = ""
+            passageiro = e.code in (400, 429) or e.code >= 500
+            if i < len(esperas) and passageiro:
+                print(f"aviso: HTTP {e.code} em {url.split('?')[0]}, tentando de novo em {esperas[i]}s")
+                time.sleep(esperas[i])
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if i < len(esperas):
+                print(f"aviso: {type(e).__name__} em {url.split('?')[0]}, tentando de novo em {esperas[i]}s")
+                time.sleep(esperas[i])
+                continue
+            raise
+
+
+def descrever(e):
+    """Texto curto do erro, sem chaves: tipo, codigo HTTP e motivo da API."""
+    txt = type(e).__name__
+    code = getattr(e, "code", "")
+    if code:
+        txt += f" {code}"
+    try:
+        err = json.loads(getattr(e, "body", "") or "{}").get("error", {})
+        motivo = (err.get("errors") or [{}])[0].get("reason") or err.get("message", "")
+        if motivo:
+            txt += f" ({str(motivo)[:120]})"
+    except Exception:
+        pass
+    return txt
+
+
+def executar(nome, fn):
+    """Roda o monitor. Falha passageira (1 vez seguida) so vai para o log; o Telegram
+    avisa a partir da 2a falha seguida e depois a cada 6 falhas, sem repetir toda hora."""
+    arq = f"data/falhas_{nome}.json"
+    try:
+        n = int(json.load(open(arq)).get("seguidas", 0))
+    except Exception:
+        n = 0
+    try:
+        fn()
+    except Exception as e:
+        motivo = descrever(e)
+        n += 1
+        os.makedirs("data", exist_ok=True)
+        json.dump({"seguidas": n, "ultimo": motivo}, open(arq, "w"))
+        print(f"::warning::Monitor {nome} falhou ({n} seguida): {motivo}")
+        if n == 2 or (n > 2 and n % 6 == 0):
+            tg(f"⚠️ Monitor de comentários ({nome}) falhou {n} vezes seguidas: {motivo}")
+        sys.exit(1 if n >= 2 else 0)
+    else:
+        if n:
+            json.dump({"seguidas": 0, "ultimo": ""}, open(arq, "w"))
+            if n >= 2:
+                tg(f"✅ Monitor de comentários ({nome}) voltou a funcionar.")
 
 
 def api(path, **params):
@@ -33,7 +97,7 @@ def tg(text):
         return
     body = urllib.parse.urlencode({"chat_id": TG_CHAT, "text": text[:4000], "disable_web_page_preview": "true"}).encode()
     try:
-        http(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage", data=body)
+        http(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage", data=body, retry=False)
     except Exception as e:
         print("ERRO Telegram:", type(e).__name__)
 
@@ -74,7 +138,7 @@ def access_token():
 
 def reply(parent, text, token):
     payload = json.dumps({"snippet": {"parentId": parent, "textOriginal": text}}).encode()
-    http("https://www.googleapis.com/youtube/v3/comments?part=snippet", data=payload, method="POST",
+    http("https://www.googleapis.com/youtube/v3/comments?part=snippet", data=payload, method="POST", retry=False,
          headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"})
 
 
@@ -92,7 +156,8 @@ def main():
             th = api("commentThreads", part="snippet,replies", videoId=vid, maxResults=50, order="time", textFormat="plainText")
         except Exception as e:
             code = getattr(e, "code", "")
-            if code == 403:  # comentarios desativados no video
+            if code in (400, 403, 404):  # video sem comentarios, desativados, privado ou em processamento
+                print(f"aviso: video {vid} ignorado nesta rodada: {descrever(e)}")
                 continue
             raise
         for it in th.get("items", []):
@@ -143,10 +208,4 @@ def main():
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception as e:
-        msg = f"⚠️ Monitor de comentários falhou: {type(e).__name__} {getattr(e, 'code', '')}"
-        tg(msg)
-        print(msg)
-        sys.exit(1)
+    executar("youtube", main)

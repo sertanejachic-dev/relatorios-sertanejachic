@@ -1,9 +1,9 @@
 {
- "fonte": "TikTok (seguidores) e Windsor, Instagram (seguidores) e Metricool, YouTube (espectadores) e Windsor, últimos 30 dias, lido em 04/12/2026",
+ "fonte": "TikTok (seguidores, Windsor, 7 dias), Instagram (seguidores, Metricool), YouTube (espectadores, Windsor, 30 dias); lido em 04/12/2026 às 21h15",
  "genero": {
   "tiktok": {
-   "f": 26,
-   "m": 73,
+   "f": 25,
+   "m": 74,
    "o": 1,
    "rotulo": "seguidores"
   },
@@ -14,8 +14,8 @@
    "rotulo": "seguidores"
   },
   "youtube": {
-   "f": 74,
-   "m": 26,
+   "f": 73,
+   "m": 27,
    "o": 0,
    "rotulo": "espectadores"
   }
@@ -32,11 +32,11 @@
    ],
    [
     "35-44",
-    27.5
+    27.6
    ],
    [
     "45-54",
-    24.8
+    24.7
    ],
    [
     "55+",
@@ -88,7 +88,7 @@
    ],
    [
     "45-54",
-    9.5
+    9.6
    ],
    [
     "55-64",
@@ -105,6 +105,14 @@
    [
     "Brasil",
     87.2
+   ],
+   [
+    "México",
+    1.2
+   ],
+   [
+    "EUA",
+    0.6
    ]
   ],
   "instagram": [
@@ -116,15 +124,15 @@
   "youtube": [
    [
     "Brasil",
-    82.5
+    82.9
    ],
    [
     "Portugal",
-    4.0
+    3.9
    ],
    [
     "México",
-    3.0
+    2.9
    ],
    [
     "Indonésia",
@@ -144,7 +152,7 @@
    ],
    [
     "Rio de Janeiro",
-    3.8
+    3.7
    ],
    [
     "Fortaleza",
@@ -232,33 +240,33 @@
    24
   ],
   "tiktok": [
-   95,
+   93,
    75,
-   56,
+   55,
    34,
    20,
    13,
    12,
    15,
-   28,
-   46,
+   27,
+   44,
    66,
-   64,
-   66,
-   71,
+   65,
+   67,
+   73,
    76,
+   82,
    83,
-   84,
-   77,
-   77,
-   77,
+   78,
+   76,
+   78,
    79,
-   89,
+   88,
    94,
    100
   ]
  },
- "horas_nota": "Instagram e YouTube: melhores horas de Metricool (7 dias, horário de Fortaleza). TikTok: seguidores online por hora, fuso não informado pelo TikTok.",
- "leitura": "Público do TikTok é mais masculino e tem mais de 35 anos; Instagram e YouTube têm mais mulheres. Melhores horas: Instagram 10h a 12h e 18h, YouTube 10h e 15h a 16h, TikTok à noite.",
- "nota": "Instagram: idade e gênero somam cerca de 223 seguidores com dado (amostra pequena)."
+ "horas_nota": "Instagram e YouTube: melhores horas do Metricool (7 dias, 05 a 11/12, horário de Fortaleza). TikTok: seguidores online por hora, fuso não informado.",
+ "leitura": "Público do TikTok é 74% masculino e tem mais de 35 anos; Instagram e YouTube têm mais mulheres (YouTube 73%). Melhores horas: Instagram 10h a 12h e 18h, YouTube 16h e 10h, TikTok à noite.",
+ "nota": "Instagram: idade e gênero somam 223 seguidores (amostra pequena); cidades do Instagram não vieram do Metricool e ficam como na leitura anterior."
 }

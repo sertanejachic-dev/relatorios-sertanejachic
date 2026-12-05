@@ -1,14 +1,14 @@
 {
  "date": "04/12/2026",
  "resumo": [
-  "Destaque: Air fryer lidera o TikTok (499 views), vaso âmbar o Instagram (207) e garrafão o YouTube (1.195).",
-  "Atenção: Liquidificador e abajur têm 6 e 11 views no IG; mop sem dado no IG; Pinterest com 0 saves.",
-  "Ação de hoje: no vídeo das 17:00 (kit organizador) repetir pergunta A, B ou C e resultado no 1º segundo."
+  "Destaque: Melhor, air fryer: 558 views no TikTok e 113 no Instagram; pior, liquidificador: 72 e 10.",
+  "Atenção: 4 dos 5 últimos Reels têm só 10 a 19 views; planilha de vendas parou em 11/11 (23 dias).",
+  "Ação de hoje: Protetor 05/12 08:00: resultado no 1º segundo e pergunta A, B ou C; garrafão novo fez só 14 views no IG."
  ],
  "followers": {
   "tiktok": {
    "now": 2087,
-   "d1": 2,
+   "d1": 0,
    "d7": 3
   },
   "instagram": {
@@ -18,8 +18,8 @@
   },
   "youtube": {
    "now": 16,
-   "d1": 0,
-   "d7": 2
+   "d1": 1,
+   "d7": 3
   },
   "pinterest": {
    "now": 3,
@@ -29,53 +29,49 @@
  },
  "videos": [
   {
-   "nome": "Vaso âmbar",
-   "data": "28/11",
-   "tiktok": 69,
-   "instagram": 207
-  },
-  {
-   "nome": "Garrafão",
-   "data": "29/11",
-   "tiktok": 0,
-   "instagram": 129
-  },
-  {
    "nome": "Air fryer",
    "data": "29/11",
-   "tiktok": 499,
-   "instagram": 111
+   "tiktok": 558,
+   "instagram": 113
   },
   {
    "nome": "Guirlanda",
    "data": "30/11",
-   "tiktok": 148,
-   "instagram": 98
+   "tiktok": 152,
+   "instagram": 100
   },
   {
    "nome": "Abajur",
    "data": "01/12",
    "tiktok": 105,
-   "instagram": 11
+   "instagram": 14
   },
   {
    "nome": "Liquidificador",
    "data": "02/12",
-   "tiktok": 71,
-   "instagram": 6
+   "tiktok": 72,
+   "instagram": 10
   },
   {
    "nome": "Mop giratório",
    "data": "03/12",
-   "tiktok": 59,
+   "tiktok": 88,
+   "instagram": 19
+  },
+  {
+   "nome": "Garrafão",
+   "data": "04/12",
+   "tiktok": 83,
+   "instagram": 14
+  },
+  {
+   "nome": "Kit organizador",
+   "data": "04/12",
+   "tiktok": 26,
    "instagram": 0
   }
  ],
  "youtube_dia": [
-  {
-   "d": "25/11",
-   "views": 63
-  },
   {
    "d": "26/11",
    "views": 1194
@@ -99,40 +95,44 @@
   {
    "d": "01/12",
    "views": 614
+  },
+  {
+   "d": "02/12",
+   "views": 302
   }
  ],
- "youtube_nota": "Leitura 04/12 às 06h45 (Fortaleza). Windsor (Trial, cache de 04/12 06h41): TikTok e YouTube; Metricool: IG, Pinterest, agenda. YouTube por dia só até 01/12; subs 16 (eram 14), ganho ainda fora da série diária. TikTok 03/12 sem seguidores (usei 02/12). Mop 03/12 sem dado no IG e Pinterest.",
+ "youtube_nota": "Lido em 04/12 às 21h15 (Fortaleza). Windsor (cache): TikTok até 04/12; YouTube diário só até 02/12 e sem views por vídeo (cota Google esgotada). Metricool: IG, Pinterest, agenda; Reel do kit (17h) ainda sem número; d1/d7 do YouTube = ganhos − perdas até 02/12 (inscritos 16 vs 14 ontem). 07/12 sem vídeo agendado.",
  "pinterest": {
   "periodo": "últimos 7 dias",
-  "pins": 9,
-  "impressoes": 114,
+  "pins": 12,
+  "impressoes": 134,
   "saves": 0,
-  "cliques": 25,
+  "cliques": 26,
   "saida": 0,
   "lista": [
    {
-    "nome": "Liquidificador",
-    "data": "02/12",
+    "nome": "Kit organizador",
+    "data": "04/12",
     "impressoes": 0,
     "saves": 0,
     "cliques": 0
    },
    {
-    "nome": "Abajur",
-    "data": "01/12",
-    "impressoes": 2,
+    "nome": "Garrafão",
+    "data": "04/12",
+    "impressoes": 0,
     "saves": 0,
-    "cliques": 1
+    "cliques": 0
    },
    {
-    "nome": "Guirlanda",
-    "data": "30/11",
-    "impressoes": 4,
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 0,
     "saves": 0,
-    "cliques": 2
+    "cliques": 0
    }
   ],
-  "nota": "Soma dos pins (Metricool, 04/12), igual a ontem: sem pin novo no dado. Melhores: porta-talheres e garrafão (6 cliques). Seguidores 3."
+  "nota": "Soma dos pins (Metricool 21h15); evolução diária marca só 55 impressões e 8 cliques. Melhores: porta-talheres e garrafão de 29/11 (6 cliques). Seguidores 3."
  },
  "vendas": {
   "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",
@@ -158,30 +158,31 @@
   ],
   "nota": "Todos os pedidos liquidados e sem reembolso. A planilha só cobre 06 a 11/11; envie uma nova para atualizar."
  },
- "vendas_destaque": "Capa de colchão (12 pedidos) volta 05/12 às 08:00; planilha vai só até 11/11: envie nova (Pedidos de afiliado).",
+ "vendas_destaque": "Capa de colchão (12 pedidos) volta 05/12 às 08:00; planilha parou em 11/11: envie nova no TikTok Shop.",
  "agenda": [
-  "04/12 08:00 garrafão",
-  "04/12 17:00 kit organizador de armário",
+  "04/12 08:00 garrafão (publicado)",
+  "04/12 17:00 kit organizador de armário (publicado)",
   "05/12 08:00 protetor de colchão",
   "05/12 17:00 kit de facas",
   "06/12 08:00 percarbonato de sódio",
-  "06/12 17:00 pote de geladeira"
+  "06/12 17:00 pote de geladeira",
+  "07/12 sem vídeo agendado"
  ],
  "influencers": [
   {
    "tema": "Achadinhos de cozinha",
    "criador": "@coisaslegaisshop",
    "views": "2,3 mi",
-   "gancho": "Hipótese (só pela descrição): utensílio em uso desde o 1º segundo, sem apresentação; legenda só com hashtags de cozinha.",
-   "aplicar": "Nosso vídeo de 15 s: kit organizador em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+   "gancho": "Hipótese (só pela descrição): utensílio de cozinha em uso logo no início, legenda só com hashtags de cozinha e achadinhos.",
+   "aplicar": "Nosso 15 s: utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C no final.",
    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
   },
   {
    "tema": "Limpeza na cozinha da roça",
    "criador": "@angelicacadan",
    "views": "480,8 mil",
-   "gancho": "Hipótese (só pela descrição): rotina real de limpeza em cenário caseiro, sujeira à mostra logo no começo.",
-   "aplicar": "Nosso: pia suja e depois limpa em 15 s, resultado primeiro, pedido final falado e escrito de UMA só ação.",
+   "gancho": "Hipótese (só pela descrição): cenário caseiro real e rotina de limpeza; legenda diz que tudo está na bio.",
+   "aplicar": "Nosso 15 s: pia suja e depois limpa, resultado primeiro, pedido final de uma só ação.",
    "link": "https://www.tiktok.com/@angelicacadan/video/7688502063814167816"
   }
  ],
@@ -224,22 +225,22 @@
     "tema": "Achadinhos de cozinha",
     "criador": "@coisaslegaisshop",
     "views": "2,3 mi",
-    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; descrição curta, tema de utilidade ampla.",
-    "ideia": "Nosso: 15 s, utensílio de cozinha em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
     "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
    },
    {
     "tema": "Limpeza na cozinha da roça",
     "criador": "@angelicacadan",
     "views": "480,8 mil",
-    "porque": "Hipótese: rotina real de limpeza e cenário caseiro; legenda diz que tudo que usa está na bio.",
+    "porque": "Hipótese: rotina real de limpeza e cenário caseiro; legenda diz que tudo está na bio.",
     "ideia": "Nosso: pia suja e depois limpa em 15 s, resultado primeiro, pergunta final falada e escrita.",
     "link": "https://www.tiktok.com/@angelicacadan/video/7688502063814167816"
    }
   ],
-  "sugeridas": "#publi #cozinha #achadinhos #organizacaodecozinha #armariodecozinha"
+  "sugeridas": "#publi #natal #organizacao #casaorganizada #utilidadesdomesticas"
  },
- "destaque": "Air fryer lidera o TikTok (499 views), vaso âmbar o Instagram (207) e garrafão o YouTube (1.195).",
- "alerta": "Liquidificador e abajur têm 6 e 11 views no IG; mop sem dado no IG; Pinterest com 0 saves.",
- "acao": "no vídeo das 17:00 (kit organizador) repetir pergunta A, B ou C e resultado no 1º segundo."
+ "destaque": "Melhor, air fryer: 558 views no TikTok e 113 no Instagram; pior, liquidificador: 72 e 10.",
+ "alerta": "4 dos 5 últimos Reels têm só 10 a 19 views; planilha de vendas parou em 11/11 (23 dias).",
+ "acao": "Protetor 05/12 08:00: resultado no 1º segundo e pergunta A, B ou C; garrafão novo fez só 14 views no IG."
 }

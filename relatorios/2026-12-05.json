@@ -18,8 +18,8 @@
   },
   "youtube": {
    "now": 17,
-   "d1": 1,
-   "d7": 3
+   "d1": 0,
+   "d7": 4
   },
   "pinterest": {
    "now": 3,
@@ -73,35 +73,15 @@
  ],
  "youtube_dia": [
   {
-   "d": "26/11",
-   "views": 1194
-  },
-  {
-   "d": "27/11",
-   "views": 1387
-  },
-  {
-   "d": "28/11",
-   "views": 346
-  },
-  {
    "d": "29/11",
-   "views": 1611
+   "views": 1388
   },
   {
-   "d": "30/11",
-   "views": 665
-  },
-  {
-   "d": "01/12",
-   "views": 614
-  },
-  {
-   "d": "02/12",
-   "views": 302
+   "d": "05/12",
+   "views": 4068
   }
  ],
- "youtube_nota": "Releitura manual 05/12 10h28 (Fortaleza). Windsor Trial sem atualização forçada: TikTok vídeos e inscritos do YouTube (10h23) iguais; seguidores TikTok cache 06h41 (04/12 veio 0). Google diário só até 02/12. Metricool: IG, Pinterest e agenda sem mudança; Reel do kit (04/12) sem número.",
+ "youtube_nota": "YouTube lido pela API do Google. Variações a partir de amanhã. TikTok e Instagram: último dado do Metricool (05/12).",
  "pinterest": {
   "periodo": "últimos 7 dias",
   "pins": 12,
@@ -169,8 +149,8 @@
   "08/12 11:00 banco baú",
   "08/12 17:00 gancho de guirlanda"
  ],
- "destaque": "Melhor, air fryer: 586 views no TikTok e 113 no IG; pior, liquidificador: 76 e 10.",
- "alerta": "4 dos 5 últimos Reels têm só 10 a 19 views; Pinterest com 0 em 3 pins novos; vendas paradas em 11/11.",
+ "destaque": "YouTube: 17 inscritos; mais visto: Mop giratório com cesto inox e cabo de a (1241 views).",
+ "alerta": "TikTok e Instagram ainda não atualizam sozinhos; números do último relatório.",
  "acao": "Protetor 05/12 11:00: resultado no 1º segundo e pergunta A, B ou C (vaso âmbar fez 207 views no IG).",
  "influencers": [
   {
@@ -243,5 +223,6 @@
    }
   ],
   "sugeridas": "#publi #natal #organizacao #casaorganizada #utilidadesdomesticas"
- }
+ },
+ "gerado_em": "2026-12-05T20:10:58.098771+00:00"
 }

@@ -12,7 +12,7 @@
    "d7": 0
   },
   "instagram": {
-   "now": 224,
+   "now": 223,
    "d1": 1,
    "d7": 4
   },
@@ -23,6 +23,11 @@
   },
   "pinterest": {
    "now": 3,
+   "d1": 0,
+   "d7": 0
+  },
+  "threads": {
+   "now": 10,
    "d1": 0,
    "d7": 0
   }
@@ -37,7 +42,7 @@
   {
    "nome": "Liquidificador",
    "data": "02/12",
-   "tiktok": 77,
+   "tiktok": 79,
    "instagram": 10
   },
   {
@@ -49,26 +54,26 @@
   {
    "nome": "Garrafão",
    "data": "04/12",
-   "tiktok": 161,
-   "instagram": 163
+   "tiktok": 167,
+   "instagram": 286
   },
   {
    "nome": "Kit organizador",
    "data": "04/12",
-   "tiktok": 107,
-   "instagram": 237
+   "tiktok": 167,
+   "instagram": 286
   },
   {
    "nome": "Protetor de colchão",
    "data": "05/12",
-   "tiktok": 85,
-   "instagram": 9
+   "tiktok": 97,
+   "instagram": 138
   },
   {
    "nome": "Kit de facas",
    "data": "05/12",
-   "tiktok": 72,
-   "instagram": 0
+   "tiktok": 97,
+   "instagram": 138
   }
  ],
  "youtube_dia": [
@@ -85,7 +90,7 @@
    "views": 942
   }
  ],
- "youtube_nota": "YouTube lido pela API do Google. TikTok e Instagram: último dado do Metricool (06/12).",
+ "youtube_nota": "YouTube lido pela API do Google. Atualizado agora: TikTok, Instagram, views dos vídeos, Threads. Pinterest: último dado do Metricool (06/12).",
  "pinterest": {
   "periodo": "últimos 7 dias",
   "pins": 7,
@@ -226,7 +231,529 @@
   "sugeridas": "#publi #natal #cozinhaorganizada #achadinhosparacasa #utilidadesdomesticas"
  },
  "destaque": "YouTube: 20 inscritos; mais visto: Mop giratório com cesto inox e cabo de a (1303 views).",
- "alerta": "TikTok e Instagram ainda não atualizam sozinhos; números do último relatório.",
+ "alerta": "Pinterest ainda não atualiza sozinho; número do último relatório.",
  "acao": "reel das 17h (pote de geladeira) com resultado no 1º segundo e pergunta A, B ou C.",
- "gerado_em": "2026-12-06T15:13:31.227832+00:00"
+ "gerado_em": "2026-12-06T16:13:36.043215+00:00",
+ "threads": {
+  "gerado_em": "2026-12-06T16:13:35Z",
+  "seguidores": {
+   "now": 10,
+   "d1": 0,
+   "d7": 0
+  },
+  "perfil": {
+   "views_7d": 64,
+   "views_30d": 81,
+   "curtidas_7d": 5,
+   "curtidas_30d": 5,
+   "respostas_7d": 0,
+   "respostas_30d": 0
+  },
+  "serie": [
+   {
+    "data": "22/11",
+    "views": 0
+   },
+   {
+    "data": "23/11",
+    "views": 0
+   },
+   {
+    "data": "24/11",
+    "views": 0
+   },
+   {
+    "data": "25/11",
+    "views": 1
+   },
+   {
+    "data": "26/11",
+    "views": 1
+   },
+   {
+    "data": "27/11",
+    "views": 0
+   },
+   {
+    "data": "28/11",
+    "views": 0
+   },
+   {
+    "data": "29/11",
+    "views": 9
+   },
+   {
+    "data": "30/11",
+    "views": 40
+   },
+   {
+    "data": "01/12",
+    "views": 6
+   },
+   {
+    "data": "02/12",
+    "views": 0
+   },
+   {
+    "data": "03/12",
+    "views": 1
+   },
+   {
+    "data": "04/12",
+    "views": 5
+   },
+   {
+    "data": "05/12",
+    "views": 12
+   }
+  ],
+  "ult7": {
+   "posts": 8,
+   "views": 21,
+   "curtidas": 2,
+   "respostas": 0,
+   "reposts": 0,
+   "engajamento": 9.5
+  },
+  "ult30": {
+   "posts": 27,
+   "views": 38,
+   "curtidas": 3,
+   "respostas": 0,
+   "reposts": 0,
+   "engajamento": 7.9
+  },
+  "texto30": {
+   "posts": 0,
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "engajamento": 0
+  },
+  "video30": {
+   "posts": 27,
+   "views": 38,
+   "curtidas": 3,
+   "respostas": 0,
+   "reposts": 0,
+   "engajamento": 7.9
+  },
+  "posts": [
+   {
+    "data": "05/12",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "05/12",
+    "tipo": "Vídeo",
+    "views": 12,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "04/12",
+    "tipo": "Vídeo",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "04/12",
+    "tipo": "Vídeo",
+    "views": 1,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "data": "03/12",
+    "tipo": "Vídeo",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "02/12",
+    "tipo": "Vídeo",
+    "views": 1,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "data": "01/12",
+    "tipo": "Vídeo",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "30/11",
+    "tipo": "Vídeo",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "29/11",
+    "tipo": "Vídeo",
+    "views": 10,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "data": "27/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "26/11",
+    "tipo": "Vídeo",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "25/11",
+    "tipo": "Vídeo",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "23/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "22/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "21/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "21/11",
+    "tipo": "Imagem",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "20/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "18/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "17/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "16/11",
+    "tipo": "Vídeo",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "14/11",
+    "tipo": "Vídeo",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "12/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "12/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "09/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "08/11",
+    "tipo": "Vídeo",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "07/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "data": "06/11",
+    "tipo": "Vídeo",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0
+   }
+  ],
+  "melhores": [
+   {
+    "ts": "2026-12-05T11:13:44-03:00",
+    "data": "05/12",
+    "hora": "11:13",
+    "tipo": "Vídeo",
+    "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
+    "views": 12,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/Dgkc-EfEtRv"
+   },
+   {
+    "ts": "2026-11-29T19:19:50-03:00",
+    "data": "29/11",
+    "hora": "19:19",
+    "tipo": "Vídeo",
+    "texto": "Mais praticidade e sabor para sua cozinha! Prepare…",
+    "views": 10,
+    "curtidas": 1,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgV4igQkmYI"
+   },
+   {
+    "ts": "2026-12-04T17:15:13-03:00",
+    "data": "04/12",
+    "hora": "17:15",
+    "tipo": "Vídeo",
+    "texto": "✨ Mais organização e praticidade para o seu dia a dia! Com…",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgiigZkkjsX"
+   },
+   {
+    "ts": "2026-12-01T18:57:09-03:00",
+    "data": "01/12",
+    "hora": "18:57",
+    "tipo": "Vídeo",
+    "texto": "💡✨ Ilumine seu cantinho com charme e praticidade! A…",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/Dga_pXWld57"
+   },
+   {
+    "ts": "2026-11-30T18:06:21-03:00",
+    "data": "30/11",
+    "hora": "18:06",
+    "tipo": "Vídeo",
+    "texto": "🎄✨ Deixe sua casa ainda mais encantadora neste Natal! Linda…",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgYU0tuEm7r"
+   }
+  ],
+  "recentes": [
+   {
+    "ts": "2026-12-05T18:10:22-03:00",
+    "data": "05/12",
+    "hora": "18:10",
+    "tipo": "Vídeo",
+    "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DglNH3rklTM"
+   },
+   {
+    "ts": "2026-12-05T11:13:44-03:00",
+    "data": "05/12",
+    "hora": "11:13",
+    "tipo": "Vídeo",
+    "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
+    "views": 12,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/Dgkc-EfEtRv"
+   },
+   {
+    "ts": "2026-12-04T17:15:13-03:00",
+    "data": "04/12",
+    "hora": "17:15",
+    "tipo": "Vídeo",
+    "texto": "✨ Mais organização e praticidade para o seu dia a dia! Com…",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgiigZkkjsX"
+   },
+   {
+    "ts": "2026-12-04T08:12:03-03:00",
+    "data": "04/12",
+    "hora": "08:12",
+    "tipo": "Vídeo",
+    "texto": "Elegância e charme em cada detalhe! O garrafão decorativo é…",
+    "views": 1,
+    "curtidas": 1,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DghkSUlEk15"
+   },
+   {
+    "ts": "2026-12-03T17:24:28-03:00",
+    "data": "03/12",
+    "hora": "17:24",
+    "tipo": "Vídeo",
+    "texto": "✨ Limpeza prática e sem esforço! Com o Mop Rotatório,…",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/Dgf-dj7knZY"
+   },
+   {
+    "ts": "2026-12-02T18:11:43-03:00",
+    "data": "02/12",
+    "hora": "18:11",
+    "tipo": "Vídeo",
+    "texto": "Prepare sucos, vitaminas, molhos e diversas receitas com…",
+    "views": 1,
+    "curtidas": 1,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgdfXTDkgIj"
+   },
+   {
+    "ts": "2026-12-01T18:57:09-03:00",
+    "data": "01/12",
+    "hora": "18:57",
+    "tipo": "Vídeo",
+    "texto": "💡✨ Ilumine seu cantinho com charme e praticidade! A…",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/Dga_pXWld57"
+   },
+   {
+    "ts": "2026-11-30T18:06:21-03:00",
+    "data": "30/11",
+    "hora": "18:06",
+    "tipo": "Vídeo",
+    "texto": "🎄✨ Deixe sua casa ainda mais encantadora neste Natal! Linda…",
+    "views": 2,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgYU0tuEm7r"
+   },
+   {
+    "ts": "2026-11-29T19:19:50-03:00",
+    "data": "29/11",
+    "hora": "19:19",
+    "tipo": "Vídeo",
+    "texto": "Mais praticidade e sabor para sua cozinha! Prepare…",
+    "views": 10,
+    "curtidas": 1,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgV4igQkmYI"
+   },
+   {
+    "ts": "2026-11-27T18:02:48-03:00",
+    "data": "27/11",
+    "hora": "18:02",
+    "tipo": "Vídeo",
+    "texto": "O porta-talheres com 5 divisórias é perfeito para manter…",
+    "views": 0,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgQmaF1kjza"
+   },
+   {
+    "ts": "2026-11-26T18:18:54-03:00",
+    "data": "26/11",
+    "hora": "18:18",
+    "tipo": "Vídeo",
+    "texto": "A escova multiuso com cerdas duras é ideal para remover…",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgODdBqktox"
+   },
+   {
+    "ts": "2026-11-25T13:08:04-03:00",
+    "data": "25/11",
+    "hora": "13:08",
+    "tipo": "Vídeo",
+    "texto": "Perfeita para decorar quartos, salas, festas e deixar seu…",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DgK7FfikjiJ"
+   }
+  ]
+ }
 }

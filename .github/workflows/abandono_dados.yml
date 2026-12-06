@@ -1,0 +1,23 @@
+name: Taxas de abandono para o app e o relatório
+on:
+  schedule:
+    - cron: "50 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: abandono-dados
+jobs:
+  salvar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler abandono no Windsor
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+        run: python3 abandono.py
+      - name: Salvar no repositório
+        run: |
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add data/abandono.json
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          git commit -q -m "abandono atualizado"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

@@ -28,7 +28,10 @@ def card(fig, x, y, w, h, title=None):
 
 def main(src, out):
     d = json.load(open(src, encoding="utf-8"))
-    H = 15.9
+    ab = d.get("abandono") or {}
+    ig_ab = sorted(ab.get("instagram") or [], key=lambda x: x["iso"])[-7:]
+    S = 215 if ig_ab else 0                      # px extras para o bloco de abandono
+    H = 15.9 + S / 100
     fig = plt.figure(figsize=(10.8, H), dpi=100, facecolor=BG)
     Y = lambda px: 1 - px / (H * 100)          # px do topo -> fração
     fig.text(0.05, Y(40), "Sertaneja Chic", fontsize=28, fontweight="bold", color=INK, va="top")
@@ -73,8 +76,27 @@ def main(src, out):
     if yt:
         ax.text(0.03, 0.04, f"YouTube: {sum(x['views'] for x in yt):,} views em {len(yt)} dias com dado.".replace(",", "."), fontsize=10, color=MUTED, transform=ax.transAxes)
 
+    # 3b) Abandono nos 3 primeiros segundos (Instagram) e quem assistiu até o fim (TikTok)
+    if ig_ab:
+        ax = card(fig, 0.05, Y(790 + 12 + S), 0.90, (S - 12) / (H * 100), "Abandono nos 3 primeiros segundos (Instagram) · menor é melhor")
+        nomes = {v["data"]: v["nome"] for v in d.get("videos", [])}
+        tt = {x["data"]: x for x in ab.get("tiktok") or []}
+        r = ab.get("resumo") or {}
+        ax.text(0.97, 0.93, f"média 7 dias {r.get('ig_7d', '–')}% · 30 dias {r.get('ig_30d', '–')}%", fontsize=9.5, color=MUTED, va="top", ha="right", transform=ax.transAxes)
+        for i, x in enumerate(ig_ab):
+            yy = 0.76 - i * 0.105
+            nm = nomes.get(x["data"]) or x["nome"][:26]
+            ax.text(0.03, yy, f"{nm}  ({x['data']})", fontsize=10, color=INK, va="center", transform=ax.transAxes)
+            cor = GOOD if x["abandono"] < 55 else (BAD if x["abandono"] > 70 else "#D98E04")
+            ax.barh(yy, 0.34 * x["abandono"] / 100, left=0.30, height=0.05, color=cor, transform=ax.transAxes)
+            ax.text(0.30 + 0.34 * x["abandono"] / 100 + 0.01, yy, f"{x['abandono']:.0f}%", fontsize=9.5, color=INK, va="center", transform=ax.transAxes, fontweight="bold")
+            t = tt.get(x["data"])
+            extra = f"IG {x['tempo']:.0f}s assistidos".replace(".0", "")
+            if t: extra += f" · TikTok até o fim {t['completo']:.0f}%"
+            ax.text(0.73, yy, extra, fontsize=8.8, color=MUTED, va="center", transform=ax.transAxes)
+
     # 4) Cliques e vendas
-    ax = card(fig, 0.05, Y(1090), 0.44, 280/(H*100), "Cliques por origem (7 dias)")
+    ax = card(fig, 0.05, Y(1090 + S), 0.44, 280/(H*100), "Cliques por origem (7 dias)")
     cl = d.get("cliques")
     if cl and cl.get("por_origem"):
         itens = sorted(cl["por_origem"].items(), key=lambda x: -x[1])[:6]
@@ -90,7 +112,7 @@ def main(src, out):
         ax.text(0.04, 0.70, wrap("Sem dados ainda. Os links novos (/ig, /yt, /tt, /pin...) começam a contar assim que entrarem nas bios e nos comentários.", 42), fontsize=11, color=MUTED, va="top", transform=ax.transAxes)
 
     v = d.get("vendas")
-    ax = card(fig, 0.51, Y(1090), 0.44, 280/(H*100), "Vendas (TikTok Shop)")
+    ax = card(fig, 0.51, Y(1090 + S), 0.44, 280/(H*100), "Vendas (TikTok Shop)")
     if v:
         ax.text(0.04, 0.76, brl(v.get("gmv", 0)), fontsize=22, fontweight="bold", color=INK, transform=ax.transAxes, va="center")
         ax.text(0.04, 0.64, f"{v.get('pedidos', 0)} pedidos · comissão {brl(v.get('comissao', 0))} · {v.get('reembolsos', 0)} reembolsos", fontsize=9.5, color=MUTED, transform=ax.transAxes)
@@ -104,7 +126,7 @@ def main(src, out):
     infl = d.get("influencers")
     if not infl:
         infl = [{"tema": x.get("tema"), "criador": x.get("criador"), "views": x.get("views"), "gancho": x.get("porque"), "aplicar": x.get("ideia")} for x in (d.get("inspiracao", {}).get("videos") or [])]
-    ax = card(fig, 0.05, Y(1395), 0.90, 270/(H*100), "Insights de outros influencers (ganchos dos 3 primeiros segundos)")
+    ax = card(fig, 0.05, Y(1395 + S), 0.90, 270/(H*100), "Insights de outros influencers (ganchos dos 3 primeiros segundos)")
     for i, x in enumerate(infl[:2]):
         xx = 0.03 + i * 0.49
         ax.text(xx, 0.82, f"{x.get('tema')} · {x.get('criador')} · {x.get('views')}", fontsize=10.5, fontweight="bold", color=INK, va="top", transform=ax.transAxes)
@@ -115,10 +137,10 @@ def main(src, out):
         ax.text(0.03, 0.07, f"Hashtags sugeridas: {ins['sugeridas']}", fontsize=8.8, color=MUTED, transform=ax.transAxes)
 
     # 6) Agenda
-    ax = card(fig, 0.05, Y(1510), 0.90, 95/(H*100), "Próximos posts")
+    ax = card(fig, 0.05, Y(1510 + S), 0.90, 95/(H*100), "Próximos posts")
     ag = (d.get("agenda") or [])[:4]
     ax.text(0.03, 0.30, "   ·   ".join(ag), fontsize=9.5, color=INK, va="center", transform=ax.transAxes, wrap=True)
-    fig.text(0.05, Y(1535), wrap(d.get("youtube_nota", ""), 130).splitlines()[0], fontsize=8, color=MUTED, va="top")
+    fig.text(0.05, Y(1535 + S), wrap(d.get("youtube_nota", ""), 130).splitlines()[0], fontsize=8, color=MUTED, va="top")
     fig.savefig(out, facecolor=BG)
 
 if __name__ == "__main__":

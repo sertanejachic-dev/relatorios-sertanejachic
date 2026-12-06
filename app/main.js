@@ -40,6 +40,7 @@ ipcMain.handle('dados', async () => {
     vendas: await tentar('data/vendas.json'),
     audiencia: await tentar('data/audiencia.json'),
     cliques: await tentar('data/cliques.json'),
+    abandono: await tentar('data/abandono.json'),
     respondidos: ((await tentar('data/tiktok_respondidos.json')) || []).map(x => ({ ...x, rede: 'TikTok' }))
       .concat(((await tentar('data/instagram_respondidos.json')) || []).map(x => ({ ...x, rede: 'Instagram' })))
       .concat(((await tentar('data/youtube_respondidos.json')) || []).map(x => ({ ...x, rede: 'YouTube' }))),

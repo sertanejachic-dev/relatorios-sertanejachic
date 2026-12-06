@@ -93,35 +93,35 @@
  "youtube_nota": "YouTube lido pela API do Google. Atualizado agora: TikTok, Instagram, views dos vídeos, Threads. Pinterest: último dado do Metricool (06/12).",
  "pinterest": {
   "periodo": "últimos 7 dias",
-  "pins": 7,
-  "impressoes": 13,
+  "pins": 9,
+  "impressoes": 62,
   "saves": 0,
-  "cliques": 4,
-  "saida": 0,
+  "cliques": 14,
+  "saida": 3,
   "lista": [
    {
     "nome": "Guirlanda",
     "data": "30/11",
-    "impressoes": 7,
+    "impressoes": 20,
     "saves": 0,
-    "cliques": 2
+    "cliques": 4
    },
    {
     "nome": "Abajur",
     "data": "01/12",
-    "impressoes": 5,
+    "impressoes": 18,
     "saves": 0,
-    "cliques": 1
+    "cliques": 3
    },
    {
     "nome": "Liquidificador",
     "data": "02/12",
-    "impressoes": 1,
+    "impressoes": 13,
     "saves": 0,
-    "cliques": 1
+    "cliques": 4
    }
   ],
-  "nota": "Soma dos 7 pins de 30/11 a 05/12 (Metricool); os 4 pins de 03 a 05/12 estão com 0 impressões. Seguidores 3."
+  "nota": "Soma dos 9 pins de 30/11 a 06/12 (Metricool, lido em 06/12 às 17h). Os 4 pins de 04 a 06/12 ainda aparecem com 0 ou poucas impressões porque o Pinterest demora para contar. Seguidores 3."
  },
  "vendas": {
   "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",

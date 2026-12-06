@@ -36,6 +36,6 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           for f in data/tiktok_respondidos.json data/tiktok_comentarios_vistos.json data/falhas_tiktok.json; do [ -f "$f" ] && git add "$f"; done
-          git diff --cached --quiet || (git commit -m "Comentários TikTok vistos" && git pull --rebase -q && git push)
+          git diff --cached --quiet || { git commit -q -m "Comentários TikTok vistos"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done; }
 # teste 02:43
 # teste2 02:50

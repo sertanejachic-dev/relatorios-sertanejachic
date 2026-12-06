@@ -41,7 +41,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           for f in data/comentarios_vistos.json data/youtube_respondidos.json data/falhas_youtube.json; do [ -f "$f" ] && git add "$f"; done
-          git diff --cached --quiet || (git commit -m "Comentários vistos" && git pull --rebase -q && git push)
+          git diff --cached --quiet || { git commit -q -m "Comentários vistos"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done; }
 # teste auto 03:59
 # teste real 04:02
 # teste 04:16

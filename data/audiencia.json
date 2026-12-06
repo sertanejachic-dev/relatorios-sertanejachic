@@ -1,9 +1,9 @@
 {
- "fonte": "TikTok (seguidores, idade, gênero, países, cidades e horas, Windsor, 05/12 17h11), YouTube (espectadores 30 dias, Windsor, 05/12 17h), Instagram (idade, gênero e países, Metricool); lido em 05/12/2026 às 17h11",
+ "fonte": "TikTok (seguidores, idade, gênero, países, cidades e horas, Windsor, 06/12 06h41), YouTube (espectadores 30 dias, Windsor, 06/12), Instagram (idade, gênero, países e cidades como na leitura de 05/12; melhores horas Metricool); lido em 06/12/2026 às 06h50",
  "genero": {
   "tiktok": {
-   "f": 26,
-   "m": 73,
+   "f": 25,
+   "m": 74,
    "o": 1,
    "rotulo": "seguidores"
   },
@@ -14,8 +14,8 @@
    "rotulo": "seguidores"
   },
   "youtube": {
-   "f": 74,
-   "m": 26,
+   "f": 73,
+   "m": 27,
    "o": 0,
    "rotulo": "espectadores"
   }
@@ -28,19 +28,19 @@
    ],
    [
     "25-34",
-    22.1
+    21.9
    ],
    [
     "35-44",
-    27.6
+    27.5
    ],
    [
     "45-54",
-    24.1
+    24.5
    ],
    [
     "55+",
-    19.8
+    19.7
    ]
   ],
   "instagram": [
@@ -72,7 +72,7 @@
   "youtube": [
    [
     "13-17",
-    11.5
+    11.4
    ],
    [
     "18-24",
@@ -104,7 +104,7 @@
   "tiktok": [
    [
     "Brasil",
-    87.0
+    87.2
    ],
    [
     "México",
@@ -124,19 +124,19 @@
   "youtube": [
    [
     "Brasil",
-    82.9
+    83.2
    ],
    [
     "Portugal",
-    3.9
+    4.2
    ],
    [
     "México",
-    2.9
+    2.8
    ],
    [
     "Indonésia",
-    2.0
+    1.9
    ]
   ]
  },
@@ -152,7 +152,7 @@
    ],
    [
     "Rio de Janeiro",
-    3.7
+    3.8
    ],
    [
     "Fortaleza",
@@ -240,33 +240,33 @@
    24
   ],
   "tiktok": [
-   94,
-   76,
-   52,
-   33,
-   19,
-   12,
-   11,
-   16,
-   29,
-   48,
-   67,
-   64,
-   63,
-   70,
-   74,
-   82,
-   81,
-   75,
-   72,
-   76,
-   78,
-   87,
    96,
+   79,
+   54,
+   34,
+   21,
+   15,
+   13,
+   16,
+   33,
+   52,
+   67,
+   65,
+   65,
+   72,
+   75,
+   85,
+   83,
+   77,
+   71,
+   79,
+   84,
+   87,
+   98,
    100
   ]
  },
  "horas_nota": "Instagram e YouTube: melhores horas do Metricool (07 a 13/12, horário de Fortaleza). TikTok: seguidores online por hora, fuso não informado.",
- "leitura": "Público do TikTok é 73% masculino e tem mais de 35 anos; Instagram é equilibrado e tem mais de 45; YouTube é 74% feminino. Melhores horas: Instagram 10h a 12h e 18h, YouTube 16h e 10h, TikTok à noite.",
- "nota": "Instagram: 223 seguidores com dado (amostra pequena); idade, gênero e países iguais à leitura anterior; cidades do Instagram ficam como antes (Metricool não devolve). YouTube: idade e gênero atualizados; países ficam como antes (cota da API do Google esgotada hoje)."
+ "leitura": "TikTok é 74% masculino e tem mais de 35 anos; Instagram é equilibrado e tem mais de 45; YouTube é 73% feminino. Melhores horas: Instagram 10h a 12h e 18h, YouTube 16h e 10h, TikTok à noite.",
+ "nota": "Instagram: 223 seguidores com dado (amostra pequena); idade, gênero, países e cidades iguais à leitura anterior (Metricool não devolveu esses números legíveis hoje). YouTube: países em % das views dos últimos 30 dias (Windsor)."
 }

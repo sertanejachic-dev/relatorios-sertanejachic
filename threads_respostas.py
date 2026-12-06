@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Respostas automaticas do Threads: responde quem comenta nos NOSSOS posts (o Threads nao permite responder a posts de outras contas)."""
+import os, urllib.parse
+from comentarios import tg, http, executar
+from auto_comentarios import rodar, windsor_acao
+
+KEY = os.environ.get("WINDSOR_API_KEY", "")
+CONTA = "29448576544796069"
+FIELDS = ["reply_id", "reply_username", "reply_text", "reply_to_id", "reply_root_post_id", "reply_timestamp"]
+
+
+def main():
+    if not KEY:
+        tg("⚠️ Respostas do Threads: falta o segredo WINDSOR_API_KEY no GitHub."); return
+    q = urllib.parse.urlencode({"api_key": KEY, "date_preset": "last_30d", "fields": ",".join(FIELDS)})
+    rows = [r for r in http("https://connectors.windsor.ai/threads?" + q).get("data", []) if r.get("reply_id")]
+    linhas = [{"id": r.get("reply_id"), "autor": r.get("reply_username"), "texto": r.get("reply_text"),
+               "pai": None if r.get("reply_to_id") == r.get("reply_root_post_id") else r.get("reply_to_id"),
+               "video": "", "ts": r.get("reply_timestamp") or ""} for r in rows]
+    rodar({"nome": "threads", "rede": "Threads", "eu": "sertanejachic", "link": "https://tinyurl.com/sertanejachic-th",
+           "linhas": linhas, "seen": "data/threads_comentarios_vistos.json", "resp": "data/threads_respondidos.json",
+           "url_post": "https://www.threads.com/@sertanejachic",
+           "enviar": lambda l, t: windsor_acao(KEY, "threads", "create_reply", CONTA, {"reply_to_id": l["id"], "text": t})})
+
+
+if __name__ == "__main__":
+    executar("threads", main)

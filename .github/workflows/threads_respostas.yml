@@ -1,0 +1,39 @@
+name: Respostas do Threads (de hora em hora)
+
+on:
+  schedule:
+    - cron: "12 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "threads_respostas.py"
+      - "auto_comentarios.py"
+      - ".github/workflows/tiktok_comentarios.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: threads-comentarios
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ler e responder respostas do Threads
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 threads_respostas.py
+
+      - name: Guardar comentários já vistos
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for f in data/threads_respondidos.json data/threads_comentarios_vistos.json data/falhas_threads.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet || { git commit -q -m "Respostas Threads vistas"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done; }

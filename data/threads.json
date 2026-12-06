@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T15:16:08Z",
+ "gerado_em": "2026-12-06T16:13:16Z",
  "seguidores": {
   "now": 10,
   "d1": 0,
@@ -103,6 +103,197 @@
   "reposts": 0,
   "engajamento": 7.9
  },
+ "posts": [
+  {
+   "data": "05/12",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "05/12",
+   "tipo": "Vídeo",
+   "views": 12,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "04/12",
+   "tipo": "Vídeo",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "04/12",
+   "tipo": "Vídeo",
+   "views": 1,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "03/12",
+   "tipo": "Vídeo",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "02/12",
+   "tipo": "Vídeo",
+   "views": 1,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "01/12",
+   "tipo": "Vídeo",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "30/11",
+   "tipo": "Vídeo",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "29/11",
+   "tipo": "Vídeo",
+   "views": 10,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "27/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "26/11",
+   "tipo": "Vídeo",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "25/11",
+   "tipo": "Vídeo",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "23/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "22/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "21/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "21/11",
+   "tipo": "Imagem",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "20/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "18/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "17/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "16/11",
+   "tipo": "Vídeo",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "14/11",
+   "tipo": "Vídeo",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "12/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "12/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "09/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "08/11",
+   "tipo": "Vídeo",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "07/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "06/11",
+   "tipo": "Vídeo",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  }
+ ],
  "melhores": [
   {
    "ts": "2026-12-05T11:13:44-03:00",

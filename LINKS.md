@@ -14,6 +14,7 @@ Base: https://sertaneja-tiktok.sertanejachic.workers.dev
 | Pins do Pinterest | /?o=pin | TikTok Shop |
 | Bio do TikTok | /?o=tt-bio | TikTok Shop |
 | Comentários e respostas no TikTok | /?o=tt-comentario | TikTok Shop |
+| Threads (posts e respostas) | /?o=threads | TikTok Shop |
 | WhatsApp (futuro) | /?o=whatsapp | TikTok Shop |
 | Shopee Vídeo (só aqui) | /go/shopee-video/shopee | Shopee |
 
@@ -33,6 +34,7 @@ Com domínio próprio apontado para o Worker (ex.: SEUDOMINIO.com.br), ou direto
 | Pins do Pinterest | /pin | pin | TikTok Shop |
 | Bio do TikTok | /tt | tt-bio | TikTok Shop |
 | Comentários no TikTok | /ttc | tt-comentario | TikTok Shop |
+| Threads (posts e respostas) | /th | threads | TikTok Shop |
 | WhatsApp (futuro) | /zap | whatsapp | TikTok Shop |
 | Shopee Vídeo (só aqui) | /shopee | shopee-video | Shopee |
 

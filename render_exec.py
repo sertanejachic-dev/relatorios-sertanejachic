@@ -13,7 +13,7 @@ COR={"tiktok":"#1F1F1F","instagram":"#C13584","youtube":"#D62828","pinterest":"#
 NOME={"tiktok":"TikTok","instagram":"Instagram","youtube":"YouTube","pinterest":"Pinterest"}
 ORIGEM={"ig-bio":"Instagram bio","ig-comentario":"Instagram comentários","yt-descricao":"YouTube descrição",
         "yt-comentario":"YouTube comentários","pin":"Pinterest","tt-bio":"TikTok bio","tt-comentario":"TikTok comentários",
-        "whatsapp":"WhatsApp","shopee-video":"Shopee Vídeo","vitrine":"Link antigo"}
+        "threads":"Threads","whatsapp":"WhatsApp","shopee-video":"Shopee Vídeo","vitrine":"Link antigo"}
 
 def sg(n):
     n = n or 0

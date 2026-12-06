@@ -57,7 +57,7 @@ const telas = {
   },
   Cliques() {
     const C = D.cliques; if (!C) return '<p>Sem dados de cliques ainda. Eles são atualizados a cada hora.</p>';
-    const NOMES = { 'ig-bio': 'Instagram (bio)', 'ig-comentario': 'Instagram (comentários)', 'yt-descricao': 'YouTube (descrição)', 'yt-comentario': 'YouTube (comentários)', pin: 'Pinterest', 'tt-bio': 'TikTok (bio)', 'tt-comentario': 'TikTok (comentários)', vitrine: 'Link antigo / vitrine', shopee: 'Shopee Vídeo' };
+    const NOMES = { 'ig-bio': 'Instagram (bio)', 'ig-comentario': 'Instagram (comentários)', 'yt-descricao': 'YouTube (descrição)', 'yt-comentario': 'YouTube (comentários)', pin: 'Pinterest', 'tt-bio': 'TikTok (bio)', 'tt-comentario': 'TikTok (comentários)', threads: 'Threads', vitrine: 'Link antigo / vitrine', shopee: 'Shopee Vídeo' };
     const TESTE = ['teste', 'origem']; // cliques de teste ficam fora das contas
     const limpa = o => Object.entries(o || {}).filter(([k]) => !TESTE.includes(k)).sort((x, y) => y[1] - x[1]);
     const soma = l => l.reduce((s, x) => s + x[1], 0);
@@ -100,7 +100,7 @@ const telas = {
     return l.length ? l.map(x => `<div class="card"><b>${esc(x.tema)}</b> · ${esc(x.criador)} · ${esc(x.views)}<p><b>Gancho (3 primeiros segundos):</b> ${esc(x.gancho)}</p><p><b>Nosso uso:</b> ${esc(x.aplicar)}</p></div>`).join('') : '<p>Sem dados.</p>';
   },
   Links() {
-    const t = [['Bio do Instagram', '/ig'], ['Comentários no Instagram', '/igc'], ['YouTube descrição', '/yt'], ['YouTube comentários', '/ytc'], ['Pinterest', '/pin'], ['Bio do TikTok', '/tt'], ['Comentários no TikTok', '/ttc'], ['Shopee Vídeo (só aqui)', '/shopee']];
+    const t = [['Bio do Instagram', '/ig'], ['Comentários no Instagram', '/igc'], ['YouTube descrição', '/yt'], ['YouTube comentários', '/ytc'], ['Pinterest', '/pin'], ['Bio do TikTok', '/tt'], ['Comentários no TikTok', '/ttc'], ['Threads (posts e respostas)', '/th'], ['Shopee Vídeo (só aqui)', '/shopee']];
     return `<div class="card"><table><tr><th>Onde usar</th><th>Caminho no Worker</th></tr>${t.map(x => `<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join('')}</table><p class="mut">Tudo vai para a vitrine do TikTok Shop, exceto /shopee. Cliques por origem chegam no resumo do Telegram.</p></div>`;
   },
   Agenda() {

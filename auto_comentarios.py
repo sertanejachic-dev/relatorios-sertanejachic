@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Motor comum das respostas automaticas (TikTok e Instagram) via Windsor.ai.
+Leitura: API REST do Windsor. Resposta: servidor MCP do Windsor (execute_action), com a mesma chave.
+Regras: 1 resposta por comentario na vida; 1 por autor por rodada e nunca 2 em 24 h; maximo 3 por rodada;
+registra ANTES de responder (nunca repete, mesmo se der erro)."""
+import datetime, json, os, random, time, urllib.error, urllib.request
+from comentarios import classify, tg, http
+
+MAX_POR_RODADA = 3
+MCP = "https://mcp.windsor.ai/"
+
+
+def carregar(path, padrao):
+    try:
+        return json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return padrao
+
+
+def salvar(path, obj):
+    os.makedirs("data", exist_ok=True)
+    json.dump(obj, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def _agora():
+    return datetime.datetime.now(datetime.timezone.utc)
+
+
+def _quando(s):
+    try:
+        d = datetime.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=datetime.timezone.utc)
+    except Exception:
+        return None
+
+
+def _sse_ou_json(txt):
+    txt = txt.strip()
+    if txt.startswith("{"):
+        return json.loads(txt)
+    for ln in txt.splitlines():
+        if ln.startswith("data:") and ln[5:].strip().startswith("{"):
+            return json.loads(ln[5:].strip())
+    return {}
+
+
+def _post(corpo, key, sessao=None):
+    h = {"Authorization": "Bearer " + key, "Content-Type": "application/json",
+         "Accept": "application/json, text/event-stream"}
+    if sessao:
+        h["Mcp-Session-Id"] = sessao
+    req = urllib.request.Request(MCP, data=json.dumps(corpo).encode(), headers=h, method="POST")
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.headers.get("Mcp-Session-Id"), _sse_ou_json(r.read().decode("utf-8", "replace"))
+
+
+def windsor_acao(key, connector, action, account, params):
+    """Executa uma acao de escrita no Windsor (MCP). Levanta RuntimeError se falhar."""
+    sid, r = _post({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {
+        "protocolVersion": "2025-03-26", "capabilities": {}, "clientInfo": {"name": "sertaneja-comentarios", "version": "1"}}}, key)
+    try:
+        _post({"jsonrpc": "2.0", "method": "notifications/initialized"}, key, sid)
+    except Exception:
+        pass
+    _, r = _post({"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {"name": "execute_action", "arguments": {
+        "connector": connector, "action": action, "account": account, "params": params}}}, key, sid)
+    if r.get("error"):
+        raise RuntimeError("MCP: " + str(r["error"])[:300])
+    res = r.get("result", {})
+    txt = " ".join(c.get("text", "") for c in res.get("content", []) if isinstance(c, dict))
+    if res.get("isError") or '"error"' in txt[:60].lower() or txt.lower().startswith("error"):
+        raise RuntimeError("Windsor: " + txt[:300])
+    return txt
+
+
+def escolher(tipo, seed, link, recentes):
+    """Escolhe uma variacao que nao repita as ultimas respostas."""
+    try:
+        lista = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "respostas.json")))[tipo]
+    except Exception:
+        return None
+    rec = set(recentes)
+    cand = [t.replace("{VITRINE}", link) for t in lista]
+    livres = [t for t in cand if t not in rec] or cand
+    return random.Random(str(seed)).choice(livres)
+
+
+def rodar(cfg):
+    """cfg: nome, rede, eu, link, linhas (lista de dicts id/autor/texto/pai/video/ts), seen, resp, enviar(linha, texto)."""
+    seen = set(carregar(cfg["seen"], []))
+    primeira = not os.path.exists(cfg["seen"])
+    resp = carregar(cfg["resp"], [])
+    ja = {x["comment_id"] for x in resp}
+    respondidos_por_pai = {l["pai"] for l in cfg["linhas"] if l["pai"] and (l["autor"] or "").lower() == cfg["eu"]}
+    novos = []
+    for l in cfg["linhas"]:
+        cid = l["id"]
+        if not cid or l["pai"] or cid in seen:
+            continue
+        seen.add(cid)
+        if primeira or (l["autor"] or "").lower() == cfg["eu"] or cid in ja or cid in respondidos_por_pai:
+            continue
+        novos.append(l)
+    salvar(cfg["seen"], sorted(seen))
+    if primeira:
+        tg(f"✅ Respostas automáticas do {cfg['rede']} ativadas. {len(seen)} comentários existentes marcados como já vistos.")
+        return
+    limite = _agora() - datetime.timedelta(hours=24)
+    recentes_autores = {(x.get("autor") or "").lower() for x in resp if (_quando(x.get("em")) or limite) > limite}
+    recentes_txt = [x.get("resposta", "") for x in resp[-12:]]
+    novos.sort(key=lambda l: l["ts"] or "", reverse=True)
+    autores_rodada, feitas = set(), 0
+    for l in novos:
+        tipo, _ = classify(l["texto"] or "", l["id"])
+        a = (l["autor"] or "").lower()
+        link = f"{cfg['url_post']}".format(video=l.get("video", ""))
+        linhas = [f"💬 Novo comentário no {cfg['rede']} ({tipo})", f"{l['autor']}: {(l['texto'] or '')[:500]}", link]
+        texto = None
+        if tipo in ("spam", "negativo"):
+            linhas.append("Sem resposta automática (spam ou reclamação): veja você.")
+        elif a in autores_rodada or a in recentes_autores:
+            linhas.append("Não respondi: esta pessoa já recebeu resposta nas últimas 24 h ou nesta rodada.")
+        elif feitas >= MAX_POR_RODADA:
+            linhas.append("Não respondi nesta rodada (limite de 3). Veja você.")
+        else:
+            texto = escolher(tipo, l["id"], cfg["link"], recentes_txt)
+            if not texto:
+                linhas.append("Sem resposta segura: veja você.")
+        if texto:
+            autores_rodada.add(a); feitas += 1
+            resp.append({"comment_id": l["id"], "autor": l["autor"], "em": _agora().strftime("%Y-%m-%dT%H:%M:%SZ"), "resposta": texto})
+            salvar(cfg["resp"], resp)  # registra ANTES: nunca responde duas vezes
+            recentes_txt.append(texto)
+            try:
+                cfg["enviar"](l, texto)
+                linhas.append("✅ Respondi: " + texto)
+            except Exception as e:
+                linhas.append(f"⚠️ Não consegui responder ({str(e)[:200]}). Sugestão: {texto}")
+        tg("\n".join(linhas))
+        time.sleep(1)
+    print("novos:", len(novos), "respondidos:", feitas)
+
+
+if __name__ == "__main__":  # teste de conexao: lista as acoes de comentario do Windsor (nao envia nada)
+    key = os.environ.get("WINDSOR_API_KEY", "")
+    sid, _ = _post({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {
+        "protocolVersion": "2025-03-26", "capabilities": {}, "clientInfo": {"name": "teste", "version": "1"}}}, key)
+    try:
+        _post({"jsonrpc": "2.0", "method": "notifications/initialized"}, key, sid)
+    except Exception:
+        pass
+    for con in ("instagram", "tiktok_organic"):
+        _, r = _post({"jsonrpc": "2.0", "id": 3, "method": "tools/call", "params": {"name": "list_actions", "arguments": {"connector": con}}}, key, sid)
+        txt = " ".join(c.get("text", "") for c in r.get("result", {}).get("content", []) if isinstance(c, dict))
+        i = txt.find("reply_to_comment")
+        print(con, "->", "reply_to_comment ENCONTRADA" if i >= 0 else "reply_to_comment NAO encontrada", "|", txt[max(i, 0):max(i, 0) + 400].replace("\n", " "))

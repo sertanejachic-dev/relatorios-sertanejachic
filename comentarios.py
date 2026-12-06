@@ -12,7 +12,7 @@ CID = os.environ.get("YT_CLIENT_ID", "")
 CSEC = os.environ.get("YT_CLIENT_SECRET", "")
 RTOK = os.environ.get("YT_REFRESH_TOKEN", "")
 HANDLE = "SertanejaChic"
-VITRINE = "https://tinyurl.com/VitrineSertaneja"
+VITRINE = "https://tinyurl.com/sertanejachic-ytc"  # link rastreavel do YouTube (comentarios)
 STATE = "data/comentarios_vistos.json"
 
 
@@ -180,13 +180,29 @@ def main():
            f"Modo: {'RESPONDE SOZINHO' if AUTO else 'só avisa (sem publicar)'}.")
         return
     token = None
+    from auto_comentarios import carregar, salvar, escolher, _quando, _agora
+    import datetime
+    RESP = "data/youtube_respondidos.json"
+    reg = carregar(RESP, [])
+    ja = {x["comment_id"] for x in reg}
+    lim = _agora() - datetime.timedelta(hours=24)
+    autores = {(x.get("autor") or "").lower() for x in reg if (_quando(x.get("em")) or lim) > lim}
+    feitas = 0
     for vid, cid, nome, texto in novos:
         tipo, resp = classify(texto, cid)
+        if resp and (cid in ja or nome.lower() in autores or feitas >= 3):
+            resp = None  # regra: 1 resposta por comentario, 1 por autor em 24 h, ate 3 por rodada
+        elif resp:
+            resp = escolher(tipo, cid, VITRINE, [x.get("resposta", "") for x in reg[-12:]]) or resp
         link = f"https://www.youtube.com/watch?v={vid}&lc={cid}"
         linhas = [f"💬 Novo comentário ({tipo})", f"{nome}: {texto[:500]}", link]
         if resp and AUTO and CID and CSEC and RTOK:
             try:
                 token = token or access_token()
+                feitas += 1
+                autores.add(nome.lower())
+                reg.append({"comment_id": cid, "autor": nome, "em": _agora().strftime("%Y-%m-%dT%H:%M:%SZ"), "resposta": resp})
+                salvar(RESP, reg)  # registra antes de responder
                 reply(cid, resp, token)
                 linhas.append("✅ Respondi: " + resp)
             except Exception as e:

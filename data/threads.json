@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-06T20:38:25Z",
+ "gerado_em": "2026-12-06T21:36:47Z",
  "seguidores": {
-  "now": 10,
+  "now": 12,
   "d1": 0,
   "d7": 0
  },
  "perfil": {
   "views_7d": 64,
   "views_30d": 81,
-  "curtidas_7d": 5,
-  "curtidas_30d": 5,
+  "curtidas_7d": 3,
+  "curtidas_30d": 3,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
@@ -73,19 +73,19 @@
  ],
  "ult7": {
   "posts": 8,
-  "views": 21,
-  "curtidas": 2,
+  "views": 38,
+  "curtidas": 4,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 9.5
+  "engajamento": 10.5
  },
  "ult30": {
   "posts": 27,
-  "views": 38,
-  "curtidas": 3,
+  "views": 55,
+  "curtidas": 5,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 7.9
+  "engajamento": 9.1
  },
  "texto30": {
   "posts": 0,
@@ -97,45 +97,45 @@
  },
  "video30": {
   "posts": 27,
-  "views": 38,
-  "curtidas": 3,
+  "views": 55,
+  "curtidas": 5,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 7.9
+  "engajamento": 9.1
  },
  "posts": [
   {
    "data": "05/12",
    "tipo": "Vídeo",
-   "views": 0,
-   "curtidas": 0,
+   "views": 5,
+   "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "05/12",
    "tipo": "Vídeo",
-   "views": 12,
+   "views": 17,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "04/12",
+   "tipo": "Vídeo",
+   "views": 4,
    "curtidas": 0,
    "respostas": 0
   },
   {
    "data": "04/12",
    "tipo": "Vídeo",
-   "views": 2,
-   "curtidas": 0,
-   "respostas": 0
-  },
-  {
-   "data": "04/12",
-   "tipo": "Vídeo",
-   "views": 1,
+   "views": 3,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "03/12",
    "tipo": "Vídeo",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "respostas": 0
   },
@@ -301,8 +301,8 @@
    "hora": "11:13",
    "tipo": "Vídeo",
    "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
-   "views": 12,
-   "curtidas": 0,
+   "views": 17,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -322,12 +322,25 @@
    "link": "https://www.threads.com/@sertanejachic/post/DgV4igQkmYI"
   },
   {
+   "ts": "2026-12-05T18:10:22-03:00",
+   "data": "05/12",
+   "hora": "18:10",
+   "tipo": "Vídeo",
+   "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
+   "views": 5,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DglNH3rklTM"
+  },
+  {
    "ts": "2026-12-04T17:15:13-03:00",
    "data": "04/12",
    "hora": "17:15",
    "tipo": "Vídeo",
    "texto": "✨ Mais organização e praticidade para o seu dia a dia! Com…",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -335,30 +348,17 @@
    "link": "https://www.threads.com/@sertanejachic/post/DgiigZkkjsX"
   },
   {
-   "ts": "2026-12-01T18:57:09-03:00",
-   "data": "01/12",
-   "hora": "18:57",
+   "ts": "2026-12-03T17:24:28-03:00",
+   "data": "03/12",
+   "hora": "17:24",
    "tipo": "Vídeo",
-   "texto": "💡✨ Ilumine seu cantinho com charme e praticidade! A…",
-   "views": 2,
+   "texto": "✨ Limpeza prática e sem esforço! Com o Mop Rotatório,…",
+   "views": 4,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dga_pXWld57"
-  },
-  {
-   "ts": "2026-11-30T18:06:21-03:00",
-   "data": "30/11",
-   "hora": "18:06",
-   "tipo": "Vídeo",
-   "texto": "🎄✨ Deixe sua casa ainda mais encantadora neste Natal! Linda…",
-   "views": 2,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgYU0tuEm7r"
+   "link": "https://www.threads.com/@sertanejachic/post/Dgf-dj7knZY"
   }
  ],
  "recentes": [
@@ -368,8 +368,8 @@
    "hora": "18:10",
    "tipo": "Vídeo",
    "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
-   "views": 0,
-   "curtidas": 0,
+   "views": 5,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -381,8 +381,8 @@
    "hora": "11:13",
    "tipo": "Vídeo",
    "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
-   "views": 12,
-   "curtidas": 0,
+   "views": 17,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -394,7 +394,7 @@
    "hora": "17:15",
    "tipo": "Vídeo",
    "texto": "✨ Mais organização e praticidade para o seu dia a dia! Com…",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -407,7 +407,7 @@
    "hora": "08:12",
    "tipo": "Vídeo",
    "texto": "Elegância e charme em cada detalhe! O garrafão decorativo é…",
-   "views": 1,
+   "views": 3,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -420,7 +420,7 @@
    "hora": "17:24",
    "tipo": "Vídeo",
    "texto": "✨ Limpeza prática e sem esforço! Com o Mop Rotatório,…",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

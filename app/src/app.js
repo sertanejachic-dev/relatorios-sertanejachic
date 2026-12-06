@@ -14,7 +14,8 @@ function linha(pontos, rot) {
 function ultimo() { return D.relatorios[D.relatorios.length - 1] || {}; }
 const telas = {
   Views() {
-    const r = ultimo(), f = r.followers || {};
+    const r = ultimo(), f = { ...(r.followers || {}) };
+    if (D.threads && !f.threads) f.threads = D.threads.seguidores;
     const cards = Object.entries(f).map(([k, v]) => `<div class="card"><div class="mut">${esc(k)}</div><div class="big">${fmt(v.now)}</div><div>1 dia ${delta(v.d1)} · 7 dias ${delta(v.d7)}</div></div>`).join('');
     const serie = D.relatorios.map(x => x.followers?.tiktok?.now || 0);
     const rs = r.resumo || [r.destaque, r.alerta, r.acao];
@@ -25,7 +26,9 @@ const telas = {
   },
   'Vídeos'() {
     const v = ultimo().videos || [];
-    return `<div class="card"><table><tr><th>Vídeo</th><th>Data</th><th>TikTok</th><th>Instagram</th></tr>${v.map(x => `<tr><td>${esc(x.nome)}</td><td>${esc(x.data)}</td><td>${fmt(x.tiktok)}</td><td>${fmt(x.instagram)}</td></tr>`).join('')}</table></div>
+    const th = {}; ((D.threads || {}).posts || []).filter(p => p.tipo !== 'Texto').forEach(p => { th[p.data] = (th[p.data] || 0) + p.views; });
+    return `<div class="card"><table><tr><th>Vídeo</th><th>Data</th><th>TikTok</th><th>Instagram</th><th>Threads</th></tr>${v.map(x => `<tr><td>${esc(x.nome)}</td><td>${esc(x.data)}</td><td>${fmt(x.tiktok)}</td><td>${fmt(x.instagram)}</td><td>${th[x.data] === undefined ? '–' : fmt(th[x.data])}</td></tr>`).join('')}</table>
+    <p class="mut">Threads: soma das views dos vídeos publicados naquele dia (Windsor). Traço: nenhum vídeo naquele dia.</p></div>
     <div class="card"><b>Pinterest (7 dias)</b><p>${(() => { const p = ultimo().pinterest; return p ? `Impressões ${fmt(p.impressoes)} · Saves ${fmt(p.saves)} · Cliques ${fmt(p.cliques)} · Saídas ${fmt(p.saida)}` : 'Sem dados'; })()}</p></div>`;
   },
   Threads() {
@@ -68,9 +71,11 @@ const telas = {
     const onde = R.map(([k, n, c]) => `<div class="card"><b style="color:${c}">${n}</b><p>${(A.paises[k] || []).slice(0, 3).map(x => `${esc(x[0])} ${Math.round(x[1])}%`).join('<br>')}</p><p class="mut">${A.cidades[k] ? A.cidades[k].map(x => `${esc(x[0])} ${String(x[1]).replace('.', ',')}%`).join('<br>') : 'Cidades: não informado'}</p></div>`).join('');
     const horas = R.map(([k, n, c]) => { const h = A.horas[k] || [], top = h.map((v, i) => [v, i]).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => x[1]);
       return `<div class="card"><b style="color:${c}">${n}: picos às ${top.sort((x, y) => x - y).map(x => x + 'h').join(', ')}</b><div class="hrs">${h.map((v, i) => `<div class="hc"><i style="height:${Math.max(v, 3)}%;background:${top.includes(i) ? c : '#f3c4dc'}"></i><span>${i % 3 === 0 ? i : ''}</span></div>`).join('')}</div></div>`; }).join('');
+    const T = D.threads, sg = T ? T.seguidores.now : 0;
+    const thBloco = `<h3>Threads</h3><div class="card"><b>Seguidores: ${fmt(sg)}</b><div class="bar1"><i style="width:${Math.min(sg, 100)}%;background:#000"></i></div><p class="mut">A Meta só libera idade, gênero, cidade e país dos seguidores quando o perfil chega a 100 seguidores (faltam ${Math.max(100 - sg, 0)}). Assim que chegar, esses dados entram aqui sozinhos.</p><p class="mut">Views do perfil: ${fmt(T?.perfil?.views_7d)} em 7 dias e ${fmt(T?.perfil?.views_30d)} em 30 dias.</p></div>`;
     return `<div class="card"><b>Homens e mulheres</b><p class="mut"><span style="color:#e5127d">■</span> mulheres <span style="color:#43122a">■</span> homens</p>${gen}</div>
     <div class="card"><b>O que isso mostra</b><p>${esc(A.leitura)}</p></div>
-    <h3>Faixas de idade</h3><div class="grid">${idade}</div><h3>De onde assistem</h3><div class="grid">${onde}</div><h3>Melhores horas</h3>${horas}
+    <h3>Faixas de idade</h3><div class="grid">${idade}</div><h3>De onde assistem</h3><div class="grid">${onde}</div><h3>Melhores horas</h3>${horas}${thBloco}
     <p class="mut">${esc(A.fonte)}. ${esc(A.nota)} ${esc(A.horas_nota)}</p>`;
   },
   Cliques() {
@@ -122,14 +127,30 @@ const telas = {
     return `<div class="card"><table><tr><th>Onde usar</th><th>Caminho no Worker</th></tr>${t.map(x => `<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join('')}</table><p class="mut">Tudo vai para a vitrine do TikTok Shop, exceto /shopee. Cliques por origem chegam no resumo do Telegram.</p></div>`;
   },
   Agenda() {
-    const r = ultimo();
-    return `<div class="card"><b>Próximos posts</b><ul>${(r.agenda || []).map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>
+    const r = ultimo(), AV = D.agendaVideos, TA = D.thAgenda, hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+    const dd = d => d.split('/').reverse().join('');
+    const vid = AV ? `<div class="card"><b>Vídeos agendados</b><table><tr><th>Dia</th><th>Hora</th><th>Vídeo</th><th>Redes</th></tr>${AV.posts.map(p => `<tr><td>${esc(p.data)}</td><td>${esc(p.hora)}</td><td>${esc(p.titulo)}</td><td>${esc(p.redes.join(', '))}</td></tr>`).join('')}</table>
+      <p class="mut">Instagram às 18h30; Pinterest, YouTube e Threads às 17h; vídeos das 11h em todas. Atualizado ${esc(new Date(AV.atualizado).toLocaleString('pt-BR', { timeZone: 'America/Fortaleza' }))}.</p></div>` : '';
+    const feitos = new Set(D.thPostados || []);
+    const dias = {}; (TA ? TA.posts : []).forEach(p => { (dias[p.rotulo] = dias[p.rotulo] || []).push(p); });
+    const txt = TA ? `<div class="card"><b>Textos do Threads (8h, 12h e 18h)</b><table><tr><th>Dia</th><th>Hora</th><th>Situação</th><th>Texto</th></tr>${TA.posts.map(p => `<tr><td>${esc(p.rotulo)}</td><td>${p.hora}h</td><td>${feitos.has(p.dia + '-' + p.hora) ? 'publicado' : 'agendado'}</td><td>${esc(p.texto.split('\n')[0].slice(0, 80))}</td></tr>`).join('')}</table></div>` : '';
+    return `${vid}${txt}<div class="card"><b>Próximos posts (resumo do relatório)</b><ul>${(r.agenda || []).map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>
     <div class="card"><b>Inspiração do nicho</b><p class="mut">${esc(r.inspiracao?.fonte)}</p><p>Hashtags sugeridas: ${esc(r.inspiracao?.sugeridas)}</p>
     ${(r.inspiracao?.videos || []).map(v => `<p><b>${esc(v.tema)}</b> (${esc(v.criador)}, ${esc(v.views)})<br>${esc(v.ideia)}</p>`).join('')}</div>`;
   },
   'Integrações'() {
-    return `<div class="card"><ul><li>TikTok, YouTube: Windsor.ai</li><li>Instagram, Pinterest e agenda: Metricool</li><li>Vendas: planilha do TikTok Shop / Worker Cloudflare</li><li>Avisos: Telegram (GitHub Actions)</li><li>Respostas de comentários: tarefa agendada do Claude, de hora em hora</li></ul>
-    <p class="mut">Cliques nos links: ainda não são gravados no repositório, por isso não aparecem aqui.</p></div>`;
+    const ok = '<span class="up">ativo</span>', esp = '<span class="mut">aguardando</span>';
+    const th = D.threads ? ok : esp;
+    return `<div class="card"><table><tr><th>Integração</th><th>Para quê</th><th>Situação</th></tr>
+    <tr><td>Threads (Windsor.ai)</td><td>Seguidores, views, curtidas, respostas e posts; publica os textos de 8h, 12h e 18h; responde comentários de hora em hora</td><td>${th}</td></tr>
+    <tr><td>Threads (Metricool)</td><td>Agenda os vídeos do Threads (11h e 17h)</td><td>${ok}</td></tr>
+    <tr><td>TikTok, YouTube, Instagram (Windsor.ai)</td><td>Números, retenção, comentários e respostas automáticas</td><td>${ok}</td></tr>
+    <tr><td>Instagram, Pinterest, YouTube (Metricool)</td><td>Agenda e publicação dos vídeos</td><td>${ok}</td></tr>
+    <tr><td>Cliques (Worker Cloudflare)</td><td>Cliques por origem: ig, igc, yt, ytc, pin, tt, ttc, th</td><td>${ok}</td></tr>
+    <tr><td>Telegram (GitHub Actions)</td><td>Relatório diário em imagem e avisos</td><td>${ok}</td></tr>
+    <tr><td>Respostas automáticas (GitHub Actions)</td><td>YouTube, TikTok, Instagram e Threads, de hora em hora</td><td>${ok}</td></tr>
+    <tr><td>Shopee Open API (afiliados)</td><td>Links de afiliado e relatório de vendas da Shopee</td><td>${esp} (pedido enviado em 06/12)</td></tr></table>
+    <p class="mut">Vendas do TikTok Shop: planilha enviada por você. A Shopee Vídeo ainda é postada à mão.</p></div>`;
   }
 };
 function desenhar() {

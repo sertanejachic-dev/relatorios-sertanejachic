@@ -42,6 +42,9 @@ ipcMain.handle('dados', async () => {
     cliques: await tentar('data/cliques.json'),
     abandono: await tentar('data/abandono.json'),
     threads: await tentar('data/threads.json'),
+    thAgenda: await tentar('data/threads_agenda.json'),
+    thPostados: await tentar('data/threads_postados.json'),
+    agendaVideos: await tentar('data/agenda_videos.json'),
     respondidos: ((await tentar('data/tiktok_respondidos.json')) || []).map(x => ({ ...x, rede: 'TikTok' }))
       .concat(((await tentar('data/instagram_respondidos.json')) || []).map(x => ({ ...x, rede: 'Instagram' })))
       .concat(((await tentar('data/youtube_respondidos.json')) || []).map(x => ({ ...x, rede: 'YouTube' })))

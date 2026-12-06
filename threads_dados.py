@@ -63,6 +63,7 @@ def main():
                         "respostas_7d": soma("profile_replies", 7), "respostas_30d": soma("profile_replies", 30)},
              "serie": [{"data": str(r["date"])[8:10] + "/" + str(r["date"])[5:7], "views": int(float(r.get("profile_views") or 0))} for r in perfil[-14:]],
              "ult7": bloco(p7), "ult30": bloco(posts), "texto30": bloco(tx), "video30": bloco(vd),
+             "posts": [{"data": p["data"], "tipo": p["tipo"], "views": p["views"], "curtidas": p["curtidas"], "respostas": p["respostas"]} for p in posts],
              "melhores": sorted(posts, key=lambda p: (-p["views"], -p["curtidas"]))[:5], "recentes": posts[:12]}
     salvar("data/threads.json", saida)
     print("seguidores", seg, "posts", len(posts), "texto", len(tx))

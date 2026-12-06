@@ -28,7 +28,9 @@ jobs:
         if: steps.chk.outputs.skip != 'true'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
         run: |
+          python3 threads_dados.py || echo "Threads não atualizou"
           python3 gerar.py
           f=$(ls -1 relatorios/*.json | sort | tail -n 1)
           python3 render.py "$f" painel.png

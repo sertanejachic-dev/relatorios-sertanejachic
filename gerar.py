@@ -58,8 +58,58 @@ except Exception as e:
     print("ERRO YouTube:", type(e).__name__, det.replace(KEY, "***") if KEY else det)
     notas.append(f"YouTube não atualizado ({type(e).__name__}).")
 
-d["youtube_nota"] = " ".join(notas) + " TikTok e Instagram: último dado do Metricool (" + base["date"][:5] + ")."
-d["alerta"] = "TikTok e Instagram ainda não atualizam sozinhos; números do último relatório."
+# ---- Windsor: TikTok e Instagram (seguidores e views por vídeo) ----
+WK = os.environ.get("WINDSOR_API_KEY", "")
+def windsor(conector, campos, dias=30):
+    q = urllib.parse.urlencode({"api_key": WK, "date_preset": f"last_{dias}d", "fields": ",".join(campos)})
+    with urllib.request.urlopen(f"https://connectors.windsor.ai/{conector}?" + q, timeout=60) as r:
+        return json.load(r).get("data", [])
+
+sp = "data/seguidores_hist.json"
+sh = json.load(open(sp)) if os.path.exists(sp) else {}
+def varia(rede, now):
+    h = sh.setdefault(rede, {}); h[hoje.isoformat()] = now
+    def a(n): return h.get((hoje - datetime.timedelta(days=n)).isoformat())
+    return {"now": now, "d1": now - a(1) if a(1) is not None else d["followers"].get(rede, {}).get("d1", 0),
+            "d7": now - a(7) if a(7) is not None else d["followers"].get(rede, {}).get("d7", 0)}
+atualizou = []
+if WK:
+    try:
+        r = [x for x in windsor("tiktok_organic", ["date", "total_followers_count"], 5) if x.get("total_followers_count")]
+        if r:
+            d["followers"]["tiktok"] = varia("tiktok", int(r[-1]["total_followers_count"])); atualizou.append("TikTok")
+        r = [x for x in windsor("instagram", ["date", "followers_count"], 5) if x.get("followers_count")]
+        if r:
+            d["followers"]["instagram"] = varia("instagram", int(r[-1]["followers_count"])); atualizou.append("Instagram")
+        json.dump(sh, open(sp, "w"), indent=1)
+        # views por vídeo (um vídeo por dia, casa pela data dd/mm)
+        def por_dia(linhas, campo):
+            m = {}
+            for x in linhas:
+                k = str(x["date"])[8:10] + "/" + str(x["date"])[5:7]
+                m[k] = max(m.get(k, 0), int(float(x.get(campo) or 0)))
+            return m
+        tt = por_dia(windsor("tiktok_organic", ["date", "video_id", "video_views_count"]), "video_views_count")
+        ig = por_dia(windsor("instagram", ["date", "media_id", "media_views"]), "media_views")
+        for v in d.get("videos", []):
+            if v["data"] in tt: v["tiktok"] = tt[v["data"]]
+            if v["data"] in ig: v["instagram"] = ig[v["data"]]
+        atualizou.append("views dos vídeos")
+    except Exception as e:
+        print("ERRO Windsor:", type(e).__name__, str(e)[:200].replace(WK, "***"))
+        notas.append(f"TikTok/Instagram não atualizados ({type(e).__name__}).")
+else:
+    notas.append("Sem chave do Windsor: TikTok/Instagram não atualizados.")
+
+# Threads (arquivo gerado pelo threads_dados.py)
+try:
+    t = json.load(open("data/threads.json", encoding="utf-8"))
+    d["threads"] = t; d["followers"]["threads"] = t["seguidores"]; atualizou.append("Threads")
+except Exception:
+    pass
+
+d["youtube_nota"] = " ".join(notas) + (" Atualizado agora: " + ", ".join(atualizou) + "." if atualizou else "") + " Pinterest: último dado do Metricool (" + base["date"][:5] + ")."
+d["alerta"] = "Pinterest ainda não atualiza sozinho; número do último relatório." if atualizou else "TikTok e Instagram não atualizaram desta vez; números do último relatório."
 # agenda: só datas de hoje em diante
 def ok(s):
     try: return datetime.date(hoje.year, int(s[3:5]), int(s[:2])) >= hoje

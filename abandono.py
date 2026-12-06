@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Taxas de abandono/retencao por video (Windsor.ai, API REST). Grava data/abandono.json.
 Instagram: media_reel_skip_rate = % das views que sairam nos 3 primeiros segundos.
-TikTok: video_full_watched_rate = % que assistiu ate o fim (nao ha taxa de abandono nos 3 s)."""
+TikTok: so tempo medio assistido (a taxa de 'assistiu ate o fim' vem arredondada em 0,1 e nao serve; nao ha abandono nos 3 s)."""
 import datetime, json, os, re, urllib.parse
 from comentarios import http
 
@@ -53,7 +53,7 @@ def main():
     corte7 = (hoje - datetime.timedelta(days=7)).isoformat()
     out = {"gerado_em": datetime.datetime.now(datetime.timezone.utc).isoformat(), "instagram": ig, "tiktok": tt,
            "resumo": {"ig_7d": media([x for x in ig if x["iso"] >= corte7], "abandono"), "ig_30d": media(ig, "abandono"),
-                      "tt_completo_30d": media(tt, "completo")}}
+                      "tt_tempo_30d": media(tt, "tempo")}}
     os.makedirs("data", exist_ok=True)
     json.dump(out, open(SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("IG:", len(ig), "TikTok:", len(tt), out["resumo"])

@@ -80,7 +80,6 @@ def main(src, out):
     if ig_ab:
         ax = card(fig, 0.05, Y(790 + 12 + S), 0.90, (S - 12) / (H * 100), "Abandono nos 3 primeiros segundos (Instagram) · menor é melhor")
         nomes = {v["data"]: v["nome"] for v in d.get("videos", [])}
-        tt = {x["data"]: x for x in ab.get("tiktok") or []}
         r = ab.get("resumo") or {}
         ax.text(0.97, 0.93, f"média 7 dias {r.get('ig_7d', '–')}% · 30 dias {r.get('ig_30d', '–')}%", fontsize=9.5, color=MUTED, va="top", ha="right", transform=ax.transAxes)
         for i, x in enumerate(ig_ab):
@@ -90,9 +89,7 @@ def main(src, out):
             cor = GOOD if x["abandono"] < 55 else (BAD if x["abandono"] > 70 else "#D98E04")
             ax.barh(yy, 0.34 * x["abandono"] / 100, left=0.30, height=0.05, color=cor, transform=ax.transAxes)
             ax.text(0.30 + 0.34 * x["abandono"] / 100 + 0.01, yy, f"{x['abandono']:.0f}%", fontsize=9.5, color=INK, va="center", transform=ax.transAxes, fontweight="bold")
-            t = tt.get(x["data"])
-            extra = f"IG {x['tempo']:.0f}s assistidos".replace(".0", "")
-            if t: extra += f" · TikTok até o fim {t['completo']:.0f}%"
+            extra = f"{x['views']} views · assistem {x['tempo']:.0f} s".replace(".0", "")
             ax.text(0.73, yy, extra, fontsize=8.8, color=MUTED, va="center", transform=ax.transAxes)
 
     # 4) Cliques e vendas

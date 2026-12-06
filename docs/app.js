@@ -32,16 +32,15 @@ const telas = {
     const A = D.abandono; if (!A || !(A.instagram || []).length) return '<p>Sem dados de retenção ainda. Eles são atualizados a cada hora.</p>';
     const cor = v => v < 55 ? '#2e7d32' : v > 70 ? '#c62828' : '#d98e04';
     const nomes = Object.fromEntries((ultimo().videos || []).map(v => [v.data, v.nome]));
-    const tt = Object.fromEntries((A.tiktok || []).map(x => [x.data, x]));
     const ig = [...A.instagram].sort((a, b) => b.iso.localeCompare(a.iso)).slice(0, 14);
     const r = A.resumo || {};
-    const linhas = ig.map(x => `<div class="rw ab"><span class="rn">${esc(nomes[x.data] || x.nome)} <span class="mut">(${esc(x.data)})</span></span><div class="bar1"><i style="width:${x.abandono}%;background:${cor(x.abandono)}"></i></div><b>${x.abandono.toFixed(0)}%</b></div><div class="mut sub">${fmt(x.views)} views · assistem em média ${String(x.tempo).replace('.', ',')} s${tt[x.data] ? ' · TikTok até o fim ' + tt[x.data].completo.toFixed(0) + '%' : ''}</div>`).join('');
+    const linhas = ig.map(x => `<div class="rw ab"><span class="rn">${esc(nomes[x.data] || x.nome)} <span class="mut">(${esc(x.data)})</span></span><div class="bar1"><i style="width:${x.abandono}%;background:${cor(x.abandono)}"></i></div><b>${x.abandono.toFixed(0)}%</b></div><div class="mut sub">${fmt(x.views)} views · assistem em média ${String(x.tempo).replace('.', ',')} s</div>`).join('');
     const quando = new Date(A.gerado_em).toLocaleString('pt-BR', { timeZone: 'America/Fortaleza' });
     return `<div class="grid"><div class="card"><div class="mut">Abandono médio, 7 dias</div><div class="big">${r.ig_7d ?? '–'}%</div></div>
     <div class="card"><div class="mut">Abandono médio, 30 dias</div><div class="big">${r.ig_30d ?? '–'}%</div></div>
-    <div class="card"><div class="mut">TikTok: assistiu até o fim (30 dias)</div><div class="big">${r.tt_completo_30d ?? '–'}%</div></div></div>
+    <div class="card"><div class="mut">TikTok: tempo médio assistido (30 dias)</div><div class="big">${String(r.tt_tempo_30d ?? '–').replace('.', ',')} s</div></div></div>
     <div class="card"><b>Abandono nos 3 primeiros segundos (Instagram)</b><p class="mut">Percentual das views que saíram nos 3 primeiros segundos. Menor é melhor: verde até 55%, amarelo de 55 a 70%, vermelho acima de 70%.</p>${linhas}</div>
-    <p class="mut">Fonte: Windsor.ai (Instagram). Atualizado em ${esc(quando)} (a cada hora). O TikTok não informa abandono nos 3 s, só quem assistiu até o fim.</p>`;
+    <p class="mut">Fonte: Windsor.ai (Instagram). Atualizado em ${esc(quando)} (a cada hora). O TikTok não informa abandono nos 3 s; mostramos o tempo médio assistido.</p>`;
   },
   'Nosso Público'() {
     const A = D.audiencia; if (!A) return '<p>Sem dados de público.</p>';

@@ -15,8 +15,8 @@ window.api={disparar,geradoEm,
  dados:async()=>{const dias=[];for(let i=0;i<30;i++)dias.push(new Date(Date.now()-3*3600e3-i*864e5).toISOString().slice(0,10));
   const relatorios=(await Promise.all(dias.map(d=>tentar('relatorios/'+d+'.json')))).filter(Boolean).reverse();
   if(!relatorios.length)throw new Error('Nenhum relatório encontrado');
-  const [vendas,audiencia,cliques,abandono,t1,i1,y1,t2,i2,y2]=await Promise.all(['data/vendas.json','data/audiencia.json','data/cliques.json','data/abandono.json','data/tiktok_respondidos.json','data/instagram_respondidos.json','data/youtube_respondidos.json','data/tiktok_comentarios_vistos.json','data/instagram_comentarios_vistos.json','data/youtube_comentarios_vistos.json'].map(tentar));
-  return{relatorios,vendas,audiencia,cliques,abandono,
-   respondidos:(t1||[]).map(x=>({...x,rede:'TikTok'})).concat((i1||[]).map(x=>({...x,rede:'Instagram'})),(y1||[]).map(x=>({...x,rede:'YouTube'}))),
-   vistos:(t2||[]).concat(i2||[],y2||[]),atualizado:new Date().toISOString()}}};
+  const [vendas,audiencia,cliques,abandono,threads,h1,h2,t1,i1,y1,t2,i2,y2]=await Promise.all(['data/vendas.json','data/audiencia.json','data/cliques.json','data/abandono.json','data/threads.json','data/threads_respondidos.json','data/threads_comentarios_vistos.json','data/tiktok_respondidos.json','data/instagram_respondidos.json','data/youtube_respondidos.json','data/tiktok_comentarios_vistos.json','data/instagram_comentarios_vistos.json','data/youtube_comentarios_vistos.json'].map(tentar));
+  return{relatorios,vendas,audiencia,cliques,abandono,threads,
+   respondidos:(t1||[]).map(x=>({...x,rede:'TikTok'})).concat((i1||[]).map(x=>({...x,rede:'Instagram'})),(y1||[]).map(x=>({...x,rede:'YouTube'})),(h1||[]).map(x=>({...x,rede:'Threads'}))),
+   vistos:(t2||[]).concat(i2||[],y2||[],h2||[]),atualizado:new Date().toISOString()}}};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});

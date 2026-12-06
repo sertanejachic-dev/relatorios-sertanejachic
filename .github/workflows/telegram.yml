@@ -41,6 +41,9 @@ jobs:
           # taxas de abandono (Windsor); se falhar, usa o último arquivo salvo ou segue sem o bloco
           if [ -n "$WINDSOR_API_KEY" ]; then python3 abandono.py || echo 'Abandono: leitura falhou'; fi
           if [ -f data/abandono.json ]; then python3 -c "import json;d=json.load(open('relatorio_tmp.json',encoding='utf-8'));d['abandono']=json.load(open('data/abandono.json',encoding='utf-8'));json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False)"; fi
+          # Threads (Windsor): engajamento e seguidores; se falhar, usa o último arquivo salvo
+          if [ -n "$WINDSOR_API_KEY" ]; then python3 threads_dados.py || echo 'Threads: leitura falhou'; fi
+          if [ -f data/threads.json ]; then python3 -c "import json;d=json.load(open('relatorio_tmp.json',encoding='utf-8'));t=json.load(open('data/threads.json',encoding='utf-8'));d['threads']=t;d.setdefault('followers',{})['threads']=t['seguidores'];json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False)"; fi
           python3 render_exec.py relatorio_tmp.json painel.png
           if [ -f data/audiencia.json ]; then python3 render_publico.py data/audiencia.json painel_publico.png || echo 'Painel de público falhou'; fi
           python3 -c "

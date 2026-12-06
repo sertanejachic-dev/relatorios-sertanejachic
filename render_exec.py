@@ -9,8 +9,8 @@ from matplotlib.patches import FancyBboxPatch
 
 BG="#FBF7F4"; INK="#2B2320"; MUTED="#7A6D66"; CARD="#FFFFFF"; LINE="#E8DED8"
 PINK="#E5127D"; WINE="#43122A"; GOOD="#2E8B57"; BAD="#C0392B"
-COR={"tiktok":"#1F1F1F","instagram":"#C13584","youtube":"#D62828","pinterest":"#E60023"}
-NOME={"tiktok":"TikTok","instagram":"Instagram","youtube":"YouTube","pinterest":"Pinterest"}
+COR={"tiktok":"#1F1F1F","instagram":"#C13584","youtube":"#D62828","pinterest":"#E60023","threads":"#000000"}
+NOME={"tiktok":"TikTok","instagram":"Instagram","youtube":"YouTube","pinterest":"Pinterest","threads":"Threads"}
 ORIGEM={"ig-bio":"Instagram bio","ig-comentario":"Instagram comentários","yt-descricao":"YouTube descrição",
         "yt-comentario":"YouTube comentários","pin":"Pinterest","tt-bio":"TikTok bio","tt-comentario":"TikTok comentários",
         "threads":"Threads","whatsapp":"WhatsApp","shopee-video":"Shopee Vídeo","vitrine":"Link antigo"}
@@ -31,7 +31,10 @@ def main(src, out):
     ab = d.get("abandono") or {}
     ig_ab = sorted(ab.get("instagram") or [], key=lambda x: x["iso"])[-7:]
     S = 215 if ig_ab else 0                      # px extras para o bloco de abandono
-    H = 15.9 + S / 100
+    th = d.get("threads") or {}
+    T = 270 if th else 0                          # px extras para o bloco do Threads
+    S2 = S + T
+    H = 15.9 + S2 / 100
     fig = plt.figure(figsize=(10.8, H), dpi=100, facecolor=BG)
     Y = lambda px: 1 - px / (H * 100)          # px do topo -> fração
     fig.text(0.05, Y(40), "Sertaneja Chic", fontsize=28, fontweight="bold", color=INK, va="top")
@@ -48,7 +51,7 @@ def main(src, out):
         ax.text(0.20, yy, wrap(r, 78), fontsize=11.5, color=INK, va="top", transform=ax.transAxes)
 
     # 2) Seguidores
-    redes = [k for k in ["tiktok", "instagram", "youtube", "pinterest"] if k in d.get("followers", {})]
+    redes = [k for k in ["tiktok", "instagram", "youtube", "pinterest", "threads"] if k in d.get("followers", {})]
     cw = 0.90 / len(redes) - 0.012
     for i, k in enumerate(redes):
         f = d["followers"][k]
@@ -92,8 +95,29 @@ def main(src, out):
             extra = f"{x['views']} views · assistem {x['tempo']:.0f} s".replace(".0", "")
             ax.text(0.73, yy, extra, fontsize=8.8, color=MUTED, va="center", transform=ax.transAxes)
 
+    # 3c) Threads (rede separada)
+    if th:
+        ax = card(fig, 0.05, Y(790 + 12 + S + 12 + T - 12), 0.90, (T - 12) / (H * 100), "Threads · engajamento e posts")
+        p = th.get("perfil") or {}; u7 = th.get("ult7") or {}; tx = th.get("texto30") or {}; vd = th.get("video30") or {}
+        sg_ = th.get("seguidores") or {}
+        itens = [("Seguidores", f"{sg_.get('now', 0)}", f"{sg(sg_.get('d1'))} dia · {sg(sg_.get('d7'))} semana"),
+                 ("Views do perfil", f"{p.get('views_7d', 0)}", f"7 dias · 30 dias: {p.get('views_30d', 0)}"),
+                 ("Curtidas", f"{p.get('curtidas_7d', 0)}", f"7 dias · 30 dias: {p.get('curtidas_30d', 0)}"),
+                 ("Respostas", f"{p.get('respostas_7d', 0)}", f"7 dias · 30 dias: {p.get('respostas_30d', 0)}")]
+        for i, (a, b, c) in enumerate(itens):
+            xx = 0.03 + i * 0.245
+            ax.text(xx, 0.80, a, fontsize=10, color=MUTED, va="center", transform=ax.transAxes)
+            ax.text(xx, 0.67, b, fontsize=21, fontweight="bold", color=INK, va="center", transform=ax.transAxes)
+            ax.text(xx, 0.56, c, fontsize=8.6, color=MUTED, va="center", transform=ax.transAxes)
+        ax.text(0.03, 0.45, f"Posts 7 dias: {u7.get('posts', 0)} · views {u7.get('views', 0)} · engajamento {u7.get('engajamento', 0)}%   |   Texto (30 d): {tx.get('posts', 0)} posts, {tx.get('views', 0)} views   |   Vídeo (30 d): {vd.get('posts', 0)} posts, {vd.get('views', 0)} views",
+                fontsize=8.6, color=INK, va="center", transform=ax.transAxes)
+        for i, x in enumerate((th.get("melhores") or [])[:4]):
+            yy = 0.32 - i * 0.08
+            ax.text(0.03, yy, f"{x['tipo']} {x['data']} · {x['texto'][:58]}", fontsize=9, color=INK, va="center", transform=ax.transAxes)
+            ax.text(0.97, yy, f"{x['views']} views · {x['curtidas']} curtidas · {x['respostas']} respostas", fontsize=8.8, color=MUTED, va="center", ha="right", transform=ax.transAxes)
+
     # 4) Cliques e vendas
-    ax = card(fig, 0.05, Y(1090 + S), 0.44, 280/(H*100), "Cliques por origem (7 dias)")
+    ax = card(fig, 0.05, Y(1090 + S2), 0.44, 280/(H*100), "Cliques por origem (7 dias)")
     cl = d.get("cliques")
     if cl and cl.get("por_origem"):
         itens = sorted(cl["por_origem"].items(), key=lambda x: -x[1])[:6]
@@ -109,7 +133,7 @@ def main(src, out):
         ax.text(0.04, 0.70, wrap("Sem dados ainda. Os links novos (/ig, /yt, /tt, /pin...) começam a contar assim que entrarem nas bios e nos comentários.", 42), fontsize=11, color=MUTED, va="top", transform=ax.transAxes)
 
     v = d.get("vendas")
-    ax = card(fig, 0.51, Y(1090 + S), 0.44, 280/(H*100), "Vendas (TikTok Shop)")
+    ax = card(fig, 0.51, Y(1090 + S2), 0.44, 280/(H*100), "Vendas (TikTok Shop)")
     if v:
         ax.text(0.04, 0.76, brl(v.get("gmv", 0)), fontsize=22, fontweight="bold", color=INK, transform=ax.transAxes, va="center")
         ax.text(0.04, 0.64, f"{v.get('pedidos', 0)} pedidos · comissão {brl(v.get('comissao', 0))} · {v.get('reembolsos', 0)} reembolsos", fontsize=9.5, color=MUTED, transform=ax.transAxes)
@@ -123,7 +147,7 @@ def main(src, out):
     infl = d.get("influencers")
     if not infl:
         infl = [{"tema": x.get("tema"), "criador": x.get("criador"), "views": x.get("views"), "gancho": x.get("porque"), "aplicar": x.get("ideia")} for x in (d.get("inspiracao", {}).get("videos") or [])]
-    ax = card(fig, 0.05, Y(1395 + S), 0.90, 270/(H*100), "Insights de outros influencers (ganchos dos 3 primeiros segundos)")
+    ax = card(fig, 0.05, Y(1395 + S2), 0.90, 270/(H*100), "Insights de outros influencers (ganchos dos 3 primeiros segundos)")
     for i, x in enumerate(infl[:2]):
         xx = 0.03 + i * 0.49
         ax.text(xx, 0.82, f"{x.get('tema')} · {x.get('criador')} · {x.get('views')}", fontsize=10.5, fontweight="bold", color=INK, va="top", transform=ax.transAxes)
@@ -134,10 +158,10 @@ def main(src, out):
         ax.text(0.03, 0.07, f"Hashtags sugeridas: {ins['sugeridas']}", fontsize=8.8, color=MUTED, transform=ax.transAxes)
 
     # 6) Agenda
-    ax = card(fig, 0.05, Y(1510 + S), 0.90, 95/(H*100), "Próximos posts")
+    ax = card(fig, 0.05, Y(1510 + S2), 0.90, 95/(H*100), "Próximos posts")
     ag = (d.get("agenda") or [])[:4]
     ax.text(0.03, 0.30, "   ·   ".join(ag), fontsize=9.5, color=INK, va="center", transform=ax.transAxes, wrap=True)
-    fig.text(0.05, Y(1535 + S), wrap(d.get("youtube_nota", ""), 130).splitlines()[0], fontsize=8, color=MUTED, va="top")
+    fig.text(0.05, Y(1535 + S2), wrap(d.get("youtube_nota", ""), 130).splitlines()[0], fontsize=8, color=MUTED, va="top")
     fig.savefig(out, facecolor=BG)
 
 if __name__ == "__main__":

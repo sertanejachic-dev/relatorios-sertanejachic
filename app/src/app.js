@@ -1,5 +1,5 @@
 const $ = s => document.querySelector(s);
-const abas = ['Views', 'Vídeos', 'Retenção', 'Cliques', 'Nosso Público', 'Vendas', 'Comentários', 'Nicho', 'Agenda', 'Links', 'Integrações'];
+const abas = ['Views', 'Vídeos', 'Threads', 'Retenção', 'Cliques', 'Nosso Público', 'Vendas', 'Comentários', 'Nicho', 'Agenda', 'Links', 'Integrações'];
 let D = null, aba = 'Views';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmt = n => Number(n || 0).toLocaleString('pt-BR');
@@ -27,6 +27,24 @@ const telas = {
     const v = ultimo().videos || [];
     return `<div class="card"><table><tr><th>Vídeo</th><th>Data</th><th>TikTok</th><th>Instagram</th></tr>${v.map(x => `<tr><td>${esc(x.nome)}</td><td>${esc(x.data)}</td><td>${fmt(x.tiktok)}</td><td>${fmt(x.instagram)}</td></tr>`).join('')}</table></div>
     <div class="card"><b>Pinterest (7 dias)</b><p>${(() => { const p = ultimo().pinterest; return p ? `Impressões ${fmt(p.impressoes)} · Saves ${fmt(p.saves)} · Cliques ${fmt(p.cliques)} · Saídas ${fmt(p.saida)}` : 'Sem dados'; })()}</p></div>`;
+  },
+  Threads() {
+    const T = D.threads; if (!T) return '<p>Sem dados do Threads ainda. Eles são atualizados a cada hora.</p>';
+    const s = T.seguidores || {}, p = T.perfil || {}, u = T.ult7 || {}, x = T.texto30 || {}, v = T.video30 || {};
+    const lin = L => `<tr><td>${esc(L.tipo)}</td><td>${esc(L.data)} ${esc(L.hora)}</td><td>${esc(L.texto)}</td><td>${fmt(L.views)}</td><td>${fmt(L.curtidas)}</td><td>${fmt(L.respostas)}</td></tr>`;
+    const quando = new Date(T.gerado_em).toLocaleString('pt-BR', { timeZone: 'America/Fortaleza' });
+    return `<div class="grid">
+    <div class="card"><div class="mut">Seguidores</div><div class="big">${fmt(s.now)}</div><div>1 dia ${delta(s.d1)} · 7 dias ${delta(s.d7)}</div></div>
+    <div class="card"><div class="mut">Views do perfil (7 dias)</div><div class="big">${fmt(p.views_7d)}</div><div class="mut">30 dias: ${fmt(p.views_30d)}</div></div>
+    <div class="card"><div class="mut">Curtidas (7 dias)</div><div class="big">${fmt(p.curtidas_7d)}</div><div class="mut">30 dias: ${fmt(p.curtidas_30d)}</div></div>
+    <div class="card"><div class="mut">Respostas (7 dias)</div><div class="big">${fmt(p.respostas_7d)}</div><div class="mut">30 dias: ${fmt(p.respostas_30d)}</div></div></div>
+    <div class="card"><b>Posts</b><p>Últimos 7 dias: ${fmt(u.posts)} posts · ${fmt(u.views)} views · engajamento ${String(u.engajamento ?? 0).replace('.', ',')}%</p>
+    <p>Só texto (30 dias): ${fmt(x.posts)} posts · ${fmt(x.views)} views · ${fmt(x.curtidas)} curtidas · ${fmt(x.respostas)} respostas</p>
+    <p>Vídeos (30 dias): ${fmt(v.posts)} posts · ${fmt(v.views)} views · ${fmt(v.curtidas)} curtidas · ${fmt(v.respostas)} respostas</p></div>
+    <div class="card"><b>Views do perfil por dia</b>${linha((T.serie || []).map(a => a.views), (T.serie || []).map(a => a.data).join(' '))}</div>
+    <div class="card"><b>Melhores posts</b><table><tr><th>Tipo</th><th>Quando</th><th>Texto</th><th>Views</th><th>Curtidas</th><th>Respostas</th></tr>${(T.melhores || []).map(lin).join('')}</table></div>
+    <div class="card"><b>Posts recentes</b><table><tr><th>Tipo</th><th>Quando</th><th>Texto</th><th>Views</th><th>Curtidas</th><th>Respostas</th></tr>${(T.recentes || []).map(lin).join('')}</table></div>
+    <p class="mut">Fonte: Windsor.ai (Threads). Atualizado em ${esc(quando)} (a cada hora). Texto: 08h, 12h e 18h. Respostas automáticas de hora em hora nos nossos posts.</p>`;
   },
   'Retenção'() {
     const A = D.abandono; if (!A || !(A.instagram || []).length) return '<p>Sem dados de retenção ainda. Eles são atualizados a cada hora.</p>';

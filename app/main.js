@@ -41,12 +41,15 @@ ipcMain.handle('dados', async () => {
     audiencia: await tentar('data/audiencia.json'),
     cliques: await tentar('data/cliques.json'),
     abandono: await tentar('data/abandono.json'),
+    threads: await tentar('data/threads.json'),
     respondidos: ((await tentar('data/tiktok_respondidos.json')) || []).map(x => ({ ...x, rede: 'TikTok' }))
       .concat(((await tentar('data/instagram_respondidos.json')) || []).map(x => ({ ...x, rede: 'Instagram' })))
-      .concat(((await tentar('data/youtube_respondidos.json')) || []).map(x => ({ ...x, rede: 'YouTube' }))),
+      .concat(((await tentar('data/youtube_respondidos.json')) || []).map(x => ({ ...x, rede: 'YouTube' })))
+      .concat(((await tentar('data/threads_respondidos.json')) || []).map(x => ({ ...x, rede: 'Threads' }))),
     vistos: ((await tentar('data/tiktok_comentarios_vistos.json')) || [])
       .concat((await tentar('data/instagram_comentarios_vistos.json')) || [])
-      .concat((await tentar('data/youtube_comentarios_vistos.json')) || []),
+      .concat((await tentar('data/youtube_comentarios_vistos.json')) || [])
+      .concat((await tentar('data/threads_comentarios_vistos.json')) || []),
     atualizado: new Date().toISOString()
   };
 });

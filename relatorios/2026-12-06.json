@@ -17,9 +17,9 @@
    "d7": 4
   },
   "youtube": {
-   "now": 20,
-   "d1": 3,
-   "d7": 7
+   "now": 21,
+   "d1": 4,
+   "d7": 8
   },
   "pinterest": {
    "now": 3,
@@ -87,7 +87,7 @@
   },
   {
    "d": "06/12",
-   "views": 942
+   "views": 2472
   }
  ],
  "youtube_nota": "YouTube lido pela API do Google. Atualizado agora: TikTok, Instagram, views dos vídeos, Threads. Pinterest: último dado do Metricool (06/12).",
@@ -230,12 +230,12 @@
   ],
   "sugeridas": "#publi #natal #cozinhaorganizada #achadinhosparacasa #utilidadesdomesticas"
  },
- "destaque": "YouTube: 20 inscritos; mais visto: Mop giratório com cesto inox e cabo de a (1303 views).",
+ "destaque": "YouTube: 21 inscritos; mais visto: Mop giratório com cesto inox e cabo de a (1338 views).",
  "alerta": "Pinterest ainda não atualiza sozinho; número do último relatório.",
  "acao": "reel das 17h (pote de geladeira) com resultado no 1º segundo e pergunta A, B ou C.",
- "gerado_em": "2026-12-06T16:13:36.043215+00:00",
+ "gerado_em": "2026-12-06T19:41:31.808183+00:00",
  "threads": {
-  "gerado_em": "2026-12-06T16:13:35Z",
+  "gerado_em": "2026-12-06T19:41:31Z",
   "seguidores": {
    "now": 10,
    "d1": 0,

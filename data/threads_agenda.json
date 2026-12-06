@@ -1,130 +1,142 @@
 {
- "aprovado": false,
- "inicio": "2026-12-07",
+ "aprovado": true,
+ "inicio": "2026-12-06",
  "fuso": "America/Fortaleza",
  "posts": [
   {
    "dia": 1,
-   "rotulo": "seg 07/12",
-   "hora": 8,
-   "texto": "Bom dia! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de casa, cozinha e decoração e mostro em vídeo como cada um funciona. Se você cuida da casa e de um sonho ao mesmo tempo, esse perfil é para você. Me conta aqui: qual cômodo você quer arrumar primeiro?"
+   "rotulo": "dom 06/12",
+   "hora": 12,
+   "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de casa, cozinha e decoração e mostro em vídeo como cada um funciona. Se você cuida da casa e de um sonho ao mesmo tempo, esse perfil é para você. Me conta aqui: qual cômodo você quer arrumar primeiro?"
   },
   {
    "dia": 1,
+   "rotulo": "dom 06/12",
+   "hora": 18,
+   "texto": "Domingo à noite pede casa em ordem para começar a semana. Qual é a primeira coisa que você vai arrumar amanhã? Escreve aqui."
+  },
+  {
+   "dia": 2,
+   "rotulo": "seg 07/12",
+   "hora": 8,
+   "texto": "Bom dia! Segunda-feira começou. Qual cômodo você quer arrumar primeiro nesta semana? Responde aqui."
+  },
+  {
+   "dia": 2,
    "rotulo": "seg 07/12",
    "hora": 12,
    "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a gaveta de talheres ou o armário de potes? Responde com 1 para gaveta ou 2 para armário."
   },
   {
-   "dia": 1,
+   "dia": 2,
    "rotulo": "seg 07/12",
    "hora": 18,
    "texto": "Você já conhece a vitrine da Sertaneja Chic? Reuni ali os produtos de casa, cozinha e organização que aparecem nos meus vídeos, tudo num lugar só. Dá uma olhada quando tiver um minutinho: https://tinyurl.com/sertanejachic-th"
   },
   {
-   "dia": 2,
+   "dia": 3,
    "rotulo": "ter 08/12",
    "hora": 8,
    "texto": "Bom dia, mulher que empreende! Começar pequeno também é começar. A Sertaneja Chic nasceu mostrando um achadinho por vez e continua assim. Qual é o seu negócio? Deixa o nome aqui nos comentários que eu quero conhecer."
   },
   {
-   "dia": 2,
+   "dia": 3,
    "rotulo": "ter 08/12",
    "hora": 12,
    "texto": "Dica de organização: guarde cada pote junto com a própria tampa. Na hora de cozinhar, você não perde tempo procurando. Compartilha com aquela amiga que vive atrás de tampa."
   },
   {
-   "dia": 2,
+   "dia": 3,
    "rotulo": "ter 08/12",
    "hora": 18,
    "texto": "Quem gosta de ver o produto funcionando antes de decidir encontra isso nos vídeos curtos da Sertaneja Chic, sempre sobre casa, cozinha e decoração. Segue o perfil para ver o próximo."
   },
   {
-   "dia": 3,
+   "dia": 4,
    "rotulo": "qua 09/12",
    "hora": 8,
    "texto": "Bom dia! Casa arrumada começa com um gesto pequeno: guardar uma coisa no lugar agora. Qual é a sua coisa de hoje? Escreve aqui."
   },
   {
-   "dia": 3,
+   "dia": 4,
    "rotulo": "qua 09/12",
    "hora": 12,
    "texto": "Decoração sem gastar muito: mude de lugar os objetos que você já tem. Um vaso novo na mesa de centro já muda o clima da sala. Qual objeto você vai trocar de lugar hoje?"
   },
   {
-   "dia": 3,
+   "dia": 4,
    "rotulo": "qua 09/12",
    "hora": 18,
    "texto": "Mulher que vende, cria ou presta serviço também precisa ser vista. Se você tem um negócio ligado a casa, decoração ou limpeza, deixa aqui o @ do seu perfil. Eu vou passar por lá."
   },
   {
-   "dia": 4,
+   "dia": 5,
    "rotulo": "qui 10/12",
    "hora": 8,
    "texto": "Quem somos: a Sertaneja Chic reúne achadinhos para casa, cozinha e decoração e mostra cada um em vídeo curto, do jeito que é. Compartilha com uma amiga que gosta de casa bonita."
   },
   {
-   "dia": 4,
+   "dia": 5,
    "rotulo": "qui 10/12",
    "hora": 12,
    "texto": "Limpeza do dia a dia rende mais quando o que você usa mais fica à mão. Qual item de limpeza você não larga de jeito nenhum?"
   },
   {
-   "dia": 4,
+   "dia": 5,
    "rotulo": "qui 10/12",
    "hora": 18,
    "texto": "Casa, cozinha, decoração e organização reunidas num lugar só. A vitrine da Sertaneja Chic está aqui: https://tinyurl.com/sertanejachic-th Dá uma olhada, sem compromisso."
   },
   {
-   "dia": 5,
+   "dia": 6,
    "rotulo": "sex 11/12",
    "hora": 8,
    "texto": "Sexta! Tem coisa que você deixa para arrumar no fim de semana? Eu deixo o armário de panelas. Responde aqui qual é o seu."
   },
   {
-   "dia": 5,
+   "dia": 6,
    "rotulo": "sex 11/12",
    "hora": 12,
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha que faz doce, indicar a amiga que costura, comentar no post de quem está começando. Marca aqui uma mulher que tem um negócio que você admira."
   },
   {
-   "dia": 5,
+   "dia": 6,
    "rotulo": "sex 11/12",
    "hora": 18,
    "texto": "O Natal está chegando e a casa pede um toque de decoração. Luzes e enfeites mudam o ambiente sem obra. Quer ver ideias em vídeo? Segue @sertanejachic no Instagram."
   },
   {
-   "dia": 6,
+   "dia": 7,
    "rotulo": "sáb 12/12",
    "hora": 8,
    "texto": "Sábado de faxina leve: coloca uma música, escolhe um cômodo só e termina antes do almoço. Qual cômodo você escolheu? Comenta aqui."
   },
   {
-   "dia": 6,
+   "dia": 7,
    "rotulo": "sáb 12/12",
    "hora": 12,
    "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que uso todo dia e guardo o resto. Compartilha com quem está arrumando a cozinha agora."
   },
   {
-   "dia": 6,
+   "dia": 7,
    "rotulo": "sáb 12/12",
    "hora": 18,
    "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de casa e cozinha organizados num lugar só: https://tinyurl.com/sertanejachic-th Passa por lá amanhã com calma."
   },
   {
-   "dia": 7,
+   "dia": 8,
    "rotulo": "dom 13/12",
    "hora": 8,
    "texto": "Domingo é dia de descansar e também de planejar a semana da casa. Eu faço uma listinha curta. Qual é o primeiro item da sua?"
   },
   {
-   "dia": 7,
+   "dia": 8,
    "rotulo": "dom 13/12",
    "hora": 12,
    "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo um perfil pequeno. Cada resposta sua ajuda a gente a seguir. Conta aqui de onde você nos acompanha."
   },
   {
-   "dia": 7,
+   "dia": 8,
    "rotulo": "dom 13/12",
    "hora": 18,
    "texto": "Semana nova chegando. Se tem um achadinho de casa que você quer ver em vídeo, escreve o nome dele aqui que eu considero para os próximos."

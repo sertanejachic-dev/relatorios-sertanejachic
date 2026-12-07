@@ -1,0 +1,248 @@
+{
+ "date": "07/12/2026",
+ "resumo": [
+  "Destaque: melhor, kit organizador: 286 views no IG e 114 no TikTok; pior com dado completo, mop: 61 e 90.",
+  "Atenção: planilha de vendas parada em 11/11 (26 dias); capa de colchão, que vende mais, está fora da agenda.",
+  "Ação de hoje: tampa de micro-ondas (17h e 18h30) com resultado no 1º segundo e pergunta A, B ou C."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2086,
+   "d1": -1,
+   "d7": 1
+  },
+  "instagram": {
+   "now": 223,
+   "d1": -1,
+   "d7": 1
+  },
+  "youtube": {
+   "now": 25,
+   "d1": 0,
+   "d7": 3
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Mop giratório",
+   "data": "03/12",
+   "tiktok": 90,
+   "instagram": 61
+  },
+  {
+   "nome": "Garrafão",
+   "data": "04/12",
+   "tiktok": 179,
+   "instagram": 165
+  },
+  {
+   "nome": "Kit organizador",
+   "data": "04/12",
+   "tiktok": 114,
+   "instagram": 286
+  },
+  {
+   "nome": "Protetor de colchão",
+   "data": "05/12",
+   "tiktok": 88,
+   "instagram": 138
+  },
+  {
+   "nome": "Kit de facas",
+   "data": "05/12",
+   "tiktok": 153,
+   "instagram": 69
+  },
+  {
+   "nome": "Percarbonato",
+   "data": "06/12",
+   "tiktok": 81,
+   "instagram": 0
+  },
+  {
+   "nome": "Pote de geladeira",
+   "data": "06/12",
+   "tiktok": 53,
+   "instagram": 0
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "30/11",
+   "views": 665
+  },
+  {
+   "d": "01/12",
+   "views": 614
+  },
+  {
+   "d": "02/12",
+   "views": 302
+  },
+  {
+   "d": "03/12",
+   "views": 564
+  },
+  {
+   "d": "04/12",
+   "views": 2277
+  },
+  {
+   "d": "05/12",
+   "views": 4068
+  },
+  {
+   "d": "06/12",
+   "views": 2472
+  }
+ ],
+ "youtube_nota": "Leitura 07/12 06h41 (Fortaleza): TikTok e YouTube no Windsor (sem cache); Instagram e Pinterest no Metricool. Defasado: YouTube diário vai até 04/12 (05 e 06/12 do histórico), IG seguidores até 05/12, Pinterest até 04/12; reels IG de 06/12 ainda sem views (marcados 0).",
+ "pinterest": {
+  "periodo": "últimos 7 dias (01/12 a 07/12)",
+  "pins": 8,
+  "impressoes": 126,
+  "saves": 0,
+  "cliques": 17,
+  "saida": 4,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 18,
+    "saves": 0,
+    "cliques": 3
+   },
+   {
+    "nome": "Liquidificador",
+    "data": "02/12",
+    "impressoes": 13,
+    "saves": 0,
+    "cliques": 4
+   },
+   {
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 7,
+    "saves": 0,
+    "cliques": 1
+   }
+  ],
+  "nota": "Metricool 07/12: o Pinterest demora 1 a 3 dias para contar; pins de 04 a 06/12 aparecem quase zerados. 3 seguidores, 0 novos."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",
+  "periodo": "06/11 a 11/11/2026",
+  "pedidos": 16,
+  "itens": 16,
+  "reembolsos": 0,
+  "gmv": 482.28,
+  "comissao": 43.87,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha só cobre 06 a 11/11; envie uma nova para atualizar."
+ },
+ "vendas_destaque": "Capa de colchão lidera (12 de 16), mas está fora da agenda; planilha parou em 11/11, envie nova.",
+ "destaque": "melhor, kit organizador: 286 views no IG e 114 no TikTok; pior com dado completo, mop: 61 e 90.",
+ "alerta": "planilha de vendas parada em 11/11 (26 dias); capa de colchão, que vende mais, está fora da agenda.",
+ "acao": "tampa de micro-ondas (17h e 18h30) com resultado no 1º segundo e pergunta A, B ou C.",
+ "agenda": [
+  "07/12 11:00 air fryer Elgin",
+  "07/12 14:00 carrossel: cozinha",
+  "07/12 17:00 tampa de micro-ondas (YT e Pinterest)",
+  "07/12 18:30 tampa de micro-ondas (IG)",
+  "08/12 11:00 banco baú",
+  "08/12 14:00 carrossel: Natal",
+  "08/12 17:00 gancho de guirlanda",
+  "08/12 18:30 gancho de guirlanda (IG)",
+  "09/12 11:00 panela de arroz"
+ ],
+ "influencers": [
+  {
+   "tema": "Achadinhos de cozinha",
+   "criador": "@coisaslegaisshop",
+   "views": "2,3 mi",
+   "gancho": "Hipótese (só pela descrição): utensílio de cozinha em uso logo no início, legenda só com hashtags de cozinha e achadinhos.",
+   "aplicar": "Nosso 15 s: utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+  },
+  {
+   "tema": "Limpeza na cozinha da roça",
+   "criador": "@angelicacadan",
+   "views": "480,8 mil",
+   "gancho": "Hipótese (só pela descrição): cenário caseiro real e rotina de limpeza; legenda diz que tudo está na bio.",
+   "aplicar": "Nosso 15 s: pia suja e depois limpa, resultado primeiro, pedido final de uma só ação.",
+   "link": "https://www.tiktok.com/@angelicacadan/video/7688502063814167816"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "Copiada do relatório de 06/12 (que veio de 05/12 e 04/12; amostra ShortsIntel de 21/11). Sem dado novo em 07/12: busca no ShortsIntel só trouxe #gambiarra, fora do nicho.",
+  "hashtags": [
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
+   },
+   {
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
+   },
+   {
+    "tag": "#natal",
+    "views": "4,8 mi",
+    "cresc": "sem dado"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+   },
+   {
+    "tema": "Limpeza na cozinha da roça",
+    "criador": "@angelicacadan",
+    "views": "480,8 mil",
+    "porque": "Hipótese: rotina real de limpeza e cenário caseiro; legenda diz que tudo está na bio.",
+    "ideia": "Nosso: pia suja e depois limpa em 15 s, resultado primeiro, pergunta final falada e escrita.",
+    "link": "https://www.tiktok.com/@angelicacadan/video/7688502063814167816"
+   }
+  ],
+  "sugeridas": "#publi #natal #cozinha #organizacaodecozinha #achadinhosparacasa"
+ }
+}

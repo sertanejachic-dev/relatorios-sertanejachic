@@ -1,0 +1,47 @@
+{
+ "gerado_em": "2026-12-07T02:20:43Z",
+ "carrosseis": {
+  "posts": 1,
+  "views": 38,
+  "alcance": 9,
+  "curtidas": 3,
+  "comentarios": 0,
+  "salvos": 0,
+  "envios": 0,
+  "views_media": 38.0,
+  "engajamento": 7.9
+ },
+ "reels": {
+  "posts": 28,
+  "views_media": 85.4,
+  "alcance_media": 71.1,
+  "salvos_media": 0.2,
+  "engajamento": 3.7
+ },
+ "melhor": {
+  "data": "21/11",
+  "iso": "2026-11-21",
+  "titulo": "Link da vitrine na bio.",
+  "views": 38,
+  "alcance": 9,
+  "curtidas": 3,
+  "comentarios": 0,
+  "salvos": 0,
+  "envios": 0,
+  "link": "https://www.instagram.com/p/DgAXyhBEb5E/"
+ },
+ "posts": [
+  {
+   "data": "21/11",
+   "iso": "2026-11-21",
+   "titulo": "Link da vitrine na bio.",
+   "views": 38,
+   "alcance": 9,
+   "curtidas": 3,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "link": "https://www.instagram.com/p/DgAXyhBEb5E/"
+  }
+ ]
+}

@@ -32,10 +32,8 @@ jobs:
         run: |
           python3 threads_dados.py || echo "Threads não atualizou"
           python3 gerar.py
+          python3 hist_videos.py "$(ls -1 relatorios/*.json | sort | tail -n 1)" || echo 'Histórico: falhou'
           f=$(ls -1 relatorios/*.json | sort | tail -n 1)
-          python3 render.py "$f" painel.png
-          if python3 -c "import json,sys;sys.exit(0 if json.load(open('$f',encoding='utf-8')).get('inspiracao') else 1)"; then python3 render2.py "$f" painel2.png; fi
-          python3 -c "import json;print('Relatório Sertaneja Chic - '+json.load(open('$f',encoding='utf-8'))['date'])" > legenda.txt
 
       - name: Salvar no repositório
         if: steps.chk.outputs.skip != 'true'
@@ -45,12 +43,3 @@ jobs:
           [ -d data ] && git add data || true
           git commit -m "Relatório diário automático" || echo "nada novo"
           git push
-
-      - name: Enviar ao Telegram
-        if: steps.chk.outputs.skip != 'true'
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          curl -sf "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" --form-string "caption=$(cat legenda.txt)" -F "photo=@painel.png" -o /dev/null && echo "Painel enviado"
-          if [ -f painel2.png ]; then curl -sf "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" --form-string "caption=Inspiração do nicho (casa, cozinha e organização)" -F "photo=@painel2.png" -o /dev/null && echo "Inspiração enviada"; fi

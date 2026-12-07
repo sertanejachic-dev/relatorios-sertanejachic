@@ -7,6 +7,9 @@ on:
       - "relatorios/*.json"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   enviar:
     runs-on: ubuntu-latest
@@ -47,15 +50,17 @@ jobs:
           # carrosséis do Instagram (Windsor): painel próprio
           if [ -n "$WINDSOR_API_KEY" ]; then python3 carrossel_dados.py || echo 'Carrosséis: leitura falhou'; fi
           if [ -f data/carrossel.json ]; then python3 render_carrossel.py data/carrossel.json painel_carrossel.png || echo 'Painel de carrosséis falhou'; fi
-          python3 render_exec.py relatorio_tmp.json painel.png
+          python3 hist_videos.py relatorio_tmp.json || echo 'Histórico de vídeos: falhou'
+          python3 render_geral.py relatorio_tmp.json painel.png
+          if python3 -c "import json,sys;sys.exit(0 if json.load(open('relatorio_tmp.json',encoding='utf-8')).get('inspiracao') else 1)"; then python3 render2.py relatorio_tmp.json painel2.png; fi
           if [ -f data/audiencia.json ]; then python3 render_publico.py data/audiencia.json painel_publico.png || echo 'Painel de público falhou'; fi
-          python3 -c "
-          import json
-          d=json.load(open('relatorio_tmp.json',encoding='utf-8'))
-          r=d.get('resumo') or [d.get('destaque'),d.get('alerta'),d.get('acao')]
-          t='Sertaneja Chic - resumo '+d['date']+'\n'+'\n'.join('• '+x for x in r if x)
-          open('legenda.txt','w',encoding='utf-8').write(t[:1000])
-          "
+
+      - name: Guardar histórico de vídeos
+        run: |
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add data/videos_hist.json
+          git commit -m "Histórico de vídeos atualizado" || echo "nada novo"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done || true
 
       - name: Enviar para o Telegram
         env:
@@ -66,7 +71,6 @@ jobs:
           if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: segredo TELEGRAM_CHAT_ID vazio ou inexistente."; exit 1; fi
           code=$(curl -s -o resp.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
             --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            --form-string "caption=$(cat legenda.txt)" \
             -F "photo=@painel.png")
           if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp.json')).get('description'))"; exit 1; fi
 
@@ -78,7 +82,6 @@ jobs:
           if [ ! -f painel2.png ]; then echo "Sem seção de inspiração hoje."; exit 0; fi
           code=$(curl -s -o resp2.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
             --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            --form-string "caption=Inspiração do nicho (casa, cozinha e organização)" \
             -F "photo=@painel2.png")
           if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp2.json')).get('description'))"; exit 1; fi
 
@@ -90,7 +93,6 @@ jobs:
           if [ ! -f painel3.png ]; then echo "Sem seção de vendas hoje."; exit 0; fi
           code=$(curl -s -o resp3.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
             --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            --form-string "caption=Vendas e produtos campeões" \
             -F "photo=@painel3.png")
           if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp3.json')).get('description'))"; exit 1; fi
 
@@ -102,7 +104,6 @@ jobs:
           if [ ! -f painel_publico.png ]; then echo "Sem painel de público hoje."; exit 0; fi
           code=$(curl -s -o resp4.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
             --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            --form-string "caption=Nosso público: homens e mulheres, idade, cidades e melhores horas" \
             -F "photo=@painel_publico.png")
           if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp4.json')).get('description'))"; exit 1; fi
 
@@ -114,6 +115,5 @@ jobs:
           if [ ! -f painel_carrossel.png ]; then echo "Sem painel de carrosséis hoje."; exit 0; fi
           code=$(curl -s -o resp5.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
             --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            --form-string "caption=Carrosséis do Instagram: views, salvos e comparação com os vídeos" \
             -F "photo=@painel_carrossel.png")
           if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp5.json')).get('description'))"; exit 1; fi

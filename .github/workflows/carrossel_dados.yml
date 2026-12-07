@@ -1,0 +1,23 @@
+name: Dados dos carrosséis para o app e o relatório
+on:
+  schedule:
+    - cron: "50 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: carrossel-dados
+jobs:
+  salvar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler os carrosséis no Windsor
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+        run: python3 carrossel_dados.py
+      - name: Salvar no repositório
+        run: |
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add data/carrossel.json
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          git commit -q -m "carrosséis atualizado"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

@@ -19,7 +19,7 @@ def card(fig,x,y,w,h,title=None):
     return ax
 
 def main(src,out):
-    d=json.load(open(src,encoding="utf-8")); H=21.0
+    d=json.load(open(src,encoding="utf-8")); H=24.6
     fig=plt.figure(figsize=(10.8,H),dpi=100,facecolor=BG)
     Y=lambda px:1-px/(H*100)
     fig.text(0.05,Y(40),"Nosso público",fontsize=28,fontweight="bold",color=INK,va="top")
@@ -74,10 +74,29 @@ def main(src,out):
         sub.set_yticks([]); [s.set_visible(False) for s in sub.spines.values()]
         fig.text(0.10,Y(1350+i*165),f"{NOME[k]}: picos às "+", ".join(f"{a}h" for a in sorted(top)),fontsize=11,color=COR[k],fontweight="bold",va="top")
 
+    # Pinterest e Threads (sem gênero/idade: Pinterest não informa; Threads exige 100 seguidores)
+    import glob, os
+    pi={}; th={}
+    try:
+        pi=json.load(open(sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(src)),"..","relatorios","*.json")))[-1],encoding="utf-8")).get("pinterest") or {}
+    except Exception: pass
+    try: th=json.load(open(os.path.join(os.path.dirname(os.path.abspath(src)),"threads.json"),encoding="utf-8"))
+    except Exception: pass
+    ax=card(fig,0.05,Y(2190),0.90,290/(H*100),"Pinterest e Threads")
+    ax.text(0.03,0.80,"Pinterest ("+pi.get("periodo","")+")",fontsize=12,fontweight="bold",color="#E60023",va="center",transform=ax.transAxes)
+    for i,(n,k) in enumerate([("impressões","impressoes"),("cliques","cliques"),("saídas","saida"),("salvamentos","saves"),("pins","pins")]):
+        x=0.03+i*0.19
+        ax.text(x,0.62,str(pi.get(k,"–")),fontsize=20,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
+        ax.text(x,0.48,n,fontsize=9.5,color=MUTED,va="center",transform=ax.transAxes)
+    ax.text(0.03,0.36,"Seguidores: 3. Gênero, idade, país e cidade: o Pinterest não informa para esta conta.",fontsize=9.5,color=MUTED,va="center",transform=ax.transAxes)
+    p=th.get("perfil",{}); sg=th.get("seguidores",{})
+    ax.text(0.03,0.22,"Threads",fontsize=12,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
+    ax.text(0.03,0.09,f"{sg.get('now','–')} seguidores · {p.get('views_7d','–')} views do perfil em 7 dias · {p.get('curtidas_7d','–')} curtidas. Gênero e idade só aparecem com 100 seguidores ou mais.",fontsize=9.5,color=MUTED,va="center",transform=ax.transAxes)
+
     # leitura
-    ax=card(fig,0.05,Y(1990),0.90,100/(H*100),"O que isso mostra")
+    ax=card(fig,0.05,Y(2330),0.90,100/(H*100),"O que isso mostra")
     ax.text(0.03,0.52,"\n".join(textwrap.wrap(d.get("leitura",""),105)),fontsize=11,color=INK,va="top",transform=ax.transAxes)
-    fig.text(0.05,Y(1995),"\n".join(textwrap.wrap("Fonte: "+d.get("fonte","")+". "+d.get("nota","")+" "+d.get("horas_nota",""),140)),fontsize=8,color=MUTED,va="top")
+    fig.text(0.05,Y(2335),"\n".join(textwrap.wrap("Fonte: "+d.get("fonte","")+". "+d.get("nota","")+" "+d.get("horas_nota",""),140)),fontsize=8,color=MUTED,va="top")
     fig.savefig(out,dpi=100,facecolor=BG)
 
 if __name__=="__main__": main(sys.argv[1],sys.argv[2])

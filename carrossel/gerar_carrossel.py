@@ -44,7 +44,9 @@ def moldura(im,d):
 def capa(cfg,out):
     im=grad(); d=ImageDraw.Draw(im); moldura(im,d)
     bg,m=foto(cfg['capa_foto'],(90,90,W-90,800)); im.paste(bg,(90,90),m)
-    y=center(d,cfg['capa_titulo'],F(LI,100),850,CREME,880,10)
+    tam=100
+    while tam>70 and len(wrap(d,cfg['capa_titulo'],F(LI,tam),880))>2: tam-=6
+    y=center(d,cfg['capa_titulo'],F(LI,tam),850,CREME,880,10)
     center(d,cfg['capa_sub'],F(PB,46),y+18,OURO2,880)
     d.rounded_rectangle((W//2-170,H-170,W//2+170,H-104),33,fill=ROSA)
     t='Deslize ›'; f=F(PB,34); d.text(((W-d.textlength(t,font=f))/2,H-153),t,font=f,fill='white')

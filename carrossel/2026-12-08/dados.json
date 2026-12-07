@@ -1,0 +1,25 @@
+{
+ "capa_foto": "/home/claude/tmp-video-host/ref_gancho_uso.jpg",
+ "capa_titulo": "Sua casa já está pronta para o Natal?",
+ "capa_sub": "3 achados para decorar",
+ "produtos": [
+  {
+   "foto": "/home/claude/tmp-video-host/ref_gancho_uso.jpg",
+   "nome": "Gancho para guirlanda de porta",
+   "linha": "Tem 30 cm de comprimento."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_caminho_a.jpg",
+   "nome": "Caminho de mesa de Natal",
+   "linha": "Estampa \"Feliz Natal\" para a ceia."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_garrafao1.jpg",
+   "nome": "Garrafão de vidro decorativo",
+   "linha": "Combina com rolhas de vinho."
+  }
+ ],
+ "final_titulo": "Qual você levaria?",
+ "final_opcoes": "Comenta o número e peça o link",
+ "final_sub": "A gente te manda o link do que você escolher."
+}

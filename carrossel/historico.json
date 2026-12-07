@@ -1,1 +1,92 @@
-[{"data":"2026-12-07","tema":"cozinha: organizar o dia a dia","gancho":"Problema + pergunta: Sua cozinha vive bagunçada?","slides":7,"produtos":["organizador de pratos (ref_rack.png)","tampa micro-ondas (ref_tampa_micro.jpg)","porta-temperos giratório (ref_temp_a.jpg)","filtro de torneira (ref_filtro_pia.jpg)","pote organizador (ref_pote.png)"],"postado_as":"14:00"}]
+[
+ {
+  "data": "2026-12-07",
+  "tema": "cozinha: organizar o dia a dia",
+  "gancho": "Problema + pergunta: Sua cozinha vive bagunçada?",
+  "slides": 7,
+  "produtos": [
+   "organizador de pratos (ref_rack.png)",
+   "tampa micro-ondas (ref_tampa_micro.jpg)",
+   "porta-temperos giratório (ref_temp_a.jpg)",
+   "filtro de torneira (ref_filtro_pia.jpg)",
+   "pote organizador (ref_pote.png)"
+  ],
+  "postado_as": "14:00"
+ },
+ {
+  "data": "2026-12-08",
+  "tema": "Natal e decoração",
+  "gancho": "pergunta: Sua casa já está pronta para o Natal?",
+  "slides": 5,
+  "produtos": [
+   "gancho de guirlanda",
+   "caminho de mesa de Natal",
+   "garrafão decorativo"
+  ],
+  "postado_as": "14:00"
+ },
+ {
+  "data": "2026-12-09",
+  "tema": "Limpeza da casa",
+  "gancho": "pergunta: A limpeza da casa cansa você?",
+  "slides": 6,
+  "produtos": [
+   "percarbonato 2 kg",
+   "pastilhas máquina de lavar",
+   "escova de ventilador",
+   "mop giratório"
+  ],
+  "postado_as": "14:00"
+ },
+ {
+  "data": "2026-12-10",
+  "tema": "Eletros de cozinha",
+  "gancho": "pergunta: Qual eletro falta na sua cozinha?",
+  "slides": 6,
+  "produtos": [
+   "air fryer 3,5 L",
+   "liquidificador Turbo Power",
+   "panela elétrica de arroz",
+   "máquina de pão"
+  ],
+  "postado_as": "14:00"
+ },
+ {
+  "data": "2026-12-11",
+  "tema": "Quarto e descanso",
+  "gancho": "pergunta: Seu quarto está pronto para descansar?",
+  "slides": 5,
+  "produtos": [
+   "protetor de colchão",
+   "banco com baú",
+   "abajur LED"
+  ],
+  "postado_as": "14:00"
+ },
+ {
+  "data": "2026-12-12",
+  "tema": "Praticidade no dia a dia",
+  "gancho": "pergunta: Sua rotina pede mais praticidade?",
+  "slides": 5,
+  "produtos": [
+   "kit de facas",
+   "régua de tomadas USB",
+   "máquina de gelo"
+  ],
+  "postado_as": "14:00"
+ },
+ {
+  "data": "2026-12-13",
+  "tema": "Resumo da semana (reutiliza produtos de 08 a 11/12)",
+  "gancho": "pergunta: Perdeu algum achado da semana?",
+  "slides": 7,
+  "produtos": [
+   "caminho de mesa",
+   "mop",
+   "air fryer",
+   "protetor de colchão",
+   "abajur LED"
+  ],
+  "postado_as": "14:00"
+ }
+]

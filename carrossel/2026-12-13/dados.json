@@ -1,0 +1,35 @@
+{
+ "capa_foto": "/home/claude/tmp-video-host/ref_abajur_oval_aceso.png",
+ "capa_titulo": "Perdeu algum achado da semana?",
+ "capa_sub": "5 achados em um só carrossel",
+ "produtos": [
+  {
+   "foto": "/home/claude/tmp-video-host/ref_caminho_a.jpg",
+   "nome": "Caminho de mesa de Natal",
+   "linha": "Estampa \"Feliz Natal\" para a ceia."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_mop.png",
+   "nome": "Mop giratório com cesto inox",
+   "linha": "Cabo de até 140 cm."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_airfryer_elgin_3.png",
+   "nome": "Air fryer de 3,5 L",
+   "linha": "1400 W de potência."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_prot_branco.png",
+   "nome": "Protetor de colchão impermeável",
+   "linha": "Elástico em toda a volta."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_abajur_oval_aceso.png",
+   "nome": "Abajur LED de mesa",
+   "linha": "Vários formatos, como coração, lua e estrela."
+  }
+ ],
+ "final_titulo": "Qual você levaria?",
+ "final_opcoes": "Comenta o número e peça o link",
+ "final_sub": "A gente te manda o link do que você escolher."
+}

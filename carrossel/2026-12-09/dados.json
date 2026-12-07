@@ -1,0 +1,30 @@
+{
+ "capa_foto": "/home/claude/tmp-video-host/ref_perc_bacia.jpg",
+ "capa_titulo": "A limpeza da casa cansa você?",
+ "capa_sub": "4 achados para o dia a dia",
+ "produtos": [
+  {
+   "foto": "/home/claude/tmp-video-host/ref_perc_2kg.jpg",
+   "nome": "Percarbonato de sódio 2 kg",
+   "linha": "Pacote para a lavanderia."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_pastilha_produto.jpg",
+   "nome": "Pastilhas para máquina de lavar",
+   "linha": "Pacote com 12 unidades."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_escova_uso.jpg",
+   "nome": "Escova para ventilador",
+   "linha": "Limpa sem desmontar o ventilador."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_mop.png",
+   "nome": "Mop giratório com cesto inox",
+   "linha": "Cabo de até 140 cm."
+  }
+ ],
+ "final_titulo": "Qual você levaria?",
+ "final_opcoes": "Comenta o número e peça o link",
+ "final_sub": "A gente te manda o link do que você escolher."
+}

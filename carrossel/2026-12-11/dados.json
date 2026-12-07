@@ -1,0 +1,25 @@
+{
+ "capa_foto": "/home/claude/tmp-video-host/ref_prot_bege.png",
+ "capa_titulo": "Seu quarto está pronto para descansar?",
+ "capa_sub": "3 achados para o quarto",
+ "produtos": [
+  {
+   "foto": "/home/claude/tmp-video-host/ref_prot_branco.png",
+   "nome": "Protetor de colchão impermeável",
+   "linha": "Elástico em toda a volta."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_banco_aberto.jpg",
+   "nome": "Banco com espaço para guardar",
+   "linha": "Pistão a gás e pés de madeira."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_abajur_oval_aceso.png",
+   "nome": "Abajur LED de mesa",
+   "linha": "Vários formatos, como coração, lua e estrela."
+  }
+ ],
+ "final_titulo": "Qual você levaria?",
+ "final_opcoes": "Comenta o número e peça o link",
+ "final_sub": "A gente te manda o link do que você escolher."
+}

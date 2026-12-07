@@ -1,0 +1,30 @@
+{
+ "capa_foto": "/home/claude/tmp-video-host/ref_airfryer_elgin_2.png",
+ "capa_titulo": "Qual eletro falta na sua cozinha?",
+ "capa_sub": "4 achados para cozinhar e preparar",
+ "produtos": [
+  {
+   "foto": "/home/claude/tmp-video-host/ref_airfryer_elgin_3.png",
+   "nome": "Air fryer de 3,5 L",
+   "linha": "1400 W de potência."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_liq_frutas.png",
+   "nome": "Liquidificador Turbo Power",
+   "linha": "550 W, 3 velocidades e pulsar."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_panela_acompanha.jpg",
+   "nome": "Panela elétrica de arroz",
+   "linha": "Acompanha colher e copo medidor."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_pao_produto.jpg",
+   "nome": "Máquina de pão",
+   "linha": "Com painel digital."
+  }
+ ],
+ "final_titulo": "Qual você levaria?",
+ "final_opcoes": "Comenta o número e peça o link",
+ "final_sub": "A gente te manda o link do que você escolher."
+}

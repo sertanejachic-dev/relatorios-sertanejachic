@@ -1,0 +1,25 @@
+{
+ "capa_foto": "/home/claude/tmp-video-host/ref_gelo_produto.jpg",
+ "capa_titulo": "Sua rotina pede mais praticidade?",
+ "capa_sub": "3 achados para casa e cozinha",
+ "produtos": [
+  {
+   "foto": "/home/claude/tmp-video-host/ref_facas.png",
+   "nome": "Kit de facas com 6 peças",
+   "linha": "4 facas, tesoura e descascador."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_regua_b.jpg",
+   "nome": "Régua de tomadas com USB",
+   "linha": "5 tomadas e 4 portas USB."
+  },
+  {
+   "foto": "/home/claude/tmp-video-host/ref_gelo_pedras.jpg",
+   "nome": "Máquina de gelo elétrica",
+   "linha": "Para fazer gelo em casa."
+  }
+ ],
+ "final_titulo": "Qual você levaria?",
+ "final_opcoes": "Comenta o número e peça o link",
+ "final_sub": "A gente te manda o link do que você escolher."
+}

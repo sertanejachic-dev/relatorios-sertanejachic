@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T11:48:03Z",
+ "gerado_em": "2026-12-07T12:55:33Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
@@ -73,83 +73,83 @@
  ],
  "ult7": {
   "posts": 11,
-  "views": 111,
-  "curtidas": 6,
+  "views": 122,
+  "curtidas": 8,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 5.4
+  "engajamento": 6.6
  },
  "ult30": {
   "posts": 30,
-  "views": 130,
-  "curtidas": 7,
+  "views": 141,
+  "curtidas": 9,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 5.4
+  "engajamento": 6.4
  },
  "texto30": {
   "posts": 2,
-  "views": 23,
-  "curtidas": 1,
+  "views": 26,
+  "curtidas": 2,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 4.3
+  "engajamento": 7.7
  },
  "video30": {
   "posts": 28,
-  "views": 107,
-  "curtidas": 6,
+  "views": 115,
+  "curtidas": 7,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 5.6
+  "engajamento": 6.1
  },
  "posts": [
   {
    "data": "06/12",
    "tipo": "Texto",
-   "views": 3,
-   "curtidas": 0,
+   "views": 5,
+   "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "06/12",
    "tipo": "Vídeo",
-   "views": 12,
-   "curtidas": 0,
+   "views": 16,
+   "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "06/12",
    "tipo": "Texto",
-   "views": 20,
+   "views": 21,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "06/12",
    "tipo": "Vídeo",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "05/12",
    "tipo": "Vídeo",
-   "views": 9,
+   "views": 10,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "05/12",
    "tipo": "Vídeo",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "04/12",
    "tipo": "Vídeo",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "respostas": 0
   },
@@ -322,7 +322,7 @@
    "hora": "11:13",
    "tipo": "Vídeo",
    "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -335,7 +335,7 @@
    "hora": "12:10",
    "tipo": "Texto",
    "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de…",
-   "views": 20,
+   "views": 21,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -348,7 +348,7 @@
    "hora": "11:53",
    "tipo": "Vídeo",
    "texto": "✨ Permanganato de Sódio ✨ Um produto químico de ação…",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -361,25 +361,25 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 12,
-   "curtidas": 0,
+   "views": 16,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DgnqtTLhro4"
   },
   {
-   "ts": "2026-11-29T19:19:50-03:00",
-   "data": "29/11",
-   "hora": "19:19",
+   "ts": "2026-12-05T18:10:22-03:00",
+   "data": "05/12",
+   "hora": "18:10",
    "tipo": "Vídeo",
-   "texto": "Mais praticidade e sabor para sua cozinha! Prepare…",
+   "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
    "views": 10,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgV4igQkmYI"
+   "link": "https://www.threads.com/@sertanejachic/post/DglNH3rklTM"
   }
  ],
  "recentes": [
@@ -389,8 +389,8 @@
    "hora": "18:49",
    "tipo": "Texto",
    "texto": "Domingo à noite pede casa em ordem para começar a semana.…",
-   "views": 3,
-   "curtidas": 0,
+   "views": 5,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -402,8 +402,8 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 12,
-   "curtidas": 0,
+   "views": 16,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -415,7 +415,7 @@
    "hora": "12:10",
    "tipo": "Texto",
    "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de…",
-   "views": 20,
+   "views": 21,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -428,7 +428,7 @@
    "hora": "11:53",
    "tipo": "Vídeo",
    "texto": "✨ Permanganato de Sódio ✨ Um produto químico de ação…",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -441,7 +441,7 @@
    "hora": "18:10",
    "tipo": "Vídeo",
    "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
-   "views": 9,
+   "views": 10,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -454,7 +454,7 @@
    "hora": "11:13",
    "tipo": "Vídeo",
    "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -467,7 +467,7 @@
    "hora": "17:15",
    "tipo": "Vídeo",
    "texto": "✨ Mais organização e praticidade para o seu dia a dia! Com…",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

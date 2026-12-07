@@ -52,10 +52,16 @@ const telas = {
   'Retenção'() {
     const A = D.abandono; if (!A || !(A.instagram || []).length) return '<p>Sem dados de retenção ainda. Eles são atualizados a cada hora.</p>';
     const cor = v => v < 55 ? '#2e7d32' : v > 70 ? '#c62828' : '#d98e04';
-    const nomes = Object.fromEntries((ultimo().videos || []).map(v => [v.data, v.nome]));
     const ig = [...A.instagram].sort((a, b) => b.iso.localeCompare(a.iso)).slice(0, 14);
+    const tk = t => new Set((String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length > 3));
+    const vids = ultimo().videos || [], usados = new Set(), nomes = new Map();
+    ig.forEach(x => { const c = tk(x.nome); let best = null, bs = 0;
+      vids.filter(v => v.data === x.data && !usados.has(v.nome)).forEach(v => { const sc = [...tk(v.nome)].filter(w => c.has(w)).length; if (sc > bs) { bs = sc; best = v.nome; } });
+      if (best) { nomes.set(x, best); usados.add(best); } });
+    ig.forEach(x => { if (nomes.has(x)) return; const r = vids.filter(v => v.data === x.data && !usados.has(v.nome));
+      if (r.length === 1) { nomes.set(x, r[0].nome); usados.add(r[0].nome); } });
     const r = A.resumo || {};
-    const linhas = ig.map(x => `<div class="rw ab"><span class="rn">${esc(nomes[x.data] || x.nome)} <span class="mut">(${esc(x.data)})</span></span><div class="bar1"><i style="width:${x.abandono}%;background:${cor(x.abandono)}"></i></div><b>${x.abandono.toFixed(0)}%</b></div><div class="mut sub">${fmt(x.views)} views · assistem em média ${String(x.tempo).replace('.', ',')} s</div>`).join('');
+    const linhas = ig.map(x => `<div class="rw ab"><span class="rn">${esc(nomes.get(x) || x.nome)} <span class="mut">(${esc(x.data)})</span></span><div class="bar1"><i style="width:${x.abandono}%;background:${cor(x.abandono)}"></i></div><b>${x.abandono.toFixed(0)}%</b></div><div class="mut sub">${fmt(x.views)} views · assistem em média ${String(x.tempo).replace('.', ',')} s</div>`).join('');
     const quando = new Date(A.gerado_em).toLocaleString('pt-BR', { timeZone: 'America/Fortaleza' });
     return `<div class="grid"><div class="card"><div class="mut">Abandono médio, 7 dias</div><div class="big">${r.ig_7d ?? '–'}%</div></div>
     <div class="card"><div class="mut">Abandono médio, 30 dias</div><div class="big">${r.ig_30d ?? '–'}%</div></div>

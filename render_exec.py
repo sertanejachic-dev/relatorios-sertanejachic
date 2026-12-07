@@ -82,12 +82,25 @@ def main(src, out):
     # 3b) Abandono nos 3 primeiros segundos (Instagram) e quem assistiu até o fim (TikTok)
     if ig_ab:
         ax = card(fig, 0.05, Y(790 + 12 + S), 0.90, (S - 12) / (H * 100), "Abandono nos 3 primeiros segundos (Instagram) · menor é melhor")
-        nomes = {v["data"]: v["nome"] for v in d.get("videos", [])}
+        import unicodedata, re as _re
+        def _tk(t):
+            t = unicodedata.normalize("NFD", t.lower()); t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+            return {w for w in _re.findall(r"[a-z0-9]+", t) if len(w) > 3}
+        usados = set(); nomes = {}
+        for x in ig_ab:                      # 1) casa pelo nome do produto na legenda
+            cand = [v for v in d.get("videos", []) if v["data"] == x["data"] and v["nome"] not in usados]
+            pts = sorted(((len(_tk(v["nome"]) & _tk(x["nome"])), v["nome"]) for v in cand), reverse=True)
+            if pts and pts[0][0] > 0:
+                nomes[id(x)] = pts[0][1]; usados.add(pts[0][1])
+        for x in ig_ab:                      # 2) sobra: o vídeo restante do dia
+            if id(x) in nomes: continue
+            cand = [v for v in d.get("videos", []) if v["data"] == x["data"] and v["nome"] not in usados]
+            if len(cand) == 1: nomes[id(x)] = cand[0]["nome"]; usados.add(cand[0]["nome"])
         r = ab.get("resumo") or {}
         ax.text(0.97, 0.93, f"média 7 dias {r.get('ig_7d', '–')}% · 30 dias {r.get('ig_30d', '–')}%", fontsize=9.5, color=MUTED, va="top", ha="right", transform=ax.transAxes)
         for i, x in enumerate(ig_ab):
             yy = 0.76 - i * 0.105
-            nm = nomes.get(x["data"]) or x["nome"][:26]
+            nm = nomes.get(id(x)) or x["nome"][:26]
             ax.text(0.03, yy, f"{nm}  ({x['data']})", fontsize=10, color=INK, va="center", transform=ax.transAxes)
             cor = GOOD if x["abandono"] < 55 else (BAD if x["abandono"] > 70 else "#D98E04")
             ax.barh(yy, 0.34 * x["abandono"] / 100, left=0.30, height=0.05, color=cor, transform=ax.transAxes)

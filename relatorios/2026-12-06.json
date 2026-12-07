@@ -92,12 +92,12 @@
  ],
  "youtube_nota": "YouTube lido pela API do Google. Atualizado agora: TikTok, Instagram, views dos vídeos, Threads. Pinterest: último dado do Metricool (06/12).",
  "pinterest": {
-  "periodo": "últimos 7 dias",
+  "periodo": "30/11 a 06/12",
   "pins": 9,
-  "impressoes": 62,
+  "impressoes": 140,
   "saves": 0,
-  "cliques": 14,
-  "saida": 3,
+  "cliques": 22,
+  "saida": 4,
   "lista": [
    {
     "nome": "Guirlanda",
@@ -121,7 +121,7 @@
     "cliques": 4
    }
   ],
-  "nota": "Soma dos 9 pins de 30/11 a 06/12 (Metricool, lido em 06/12 às 17h). Os 4 pins de 04 a 06/12 ainda aparecem com 0 ou poucas impressões porque o Pinterest demora para contar. Seguidores 3."
+  "nota": "Total da conta, lido do Metricool em 06/12 às 23h30: 140 impressões, 22 cliques, 4 saídas, 0 salvamentos, 3 seguidores. Os pins de 05 e 06/12 ainda aparecem zerados porque o Pinterest demora 1 a 3 dias para contar. O Pinterest não informa gênero nem idade para esta conta."
  },
  "vendas": {
   "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",

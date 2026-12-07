@@ -82,18 +82,28 @@ if WK:
         if r:
             d["followers"]["instagram"] = varia("instagram", int(r[-1]["followers_count"])); atualizou.append("Instagram")
         json.dump(sh, open(sp, "w"), indent=1)
-        # views por vídeo (um vídeo por dia, casa pela data dd/mm)
-        def por_dia(linhas, campo):
-            m = {}
-            for x in linhas:
-                k = str(x["date"])[8:10] + "/" + str(x["date"])[5:7]
-                m[k] = max(m.get(k, 0), int(float(x.get(campo) or 0)))
-            return m
-        tt = por_dia(windsor("tiktok_organic", ["date", "video_id", "video_views_count"]), "video_views_count")
-        ig = por_dia(windsor("instagram", ["date", "media_id", "media_views"]), "media_views")
+        # views por vídeo: casa pela data dd/mm e pelo nome do produto na legenda (pode haver 2 vídeos no mesmo dia)
+        import re, unicodedata
+        def norm(t):
+            t = unicodedata.normalize("NFD", str(t or "").lower())
+            return re.sub(r"[^a-z0-9 ]", " ", "".join(c for c in t if unicodedata.category(c) != "Mn"))
+        def itens(linhas, campo, leg):
+            return [{"k": str(x["date"])[8:10] + "/" + str(x["date"])[5:7], "v": int(float(x.get(campo) or 0)), "t": norm(x.get(leg))} for x in linhas]
+        def casa(v, lista):
+            dia = [i for i in lista if i["k"] == v["data"]]
+            if not dia: return None
+            toks = [w for w in norm(v["nome"]).split() if len(w) > 3]
+            pont = [(sum(w in i["t"] for w in toks), i) for i in dia]
+            pont.sort(key=lambda p: -p[0])
+            if pont[0][0] > 0 and (len(pont) == 1 or pont[0][0] > pont[1][0]): return pont[0][1]["v"]
+            if len(dia) == 1: return dia[0]["v"]
+            return None
+        tt = itens(windsor("tiktok_organic", ["date", "video_id", "video_caption", "video_views_count"]), "video_views_count", "video_caption")
+        ig = itens(windsor("instagram", ["date", "media_id", "media_caption", "media_views"]), "media_views", "media_caption")
         for v in d.get("videos", []):
-            if v["data"] in tt: v["tiktok"] = tt[v["data"]]
-            if v["data"] in ig: v["instagram"] = ig[v["data"]]
+            r1, r2 = casa(v, tt), casa(v, ig)
+            if r1 is not None: v["tiktok"] = r1
+            if r2 is not None: v["instagram"] = r2
         atualizou.append("views dos vídeos")
     except Exception as e:
         print("ERRO Windsor:", type(e).__name__, str(e)[:200].replace(WK, "***"))

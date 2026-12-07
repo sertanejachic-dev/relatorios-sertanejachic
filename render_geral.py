@@ -143,13 +143,19 @@ def main(src,out):
             ax.text(0.50+0.28*v/m+0.02,yy,str(v),fontsize=10,color=INK,va="center",transform=ax.transAxes)
     else: ax.text(0.04,0.65,"Sem dado de cliques hoje.",fontsize=11,color=MUTED,transform=ax.transAxes)
     v=d.get("vendas")
-    ax=card(fig,0.51,Y(t+h),0.44,h/(H*100),"Vendas (TikTok Shop)")
+    ax=card(fig,0.51,Y(t+h),0.44,h/(H*100),"Vendas (TikTok Shop e Shopee)")
     if v:
         ax.text(0.04,0.78,brl(v.get("gmv",0)),fontsize=22,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
         ax.text(0.04,0.66,f"{v.get('pedidos',0)} pedidos · comissão {brl(v.get('comissao',0))} · {v.get('reembolsos',0)} reembolsos",fontsize=9.5,color=MUTED,transform=ax.transAxes)
-        for i,pp in enumerate((v.get("produtos") or [])[:3]): ax.text(0.04,0.54-i*0.09,f"{pp['nome']}: {pp['pedidos']} pedidos",fontsize=10.5,color=INK,va="center",transform=ax.transAxes)
-        ax.text(0.04,0.25,wrap(f"Período {v.get('periodo')}. {d.get('vendas_destaque','')}",52),fontsize=9,color=MUTED,va="top",transform=ax.transAxes)
+        for i,pp in enumerate((v.get("produtos") or [])[:2]): ax.text(0.04,0.56-i*0.08,f"{pp['nome']}: {pp['pedidos']} pedidos",fontsize=10.5,color=INK,va="center",transform=ax.transAxes)
+        ax.text(0.04,0.40,wrap(f"Período {v.get('periodo')}. {d.get('vendas_destaque','')}",52),fontsize=9,color=MUTED,va="top",transform=ax.transAxes)
     else: ax.text(0.04,0.60,"Sem dado de vendas.",fontsize=11,color=MUTED,transform=ax.transAxes)
+    sp=os.path.join(here,"data","vendas_shopee.json")
+    if os.path.exists(sp):
+        sh=json.load(open(sp,encoding="utf-8"))
+        ax.plot([0.04,0.96],[0.19,0.19],color=LINE,lw=1,transform=ax.transAxes)
+        ax.text(0.04,0.13,f"Shopee ({sh['periodo']}): {sh['pedidos']} pedidos · {brl(sh['gmv'])}",fontsize=9.5,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
+        ax.text(0.04,0.05,f"comissão {brl(sh['comissao'])} ({sh['concluidos']} concluídos {brl(sh['comissao_concluida'])} · {sh['pendentes']} pendentes {brl(sh['comissao_pendente'])})",fontsize=8.6,color=MUTED,va="center",transform=ax.transAxes)
 
     # 7 abandono
     if ig_ab:

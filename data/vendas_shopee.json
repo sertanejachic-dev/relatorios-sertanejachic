@@ -1,0 +1,18 @@
+{
+ "fonte": "Relatório de comissões de afiliado da Shopee, enviado em 07/12/2026",
+ "periodo": "02/11 a 06/12/2026",
+ "pedidos": 9,
+ "gmv": 290.0,
+ "comissao": 13.21,
+ "comissao_concluida": 4.7,
+ "comissao_pendente": 8.51,
+ "concluidos": 6,
+ "pendentes": 3,
+ "reembolsos": 0,
+ "canais": {
+  "WhatsApp": 3,
+  "Others": 3,
+  "Websites": 3
+ },
+ "destaque": "Pote decorativo de cerâmica (R$ 116,96) rendeu R$ 7,02 de comissão, ainda pendente"
+}

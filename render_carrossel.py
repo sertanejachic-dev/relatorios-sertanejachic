@@ -43,7 +43,7 @@ def main(src,out):
     top=Y(600); hh=CH/(H*100)
     ax=card(fig,0.05,top-hh,0.90,hh,"Desempenho por carrossel")
     if not P:
-        ax.text(0.5,0.5,"Aguardando o primeiro carrossel.\nPrevisto para 07/12 às 14:00.",fontsize=15,color=MUTED,ha="center",va="center",transform=ax.transAxes,linespacing=1.6)
+        ax.text(0.5,0.5,"Aguardando o primeiro carrossel.\nPrevisto para 07/12 às 12:00.",fontsize=15,color=MUTED,ha="center",va="center",transform=ax.transAxes,linespacing=1.6)
     else:
         cab=[("Dia",0.03,"left"),("Carrossel",0.12,"left"),("Views",0.64,"right"),("Alcance",0.73,"right"),("Curt.",0.80,"right"),("Coment.",0.88,"right"),("Salv.",0.94,"right"),("Env.",0.985,"right")]
         for t,x,h in cab: ax.text(x,1-62/CH,t,fontsize=10.5,fontweight="bold",color=MUTED,transform=ax.transAxes,va="center",ha=h)

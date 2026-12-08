@@ -266,7 +266,7 @@ const CURTOS = {
   ig: ["ig-bio", "tiktok"], igc: ["ig-comentario", "tiktok"],
   yt: ["yt-descricao", "tiktok"], ytc: ["yt-comentario", "tiktok"],
   pin: ["pin", "tiktok"], tt: ["tt-bio", "tiktok"], ttc: ["tt-comentario", "tiktok"],
-  th: ["threads", "tiktok"], zap: ["whatsapp", "tiktok"], shopee: ["shopee-video", "shopee"],
+  th: ["threads", "tiktok"], fb: ["fb-post", "tiktok"], fbc: ["fb-comentario", "tiktok"], zap: ["whatsapp", "tiktok"], shopee: ["shopee-video", "shopee"],
 };
 
 export default {

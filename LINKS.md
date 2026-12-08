@@ -35,6 +35,8 @@ Com domínio próprio apontado para o Worker (ex.: SEUDOMINIO.com.br), ou direto
 | Bio do TikTok | /tt | tt-bio | TikTok Shop |
 | Comentários no TikTok | /ttc | tt-comentario | TikTok Shop |
 | Threads (posts e respostas) | /th | threads | TikTok Shop |
+| Posts da Página do Facebook | /fb | fb-post | TikTok Shop |
+| Comentários no Facebook | /fbc | fb-comentario | TikTok Shop |
 | WhatsApp (futuro) | /zap | whatsapp | TikTok Shop |
 | Shopee Vídeo (só aqui) | /shopee | shopee-video | Shopee |
 

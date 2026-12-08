@@ -15,7 +15,7 @@ COR={"tiktok":"#1F1F1F","instagram":"#C13584","youtube":"#D62828","pinterest":"#
 NOME={"tiktok":"TikTok","instagram":"Instagram","youtube":"YouTube","pinterest":"Pinterest","threads":"Threads"}
 REDES=["tiktok","instagram","youtube","pinterest","threads"]
 ORIGEM={"ig-bio":"Instagram bio","ig-comentario":"Instagram comentários","yt-descricao":"YouTube descrição","yt-comentario":"YouTube comentários",
-        "pin":"Pinterest","tt-bio":"TikTok bio","tt-comentario":"TikTok comentários","threads":"Threads","whatsapp":"WhatsApp","shopee-video":"Shopee Vídeo","vitrine":"Link antigo","teste":"Teste"}
+        "pin":"Pinterest","tt-bio":"TikTok bio","tt-comentario":"TikTok comentários","threads":"Threads","fb-post":"Facebook posts","fb-comentario":"Facebook comentários","whatsapp":"WhatsApp","shopee-video":"Shopee Vídeo","vitrine":"Link antigo","teste":"Teste"}
 def sg(n):
     n=n or 0; return f"+{n}" if n>0 else str(n)
 def wrap(t,w): return "\n".join(textwrap.wrap(str(t or ""),w)) or "–"
@@ -39,7 +39,7 @@ def main(src,out):
     th=d.get("threads") or {}; pin=d.get("pinterest") or {}
     RH=29; NV=len(hist)
     hv=145+NV*RH+55
-    secs=[("resumo",175),("seg",120),("vid",hv),("yt",250),("pt",215),("cv",290)]
+    secs=[("resumo",175),("seg",120),("vid",hv),("yt",250),("pt",215),("fb",170),("cv",290)]
     if ig_ab: secs.append(("ab",215))
     secs+= [("inf",270),("ag",100),("nota",45)]
     GAP=14; y0=105
@@ -126,6 +126,18 @@ def main(src,out):
         ax.text(xx,0.47,r,fontsize=9,color=MUTED,va="center",transform=ax.transAxes)
         ax.text(xx,0.36,sub_,fontsize=8.4,color=MUTED,va="center",transform=ax.transAxes)
     if not th: ax.text(0.04,0.20,"Threads sem dado hoje.",fontsize=9,color=MUTED,transform=ax.transAxes)
+
+    # 5b Facebook
+    ax=C("fb","Facebook · "+((d.get("facebook") or {}).get("periodo") or "7 dias"))
+    fb=d.get("facebook") or {}; fbs=fb.get("seguidores") or {}
+    cli_o=((d.get("cliques") or {}).get("por_origem")) or {}
+    cli_fb=cli_o.get("fb-post",0)+cli_o.get("fb-comentario",0)
+    for i,(r,val,sub_) in enumerate([("Seguidores",fbs.get("now",0),f"{sg(fbs.get('d1'))} dia"),("Posts",fb.get("posts",0),""),("Alcance",fb.get("alcance",0),""),("Reações",fb.get("reacoes",0),""),("Comentários",fb.get("comentarios",0),""),("Cliques no link",cli_fb,"7 dias")]):
+        xx=0.04+i*0.158
+        ax.text(xx,0.62,num(val),fontsize=19,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
+        ax.text(xx,0.47,r,fontsize=9,color=MUTED,va="center",transform=ax.transAxes)
+        if sub_: ax.text(xx,0.36,sub_,fontsize=8.4,color=MUTED,va="center",transform=ax.transAxes)
+    ax.text(0.04,0.18,wrap(fb.get("nota") or ("Facebook sem dado hoje." if not fb else ""),130).splitlines()[0] if (fb.get("nota") or not fb) else "",fontsize=8.6,color=MUTED,va="center",transform=ax.transAxes)
 
     # 6 cliques e vendas
     t,h=pos["cv"]

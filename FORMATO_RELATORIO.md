@@ -16,3 +16,6 @@ Regras
 - Sem legenda nas imagens do Telegram (a legenda foi removida de todos os envios).
 - O relatório diário só vai ao Telegram pelo `telegram.yml` (disparado ao salvar `relatorios/*.json`); o `diario.yml` só gera e salva.
 - Histórico: o Windsor (plano de teste) só entrega 30 dias, por isso o início do histórico é 07/11/2026.
+
+## Facebook (08/12/2026)
+Cartão "Facebook" dentro do Painel geral, entre Pinterest/Threads e "Cliques por origem". Mostra seguidores, posts, alcance, reações, comentários e cliques no link (fb-post + fb-comentario do Worker). Sem dado = zeros com nota. Nada foi removido.

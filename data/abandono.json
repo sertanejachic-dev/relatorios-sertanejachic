@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-08T03:43:59.977684+00:00",
+ "gerado_em": "2026-12-08T04:47:49.671756+00:00",
  "instagram": [
-  {
-   "data": "02/11",
-   "iso": "2026-11-02",
-   "nome": "Deixe seu Natal ainda mais encantador com",
-   "views": 15,
-   "abandono": 50.0,
-   "tempo": 6.8
-  },
   {
    "data": "03/11",
    "iso": "2026-11-03",
@@ -221,9 +213,9 @@
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Kit organizador de armário aramado para",
-   "views": 290,
-   "abandono": 59.9,
-   "tempo": 5.6
+   "views": 291,
+   "abandono": 60.1,
+   "tempo": 5.5
   },
   {
    "data": "04/12",
@@ -264,22 +256,30 @@
    "views": 169,
    "abandono": 72.1,
    "tempo": 4.2
+  },
+  {
+   "data": "07/12",
+   "iso": "2026-12-07",
+   "nome": "Tampa transparente para micro-ondas, com",
+   "views": 28,
+   "abandono": 75.0,
+   "tempo": 4.1
+  },
+  {
+   "data": "07/12",
+   "iso": "2026-12-07",
+   "nome": "Air fryer Elgin Facilita Fry de 3,5 litros",
+   "views": 41,
+   "abandono": 74.3,
+   "tempo": 3.2
   }
  ],
  "tiktok": [
   {
-   "data": "02/11",
-   "iso": "2026-11-02",
-   "nome": "Deixe seu Natal ainda mais mágico! Árvore",
-   "views": 448,
-   "tempo": 7.0,
-   "completo": 0.0
-  },
-  {
    "data": "03/11",
    "iso": "2026-11-03",
    "nome": "Deixe seu Natal ainda mais encantador com",
-   "views": 231,
+   "views": 233,
    "tempo": 1.5,
    "completo": 0.0
   },
@@ -343,7 +343,7 @@
    "data": "18/11",
    "iso": "2026-11-18",
    "nome": "Deixe sua árvore ainda mais linda e",
-   "views": 107,
+   "views": 108,
    "tempo": 3.6,
    "completo": 0.0
   },
@@ -424,7 +424,7 @@
    "iso": "2026-11-29",
    "nome": "Mais praticidade e sabor para sua cozinha!",
    "views": 699,
-   "tempo": 3.0,
+   "tempo": 2.9,
    "completo": 0.0
   },
   {
@@ -463,23 +463,23 @@
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Mais organização e praticidade para o seu",
-   "views": 123,
-   "tempo": 4.3,
+   "views": 128,
+   "tempo": 4.5,
    "completo": 0.1
   },
   {
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Elegância e charme em cada detalhe! O",
-   "views": 190,
-   "tempo": 5.8,
+   "views": 200,
+   "tempo": 5.7,
    "completo": 0.1
   },
   {
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Churrasco perfeito começa com os utensílios",
-   "views": 164,
+   "views": 165,
    "tempo": 3.1,
    "completo": 0.1
   },
@@ -503,14 +503,30 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 103,
-   "tempo": 5.0,
+   "views": 177,
+   "tempo": 4.5,
+   "completo": 0.1
+  },
+  {
+   "data": "07/12",
+   "iso": "2026-12-07",
+   "nome": "️ Mais praticidade e limpeza na sua",
+   "views": 54,
+   "tempo": 6.5,
+   "completo": 0.0
+  },
+  {
+   "data": "07/12",
+   "iso": "2026-12-07",
+   "nome": "Air Fryer Elgin: praticidade e sabor para",
+   "views": 76,
+   "tempo": 3.0,
    "completo": 0.1
   }
  ],
  "resumo": {
-  "ig_7d": 67.9,
-  "ig_30d": 65.2,
-  "tt_tempo_30d": 5.0
+  "ig_7d": 68.3,
+  "ig_30d": 65.6,
+  "tt_tempo_30d": 4.8
  }
 }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T14:53:01Z",
+ "gerado_em": "2026-12-08T15:56:29Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
@@ -73,104 +73,104 @@
  ],
  "ult7": {
   "posts": 15,
-  "views": 162,
+  "views": 175,
   "curtidas": 13,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 8.6
+  "engajamento": 8.0
  },
  "ult30": {
   "posts": 34,
-  "views": 183,
+  "views": 196,
   "curtidas": 14,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 8.2
+  "engajamento": 7.7
  },
  "texto30": {
   "posts": 5,
-  "views": 48,
+  "views": 54,
   "curtidas": 5,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 12.5
+  "engajamento": 11.1
  },
  "video30": {
   "posts": 29,
-  "views": 135,
+  "views": 142,
   "curtidas": 9,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 6.7
+  "engajamento": 6.3
  },
  "posts": [
   {
    "data": "07/12",
    "tipo": "Texto",
+   "views": 6,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "07/12",
+   "tipo": "Vídeo",
+   "views": 7,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "07/12",
+   "tipo": "Texto",
+   "views": 13,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "07/12",
+   "tipo": "Vídeo",
    "views": 4,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "07/12",
-   "tipo": "Vídeo",
-   "views": 5,
-   "curtidas": 1,
-   "respostas": 0
-  },
-  {
-   "data": "07/12",
    "tipo": "Texto",
-   "views": 12,
-   "curtidas": 1,
-   "respostas": 0
-  },
-  {
-   "data": "07/12",
-   "tipo": "Vídeo",
-   "views": 3,
-   "curtidas": 1,
-   "respostas": 0
-  },
-  {
-   "data": "07/12",
-   "tipo": "Texto",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "respostas": 1
   },
   {
    "data": "06/12",
    "tipo": "Texto",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "06/12",
    "tipo": "Vídeo",
-   "views": 23,
+   "views": 25,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "06/12",
    "tipo": "Texto",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "06/12",
    "tipo": "Vídeo",
-   "views": 21,
+   "views": 22,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "05/12",
    "tipo": "Vídeo",
-   "views": 11,
+   "views": 12,
    "curtidas": 1,
    "respostas": 0
   },
@@ -345,6 +345,19 @@
  ],
  "melhores": [
   {
+   "ts": "2026-12-06T17:03:22-03:00",
+   "data": "06/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Pote organizador de geladeira com divisórias removíveis e…",
+   "views": 25,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgnqtTLhro4"
+  },
+  {
    "ts": "2026-12-05T11:13:44-03:00",
    "data": "05/12",
    "hora": "11:13",
@@ -358,25 +371,12 @@
    "link": "https://www.threads.com/@sertanejachic/post/Dgkc-EfEtRv"
   },
   {
-   "ts": "2026-12-06T17:03:22-03:00",
-   "data": "06/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 23,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgnqtTLhro4"
-  },
-  {
    "ts": "2026-12-06T12:10:47-03:00",
    "data": "06/12",
    "hora": "12:10",
    "tipo": "Texto",
    "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de…",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -389,7 +389,7 @@
    "hora": "11:53",
    "tipo": "Vídeo",
    "texto": "✨ Permanganato de Sódio ✨ Um produto químico de ação…",
-   "views": 21,
+   "views": 22,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -402,7 +402,7 @@
    "hora": "13:08",
    "tipo": "Texto",
    "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a…",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -417,7 +417,7 @@
    "hora": "18:59",
    "tipo": "Texto",
    "texto": "Você já conhece a vitrine da Sertaneja Chic? Reuni ali os…",
-   "views": 4,
+   "views": 6,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -430,7 +430,7 @@
    "hora": "17:58",
    "tipo": "Vídeo",
    "texto": "Tampa transparente para micro-ondas, com alça e respiro…",
-   "views": 5,
+   "views": 7,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -443,7 +443,7 @@
    "hora": "13:08",
    "tipo": "Texto",
    "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a…",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -456,7 +456,7 @@
    "hora": "11:10",
    "tipo": "Vídeo",
    "texto": "Air fryer Elgin Facilita Fry de 3,5 litros e 1.400 W, com…",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -469,7 +469,7 @@
    "hora": "08:59",
    "tipo": "Texto",
    "texto": "Bom dia! Segunda-feira começou. Qual cômodo você quer…",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "respostas": 1,
    "reposts": 0,
@@ -482,7 +482,7 @@
    "hora": "18:49",
    "tipo": "Texto",
    "texto": "Domingo à noite pede casa em ordem para começar a semana.…",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -495,7 +495,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 23,
+   "views": 25,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -508,7 +508,7 @@
    "hora": "12:10",
    "tipo": "Texto",
    "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de…",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -521,7 +521,7 @@
    "hora": "11:53",
    "tipo": "Vídeo",
    "texto": "✨ Permanganato de Sódio ✨ Um produto químico de ação…",
-   "views": 21,
+   "views": 22,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -534,7 +534,7 @@
    "hora": "18:10",
    "tipo": "Vídeo",
    "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
-   "views": 11,
+   "views": 12,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,

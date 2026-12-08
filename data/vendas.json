@@ -1,11 +1,11 @@
 {
- "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 03/12/2026",
- "periodo": "06/11 a 11/11/2026",
- "pedidos": 16,
- "itens": 16,
+ "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+ "periodo": "06/11 a 01/12/2026",
+ "pedidos": 17,
+ "itens": 17,
  "reembolsos": 0,
- "gmv": 482.28,
- "comissao": 43.87,
+ "gmv": 672.18,
+ "comissao": 47.72,
  "produtos": [
   {
    "nome": "Capa protetora de colchão",
@@ -18,7 +18,13 @@
    "pedidos": 4,
    "valor": 47.12,
    "comissao": 4.48
+  },
+  {
+   "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+   "pedidos": 1,
+   "valor": 189.9,
+   "comissao": 3.85
   }
  ],
- "nota": "Todos os pedidos liquidados e sem reembolso. A planilha só cobre 06 a 11/11; envie uma nova para atualizar."
+ "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
 }

@@ -1,5 +1,5 @@
 {
- "fonte": "TikTok (seguidores, idade, gênero, países, cidades e horas, Windsor, 07/12 06h41), YouTube (espectadores 30 dias, Windsor, 07/12), Instagram (idade, gênero e países, Metricool 07/12; cidades como na leitura de 05/12; melhores horas Metricool); lido em 07/12/2026 às 06h55",
+ "fonte": "Leitura de 07/12/2026 mantida (TikTok, YouTube e Instagram: idade, gênero, países e cidades); melhores horas conferidas no Metricool em 08/12/2026",
  "genero": {
   "tiktok": {
    "f": 25,
@@ -278,7 +278,7 @@
    96
   ]
  },
- "horas_nota": "Instagram e YouTube: melhores horas do Metricool (07 a 13/12, horário de Fortaleza). TikTok: seguidores online por hora, fuso não informado.",
- "leitura": "TikTok é 74% masculino e tem mais de 35 anos; Instagram é equilibrado e 68% tem mais de 45; YouTube é 73% feminino. Melhores horas: Instagram 10h a 12h e 18h, YouTube 16h e 10h, TikTok 21h a 0h.",
- "nota": "Instagram: 223 seguidores com dado (amostra pequena); cidades iguais à leitura anterior (Metricool não tem esse campo). YouTube: países em % das views dos últimos 30 dias (Windsor); 11% dos espectadores têm 13 a 17 anos."
+ "horas_nota": "Instagram e YouTube: melhores horas do Metricool (08 a 14/12, Fortaleza): picos iguais aos de 07/12. TikTok: seguidores online por hora, fuso não informado.",
+ "leitura": "Seguimos com TikTok 74% masculino e 35+; Instagram equilibrado e 68% com 45+; YouTube 73% feminino. Horas: Instagram 10h e 18h, YouTube 16h e 10h, TikTok 21h a 0h.",
+ "nota": "Instagram: 223 seguidores com dado (amostra pequena); cidades iguais à leitura anterior (Metricool não tem esse campo). YouTube: países em % das views dos últimos 30 dias (Windsor); 11% dos espectadores têm 13 a 17 anos. Em 08/12 só as horas foram relidas; demais campos não mudaram."
 }

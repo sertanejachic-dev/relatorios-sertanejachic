@@ -50,6 +50,8 @@ jobs:
           # carrosséis do Instagram (Windsor): painel próprio
           if [ -n "$WINDSOR_API_KEY" ]; then python3 carrossel_dados.py || echo 'Carrosséis: leitura falhou'; fi
           if [ -f data/carrossel.json ]; then python3 render_carrossel.py data/carrossel.json painel_carrossel.png || echo 'Painel de carrosséis falhou'; fi
+          # Facebook (API da Meta): dados da página no lugar dos zeros do Metricool; se falhar, usa o último arquivo salvo
+          if [ -f data/facebook.json ]; then python3 -c "import json;d=json.load(open('relatorio_tmp.json',encoding='utf-8'));f=json.load(open('data/facebook.json',encoding='utf-8'));f.pop('dia',None);f['seguidores'].pop('base',None);d['facebook']=f;json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False)"; fi
           python3 hist_videos.py relatorio_tmp.json || echo 'Histórico de vídeos: falhou'
           python3 render_geral.py relatorio_tmp.json painel.png
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('relatorio_tmp.json',encoding='utf-8')).get('inspiracao') else 1)"; then python3 render2.py relatorio_tmp.json painel2.png; fi

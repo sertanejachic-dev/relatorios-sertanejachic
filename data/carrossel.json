@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-08T03:46:53Z",
+ "gerado_em": "2026-12-08T04:51:37Z",
  "carrosseis": {
-  "posts": 1,
-  "views": 38,
-  "alcance": 9,
-  "curtidas": 3,
+  "posts": 2,
+  "views": 53,
+  "alcance": 14,
+  "curtidas": 6,
   "comentarios": 0,
   "salvos": 0,
   "envios": 0,
-  "views_media": 38.0,
-  "engajamento": 7.9
+  "views_media": 26.5,
+  "engajamento": 11.3
  },
  "reels": {
-  "posts": 28,
-  "views_media": 86.2,
-  "alcance_media": 71.5,
+  "posts": 29,
+  "views_media": 79.5,
+  "alcance_media": 65.1,
   "salvos_media": 0.2,
-  "engajamento": 3.6
+  "engajamento": 4.0
  },
  "melhor": {
   "data": "21/11",
@@ -42,6 +42,18 @@
    "salvos": 0,
    "envios": 0,
    "link": "https://www.instagram.com/p/DgAXyhBEb5E/"
+  },
+  {
+   "data": "07/12",
+   "iso": "2026-12-07",
+   "titulo": "Sua cozinha vive bagunçada? Separei 5 achados…",
+   "views": 15,
+   "alcance": 5,
+   "curtidas": 3,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "link": "https://www.instagram.com/p/Dgp2tVpjYtI/"
   }
  ]
 }

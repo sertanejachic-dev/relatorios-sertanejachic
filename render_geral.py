@@ -155,19 +155,26 @@ def main(src,out):
             ax.text(0.50+0.28*v/m+0.02,yy,str(v),fontsize=10,color=INK,va="center",transform=ax.transAxes)
     else: ax.text(0.04,0.65,"Sem dado de cliques hoje.",fontsize=11,color=MUTED,transform=ax.transAxes)
     v=d.get("vendas")
-    ax=card(fig,0.51,Y(t+h),0.44,h/(H*100),"Vendas (TikTok Shop e Shopee)")
-    if v:
-        ax.text(0.04,0.78,brl(v.get("gmv",0)),fontsize=22,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
-        ax.text(0.04,0.66,f"{v.get('pedidos',0)} pedidos · comissão {brl(v.get('comissao',0))} · {v.get('reembolsos',0)} reembolsos",fontsize=9.5,color=MUTED,transform=ax.transAxes)
-        for i,pp in enumerate((v.get("produtos") or [])[:2]): ax.text(0.04,0.56-i*0.08,f"{pp['nome']}: {pp['pedidos']} pedidos",fontsize=10.5,color=INK,va="center",transform=ax.transAxes)
-        ax.text(0.04,0.40,wrap(f"Período {v.get('periodo')}. {d.get('vendas_destaque','')}",52),fontsize=9,color=MUTED,va="top",transform=ax.transAxes)
-    else: ax.text(0.04,0.60,"Sem dado de vendas.",fontsize=11,color=MUTED,transform=ax.transAxes)
+    ax=card(fig,0.51,Y(t+h),0.44,h/(H*100),"Vendas · TikTok Shop + Shopee")
     sp=os.path.join(here,"data","vendas_shopee.json")
-    if os.path.exists(sp):
-        sh=json.load(open(sp,encoding="utf-8"))
-        ax.plot([0.04,0.96],[0.19,0.19],color=LINE,lw=1,transform=ax.transAxes)
-        ax.text(0.04,0.13,f"Shopee ({sh['periodo']}): {sh['pedidos']} pedidos · {brl(sh['gmv'])}",fontsize=9.5,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
-        ax.text(0.04,0.05,f"comissão {brl(sh['comissao'])} ({sh['concluidos']} concluídos {brl(sh['comissao_concluida'])} · {sh['pendentes']} pendentes {brl(sh['comissao_pendente'])})",fontsize=8.6,color=MUTED,va="center",transform=ax.transAxes)
+    sh=json.load(open(sp,encoding="utf-8")) if os.path.exists(sp) else None
+    if v or sh:
+        v=v or {}; sh=sh or {}
+        g=v.get("gmv",0)+sh.get("gmv",0); c=v.get("comissao",0)+sh.get("comissao",0); n=v.get("pedidos",0)+sh.get("pedidos",0)
+        ax.text(0.04,0.80,brl(g).replace("$",r"\$"),fontsize=22,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
+        ax.text(0.04,0.71,f"GMV total · {n} pedidos · comissão {brl(c)}".replace("$",r"\$"),fontsize=9.5,color=MUTED,va="center",transform=ax.transAxes)
+        ax.plot([0.04,0.96],[0.64,0.64],color=LINE,lw=1,transform=ax.transAxes)
+        if v:
+            ax.text(0.04,0.57,f"TikTok Shop ({v.get('periodo')})".replace("$",r"\$"),fontsize=9.8,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
+            ax.text(0.04,0.49,f"GMV {brl(v.get('gmv',0))} · {v.get('pedidos',0)} pedidos · comissão {brl(v.get('comissao',0))}".replace("$",r"\$"),fontsize=9,color=MUTED,va="center",transform=ax.transAxes)
+        if sh:
+            ax.text(0.04,0.39,f"Shopee ({sh.get('periodo')})".replace("$",r"\$"),fontsize=9.8,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
+            ax.text(0.04,0.31,f"GMV {brl(sh.get('gmv',0))} · {sh.get('pedidos',0)} pedidos · comissão {brl(sh.get('comissao',0))}".replace("$",r"\$"),fontsize=9,color=MUTED,va="center",transform=ax.transAxes)
+            ax.text(0.04,0.24,f"{sh.get('concluidos',0)} concluídos {brl(sh.get('comissao_concluida',0))} · {sh.get('pendentes',0)} pendentes {brl(sh.get('comissao_pendente',0))}".replace("$",r"\$"),fontsize=8.6,color=MUTED,va="center",transform=ax.transAxes)
+        ax.plot([0.04,0.96],[0.18,0.18],color=LINE,lw=1,transform=ax.transAxes)
+        pr=(v.get("produtos") or [])[:2]
+        ax.text(0.04,0.11,wrap("TikTok: "+" · ".join(f"{p['nome']} {p['pedidos']}" for p in pr),62),fontsize=8.6,color=INK,va="center",transform=ax.transAxes)
+    else: ax.text(0.04,0.60,"Sem dado de vendas.".replace("$",r"\$"),fontsize=11,color=MUTED,transform=ax.transAxes)
 
     # 7 abandono
     if ig_ab:

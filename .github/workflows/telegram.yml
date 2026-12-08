@@ -62,58 +62,27 @@ jobs:
           git commit -m "Histórico de vídeos atualizado" || echo "nada novo"
           for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done || true
 
-      - name: Enviar para o Telegram
+      - name: Formato 9:16 (1080x1920, sem exceder)
+        run: |
+          pip install pillow
+          for f in painel.png painel2.png painel3.png painel_publico.png painel_carrossel.png; do
+            [ -f "$f" ] && python3 paginar.py "$f"
+          done
+          ls -1 painel*_p*.png
+
+      - name: Enviar relatórios ao Telegram (só imagens, sem texto)
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: segredo TELEGRAM_TOKEN vazio ou inexistente."; exit 1; fi
           if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: segredo TELEGRAM_CHAT_ID vazio ou inexistente."; exit 1; fi
-          code=$(curl -s -o resp.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
-            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            -F "photo=@painel.png")
-          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp.json')).get('description'))"; exit 1; fi
-
-      - name: Enviar inspiração do nicho
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          if [ ! -f painel2.png ]; then echo "Sem seção de inspiração hoje."; exit 0; fi
-          code=$(curl -s -o resp2.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
-            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            -F "photo=@painel2.png")
-          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp2.json')).get('description'))"; exit 1; fi
-
-      - name: Enviar vendas e campeões
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          if [ ! -f painel3.png ]; then echo "Sem seção de vendas hoje."; exit 0; fi
-          code=$(curl -s -o resp3.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
-            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            -F "photo=@painel3.png")
-          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp3.json')).get('description'))"; exit 1; fi
-
-      - name: Enviar público
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          if [ ! -f painel_publico.png ]; then echo "Sem painel de público hoje."; exit 0; fi
-          code=$(curl -s -o resp4.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
-            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            -F "photo=@painel_publico.png")
-          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp4.json')).get('description'))"; exit 1; fi
-
-      - name: Enviar carrosséis
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          if [ ! -f painel_carrossel.png ]; then echo "Sem painel de carrosséis hoje."; exit 0; fi
-          code=$(curl -s -o resp5.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" \
-            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            -F "photo=@painel_carrossel.png")
-          if [ "$code" = "200" ]; then echo "Enviado."; else echo "Falha HTTP $code:"; python3 -c "import json;print(json.load(open('resp5.json')).get('description'))"; exit 1; fi
+          falhou=0
+          for base in painel painel2 painel3 painel_publico painel_carrossel; do
+            for f in $(ls -1 ${base}_p[0-9]*.png 2>/dev/null | sort -V); do
+              code=$(curl -s -o resp.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" -F "photo=@${f}")
+              echo "$f -> HTTP $code"
+              [ "$code" = "200" ] || { python3 -c "import json;print(json.load(open('resp.json')).get('description'))"; falhou=1; }
+            done
+          done
+          exit $falhou

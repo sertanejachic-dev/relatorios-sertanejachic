@@ -19,3 +19,6 @@ Regras
 
 ## Facebook (08/12/2026)
 Cartão "Facebook" dentro do Painel geral, entre Pinterest/Threads e "Cliques por origem". Mostra seguidores, posts, alcance, reações, comentários e cliques no link (fb-post + fb-comentario do Worker). Sem dado = zeros com nota. Nada foi removido.
+
+## Formato 9:16 (08/12/2026)
+Toda imagem do relatório sai em 1080x1920 (9:16), nunca maior. `paginar.py` corta painéis altos nos espaços entre cartões (páginas `_p1`, `_p2`...) e completa os baixos com o fundo. O Telegram recebe todas as páginas, em ordem, só imagens. Cartão de vendas soma TikTok Shop + Shopee (GMV, pedidos, comissão) e mostra cada loja separada.

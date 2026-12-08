@@ -22,3 +22,6 @@ Cartão "Facebook" dentro do Painel geral, entre Pinterest/Threads e "Cliques po
 
 ## Formato 9:16 (08/12/2026)
 Toda imagem do relatório sai em 1080x1920 (9:16), nunca maior. `paginar.py` corta painéis altos nos espaços entre cartões (páginas `_p1`, `_p2`...) e completa os baixos com o fundo. O Telegram recebe todas as páginas, em ordem, só imagens. Cartão de vendas soma TikTok Shop + Shopee (GMV, pedidos, comissão) e mostra cada loja separada.
+
+## YouTube por vídeo (08/12/2026)
+Todo vídeo dos últimos 7 dias precisa ter o campo "youtube" (views) no JSON do relatório. Fonte: Windsor, connector youtube, campos video_title, published_at, video_view_count (sem force_refresh). Casar com o vídeo pela DATA de publicação (published_at, fuso Fortaleza) e pelo assunto do título. Se houver dois uploads do mesmo vídeo no mesmo dia, usar o de mais views. Só deixar sem número se o vídeo realmente não foi ao YouTube. Em 08/12 o relatório das 06:40 saiu sem esses números por falha de casamento.

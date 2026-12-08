@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-08T02:14:49Z",
+ "gerado_em": "2026-12-08T03:52:13Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
   "d7": 0
  },
  "perfil": {
-  "views_7d": 723,
+  "views_7d": 717,
   "views_30d": 780,
   "curtidas_7d": 12,
   "curtidas_30d": 12,
@@ -72,38 +72,73 @@
   }
  ],
  "ult7": {
-  "posts": 11,
-  "views": 136,
-  "curtidas": 8,
-  "respostas": 0,
+  "posts": 15,
+  "views": 162,
+  "curtidas": 13,
+  "respostas": 1,
   "reposts": 0,
-  "engajamento": 5.9
+  "engajamento": 8.6
  },
  "ult30": {
-  "posts": 30,
-  "views": 155,
+  "posts": 34,
+  "views": 183,
+  "curtidas": 14,
+  "respostas": 1,
+  "reposts": 0,
+  "engajamento": 8.2
+ },
+ "texto30": {
+  "posts": 5,
+  "views": 48,
+  "curtidas": 5,
+  "respostas": 1,
+  "reposts": 0,
+  "engajamento": 12.5
+ },
+ "video30": {
+  "posts": 29,
+  "views": 135,
   "curtidas": 9,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 5.8
- },
- "texto30": {
-  "posts": 2,
-  "views": 29,
-  "curtidas": 2,
-  "respostas": 0,
-  "reposts": 0,
-  "engajamento": 6.9
- },
- "video30": {
-  "posts": 28,
-  "views": 126,
-  "curtidas": 7,
-  "respostas": 0,
-  "reposts": 0,
-  "engajamento": 5.6
+  "engajamento": 6.7
  },
  "posts": [
+  {
+   "data": "07/12",
+   "tipo": "Texto",
+   "views": 4,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "07/12",
+   "tipo": "Vídeo",
+   "views": 5,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "07/12",
+   "tipo": "Texto",
+   "views": 12,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "07/12",
+   "tipo": "Vídeo",
+   "views": 3,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "07/12",
+   "tipo": "Texto",
+   "views": 3,
+   "curtidas": 1,
+   "respostas": 1
+  },
   {
    "data": "06/12",
    "tipo": "Texto",
@@ -114,7 +149,7 @@
   {
    "data": "06/12",
    "tipo": "Vídeo",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0
   },
@@ -306,13 +341,6 @@
    "views": 1,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "data": "07/11",
-   "tipo": "Vídeo",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -335,7 +363,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -369,20 +397,85 @@
    "link": "https://www.threads.com/@sertanejachic/post/DgnHN4ckn5l"
   },
   {
-   "ts": "2026-12-05T18:10:22-03:00",
-   "data": "05/12",
-   "hora": "18:10",
-   "tipo": "Vídeo",
-   "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
-   "views": 11,
+   "ts": "2026-12-07T13:08:40-03:00",
+   "data": "07/12",
+   "hora": "13:08",
+   "tipo": "Texto",
+   "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a…",
+   "views": 12,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DglNH3rklTM"
+   "link": "https://www.threads.com/@sertanejachic/post/Dgp0sGtCKTL"
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-07T18:59:15-03:00",
+   "data": "07/12",
+   "hora": "18:59",
+   "tipo": "Texto",
+   "texto": "Você já conhece a vitrine da Sertaneja Chic? Reuni ali os…",
+   "views": 4,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgqcznHjgY5"
+  },
+  {
+   "ts": "2026-12-07T17:58:20-03:00",
+   "data": "07/12",
+   "hora": "17:58",
+   "tipo": "Vídeo",
+   "texto": "Tampa transparente para micro-ondas, com alça e respiro…",
+   "views": 5,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgqVy-yuqjX"
+  },
+  {
+   "ts": "2026-12-07T13:08:40-03:00",
+   "data": "07/12",
+   "hora": "13:08",
+   "tipo": "Texto",
+   "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a…",
+   "views": 12,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dgp0sGtCKTL"
+  },
+  {
+   "ts": "2026-12-07T11:10:12-03:00",
+   "data": "07/12",
+   "hora": "11:10",
+   "tipo": "Vídeo",
+   "texto": "Air fryer Elgin Facilita Fry de 3,5 litros e 1.400 W, com…",
+   "views": 3,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgpmsCkBkGr"
+  },
+  {
+   "ts": "2026-12-07T08:59:23-03:00",
+   "data": "07/12",
+   "hora": "08:59",
+   "tipo": "Texto",
+   "texto": "Bom dia! Segunda-feira começou. Qual cômodo você quer…",
+   "views": 3,
+   "curtidas": 1,
+   "respostas": 1,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgpYKSJiKO2"
+  },
   {
    "ts": "2026-12-06T18:49:16-03:00",
    "data": "06/12",
@@ -402,7 +495,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -473,71 +566,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DgiigZkkjsX"
-  },
-  {
-   "ts": "2026-12-04T08:12:03-03:00",
-   "data": "04/12",
-   "hora": "08:12",
-   "tipo": "Vídeo",
-   "texto": "Elegância e charme em cada detalhe! O garrafão decorativo é…",
-   "views": 8,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DghkSUlEk15"
-  },
-  {
-   "ts": "2026-12-03T17:24:28-03:00",
-   "data": "03/12",
-   "hora": "17:24",
-   "tipo": "Vídeo",
-   "texto": "✨ Limpeza prática e sem esforço! Com o Mop Rotatório,…",
-   "views": 7,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dgf-dj7knZY"
-  },
-  {
-   "ts": "2026-12-02T18:11:43-03:00",
-   "data": "02/12",
-   "hora": "18:11",
-   "tipo": "Vídeo",
-   "texto": "Prepare sucos, vitaminas, molhos e diversas receitas com…",
-   "views": 1,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgdfXTDkgIj"
-  },
-  {
-   "ts": "2026-12-01T18:57:09-03:00",
-   "data": "01/12",
-   "hora": "18:57",
-   "tipo": "Vídeo",
-   "texto": "💡✨ Ilumine seu cantinho com charme e praticidade! A…",
-   "views": 2,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dga_pXWld57"
-  },
-  {
-   "ts": "2026-11-30T18:06:21-03:00",
-   "data": "30/11",
-   "hora": "18:06",
-   "tipo": "Vídeo",
-   "texto": "🎄✨ Deixe sua casa ainda mais encantadora neste Natal! Linda…",
-   "views": 2,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgYU0tuEm7r"
   }
  ]
 }

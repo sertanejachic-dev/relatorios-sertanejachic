@@ -1,28 +1,28 @@
 {
- "gerado_em": "2026-12-09T02:11:04Z",
+ "gerado_em": "2026-12-09T04:05:32Z",
  "carrosseis": {
-  "posts": 2,
-  "views": 54,
-  "alcance": 15,
-  "curtidas": 6,
+  "posts": 3,
+  "views": 70,
+  "alcance": 20,
+  "curtidas": 8,
   "comentarios": 0,
   "salvos": 0,
   "envios": 0,
-  "views_media": 27.0,
-  "engajamento": 11.1
+  "views_media": 23.3,
+  "engajamento": 11.4
  },
  "reels": {
-  "posts": 29,
-  "views_media": 80.7,
-  "alcance_media": 66.3,
+  "posts": 31,
+  "views_media": 96.0,
+  "alcance_media": 77.4,
   "salvos_media": 0.2,
-  "engajamento": 3.9
+  "engajamento": 3.6
  },
  "melhor": {
   "data": "21/11",
   "iso": "2026-11-21",
   "titulo": "Link da vitrine na bio.",
-  "views": 38,
+  "views": 39,
   "alcance": 9,
   "curtidas": 3,
   "comentarios": 0,
@@ -35,7 +35,7 @@
    "data": "21/11",
    "iso": "2026-11-21",
    "titulo": "Link da vitrine na bio.",
-   "views": 38,
+   "views": 39,
    "alcance": 9,
    "curtidas": 3,
    "comentarios": 0,
@@ -47,13 +47,25 @@
    "data": "07/12",
    "iso": "2026-12-07",
    "titulo": "Sua cozinha vive bagunçada? Separei 5 achados…",
-   "views": 16,
+   "views": 17,
    "alcance": 6,
    "curtidas": 3,
    "comentarios": 0,
    "salvos": 0,
    "envios": 0,
    "link": "https://www.instagram.com/p/Dgp2tVpjYtI/"
+  },
+  {
+   "data": "08/12",
+   "iso": "2026-12-08",
+   "titulo": "Sua casa já está pronta para o Natal? Separei 3…",
+   "views": 14,
+   "alcance": 5,
+   "curtidas": 2,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "link": "https://www.instagram.com/p/Dgsgy03Fwon/"
   }
  ]
 }

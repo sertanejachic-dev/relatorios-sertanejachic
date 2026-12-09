@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-09T04:02:39.911533+00:00",
+ "gerado_em": "2026-12-09T06:23:46.143145+00:00",
  "instagram": [
-  {
-   "data": "03/11",
-   "iso": "2026-11-03",
-   "nome": "Deixe seu Natal ainda mais encantador com",
-   "views": 9,
-   "abandono": 66.7,
-   "tempo": 4.5
-  },
   {
    "data": "04/11",
    "iso": "2026-11-04",
@@ -205,9 +197,9 @@
    "data": "03/12",
    "iso": "2026-12-03",
    "nome": "Mop giratório com balde de 14 litros, cesto",
-   "views": 62,
-   "abandono": 65.3,
-   "tempo": 6.6
+   "views": 65,
+   "abandono": 67.3,
+   "tempo": 6.4
   },
   {
    "data": "04/12",
@@ -229,49 +221,73 @@
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Kit com 6 peças: 4 facas, tesoura e",
-   "views": 87,
-   "abandono": 86.7,
+   "views": 88,
+   "abandono": 86.9,
    "tempo": 2.6
   },
   {
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Protetor de colchão impermeável na cor",
-   "views": 141,
-   "abandono": 76.7,
+   "views": 142,
+   "abandono": 76.9,
    "tempo": 3.3
   },
   {
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Pote organizador de geladeira com",
-   "views": 175,
-   "abandono": 75.4,
-   "tempo": 3.0
+   "views": 176,
+   "abandono": 75.6,
+   "tempo": 2.9
   },
   {
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Se minha avó não tivesse me contado, eu",
-   "views": 169,
-   "abandono": 72.1,
+   "views": 170,
+   "abandono": 72.3,
    "tempo": 4.2
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Tampa transparente para micro-ondas, com",
-   "views": 32,
-   "abandono": 82.1,
+   "views": 33,
+   "abandono": 79.3,
    "tempo": 3.4
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Air fryer Elgin Facilita Fry de 3,5 litros",
-   "views": 72,
-   "abandono": 76.6,
+   "views": 73,
+   "abandono": 76.9,
    "tempo": 2.6
+  },
+  {
+   "data": "08/12",
+   "iso": "2026-12-08",
+   "nome": "Gancho verde para pendurar guirlanda de",
+   "views": 691,
+   "abandono": 47.7,
+   "tempo": 7.3
+  },
+  {
+   "data": "08/12",
+   "iso": "2026-12-08",
+   "nome": "(sem legenda)",
+   "views": 6,
+   "abandono": 25.0,
+   "tempo": 5.5
+  },
+  {
+   "data": "08/12",
+   "iso": "2026-12-08",
+   "nome": "Banco baú estofado terracota: a tampa abre",
+   "views": 69,
+   "abandono": 68.3,
+   "tempo": 4.4
   }
  ],
  "tiktok": [
@@ -533,8 +549,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 69.0,
-  "ig_30d": 66.4,
+  "ig_7d": 61.5,
+  "ig_30d": 62.7,
   "tt_tempo_30d": 4.9
  }
 }

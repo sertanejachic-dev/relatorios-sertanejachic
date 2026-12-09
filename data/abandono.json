@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T02:06:39.669408+00:00",
+ "gerado_em": "2026-12-09T04:02:39.911533+00:00",
  "instagram": [
   {
    "data": "03/11",
@@ -276,14 +276,6 @@
  ],
  "tiktok": [
   {
-   "data": "03/11",
-   "iso": "2026-11-03",
-   "nome": "Deixe seu Natal ainda mais encantador com",
-   "views": 234,
-   "tempo": 1.5,
-   "completo": 0.0
-  },
-  {
    "data": "04/11",
    "iso": "2026-11-04",
    "nome": "Elegância e delicadeza em cada detalhe!",
@@ -432,7 +424,7 @@
    "iso": "2026-11-30",
    "nome": "Deixe sua casa ainda mais encantadora neste",
    "views": 165,
-   "tempo": 3.8,
+   "tempo": 4.5,
    "completo": 0.0
   },
   {
@@ -448,7 +440,7 @@
    "iso": "2026-12-02",
    "nome": "Prepare sucos, vitaminas, molhos e diversas",
    "views": 83,
-   "tempo": 8.6,
+   "tempo": 8.8,
    "completo": 0.0
   },
   {
@@ -463,7 +455,7 @@
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Mais organização e praticidade para o seu",
-   "views": 141,
+   "views": 143,
    "tempo": 4.6,
    "completo": 0.1
   },
@@ -471,7 +463,7 @@
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Elegância e charme em cada detalhe! O",
-   "views": 207,
+   "views": 209,
    "tempo": 5.7,
    "completo": 0.1
   },
@@ -479,8 +471,8 @@
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Churrasco perfeito começa com os utensílios",
-   "views": 170,
-   "tempo": 3.2,
+   "views": 172,
+   "tempo": 3.1,
    "completo": 0.1
   },
   {
@@ -503,30 +495,46 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 343,
-   "tempo": 5.3,
+   "views": 444,
+   "tempo": 5.0,
    "completo": 0.1
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "️ Mais praticidade e limpeza na sua",
-   "views": 84,
-   "tempo": 5.9,
+   "views": 96,
+   "tempo": 5.7,
    "completo": 0.1
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Air Fryer Elgin: praticidade e sabor para",
-   "views": 159,
-   "tempo": 3.2,
+   "views": 209,
+   "tempo": 3.1,
    "completo": 0.1
+  },
+  {
+   "data": "08/12",
+   "iso": "2026-12-08",
+   "nome": "Prendedor de Guirlanda Deixe sua decoração",
+   "views": 60,
+   "tempo": 4.9,
+   "completo": 0.0
+  },
+  {
+   "data": "08/12",
+   "iso": "2026-12-08",
+   "nome": "Banco Baú: beleza, praticidade e",
+   "views": 70,
+   "tempo": 3.2,
+   "completo": 0.0
   }
  ],
  "resumo": {
   "ig_7d": 69.0,
   "ig_30d": 66.4,
-  "tt_tempo_30d": 4.8
+  "tt_tempo_30d": 4.9
  }
 }

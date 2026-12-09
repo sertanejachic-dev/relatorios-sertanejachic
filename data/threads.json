@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T02:56:29Z",
+ "gerado_em": "2026-12-09T05:18:14Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
@@ -7,7 +7,7 @@
  },
  "perfil": {
   "views_7d": 1020,
-  "views_30d": 1083,
+  "views_30d": 1082,
   "curtidas_7d": 21,
   "curtidas_30d": 21,
   "respostas_7d": 1,
@@ -72,38 +72,73 @@
   }
  ],
  "ult7": {
-  "posts": 15,
-  "views": 179,
-  "curtidas": 13,
+  "posts": 19,
+  "views": 478,
+  "curtidas": 19,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 7.8
+  "engajamento": 4.4
  },
  "ult30": {
-  "posts": 34,
-  "views": 200,
-  "curtidas": 14,
+  "posts": 38,
+  "views": 499,
+  "curtidas": 21,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 7.5
+  "engajamento": 4.6
  },
  "texto30": {
-  "posts": 5,
-  "views": 54,
-  "curtidas": 5,
+  "posts": 8,
+  "views": 66,
+  "curtidas": 8,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 11.1
+  "engajamento": 13.6
  },
  "video30": {
-  "posts": 29,
-  "views": 146,
-  "curtidas": 9,
+  "posts": 30,
+  "views": 433,
+  "curtidas": 13,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 6.2
+  "engajamento": 3.2
  },
  "posts": [
+  {
+   "data": "08/12",
+   "tipo": "Texto",
+   "views": 3,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "08/12",
+   "tipo": "Vídeo",
+   "views": 280,
+   "curtidas": 4,
+   "respostas": 0
+  },
+  {
+   "data": "08/12",
+   "tipo": "Vídeo",
+   "views": 8,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "08/12",
+   "tipo": "Texto",
+   "views": 4,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "08/12",
+   "tipo": "Texto",
+   "views": 5,
+   "curtidas": 1,
+   "respostas": 0
+  },
   {
    "data": "07/12",
    "tipo": "Texto",
@@ -334,16 +369,22 @@
    "views": 0,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "data": "08/11",
-   "tipo": "Vídeo",
-   "views": 1,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
+  {
+   "ts": "2026-12-08T17:04:19-03:00",
+   "data": "08/12",
+   "hora": "17:04",
+   "tipo": "Vídeo",
+   "texto": "Gancho verde para pendurar guirlanda de Natal na porta:…",
+   "views": 280,
+   "curtidas": 4,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 1,
+   "link": "https://www.threads.com/@sertanejachic/post/Dgs0aKyx8NZ"
+  },
   {
    "ts": "2026-12-06T17:03:22-03:00",
    "data": "06/12",
@@ -395,22 +436,74 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DgnHN4ckn5l"
-  },
+  }
+ ],
+ "recentes": [
   {
-   "ts": "2026-12-07T13:08:40-03:00",
-   "data": "07/12",
-   "hora": "13:08",
+   "ts": "2026-12-08T18:57:36-03:00",
+   "data": "08/12",
+   "hora": "18:57",
    "tipo": "Texto",
-   "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a…",
-   "views": 13,
+   "texto": "Quem gosta de ver o produto funcionando antes de decidir…",
+   "views": 3,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dgp0sGtCKTL"
-  }
- ],
- "recentes": [
+   "link": "https://www.threads.com/@sertanejachic/post/DgtBahwiFj1"
+  },
+  {
+   "ts": "2026-12-08T17:04:19-03:00",
+   "data": "08/12",
+   "hora": "17:04",
+   "tipo": "Vídeo",
+   "texto": "Gancho verde para pendurar guirlanda de Natal na porta:…",
+   "views": 280,
+   "curtidas": 4,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 1,
+   "link": "https://www.threads.com/@sertanejachic/post/Dgs0aKyx8NZ"
+  },
+  {
+   "ts": "2026-12-08T14:12:53-03:00",
+   "data": "08/12",
+   "hora": "14:12",
+   "tipo": "Vídeo",
+   "texto": "Banco baú estofado terracota: a tampa abre e vira um baú,…",
+   "views": 8,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgsgygpSv6C"
+  },
+  {
+   "ts": "2026-12-08T13:04:37-03:00",
+   "data": "08/12",
+   "hora": "13:04",
+   "tipo": "Texto",
+   "texto": "Dica de organização: guarde cada pote junto com a própria…",
+   "views": 4,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgsZBJLDnVZ"
+  },
+  {
+   "ts": "2026-12-08T09:02:29-03:00",
+   "data": "08/12",
+   "hora": "09:02",
+   "tipo": "Texto",
+   "texto": "Bom dia, mulher que empreende! Começar pequeno também é…",
+   "views": 5,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dgr9UG5jtvc"
+  },
   {
    "ts": "2026-12-07T18:59:15-03:00",
    "data": "07/12",
@@ -501,71 +594,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DgnqtTLhro4"
-  },
-  {
-   "ts": "2026-12-06T12:10:47-03:00",
-   "data": "06/12",
-   "hora": "12:10",
-   "tipo": "Texto",
-   "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de…",
-   "views": 23,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgnJQ9zDmzb"
-  },
-  {
-   "ts": "2026-12-06T11:53:03-03:00",
-   "data": "06/12",
-   "hora": "11:53",
-   "tipo": "Vídeo",
-   "texto": "✨ Permanganato de Sódio ✨ Um produto químico de ação…",
-   "views": 22,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgnHN4ckn5l"
-  },
-  {
-   "ts": "2026-12-05T18:10:22-03:00",
-   "data": "05/12",
-   "hora": "18:10",
-   "tipo": "Vídeo",
-   "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
-   "views": 13,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DglNH3rklTM"
-  },
-  {
-   "ts": "2026-12-05T11:13:44-03:00",
-   "data": "05/12",
-   "hora": "11:13",
-   "tipo": "Vídeo",
-   "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
-   "views": 24,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dgkc-EfEtRv"
-  },
-  {
-   "ts": "2026-12-04T17:15:13-03:00",
-   "data": "04/12",
-   "hora": "17:15",
-   "tipo": "Vídeo",
-   "texto": "✨ Mais organização e praticidade para o seu dia a dia! Com…",
-   "views": 11,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgiigZkkjsX"
   }
  ]
 }

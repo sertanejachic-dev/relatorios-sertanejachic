@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-09T22:52:42.284844+00:00",
+ "gerado_em": "2026-12-10T00:51:55.721087+00:00",
  "instagram": [
-  {
-   "data": "04/11",
-   "iso": "2026-11-04",
-   "nome": "“Elegância e delicadeza em cada detalhe! O",
-   "views": 9,
-   "abandono": 75.0,
-   "tempo": 16.1
-  },
   {
    "data": "05/11",
    "iso": "2026-11-05",
@@ -269,8 +261,8 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Gancho verde para pendurar guirlanda de",
-   "views": 1403,
-   "abandono": 46.5,
+   "views": 1857,
+   "abandono": 47.1,
    "tempo": 7.4
   },
   {
@@ -285,9 +277,25 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco baú estofado terracota: a tampa abre",
-   "views": 123,
-   "abandono": 69.2,
-   "tempo": 4.7
+   "views": 124,
+   "abandono": 69.4,
+   "tempo": 4.6
+  },
+  {
+   "data": "09/12",
+   "iso": "2026-12-09",
+   "nome": "Porta-temperos giratório com potes de vidro",
+   "views": 20,
+   "abandono": 55.0,
+   "tempo": 2.4
+  },
+  {
+   "data": "09/12",
+   "iso": "2026-12-09",
+   "nome": "Por que ninguém está falando disso? Panela",
+   "views": 11,
+   "abandono": 80.0,
+   "tempo": 3.0
   }
  ],
  "tiktok": [
@@ -549,8 +557,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 57.5,
-  "ig_30d": 59.9,
+  "ig_7d": 56.3,
+  "ig_30d": 58.8,
   "tt_tempo_30d": 4.9
  }
 }

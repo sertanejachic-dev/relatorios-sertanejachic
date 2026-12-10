@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-10T00:57:35Z",
+ "gerado_em": "2026-12-10T03:27:25Z",
  "carrosseis": {
-  "posts": 3,
-  "views": 71,
-  "alcance": 20,
-  "curtidas": 8,
+  "posts": 4,
+  "views": 87,
+  "alcance": 25,
+  "curtidas": 10,
   "comentarios": 0,
   "salvos": 0,
   "envios": 0,
-  "views_media": 23.7,
-  "engajamento": 11.3
+  "views_media": 21.8,
+  "engajamento": 11.5
  },
  "reels": {
-  "posts": 31,
-  "views_media": 140.1,
-  "alcance_media": 113.7,
+  "posts": 32,
+  "views_media": 132.1,
+  "alcance_media": 106.9,
   "salvos_media": 0.3,
-  "engajamento": 2.7
+  "engajamento": 2.8
  },
  "melhor": {
   "data": "21/11",
@@ -66,6 +66,18 @@
    "salvos": 0,
    "envios": 0,
    "link": "https://www.instagram.com/p/Dgsgy03Fwon/"
+  },
+  {
+   "data": "09/12",
+   "iso": "2026-12-09",
+   "titulo": "A limpeza da casa cansa você? Separei 4 achados…",
+   "views": 16,
+   "alcance": 5,
+   "curtidas": 2,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "link": "https://www.instagram.com/p/Dgu3DB8jU45/"
   }
  ]
 }

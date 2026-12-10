@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T05:27:29.194832+00:00",
+ "gerado_em": "2026-12-10T07:23:34.970205+00:00",
  "instagram": [
   {
    "data": "05/11",
@@ -261,7 +261,7 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Gancho verde para pendurar guirlanda de",
-   "views": 1857,
+   "views": 1859,
    "abandono": 47.1,
    "tempo": 7.4
   },
@@ -285,17 +285,17 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Porta-temperos giratório com potes de vidro",
-   "views": 20,
-   "abandono": 55.0,
-   "tempo": 2.4
+   "views": 53,
+   "abandono": 75.0,
+   "tempo": 2.7
   },
   {
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Por que ninguém está falando disso? Panela",
-   "views": 11,
-   "abandono": 80.0,
-   "tempo": 3.0
+   "views": 12,
+   "abandono": 81.8,
+   "tempo": 3.5
   }
  ],
  "tiktok": [
@@ -423,7 +423,7 @@
    "data": "28/11",
    "iso": "2026-11-28",
    "nome": "Organizador de talheres com 5 divisórias,",
-   "views": 121,
+   "views": 122,
    "tempo": 1.7,
    "completo": 0.0
   },
@@ -479,7 +479,7 @@
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Elegância e charme em cada detalhe! O",
-   "views": 215,
+   "views": 216,
    "tempo": 5.6,
    "completo": 0.1
   },
@@ -511,8 +511,8 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 544,
-   "tempo": 5.1,
+   "views": 547,
+   "tempo": 5.0,
    "completo": 0.1
   },
   {
@@ -527,9 +527,9 @@
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Air Fryer Elgin: praticidade e sabor para",
-   "views": 273,
+   "views": 280,
    "tempo": 3.1,
-   "completo": 0.1
+   "completo": 0.0
   },
   {
    "data": "08/12",
@@ -551,8 +551,8 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Organize sua cozinha com charme e",
-   "views": 54,
-   "tempo": 4.6,
+   "views": 60,
+   "tempo": 4.8,
    "completo": 0.1
   },
   {
@@ -565,8 +565,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 56.3,
-  "ig_30d": 58.9,
+  "ig_7d": 56.7,
+  "ig_30d": 59.1,
   "tt_tempo_30d": 4.9
  }
 }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T03:31:15Z",
+ "gerado_em": "2026-12-10T05:32:23Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
@@ -72,38 +72,73 @@
   }
  ],
  "ult7": {
-  "posts": 18,
-  "views": 515,
+  "posts": 23,
+  "views": 558,
   "curtidas": 20,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 4.3
+  "engajamento": 3.9
  },
  "ult30": {
-  "posts": 38,
-  "views": 543,
+  "posts": 42,
+  "views": 586,
   "curtidas": 22,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 4.4
+  "engajamento": 4.1
  },
  "texto30": {
-  "posts": 8,
-  "views": 66,
+  "posts": 11,
+  "views": 85,
   "curtidas": 8,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 13.6
+  "engajamento": 10.6
  },
  "video30": {
-  "posts": 30,
-  "views": 477,
+  "posts": 31,
+  "views": 501,
   "curtidas": 14,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 3.1
+  "engajamento": 3.0
  },
  "posts": [
+  {
+   "data": "09/12",
+   "tipo": "Texto",
+   "views": 14,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "09/12",
+   "tipo": "Vídeo",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "09/12",
+   "tipo": "Texto",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "09/12",
+   "tipo": "Vídeo",
+   "views": 21,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "09/12",
+   "tipo": "Texto",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "data": "08/12",
    "tipo": "Texto",
@@ -362,13 +397,6 @@
    "views": 0,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "data": "09/11",
-   "tipo": "Vídeo",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -439,6 +467,71 @@
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-09T19:12:35-03:00",
+   "data": "09/12",
+   "hora": "19:12",
+   "tipo": "Texto",
+   "texto": "Mulher que vende, cria ou presta serviço também precisa ser…",
+   "views": 14,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dgvn7x-lnr2"
+  },
+  {
+   "ts": "2026-12-09T17:04:11-03:00",
+   "data": "09/12",
+   "hora": "17:04",
+   "tipo": "Vídeo",
+   "texto": "Porta-temperos giratório com potes de vidro e tampas de…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgvZMVbhhwu"
+  },
+  {
+   "ts": "2026-12-09T13:46:24-03:00",
+   "data": "09/12",
+   "hora": "13:46",
+   "tipo": "Texto",
+   "texto": "Decoração sem gastar muito: mude de lugar os objetos que…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgvCmm7Dj7S"
+  },
+  {
+   "ts": "2026-12-09T11:03:10-03:00",
+   "data": "09/12",
+   "hora": "11:03",
+   "tipo": "Vídeo",
+   "texto": "Panela elétrica de arroz Mondial Bianca Rice 5: cozinha…",
+   "views": 21,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dguv367RS6m"
+  },
+  {
+   "ts": "2026-12-09T09:37:06-03:00",
+   "data": "09/12",
+   "hora": "09:37",
+   "tipo": "Texto",
+   "texto": "Bom dia! Casa arrumada começa com um gesto pequeno: guardar…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgumEOLAmlQ"
+  },
   {
    "ts": "2026-12-08T18:57:36-03:00",
    "data": "08/12",
@@ -529,71 +622,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DgqVy-yuqjX"
-  },
-  {
-   "ts": "2026-12-07T13:08:40-03:00",
-   "data": "07/12",
-   "hora": "13:08",
-   "tipo": "Texto",
-   "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a…",
-   "views": 13,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dgp0sGtCKTL"
-  },
-  {
-   "ts": "2026-12-07T11:10:12-03:00",
-   "data": "07/12",
-   "hora": "11:10",
-   "tipo": "Vídeo",
-   "texto": "Air fryer Elgin Facilita Fry de 3,5 litros e 1.400 W, com…",
-   "views": 4,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgpmsCkBkGr"
-  },
-  {
-   "ts": "2026-12-07T08:59:23-03:00",
-   "data": "07/12",
-   "hora": "08:59",
-   "tipo": "Texto",
-   "texto": "Bom dia! Segunda-feira começou. Qual cômodo você quer…",
-   "views": 4,
-   "curtidas": 1,
-   "respostas": 1,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgpYKSJiKO2"
-  },
-  {
-   "ts": "2026-12-06T18:49:16-03:00",
-   "data": "06/12",
-   "hora": "18:49",
-   "tipo": "Texto",
-   "texto": "Domingo à noite pede casa em ordem para começar a semana.…",
-   "views": 8,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dgn24AUCM8B"
-  },
-  {
-   "ts": "2026-12-06T17:03:22-03:00",
-   "data": "06/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 27,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgnqtTLhro4"
   }
  ]
 }

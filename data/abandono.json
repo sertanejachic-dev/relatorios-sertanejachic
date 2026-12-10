@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T13:16:51.018853+00:00",
+ "gerado_em": "2026-12-10T15:26:56.950953+00:00",
  "instagram": [
   {
    "data": "05/11",
@@ -261,8 +261,8 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Gancho verde para pendurar guirlanda de",
-   "views": 1859,
-   "abandono": 47.1,
+   "views": 1861,
+   "abandono": 47.2,
    "tempo": 7.4
   },
   {
@@ -285,16 +285,16 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Porta-temperos giratório com potes de vidro",
-   "views": 53,
-   "abandono": 75.0,
-   "tempo": 2.7
+   "views": 118,
+   "abandono": 70.4,
+   "tempo": 3.0
   },
   {
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Por que ninguém está falando disso? Panela",
-   "views": 12,
-   "abandono": 81.8,
+   "views": 14,
+   "abandono": 76.9,
    "tempo": 3.5
   }
  ],
@@ -359,7 +359,7 @@
    "data": "18/11",
    "iso": "2026-11-18",
    "nome": "O rodinho de pia é perfeito para remover a",
-   "views": 81,
+   "views": 82,
    "tempo": 2.5,
    "completo": 0.0
   },
@@ -455,7 +455,7 @@
    "data": "02/12",
    "iso": "2026-12-02",
    "nome": "Prepare sucos, vitaminas, molhos e diversas",
-   "views": 86,
+   "views": 87,
    "tempo": 8.8,
    "completo": 0.0
   },
@@ -471,7 +471,7 @@
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Mais organização e praticidade para o seu",
-   "views": 149,
+   "views": 150,
    "tempo": 4.5,
    "completo": 0.1
   },
@@ -487,7 +487,7 @@
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Churrasco perfeito começa com os utensílios",
-   "views": 191,
+   "views": 193,
    "tempo": 3.1,
    "completo": 0.1
   },
@@ -511,7 +511,7 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 553,
+   "views": 562,
    "tempo": 5.0,
    "completo": 0.1
   },
@@ -527,7 +527,7 @@
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Air Fryer Elgin: praticidade e sabor para",
-   "views": 284,
+   "views": 297,
    "tempo": 3.1,
    "completo": 0.0
   },
@@ -543,7 +543,7 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco Baú: beleza, praticidade e",
-   "views": 92,
+   "views": 96,
    "tempo": 3.3,
    "completo": 0.0
   },
@@ -551,8 +551,8 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Organize sua cozinha com charme e",
-   "views": 66,
-   "tempo": 5.4,
+   "views": 67,
+   "tempo": 5.2,
    "completo": 0.1
   },
   {
@@ -565,8 +565,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 56.7,
-  "ig_30d": 59.1,
+  "ig_7d": 56.9,
+  "ig_30d": 59.2,
   "tt_tempo_30d": 4.9
  }
 }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T20:59:27Z",
+ "gerado_em": "2026-12-10T23:02:35Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
@@ -73,49 +73,49 @@
  ],
  "ult7": {
   "posts": 23,
-  "views": 558,
-  "curtidas": 20,
-  "respostas": 1,
-  "reposts": 0,
-  "engajamento": 3.9
- },
- "ult30": {
-  "posts": 42,
-  "views": 586,
+  "views": 562,
   "curtidas": 22,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 4.1
+  "engajamento": 4.3
+ },
+ "ult30": {
+  "posts": 42,
+  "views": 590,
+  "curtidas": 24,
+  "respostas": 1,
+  "reposts": 0,
+  "engajamento": 4.4
  },
  "texto30": {
   "posts": 11,
-  "views": 85,
-  "curtidas": 8,
+  "views": 88,
+  "curtidas": 9,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 10.6
+  "engajamento": 11.4
  },
  "video30": {
   "posts": 31,
-  "views": 501,
-  "curtidas": 14,
+  "views": 502,
+  "curtidas": 15,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 3.0
+  "engajamento": 3.2
  },
  "posts": [
   {
    "data": "09/12",
    "tipo": "Texto",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "respostas": 0
   },
   {
    "data": "09/12",
    "tipo": "Vídeo",
-   "views": 3,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -135,8 +135,8 @@
   {
    "data": "09/12",
    "tipo": "Texto",
-   "views": 2,
-   "curtidas": 0,
+   "views": 3,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -473,7 +473,7 @@
    "hora": "19:12",
    "tipo": "Texto",
    "texto": "Mulher que vende, cria ou presta serviço também precisa ser…",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -486,8 +486,8 @@
    "hora": "17:04",
    "tipo": "Vídeo",
    "texto": "Porta-temperos giratório com potes de vidro e tampas de…",
-   "views": 3,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -525,8 +525,8 @@
    "hora": "09:37",
    "tipo": "Texto",
    "texto": "Bom dia! Casa arrumada começa com um gesto pequeno: guardar…",
-   "views": 2,
-   "curtidas": 0,
+   "views": 3,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,

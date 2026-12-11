@@ -1,9 +1,9 @@
 {
- "fonte": "Leitura de 07/12/2026 mantida (TikTok, YouTube e Instagram); não relida em 10/12; horas do Metricool de 08/12/2026",
+ "fonte": "Leitura de 11/12/2026: TikTok e YouTube (Windsor); Instagram mantido de 07/12 (campos do Metricool não abriram hoje); horas do Metricool mantidas (picos 10h e 18h confirmados em 11/12)",
  "genero": {
   "tiktok": {
-   "f": 25,
-   "m": 74,
+   "f": 26,
+   "m": 73,
    "o": 1,
    "rotulo": "seguidores"
   },
@@ -14,8 +14,8 @@
    "rotulo": "seguidores"
   },
   "youtube": {
-   "f": 73,
-   "m": 27,
+   "f": 75,
+   "m": 25,
    "o": 0,
    "rotulo": "espectadores"
   }
@@ -24,23 +24,23 @@
   "tiktok": [
    [
     "18-24",
-    6.4
+    6.5
    ],
    [
     "25-34",
-    21.9
+    21.7
    ],
    [
     "35-44",
-    27.5
+    27.4
    ],
    [
     "45-54",
-    24.5
+    24.6
    ],
    [
     "55+",
-    19.7
+    19.8
    ]
   ],
   "instagram": [
@@ -72,31 +72,31 @@
   "youtube": [
    [
     "13-17",
-    11.4
+    12.4
    ],
    [
     "18-24",
-    3.3
+    2.2
    ],
    [
     "25-34",
-    20.1
+    18.8
    ],
    [
     "35-44",
-    22.0
+    20.2
    ],
    [
     "45-54",
-    9.3
+    10.1
    ],
    [
     "55-64",
-    15.8
+    15.5
    ],
    [
     "65+",
-    18.2
+    20.7
    ]
   ]
  },
@@ -136,19 +136,19 @@
   "youtube": [
    [
     "Brasil",
-    84.0
+    84.2
    ],
    [
     "Portugal",
-    5.0
+    8.5
    ],
    [
     "México",
-    2.3
+    1.4
    ],
    [
     "Indonésia",
-    1.6
+    1.0
    ]
   ]
  },
@@ -168,7 +168,7 @@
    ],
    [
     "Fortaleza",
-    2.1
+    2.0
    ],
    [
     "Belo Horizonte",
@@ -279,6 +279,6 @@
   ]
  },
  "horas_nota": "Instagram e YouTube: melhores horas do Metricool (08 a 14/12, Fortaleza): picos iguais aos de 07/12. TikTok: seguidores online por hora, fuso não informado.",
- "leitura": "Seguimos com TikTok 74% masculino e 35+; Instagram equilibrado e 68% com 45+; YouTube 73% feminino. Horas: Instagram 10h e 18h, YouTube 16h e 10h, TikTok 21h a 0h.",
- "nota": "Instagram: 223 seguidores com dado (amostra pequena); cidades iguais à leitura anterior (Metricool não tem esse campo). YouTube: países em % das views dos últimos 30 dias (Windsor); 11% dos espectadores têm 13 a 17 anos. Em 08/12 só as horas foram relidas; demais campos não mudaram."
+ "leitura": "TikTok segue 73% masculino e 35+; YouTube 75% feminino, com 12% de 13 a 17 anos; Instagram mantido da leitura de 07/12 (equilibrado, 45+).",
+ "nota": "TikTok e YouTube relidos em 11/12 no Windsor. YouTube: países em % das views de 11/11 a 11/12 (Portugal 8%). Instagram: idade, gênero e cidades mantidos de 07/12; horas mantidas, com picos de 10h e 18h confirmados no Metricool."
 }

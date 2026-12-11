@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T20:08:36.585253+00:00",
+ "gerado_em": "2026-12-11T21:47:59.278388+00:00",
  "instagram": [
   {
    "data": "06/11",
@@ -253,57 +253,57 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Gancho verde para pendurar guirlanda de",
-   "views": 1869,
-   "abandono": 47.2,
+   "views": 1871,
+   "abandono": 47.3,
    "tempo": 7.4
   },
   {
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "(sem legenda)",
-   "views": 9,
-   "abandono": 50.0,
-   "tempo": 4.3
+   "views": 10,
+   "abandono": 42.9,
+   "tempo": 4.4
   },
   {
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco baú estofado terracota: a tampa abre",
-   "views": 126,
-   "abandono": 70.0,
+   "views": 128,
+   "abandono": 70.3,
    "tempo": 4.5
   },
   {
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Porta-temperos giratório com potes de vidro",
-   "views": 121,
-   "abandono": 70.3,
+   "views": 122,
+   "abandono": 70.5,
    "tempo": 3.1
   },
   {
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Por que ninguém está falando disso? Panela",
-   "views": 16,
-   "abandono": 80.0,
+   "views": 17,
+   "abandono": 75.0,
    "tempo": 3.3
   },
   {
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Caminho de mesa de Natal com a estampa",
-   "views": 31,
-   "abandono": 42.3,
-   "tempo": 4.7
+   "views": 51,
+   "abandono": 63.0,
+   "tempo": 3.9
   },
   {
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Escuta esse barulho: é gelo sendo feito!",
-   "views": 119,
+   "views": 125,
    "abandono": 79.3,
-   "tempo": 2.7
+   "tempo": 2.8
   }
  ],
  "tiktok": [
@@ -456,23 +456,23 @@
    "iso": "2026-12-02",
    "nome": "Prepare sucos, vitaminas, molhos e diversas",
    "views": 87,
-   "tempo": 8.8,
+   "tempo": 6.7,
    "completo": 0.0
   },
   {
    "data": "03/12",
    "iso": "2026-12-03",
    "nome": "Com o Mop Rotatório, limpar a casa fica",
-   "views": 92,
-   "tempo": 3.8,
+   "views": 93,
+   "tempo": 3.0,
    "completo": 0.1
   },
   {
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Mais organização e praticidade para o seu",
-   "views": 154,
-   "tempo": 4.5,
+   "views": 160,
+   "tempo": 4.8,
    "completo": 0.1
   },
   {
@@ -487,7 +487,7 @@
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Churrasco perfeito começa com os utensílios",
-   "views": 201,
+   "views": 203,
    "tempo": 3.2,
    "completo": 0.1
   },
@@ -511,7 +511,7 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 594,
+   "views": 608,
    "tempo": 4.9,
    "completo": 0.1
   },
@@ -519,17 +519,17 @@
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "️ Mais praticidade e limpeza na sua",
-   "views": 98,
-   "tempo": 5.6,
+   "views": 99,
+   "tempo": 5.5,
    "completo": 0.1
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Air Fryer Elgin: praticidade e sabor para",
-   "views": 340,
+   "views": 364,
    "tempo": 3.1,
-   "completo": 0.1
+   "completo": 0.0
   },
   {
    "data": "08/12",
@@ -543,7 +543,7 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco Baú: beleza, praticidade e",
-   "views": 106,
+   "views": 111,
    "tempo": 3.6,
    "completo": 0.1
   },
@@ -559,7 +559,7 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Mais praticidade e sabor para o seu dia a",
-   "views": 70,
+   "views": 71,
    "tempo": 2.8,
    "completo": 0.0
   },
@@ -567,22 +567,22 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Deixe sua mesa ainda mais linda e",
-   "views": 40,
-   "tempo": 3.1,
+   "views": 58,
+   "tempo": 2.9,
    "completo": 0.0
   },
   {
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Gelo sempre à mão! ️ Com a máquina de gelo,",
-   "views": 77,
+   "views": 84,
    "tempo": 4.4,
    "completo": 0.1
   }
  ],
  "resumo": {
-  "ig_7d": 57.4,
-  "ig_30d": 59.9,
+  "ig_7d": 57.7,
+  "ig_30d": 60.1,
   "tt_tempo_30d": 4.7
  }
 }

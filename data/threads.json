@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T20:56:57Z",
+ "gerado_em": "2026-12-11T22:55:52Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
@@ -73,27 +73,27 @@
  ],
  "ult7": {
   "posts": 26,
-  "views": 566,
-  "curtidas": 22,
-  "respostas": 1,
-  "reposts": 0,
-  "engajamento": 4.2
- },
- "ult30": {
-  "posts": 47,
-  "views": 613,
-  "curtidas": 25,
+  "views": 570,
+  "curtidas": 23,
   "respostas": 1,
   "reposts": 0,
   "engajamento": 4.4
  },
- "texto30": {
-  "posts": 14,
-  "views": 94,
-  "curtidas": 9,
+ "ult30": {
+  "posts": 47,
+  "views": 617,
+  "curtidas": 26,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 10.6
+  "engajamento": 4.5
+ },
+ "texto30": {
+  "posts": 14,
+  "views": 98,
+  "curtidas": 10,
+  "respostas": 1,
+  "reposts": 0,
+  "engajamento": 11.2
  },
  "video30": {
   "posts": 33,
@@ -107,8 +107,8 @@
   {
    "data": "10/12",
    "tipo": "Texto",
-   "views": 0,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -508,8 +508,8 @@
    "hora": "19:19",
    "tipo": "Texto",
    "texto": "Casa, cozinha, decoração e organização reunidas num lugar…",
-   "views": 0,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,

@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-10T23:02:35Z",
+ "gerado_em": "2026-12-11T01:02:20Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
   "d7": 0
  },
  "perfil": {
-  "views_7d": 1135,
-  "views_30d": 1198,
-  "curtidas_7d": 19,
-  "curtidas_30d": 19,
+  "views_7d": 1168,
+  "views_30d": 1231,
+  "curtidas_7d": 23,
+  "curtidas_30d": 23,
   "respostas_7d": 1,
   "respostas_30d": 1
  },
  "serie": [
-  {
-   "data": "26/11",
-   "views": 1
-  },
   {
    "data": "27/11",
    "views": 0
@@ -69,41 +65,80 @@
   {
    "data": "09/12",
    "views": 78
+  },
+  {
+   "data": "10/12",
+   "views": 33
   }
  ],
  "ult7": {
-  "posts": 23,
-  "views": 562,
-  "curtidas": 22,
+  "posts": 28,
+  "views": 581,
+  "curtidas": 23,
   "respostas": 1,
   "reposts": 0,
   "engajamento": 4.3
  },
  "ult30": {
-  "posts": 42,
-  "views": 590,
-  "curtidas": 24,
+  "posts": 47,
+  "views": 609,
+  "curtidas": 25,
   "respostas": 1,
   "reposts": 0,
   "engajamento": 4.4
  },
  "texto30": {
-  "posts": 11,
-  "views": 88,
+  "posts": 14,
+  "views": 94,
   "curtidas": 9,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 11.4
+  "engajamento": 10.6
  },
  "video30": {
-  "posts": 31,
-  "views": 502,
-  "curtidas": 15,
+  "posts": 33,
+  "views": 515,
+  "curtidas": 16,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 3.2
+  "engajamento": 3.3
  },
  "posts": [
+  {
+   "data": "10/12",
+   "tipo": "Texto",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "10/12",
+   "tipo": "Vídeo",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "10/12",
+   "tipo": "Texto",
+   "views": 5,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "10/12",
+   "tipo": "Vídeo",
+   "views": 10,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "data": "10/12",
+   "tipo": "Texto",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "data": "09/12",
    "tipo": "Texto",
@@ -468,6 +503,71 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-10T19:19:15-03:00",
+   "data": "10/12",
+   "hora": "19:19",
+   "tipo": "Texto",
+   "texto": "Casa, cozinha, decoração e organização reunidas num lugar…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgyNfXqDNaV"
+  },
+  {
+   "ts": "2026-12-10T17:05:24-03:00",
+   "data": "10/12",
+   "hora": "17:05",
+   "tipo": "Vídeo",
+   "texto": "Caminho de mesa de Natal com a estampa Feliz Natal e…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dgx-ICySHc8"
+  },
+  {
+   "ts": "2026-12-10T13:40:54-03:00",
+   "data": "10/12",
+   "hora": "13:40",
+   "tipo": "Texto",
+   "texto": "Limpeza do dia a dia rende mais quando o que você usa mais…",
+   "views": 5,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgxmxNHjTFI"
+  },
+  {
+   "ts": "2026-12-10T11:03:52-03:00",
+   "data": "10/12",
+   "hora": "11:03",
+   "tipo": "Vídeo",
+   "texto": "Escuta esse barulho: é gelo sendo feito! Máquina de gelo…",
+   "views": 10,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgxUvvKBHdF"
+  },
+  {
+   "ts": "2026-12-10T09:34:45-03:00",
+   "data": "10/12",
+   "hora": "09:34",
+   "tipo": "Texto",
+   "texto": "Quem somos: a Sertaneja Chic reúne achadinhos para casa,…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgxKl6cgiGC"
+  },
+  {
    "ts": "2026-12-09T19:12:35-03:00",
    "data": "09/12",
    "hora": "19:12",
@@ -557,71 +657,6 @@
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dgs0aKyx8NZ"
-  },
-  {
-   "ts": "2026-12-08T14:12:53-03:00",
-   "data": "08/12",
-   "hora": "14:12",
-   "tipo": "Vídeo",
-   "texto": "Banco baú estofado terracota: a tampa abre e vira um baú,…",
-   "views": 8,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgsgygpSv6C"
-  },
-  {
-   "ts": "2026-12-08T13:04:37-03:00",
-   "data": "08/12",
-   "hora": "13:04",
-   "tipo": "Texto",
-   "texto": "Dica de organização: guarde cada pote junto com a própria…",
-   "views": 4,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgsZBJLDnVZ"
-  },
-  {
-   "ts": "2026-12-08T09:02:29-03:00",
-   "data": "08/12",
-   "hora": "09:02",
-   "tipo": "Texto",
-   "texto": "Bom dia, mulher que empreende! Começar pequeno também é…",
-   "views": 5,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dgr9UG5jtvc"
-  },
-  {
-   "ts": "2026-12-07T18:59:15-03:00",
-   "data": "07/12",
-   "hora": "18:59",
-   "tipo": "Texto",
-   "texto": "Você já conhece a vitrine da Sertaneja Chic? Reuni ali os…",
-   "views": 6,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgqcznHjgY5"
-  },
-  {
-   "ts": "2026-12-07T17:58:20-03:00",
-   "data": "07/12",
-   "hora": "17:58",
-   "tipo": "Vídeo",
-   "texto": "Tampa transparente para micro-ondas, com alça e respiro…",
-   "views": 8,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgqVy-yuqjX"
   }
  ]
 }

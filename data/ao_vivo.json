@@ -1,0 +1,63 @@
+{
+ "gerado_em": "2026-12-11T23:10:56.350180+00:00",
+ "fontes": [
+  "TikTok",
+  "Instagram",
+  "views dos vídeos"
+ ],
+ "erros": [],
+ "followers": {
+  "tiktok": {
+   "now": 2085,
+   "d1": 0,
+   "d7": -2
+  },
+  "instagram": {
+   "now": 224,
+   "d1": 0,
+   "d7": 1
+  }
+ },
+ "videos": [
+  {
+   "nome": "Tampa de micro-ondas",
+   "data": "07/12",
+   "tiktok": 99
+  },
+  {
+   "nome": "Banco baú",
+   "data": "08/12",
+   "tiktok": 112,
+   "instagram": 128
+  },
+  {
+   "nome": "Gancho de guirlanda",
+   "data": "08/12",
+   "tiktok": 67
+  },
+  {
+   "nome": "Panela de arroz",
+   "data": "09/12",
+   "tiktok": 71,
+   "instagram": 17
+  },
+  {
+   "nome": "Porta-temperos",
+   "data": "09/12",
+   "tiktok": 77,
+   "instagram": 122
+  },
+  {
+   "nome": "Máquina de gelo",
+   "data": "10/12",
+   "tiktok": 86,
+   "instagram": 125
+  },
+  {
+   "nome": "Caminho de mesa de Natal",
+   "data": "10/12",
+   "tiktok": 59,
+   "instagram": 51
+  }
+ ]
+}

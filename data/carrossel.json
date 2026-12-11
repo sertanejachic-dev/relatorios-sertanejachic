@@ -1,21 +1,21 @@
 {
- "gerado_em": "2026-12-11T21:50:30Z",
+ "gerado_em": "2026-12-11T23:11:23Z",
  "carrosseis": {
   "posts": 5,
-  "views": 114,
-  "alcance": 31,
+  "views": 125,
+  "alcance": 32,
   "curtidas": 13,
   "comentarios": 2,
   "salvos": 1,
   "envios": 0,
-  "views_media": 22.8,
-  "engajamento": 14.0
+  "views_media": 25.0,
+  "engajamento": 12.8
  },
  "reels": {
   "posts": 34,
-  "views_media": 133.2,
-  "alcance_media": 107.7,
-  "salvos_media": 0.4,
+  "views_media": 133.8,
+  "alcance_media": 108.0,
+  "salvos_media": 0.3,
   "engajamento": 2.8
  },
  "melhor": {
@@ -59,7 +59,7 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "titulo": "Sua casa já está pronta para o Natal? Separei 3…",
-   "views": 18,
+   "views": 22,
    "alcance": 6,
    "curtidas": 2,
    "comentarios": 0,
@@ -71,7 +71,7 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "titulo": "A limpeza da casa cansa você? Separei 4 achados…",
-   "views": 23,
+   "views": 26,
    "alcance": 6,
    "curtidas": 2,
    "comentarios": 0,
@@ -83,8 +83,8 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "titulo": "Qual eletro falta na sua cozinha? Separei 4…",
-   "views": 13,
-   "alcance": 4,
+   "views": 17,
+   "alcance": 5,
    "curtidas": 3,
    "comentarios": 2,
    "salvos": 1,

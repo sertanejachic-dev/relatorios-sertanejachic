@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-10T23:54:37Z",
+ "gerado_em": "2026-12-11T02:34:28Z",
  "carrosseis": {
-  "posts": 4,
-  "views": 93,
-  "alcance": 26,
-  "curtidas": 10,
-  "comentarios": 0,
-  "salvos": 0,
+  "posts": 5,
+  "views": 103,
+  "alcance": 28,
+  "curtidas": 12,
+  "comentarios": 2,
+  "salvos": 1,
   "envios": 0,
-  "views_media": 23.2,
-  "engajamento": 10.8
+  "views_media": 20.6,
+  "engajamento": 14.6
  },
  "reels": {
-  "posts": 32,
-  "views_media": 135.5,
-  "alcance_media": 109.6,
+  "posts": 34,
+  "views_media": 130.8,
+  "alcance_media": 106.1,
   "salvos_media": 0.4,
-  "engajamento": 2.8
+  "engajamento": 2.9
  },
  "melhor": {
   "data": "21/11",
@@ -78,6 +78,18 @@
    "salvos": 0,
    "envios": 0,
    "link": "https://www.instagram.com/p/Dgu3DB8jU45/"
+  },
+  {
+   "data": "10/12",
+   "iso": "2026-12-10",
+   "titulo": "Qual eletro falta na sua cozinha? Separei 4…",
+   "views": 10,
+   "alcance": 2,
+   "curtidas": 2,
+   "comentarios": 2,
+   "salvos": 1,
+   "envios": 0,
+   "link": "https://www.instagram.com/p/DgxcICiDSpr/"
   }
  ]
 }

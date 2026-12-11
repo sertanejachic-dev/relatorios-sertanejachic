@@ -19,12 +19,22 @@ async function raw(p) {
 const arquivo = raw;
 ipcMain.handle('token:set', (_e, t) => { fs.writeFileSync(cfgFile(), safeStorage.encryptString(t.trim())); return true; });
 const hojeStr = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
-ipcMain.handle('geradoEm', async () => { try { return (await raw('relatorios/' + hojeStr() + '.json')).gerado_em || ''; } catch { return ''; } });
+const API = 'https://api.github.com/repos/' + REPO;
+const cab = t => ({ Authorization: 'Bearer ' + t, Accept: 'application/vnd.github+json', 'User-Agent': 'sertaneja-painel' });
 ipcMain.handle('disparar', async () => {
   const t = getToken(); if (!t) return { ok: false, motivo: 'sem-token' };
-  const r = await fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/diario.yml/dispatches', { method: 'POST',
-    headers: { Authorization: 'Bearer ' + t, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json', 'User-Agent': 'sertaneja-painel' }, body: JSON.stringify({ ref: 'main' }) });
-  return r.status === 204 ? { ok: true } : { ok: false, motivo: 'http-' + r.status };
+  const desde = Date.now();
+  const r = await fetch(API + '/actions/workflows/atualizar.yml/dispatches', { method: 'POST',
+    headers: { ...cab(t), 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) });
+  return r.status === 204 ? { ok: true, desde } : { ok: false, motivo: 'http-' + r.status };
+});
+ipcMain.handle('status', async (_e, desde) => {
+  const t = getToken();
+  const r = await fetch(API + '/actions/workflows/atualizar.yml/runs?event=workflow_dispatch&per_page=5', { headers: cab(t), cache: 'no-store' });
+  if (!r.ok) return { estado: 'erro', motivo: 'http-' + r.status };
+  const run = ((await r.json()).workflow_runs || []).find(x => Date.parse(x.created_at) >= desde - 20000);
+  if (!run) return { estado: 'aguardando' };
+  return run.status === 'completed' ? { estado: 'concluido', ok: run.conclusion === 'success', conclusao: run.conclusion } : { estado: 'andando' };
 });
 ipcMain.handle('token:has', () => !!getToken());
 ipcMain.handle('dados', async () => {
@@ -41,6 +51,8 @@ ipcMain.handle('dados', async () => {
     audiencia: await tentar('data/audiencia.json'),
     cliques: await tentar('data/cliques.json'),
     abandono: await tentar('data/abandono.json'),
+    aoVivo: await tentar('data/ao_vivo.json'),
+    atualizadoEm: ((await tentar('data/atualizado.json')) || {}).gerado_em,
     threads: await tentar('data/threads.json'),
     thAgenda: await tentar('data/threads_agenda.json'),
     thPostados: await tentar('data/threads_postados.json'),
@@ -57,7 +69,7 @@ ipcMain.handle('dados', async () => {
   };
 });
 app.whenReady().then(() => {
-  const w = new BrowserWindow({ width: 1280, height: 860, title: 'Sertaneja Chic Painel',
+  const w = new BrowserWindow({ width: 1280, height: 860, title: 'Sertaneja Chic Painel', icon: path.join(__dirname, 'src', 'icon.png'), autoHideMenuBar: true,
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, nodeIntegration: false } });
   w.setMenuBarVisibility(false);
   w.loadFile(path.join(__dirname, 'src', 'index.html'));

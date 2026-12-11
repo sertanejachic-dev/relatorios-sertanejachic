@@ -11,7 +11,17 @@ function linha(pontos, rot) {
   const pts = pontos.map((v, i) => `${(i / Math.max(pontos.length - 1, 1)) * (w - 20) + 10},${h - 10 - (v / max) * (h - 30)}`).join(' ');
   return `<svg viewBox="0 0 ${w} ${h}"><polyline fill="none" stroke="#b5651d" stroke-width="2.5" points="${pts}"/></svg><div class="mut">${esc(rot)} · máx ${fmt(max)}</div>`;
 }
-function ultimo() { return D.relatorios[D.relatorios.length - 1] || {}; }
+function ultimo() {
+  const r = D.relatorios[D.relatorios.length - 1] || {}, v = D.aoVivo;
+  if (!v || !v.gerado_em) return r;
+  const dia = new Date(Date.parse(v.gerado_em) - 3 * 3600e3).toISOString().slice(0, 10).split('-').reverse().join('/');
+  if (dia !== r.date) return r;
+  const c = JSON.parse(JSON.stringify(r));
+  c.followers = Object.assign(c.followers || {}, v.followers || {});
+  (c.videos || []).forEach(x => { const y = (v.videos || []).find(z => z.nome === x.nome && z.data === x.data);
+    if (y) { if (y.tiktok != null) x.tiktok = y.tiktok; if (y.instagram != null) x.instagram = y.instagram; } });
+  return c;
+}
 const telas = {
   Views() {
     const r = ultimo(), f = { ...(r.followers || {}) };
@@ -159,14 +169,25 @@ const telas = {
     <p class="mut">Vendas do TikTok Shop: planilha enviada por você. A Shopee Vídeo ainda é postada à mão.</p></div>`;
   }
 };
+const hora = iso => new Date(iso).toLocaleString('pt-BR', { timeZone: 'America/Fortaleza', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+function menu(abrir) {
+  $('#nav').classList.toggle('aberto', abrir); $('#veu').hidden = !abrir; $('#menu').setAttribute('aria-expanded', String(abrir));
+}
 function desenhar() {
-  $('#nav').innerHTML = abas.map(a => `<button class="${a === aba ? 'on' : ''}" data-a="${a}">${a}</button>`).join('');
-  $('#nav').querySelectorAll('button').forEach(b => b.onclick = () => { aba = b.dataset.a; desenhar(); });
-  $('#main').innerHTML = D ? telas[aba]() : '';
+  $('#nav').innerHTML = abas.map(x => `<button class="${x === aba ? 'on' : ''}" data-a="${x}">${x}</button>`).join('');
+  $('#nav').querySelectorAll('button').forEach(b => b.onclick = () => { aba = b.dataset.a; menu(false); desenhar(); window.scrollTo(0, 0); });
+  $('#main').innerHTML = D ? `<h2 class="aba">${esc(aba)}</h2>` + telas[aba]() : '';
+}
+$('#menu').onclick = () => menu(!$('#nav').classList.contains('aberto'));
+$('#veu').onclick = () => menu(false);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
+function rotulo() {
+  const t = D.atualizadoEm || (D.aoVivo && D.aoVivo.gerado_em);
+  return t ? 'Dados lidos em ' + hora(t) : 'Relatório de ' + (ultimo().date || '–');
 }
 async function carregar() {
   $('#main').innerHTML = '<p>Carregando…</p>';
-  try { D = await window.api.dados(); $('#quando').textContent = 'Atualizado ' + new Date(D.atualizado).toLocaleTimeString('pt-BR'); desenhar(); }
+  try { D = await window.api.dados(); $('#quando').textContent = rotulo(); desenhar(); }
   catch (e) { pedirToken(String(e.message)); }
 }
 function pedirToken(err) {
@@ -182,29 +203,33 @@ function guiaToken(motivo) {
   $('#ok').onclick = async () => { await window.api.setToken($('#tk').value); atualizar(); };
 }
 let ocupado = false;
+const dorme = ms => new Promise(f => setTimeout(f, ms));
 async function atualizar() {
-  if (ocupado) return; ocupado = true;
-  const bt = $('#atualizar'); bt.disabled = true;
+  if (ocupado) return; ocupado = true; menu(false);
+  const bt = $('#atualizar'); bt.disabled = true; bt.textContent = 'Pedindo…';
   try {
-    const antes = await window.api.geradoEm();
-    bt.textContent = 'Pedindo…';
     const r = await window.api.disparar();
     if (!r.ok) {
-      if (r.motivo === 'sem-token') return guiaToken('O app ainda não tem a chave do GitHub com permissão de gerar relatório.');
-      if (/http-(401|403|404)/.test(r.motivo)) return guiaToken('O GitHub recusou (' + r.motivo + '). A chave precisa de Actions: Read and write.');
-      $('#quando').textContent = 'Não consegui pedir (' + r.motivo + '). Mostrando o último relatório.'; return carregar();
+      if (r.motivo === 'sem-token' || /^http-(401|403|404)$/.test(r.motivo)) return guiaToken(r.motivo === 'sem-token' ? 'Este aparelho ainda não tem o token.' : 'O GitHub recusou o token (' + r.motivo + '). Gere um novo com as permissões abaixo.');
+      $('#quando').textContent = 'Não consegui pedir a atualização (' + r.motivo + ').'; return;
     }
     const ini = Date.now();
-    while (Date.now() - ini < 4 * 60e3) {
-      bt.textContent = 'Gerando… ' + Math.round((Date.now() - ini) / 1000) + 's';
-      await new Promise(f => setTimeout(f, 10000));
-      const agora = await window.api.geradoEm();
-      if (agora && agora !== antes) { await carregar(); $('#quando').textContent = 'Relatório novo gerado ' + new Date().toLocaleTimeString('pt-BR'); return; }
+    while (Date.now() - ini < 6 * 60e3) {
+      bt.textContent = 'Processando… ' + Math.round((Date.now() - ini) / 1000) + 's';
+      $('#quando').textContent = 'O GitHub está lendo TikTok, Instagram, Threads, Facebook e cliques. Leva de 1 a 3 minutos.';
+      await dorme(8000);
+      const s = await window.api.statusRun(r.desde);
+      if (s.estado === 'concluido') {
+        await carregar();
+        $('#quando').textContent = (s.ok ? 'Atualizado agora. ' : 'Terminou com aviso (' + s.conclusao + '). ') + rotulo();
+        return;
+      }
+      if (s.estado === 'erro') { $('#quando').textContent = 'Não consegui acompanhar (' + s.motivo + '); mostrando o que já está salvo.'; await carregar(); return; }
     }
-    await carregar(); $('#quando').textContent = 'Ainda gerando no GitHub; toque em Atualizar de novo em 1 minuto.';
+    await carregar(); $('#quando').textContent = 'Ainda processando no GitHub. Toque em Atualizar de novo em 1 minuto.';
   } catch (e) { $('#quando').textContent = 'Erro: ' + e.message; }
   finally { ocupado = false; bt.disabled = false; bt.textContent = 'Atualizar'; }
 }
 $('#atualizar').onclick = atualizar;
 carregar();
-setInterval(carregar, 15 * 60 * 1000);
+setInterval(() => { if (!ocupado) carregar(); }, 15 * 60 * 1000);

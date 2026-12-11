@@ -17,20 +17,36 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - run: npm install
       - run: npx cap add android
-      - name: Ícone e cores
+      - name: Ícone da logo e formato retrato 9:16
         run: |
           pip install pillow >/dev/null 2>&1 || true
           python3 - <<'PY'
-          from PIL import Image
-          import glob
+          from PIL import Image, ImageDraw
+          import os
           src=Image.open('../docs/icon-512.png').convert('RGBA')
-          sizes={'mdpi':48,'hdpi':72,'xhdpi':96,'xxhdpi':144,'xxxhdpi':192}
-          for d,s in sizes.items():
-              for n in ('ic_launcher.png','ic_launcher_round.png','ic_launcher_foreground.png'):
-                  for f in glob.glob(f'android/app/src/main/res/mipmap-{d}/{n}'):
-                      src.resize((s,s)).save(f)
+          cor=src.getpixel((6,6))[:3]
+          hexcor='#%02X%02X%02X'%cor
+          res='android/app/src/main/res'
+          dens={'mdpi':1,'hdpi':1.5,'xhdpi':2,'xxhdpi':3,'xxxhdpi':4}
+          for d,f in dens.items():
+              pasta=f'{res}/mipmap-{d}'; os.makedirs(pasta,exist_ok=True)
+              s=int(48*f)
+              src.resize((s,s),Image.LANCZOS).save(f'{pasta}/ic_launcher.png')
+              r=src.resize((s*4,s*4),Image.LANCZOS)
+              m=Image.new('L',(s*4,s*4),0); ImageDraw.Draw(m).ellipse((0,0,s*4-1,s*4-1),fill=255)
+              r.putalpha(m); r.resize((s,s),Image.LANCZOS).save(f'{pasta}/ic_launcher_round.png')
+              c=int(108*f); lado=int(c*0.72)
+              fg=Image.new('RGBA',(c,c),(0,0,0,0)); fg.paste(src.resize((lado,lado),Image.LANCZOS),((c-lado)//2,(c-lado)//2)); fg.save(f'{pasta}/ic_launcher_foreground.png')
+          os.makedirs(f'{res}/mipmap-anydpi-v26',exist_ok=True)
+          xml='<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n<background android:drawable="@color/ic_launcher_background"/>\n<foreground android:drawable="@mipmap/ic_launcher_foreground"/>\n</adaptive-icon>\n'
+          for n in ('ic_launcher.xml','ic_launcher_round.xml'): open(f'{res}/mipmap-anydpi-v26/{n}','w').write(xml)
+          os.makedirs(f'{res}/values',exist_ok=True)
+          open(f'{res}/values/ic_launcher_background.xml','w').write(f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n<color name="ic_launcher_background">{hexcor}</color>\n</resources>\n')
+          print('icone ok',hexcor)
           PY
-          rm -f android/app/src/main/res/mipmap-anydpi-v26/ic_launcher*.xml
+          # tela sempre em pé (formato 9:16)
+          sed -i '0,/<activity /s//<activity android:screenOrientation="portrait" /' android/app/src/main/AndroidManifest.xml
+          grep -n "screenOrientation\|icon" android/app/src/main/AndroidManifest.xml
       - name: Assinatura fixa e versão
         run: |
           mkdir -p ~/.android && cp debug.keystore ~/.android/debug.keystore

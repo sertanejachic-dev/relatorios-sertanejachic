@@ -6,17 +6,25 @@ async function arquivo(p){const url='https://raw.githubusercontent.com/'+REPO+'/
  if(!r.ok)throw new Error('GitHub '+r.status+' em '+p);return JSON.parse(await r.text())}
 const tentar=async p=>{try{return await arquivo(p)}catch{return null}};
 const hoje=()=>new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
+const API='https://api.github.com/repos/'+REPO;
+const cab=t=>({Authorization:'Bearer '+t,Accept:'application/vnd.github+json'});
 async function disparar(){const t=tk();if(!t)return{ok:false,motivo:'sem-token'};
- const r=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/diario.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main'})});
- return r.status===204?{ok:true}:{ok:false,motivo:'http-'+r.status}}
-async function geradoEm(){const r=await tentar('relatorios/'+hoje()+'.json');return r?(r.gerado_em||''):''}
-window.api={disparar,geradoEm,
+ const desde=Date.now();
+ const r=await fetch(API+'/actions/workflows/atualizar.yml/dispatches',{method:'POST',headers:{...cab(t),'Content-Type':'application/json'},body:JSON.stringify({ref:'main'})});
+ return r.status===204?{ok:true,desde}:{ok:false,motivo:'http-'+r.status}}
+async function statusRun(desde){const t=tk();
+ const r=await fetch(API+'/actions/workflows/atualizar.yml/runs?event=workflow_dispatch&per_page=5',{headers:cab(t),cache:'no-store'});
+ if(!r.ok)return{estado:'erro',motivo:'http-'+r.status};
+ const run=((await r.json()).workflow_runs||[]).find(x=>Date.parse(x.created_at)>=desde-20000);
+ if(!run)return{estado:'aguardando'};
+ return run.status==='completed'?{estado:'concluido',ok:run.conclusion==='success',conclusao:run.conclusion}:{estado:'andando'}}
+window.api={disparar,statusRun,
  setToken:async t=>{localStorage.setItem('tk',t.trim());return true},hasToken:async()=>!!tk(),
  dados:async()=>{const dias=[];for(let i=0;i<30;i++)dias.push(new Date(Date.now()-3*3600e3-i*864e5).toISOString().slice(0,10));
   const relatorios=(await Promise.all(dias.map(d=>tentar('relatorios/'+d+'.json')))).filter(Boolean).reverse();
   if(!relatorios.length)throw new Error('Nenhum relatório encontrado');
-  const [vendas,audiencia,cliques,abandono,threads,h1,h2,thAgenda,thPostados,agendaVideos,t1,i1,y1,t2,i2,y2]=await Promise.all(['data/vendas.json','data/audiencia.json','data/cliques.json','data/abandono.json','data/threads.json','data/threads_respondidos.json','data/threads_comentarios_vistos.json','data/threads_agenda.json','data/threads_postados.json','data/agenda_videos.json','data/tiktok_respondidos.json','data/instagram_respondidos.json','data/youtube_respondidos.json','data/tiktok_comentarios_vistos.json','data/instagram_comentarios_vistos.json','data/youtube_comentarios_vistos.json'].map(tentar));
-  return{relatorios,vendas,audiencia,cliques,abandono,threads,thAgenda,thPostados,agendaVideos,
+  const [vendas,audiencia,cliques,abandono,threads,h1,h2,thAgenda,thPostados,agendaVideos,t1,i1,y1,t2,i2,y2,aoVivo,marca]=await Promise.all(['data/vendas.json','data/audiencia.json','data/cliques.json','data/abandono.json','data/threads.json','data/threads_respondidos.json','data/threads_comentarios_vistos.json','data/threads_agenda.json','data/threads_postados.json','data/agenda_videos.json','data/tiktok_respondidos.json','data/instagram_respondidos.json','data/youtube_respondidos.json','data/tiktok_comentarios_vistos.json','data/instagram_comentarios_vistos.json','data/youtube_comentarios_vistos.json','data/ao_vivo.json','data/atualizado.json'].map(tentar));
+  return{relatorios,aoVivo,atualizadoEm:marca&&marca.gerado_em,vendas,audiencia,cliques,abandono,threads,thAgenda,thPostados,agendaVideos,
    respondidos:(t1||[]).map(x=>({...x,rede:'TikTok'})).concat((i1||[]).map(x=>({...x,rede:'Instagram'})),(y1||[]).map(x=>({...x,rede:'YouTube'})),(h1||[]).map(x=>({...x,rede:'Threads'}))),
    vistos:(t2||[]).concat(i2||[],y2||[],h2||[]),atualizado:new Date().toISOString()}}};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});

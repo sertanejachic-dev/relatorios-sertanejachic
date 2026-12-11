@@ -1,0 +1,77 @@
+name: Atualizar painel (botão Atualizar do app)
+
+# Acionado pelo botão "Atualizar" dos apps (Android e Windows).
+# Relê todas as fontes (Windsor, Meta, Worker) e grava só em data/*.json.
+# NÃO grava em relatorios/*.json, então NADA é enviado ao Telegram.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-painel
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ler TikTok e Instagram agora
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+        run: python3 ao_vivo.py
+
+      - name: Threads, retenção e carrosséis
+        continue-on-error: true
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+        run: |
+          python3 threads_dados.py || echo "Threads: falhou"
+          python3 abandono.py || echo "Retenção: falhou"
+          python3 carrossel_dados.py || echo "Carrosséis: falhou"
+
+      - name: Facebook
+        continue-on-error: true
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: |
+          python3 facebook_dados.py || echo "Facebook falhou"
+
+      - name: Cliques
+        continue-on-error: true
+        env:
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WORKER_SYNC_KEY: ${{ secrets.WORKER_SYNC_KEY }}
+        run: |
+          c7=$(curl -s -o c7.json -w "%{http_code}" -H "Authorization: Bearer $WORKER_SYNC_KEY" "$WORKER_URL/cliques?dias=7")
+          c30=$(curl -s -o c30.json -w "%{http_code}" -H "Authorization: Bearer $WORKER_SYNC_KEY" "$WORKER_URL/cliques?dias=30")
+          echo "HTTP $c7 / $c30"
+          if [ "$c7" = "200" ] && [ "$c30" = "200" ]; then
+          python3 - <<'PY'
+          import json
+          a=json.load(open('c7.json')); b=json.load(open('c30.json'))
+          out={"gerado_em":a["gerado_em"],"d7":{k:a[k] for k in ("total_cliques","por_origem","por_destino","por_dia")},
+               "d30":{k:b[k] for k in ("total_cliques","por_origem","por_destino","por_dia")}}
+          json.dump(out,open('data/cliques.json','w'),ensure_ascii=False,indent=1)
+          PY
+          fi
+          rm -f c7.json c30.json
+
+      - name: Marcar a hora da atualização
+        run: |
+          python3 - <<'PY'
+          import json, datetime
+          json.dump({"gerado_em": datetime.datetime.now(datetime.timezone.utc).isoformat()}, open('data/atualizado.json','w'))
+          PY
+
+      - name: Salvar no repositório (sem acionar o Telegram)
+        run: |
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add data/*.json
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          git commit -q -m "painel atualizado pelo app"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

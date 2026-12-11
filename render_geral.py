@@ -59,7 +59,7 @@ def main(src,out):
     for i,r in enumerate(resumo):
         yy=0.90-i*0.31
         ax.text(0.03,yy,["Destaque","Atenção","Ação de hoje"][i],fontsize=11,fontweight="bold",color=PINK,va="top",transform=ax.transAxes)
-        ax.text(0.20,yy,wrap(r,78),fontsize=11.5,color=INK,va="top",transform=ax.transAxes)
+        ax.text(0.20,yy,wrap(r,78).replace("$",r"\$"),fontsize=11.5,color=INK,va="top",transform=ax.transAxes)
 
     # 2 seguidores: sempre as 5 redes
     t,h=pos["seg"]; cw=0.90/5-0.012
@@ -77,7 +77,7 @@ def main(src,out):
     # 3 todos os vídeos desde o início
     ax=C("vid",f"Todos os vídeos desde {hist[-1]['data'] if hist else '–'} · views por rede ({NV} vídeos)")
     tot={k:sum((v.get(k) or 0) for v in hist) for k in ("tiktok","instagram","youtube")}
-    ax.text(0.03,1-(78/pos["vid"][1]),"   ".join(f"{NOME[k]} {num(tot[k])}" for k in tot)+f"   Total {num(sum(tot.values()))}",fontsize=10,color=MUTED,va="top",transform=ax.transAxes)
+    ax.text(0.03,0.95-(34/pos["vid"][1]),"   ".join(f"{NOME[k]} {num(tot[k])}" for k in tot)+f"   Total {num(sum(tot.values()))}",fontsize=10,color=MUTED,va="top",transform=ax.transAxes)
     mx=max([sum((v.get(k) or 0) for k in tot) for v in hist]+[1])
     top=pos["vid"][1]
     for i,v in enumerate(hist):

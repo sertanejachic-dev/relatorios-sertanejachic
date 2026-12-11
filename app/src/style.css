@@ -23,3 +23,20 @@ main,.card,.grid>*,.rw>*{min-width:0}
 @media(max-width:600px){header{padding:10px 12px;gap:8px}h1{font-size:16px;width:100%}nav{flex:1 1 100%;flex-wrap:wrap}nav button{padding:5px 9px;font-size:13px}main{padding:12px}.grid{grid-template-columns:1fr 1fr;gap:10px}.big{font-size:24px}.rn{width:96px;font-size:13px}.rf{width:40px}td,th{padding:5px 4px;font-size:13px}.card{padding:12px}}
 .ab .bar1{flex:1}.sub{margin:-4px 0 8px;font-size:12px}
 @media(max-width:600px){.ab .rn{width:110px}}
+
+/* menu escondido (três traços) */
+header{position:sticky;top:0;z-index:20;background:var(--bg);flex-wrap:nowrap;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px}
+header h1{flex:1;width:auto;font-size:17px}
+#menu{width:44px;height:40px;border:1px solid #8886;background:var(--card);border-radius:10px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}
+#menu span{display:block;width:22px;height:3px;border-radius:2px;background:var(--ink)}
+#atualizar{min-height:40px;font-weight:600;background:var(--ac);color:#fff;border-color:var(--ac)}#atualizar:disabled{opacity:.7}
+#quando{padding:6px 16px;font-size:12px;color:var(--mut);min-height:26px}
+nav#nav{position:fixed;top:0;left:0;bottom:0;width:min(280px,82vw);z-index:40;background:var(--card);box-shadow:2px 0 14px #0004;transform:translateX(-105%);transition:transform .2s;display:flex;flex-direction:column;flex:none;gap:2px;padding:calc(14px + env(safe-area-inset-top,0px)) 10px 14px;overflow-y:auto;flex-wrap:nowrap}
+nav#nav.aberto{transform:none}
+nav#nav button{width:100%;text-align:left;padding:13px 14px;font-size:15px;border:0;background:transparent;border-radius:10px}
+nav#nav button.on{background:var(--ac);color:#fff}
+#veu{position:fixed;inset:0;background:#0006;z-index:30}
+main h2.aba{font-size:20px;margin:0 0 12px}
+/* formato retrato 9:16 (celular) */
+@media(max-width:600px){main{padding:12px 12px 28px}.grid{grid-template-columns:1fr 1fr}.card{padding:14px}table{font-size:13px}}
+td,th{word-break:normal;overflow-wrap:normal}td:not(:first-child),th:not(:first-child){white-space:nowrap}

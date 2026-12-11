@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T13:11:25Z",
+ "gerado_em": "2026-12-11T15:23:43Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
@@ -73,15 +73,15 @@
  ],
  "ult7": {
   "posts": 26,
-  "views": 563,
+  "views": 566,
   "curtidas": 22,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 4.3
+  "engajamento": 4.2
  },
  "ult30": {
   "posts": 47,
-  "views": 610,
+  "views": 613,
   "curtidas": 25,
   "respostas": 1,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 33,
-  "views": 516,
+  "views": 519,
   "curtidas": 16,
   "respostas": 0,
   "reposts": 0,
@@ -128,7 +128,7 @@
   {
    "data": "10/12",
    "tipo": "Vídeo",
-   "views": 11,
+   "views": 14,
    "curtidas": 1,
    "respostas": 0
   },
@@ -547,7 +547,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Escuta esse barulho: é gelo sendo feito! Máquina de gelo…",
-   "views": 11,
+   "views": 14,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,

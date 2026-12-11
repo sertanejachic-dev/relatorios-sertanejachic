@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-11T05:25:07Z",
+ "gerado_em": "2026-12-11T07:27:44Z",
  "seguidores": {
   "now": 12,
   "d1": 0,
   "d7": 0
  },
  "perfil": {
-  "views_7d": 1163,
-  "views_30d": 1231,
+  "views_7d": 1164,
+  "views_30d": 1232,
   "curtidas_7d": 23,
   "curtidas_30d": 23,
   "respostas_7d": 1,
@@ -68,12 +68,12 @@
   },
   {
    "data": "10/12",
-   "views": 33
+   "views": 34
   }
  ],
  "ult7": {
   "posts": 26,
-  "views": 562,
+  "views": 563,
   "curtidas": 22,
   "respostas": 1,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 47,
-  "views": 609,
+  "views": 610,
   "curtidas": 25,
   "respostas": 1,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 33,
-  "views": 515,
+  "views": 516,
   "curtidas": 16,
   "respostas": 0,
   "reposts": 0,
@@ -128,7 +128,7 @@
   {
    "data": "10/12",
    "tipo": "Vídeo",
-   "views": 10,
+   "views": 11,
    "curtidas": 1,
    "respostas": 0
   },
@@ -547,7 +547,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Escuta esse barulho: é gelo sendo feito! Máquina de gelo…",
-   "views": 10,
+   "views": 11,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,

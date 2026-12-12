@@ -1,0 +1,273 @@
+{
+ "date": "12/12/2026",
+ "resumo": [
+  "Máquina de pão (resultado no 1º segundo) fez 305 views no IG e 486 no YouTube; guirlanda segue campeã com 1.873 no IG.",
+  "Vendas das 2 lojas: 26 pedidos, R$ 962,18, comissão R$ 60,93; planilha TikTok Shop é de 01/12, envie nova; Shopee vende outros produtos.",
+  "Panela de arroz repetiu o gancho proibido e fez 17 views no IG; hoje a escova de ventilador abre com resultado e pergunta A, B ou C."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2085,
+   "d1": 0,
+   "d7": -2
+  },
+  "instagram": {
+   "now": 224,
+   "d1": 0,
+   "d7": 0
+  },
+  "youtube": {
+   "now": 34,
+   "d1": 3,
+   "d7": 21
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Gancho de guirlanda",
+   "data": "08/12",
+   "tiktok": 67,
+   "instagram": 1873,
+   "youtube": 1532
+  },
+  {
+   "nome": "Panela de arroz",
+   "data": "09/12",
+   "tiktok": 72,
+   "instagram": 17,
+   "youtube": 778
+  },
+  {
+   "nome": "Porta-temperos",
+   "data": "09/12",
+   "tiktok": 77,
+   "instagram": 122,
+   "youtube": 1047
+  },
+  {
+   "nome": "Máquina de gelo",
+   "data": "10/12",
+   "tiktok": 94,
+   "instagram": 126,
+   "youtube": 513
+  },
+  {
+   "nome": "Caminho de mesa de Natal",
+   "data": "10/12",
+   "tiktok": 59,
+   "instagram": 51,
+   "youtube": 458
+  },
+  {
+   "nome": "Régua de tomadas",
+   "data": "11/12",
+   "tiktok": 45,
+   "instagram": 137,
+   "youtube": 695
+  },
+  {
+   "nome": "Máquina de pão",
+   "data": "11/12",
+   "tiktok": 68,
+   "instagram": 305,
+   "youtube": 486
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "03/12",
+   "views": 563
+  },
+  {
+   "d": "04/12",
+   "views": 2275
+  },
+  {
+   "d": "05/12",
+   "views": 2467
+  },
+  {
+   "d": "06/12",
+   "views": 2930
+  },
+  {
+   "d": "07/12",
+   "views": 1503
+  },
+  {
+   "d": "08/12",
+   "views": 2838
+  },
+  {
+   "d": "09/12",
+   "views": 1642
+  }
+ ],
+ "youtube_nota": "Leitura 12/12 ~06h50 (Fortaleza): TikTok, YouTube e IG (views) no Windsor, sem cache; IG, Pinterest, Facebook e agenda no Metricool. Defasado: YouTube diário e inscritos só até 09/12 (d1/d7 até 09/12); Pinterest até 09/12; Facebook até 11/12; TikTok 11/12 veio zerado (usei 12/12). Inspiração: ShortsIntel não abriu hoje, copiada de 11/12.",
+ "pinterest": {
+  "periodo": "03/12 a 09/12 (Pinterest atrasa 2 a 3 dias)",
+  "pins": 13,
+  "impressoes": 429,
+  "saves": 1,
+  "cliques": 44,
+  "saida": 4,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 18,
+    "saves": 0,
+    "cliques": 3
+   },
+   {
+    "nome": "Liquidificador",
+    "data": "02/12",
+    "impressoes": 13,
+    "saves": 0,
+    "cliques": 4
+   },
+   {
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 7,
+    "saves": 0,
+    "cliques": 1
+   }
+  ],
+  "nota": "Metricool 12/12: sem métricas de 10/12 e 11/12. Lista dos pins igual à de 11/12 (sem dado por pin). 3 seguidores, 0 novos."
+ },
+ "facebook": {
+  "periodo": "7 dias (05/12 a 11/12)",
+  "seguidores": {
+   "now": 15,
+   "d1": 1
+  },
+  "posts": 23,
+  "alcance": 5202,
+  "reacoes": 40,
+  "comentarios": 0,
+  "nota": "Metricool: dados até 11/12 (página nova, atraso de 1 a 3 dias); alcance = visualizações da página; 12/12 ainda sem dado."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "TikTok Shop + Shopee: 26 pedidos, R$ 962,18, comissão R$ 60,93; capa de colchão lidera e volta na agenda de 14/12.",
+ "destaque": "Máquina de pão (resultado no 1º segundo) fez 305 views no IG e 486 no YouTube; guirlanda segue campeã com 1.873 no IG.",
+ "alerta": "Vendas das 2 lojas: 26 pedidos, R$ 962,18, comissão R$ 60,93; planilha TikTok Shop é de 01/12, envie nova; Shopee vende outros produtos.",
+ "acao": "Panela de arroz repetiu o gancho proibido e fez 17 views no IG; hoje a escova de ventilador abre com resultado e pergunta A, B ou C.",
+ "agenda": [
+  "12/12 10:00 air fryer Elgin (YT)",
+  "12/12 11:00 air fryer Elgin (IG, Pinterest, Threads, Facebook)",
+  "12/12 12:00 carrossel: casa e cozinha",
+  "12/12 16:00 escova de ventilador (YT)",
+  "12/12 17:00 escova de ventilador (Pinterest, Threads)",
+  "12/12 18:30 escova de ventilador (IG, Facebook)",
+  "13/12 10:00 pastilha de máquina de lavar (YT)",
+  "13/12 11:00 pastilha de máquina de lavar (IG, Pinterest, Threads, Facebook)",
+  "13/12 12:00 carrossel: achados da semana"
+ ],
+ "influencers": [
+  {
+   "tema": "Achadinhos de cozinha",
+   "criador": "@coisaslegaisshop",
+   "views": "2,3 mi",
+   "gancho": "Hipótese (só pela descrição): utensílio de cozinha em uso logo no início, legenda só com hashtags de cozinha e achadinhos.",
+   "aplicar": "Nosso 15 s: utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+  },
+  {
+   "tema": "Máquina de lavar caseira no quintal",
+   "criador": "@servicobruto",
+   "views": "294,7 mil",
+   "gancho": "Hipótese (só pela descrição): a engenhoca já aparece pronta e funcionando, resultado antes da explicação.",
+   "aplicar": "15 s: mostrar a roupa limpa saindo da máquina no 1º segundo, texto de 4 a 6 palavras, pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "ShortsIntel não abriu em 12/12; hashtags e vídeos copiados do relatório de 11/12 (verificação de 11/12).",
+  "hashtags": [
+   {
+    "tag": "#gambiarra",
+    "views": "20,1 mi",
+    "cresc": "+10%"
+   },
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
+   },
+   {
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+   },
+   {
+    "tema": "Máquina de lavar caseira",
+    "criador": "@servicobruto",
+    "views": "294,7 mil",
+    "porque": "Hipótese: resultado visível logo no início; tema de limpeza de roupa.",
+    "ideia": "Nosso: 15 s, roupa limpa primeiro, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+   }
+  ],
+  "sugeridas": "#publi #natal #gambiarra #organizacaodecozinha #achadinhosparacasa"
+ }
+}

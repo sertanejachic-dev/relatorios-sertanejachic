@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-12T02:37:57.473724+00:00",
+ "gerado_em": "2026-12-12T04:16:53.451209+00:00",
  "instagram": [
-  {
-   "data": "06/11",
-   "iso": "2026-11-06",
-   "nome": "Elegância e praticidade na sua cozinha!",
-   "views": 156,
-   "abandono": 69.6,
-   "tempo": 3.3
-  },
   {
    "data": "07/11",
    "iso": "2026-11-07",
@@ -221,17 +213,17 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Pote organizador de geladeira com",
-   "views": 176,
-   "abandono": 75.6,
+   "views": 177,
+   "abandono": 75.7,
    "tempo": 2.9
   },
   {
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Se minha avó não tivesse me contado, eu",
-   "views": 170,
-   "abandono": 72.3,
-   "tempo": 4.2
+   "views": 171,
+   "abandono": 72.5,
+   "tempo": 4.1
   },
   {
    "data": "07/12",
@@ -253,7 +245,7 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Gancho verde para pendurar guirlanda de",
-   "views": 1871,
+   "views": 1873,
    "abandono": 47.3,
    "tempo": 7.4
   },
@@ -304,22 +296,30 @@
    "views": 125,
    "abandono": 79.3,
    "tempo": 2.8
+  },
+  {
+   "data": "11/12",
+   "iso": "2026-12-11",
+   "nome": "Régua de tomadas com 5 tomadas, 4 entradas",
+   "views": 134,
+   "abandono": 69.6,
+   "tempo": 3.8
+  },
+  {
+   "data": "11/12",
+   "iso": "2026-12-11",
+   "nome": "Esse pão fresquinho saiu de dentro dessa",
+   "views": 266,
+   "abandono": 72.1,
+   "tempo": 5.3
   }
  ],
  "tiktok": [
   {
-   "data": "06/11",
-   "iso": "2026-11-06",
-   "nome": "Elegância e praticidade na sua cozinha! O",
-   "views": 1219,
-   "tempo": 6.9,
-   "completo": 0.0
-  },
-  {
    "data": "07/11",
    "iso": "2026-11-07",
    "nome": "Limpeza prática e sem esforço! O espanador",
-   "views": 831,
+   "views": 832,
    "tempo": 5.1,
    "completo": 0.0
   },
@@ -423,7 +423,7 @@
    "data": "28/11",
    "iso": "2026-11-28",
    "nome": "Organizador de talheres com 5 divisórias,",
-   "views": 127,
+   "views": 128,
    "tempo": 1.5,
    "completo": 0.0
   },
@@ -456,7 +456,7 @@
    "iso": "2026-12-02",
    "nome": "Prepare sucos, vitaminas, molhos e diversas",
    "views": 87,
-   "tempo": 6.7,
+   "tempo": 6.6,
    "completo": 0.0
   },
   {
@@ -464,7 +464,7 @@
    "iso": "2026-12-03",
    "nome": "Com o Mop Rotatório, limpar a casa fica",
    "views": 93,
-   "tempo": 3.0,
+   "tempo": 3.8,
    "completo": 0.1
   },
   {
@@ -472,14 +472,14 @@
    "iso": "2026-12-04",
    "nome": "Mais organização e praticidade para o seu",
    "views": 160,
-   "tempo": 4.8,
+   "tempo": 4.6,
    "completo": 0.1
   },
   {
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Elegância e charme em cada detalhe! O",
-   "views": 221,
+   "views": 222,
    "tempo": 5.5,
    "completo": 0.1
   },
@@ -495,7 +495,7 @@
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Mais proteção, conforto e cuidado para suas",
-   "views": 90,
+   "views": 91,
    "tempo": 4.3,
    "completo": 0.0
   },
@@ -511,7 +511,7 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 608,
+   "views": 613,
    "tempo": 4.9,
    "completo": 0.1
   },
@@ -519,16 +519,16 @@
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "️ Mais praticidade e limpeza na sua",
-   "views": 99,
+   "views": 102,
    "tempo": 5.5,
-   "completo": 0.1
+   "completo": 0.0
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Air Fryer Elgin: praticidade e sabor para",
-   "views": 364,
-   "tempo": 3.1,
+   "views": 369,
+   "tempo": 3.0,
    "completo": 0.0
   },
   {
@@ -543,8 +543,8 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco Baú: beleza, praticidade e",
-   "views": 111,
-   "tempo": 3.6,
+   "views": 112,
+   "tempo": 3.5,
    "completo": 0.1
   },
   {
@@ -559,15 +559,15 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Mais praticidade e sabor para o seu dia a",
-   "views": 71,
-   "tempo": 2.8,
-   "completo": 0.0
+   "views": 72,
+   "tempo": 3.0,
+   "completo": 0.1
   },
   {
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Deixe sua mesa ainda mais linda e",
-   "views": 58,
+   "views": 59,
    "tempo": 2.9,
    "completo": 0.0
   },
@@ -575,14 +575,30 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Gelo sempre à mão! ️ Com a máquina de gelo,",
-   "views": 84,
-   "tempo": 4.4,
+   "views": 92,
+   "tempo": 4.8,
+   "completo": 0.1
+  },
+  {
+   "data": "11/12",
+   "iso": "2026-12-11",
+   "nome": "Chega de ficar disputando tomadas! Essa",
+   "views": 40,
+   "tempo": 6.5,
+   "completo": 0.1
+  },
+  {
+   "data": "11/12",
+   "iso": "2026-12-11",
+   "nome": "Pão quentinho feito em casa, a qualquer",
+   "views": 67,
+   "tempo": 4.5,
    "completo": 0.1
   }
  ],
  "resumo": {
-  "ig_7d": 57.7,
-  "ig_30d": 60.1,
-  "tt_tempo_30d": 4.7
+  "ig_7d": 59.3,
+  "ig_30d": 60.7,
+  "tt_tempo_30d": 4.2
  }
 }

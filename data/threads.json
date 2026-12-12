@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T16:57:00Z",
+ "gerado_em": "2026-12-12T18:52:39Z",
  "seguidores": {
   "now": 13,
   "d1": 1,
@@ -73,63 +73,63 @@
  ],
  "ult7": {
   "posts": 29,
-  "views": 1154,
-  "curtidas": 38,
+  "views": 1325,
+  "curtidas": 45,
   "respostas": 7,
   "reposts": 0,
   "engajamento": 4.0
  },
  "ult30": {
   "posts": 52,
-  "views": 1238,
-  "curtidas": 43,
+  "views": 1409,
+  "curtidas": 50,
   "respostas": 7,
   "reposts": 0,
   "engajamento": 4.1
  },
  "texto30": {
   "posts": 17,
-  "views": 704,
-  "curtidas": 27,
+  "views": 871,
+  "curtidas": 32,
   "respostas": 7,
   "reposts": 0,
-  "engajamento": 4.8
+  "engajamento": 4.5
  },
  "video30": {
   "posts": 35,
-  "views": 534,
-  "curtidas": 16,
+  "views": 538,
+  "curtidas": 18,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 3.2
+  "engajamento": 3.5
  },
  "posts": [
   {
    "data": "11/12",
    "tipo": "Texto",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 0
   },
   {
    "data": "11/12",
    "tipo": "Vídeo",
-   "views": 8,
-   "curtidas": 0,
+   "views": 11,
+   "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "11/12",
    "tipo": "Texto",
-   "views": 604,
-   "curtidas": 17,
+   "views": 770,
+   "curtidas": 22,
    "respostas": 6
   },
   {
    "data": "11/12",
    "tipo": "Vídeo",
-   "views": 7,
-   "curtidas": 0,
+   "views": 8,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -476,8 +476,8 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 604,
-   "curtidas": 17,
+   "views": 770,
+   "curtidas": 22,
    "respostas": 6,
    "reposts": 0,
    "compart": 0,
@@ -543,7 +543,7 @@
    "hora": "19:07",
    "tipo": "Texto",
    "texto": "O Natal está chegando e a casa pede um toque de decoração.…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -556,8 +556,8 @@
    "hora": "17:04",
    "tipo": "Vídeo",
    "texto": "Régua de tomadas com 5 tomadas, 4 entradas USB, 1 entrada…",
-   "views": 8,
-   "curtidas": 0,
+   "views": 11,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -569,8 +569,8 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 604,
-   "curtidas": 17,
+   "views": 770,
+   "curtidas": 22,
    "respostas": 6,
    "reposts": 0,
    "compart": 0,
@@ -582,8 +582,8 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Esse pão fresquinho saiu de dentro dessa máquina.…",
-   "views": 7,
-   "curtidas": 0,
+   "views": 8,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,

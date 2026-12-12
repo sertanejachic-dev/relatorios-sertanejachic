@@ -1,18 +1,48 @@
 {
- "fonte": "Relatório de comissões de afiliado da Shopee, enviado em 07/12/2026",
- "periodo": "02/11 a 06/12/2026",
- "pedidos": 9,
- "gmv": 290.0,
- "comissao": 13.21,
- "comissao_concluida": 4.7,
- "comissao_pendente": 8.51,
- "concluidos": 6,
- "pendentes": 3,
+ "fonte": "API de afiliados da Shopee, lida em 12/12/2026 19:44",
+ "periodo": "07/11 a 12/12/2026",
+ "pedidos": 6,
+ "gmv": 205.41,
+ "comissao": 9.97,
+ "comissao_concluida": 2.06,
+ "comissao_pendente": 7.91,
+ "concluidos": 4,
+ "pendentes": 2,
  "reembolsos": 0,
  "canais": {
-  "WhatsApp": 3,
-  "Others": 3,
-  "Websites": 3
+  "----": 6
  },
- "destaque": "Pote decorativo de cerâmica (R$ 116,96) rendeu R$ 7,02 de comissão, ainda pendente"
+ "produtos": [
+  {
+   "nome": "Pote Decorativo Multiuso Com Tampa Em Cerâmica Design Rústic",
+   "pedidos": 1,
+   "valor": 116.96,
+   "comissao": 7.02
+  },
+  {
+   "nome": "Super Gel 30 Ervas 250 Gr Mary Life",
+   "pedidos": 1,
+   "valor": 19.89,
+   "comissao": 0.9
+  },
+  {
+   "nome": "Suporte Veicular Carro Para Celular 360 ° Giratório Universa",
+   "pedidos": 1,
+   "valor": 19.99,
+   "comissao": 0.6
+  },
+  {
+   "nome": "Kit 5 Sacos Para Lavar Roupas Na Maquina Protetor de Lingeri",
+   "pedidos": 1,
+   "valor": 19.86,
+   "comissao": 0.6
+  },
+  {
+   "nome": "Esponja Mágica Tira Manchas e Riscos Multiuso Melamina Branc",
+   "pedidos": 1,
+   "valor": 14.9,
+   "comissao": 0.45
+  }
+ ],
+ "destaque": "Pote Decorativo Multiuso Com Tampa Em Cerâmica Design Rústic (R$ 116,96) rendeu R$ 7,02 de comissão"
 }

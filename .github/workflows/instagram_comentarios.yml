@@ -2,7 +2,7 @@ name: Monitor de comentários do Instagram
 
 on:
   schedule:
-    - cron: "22 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     paths:
@@ -32,6 +32,7 @@ jobs:
 
       - name: Ler e responder comentários do Instagram
         env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

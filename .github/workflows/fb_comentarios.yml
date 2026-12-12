@@ -2,7 +2,7 @@ name: Monitor de comentários do Facebook
 
 on:
   schedule:
-    - cron: "37 * * * *"
+    - cron: "22,52 * * * *"
   workflow_dispatch:
     inputs:
       somente_ler:

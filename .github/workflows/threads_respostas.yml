@@ -2,7 +2,7 @@ name: Respostas do Threads (de hora em hora)
 
 on:
   schedule:
-    - cron: "12 * * * *"
+    - cron: "27,57 * * * *"
   workflow_dispatch:
   push:
     paths:

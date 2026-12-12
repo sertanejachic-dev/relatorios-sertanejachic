@@ -28,18 +28,18 @@
   "Você é um amor! 🥰 Obrigada por acompanhar o canal."
  ],
  "outro": [
-  "Obrigada pelo comentário! 💛 Conta pra gente o que você achou!",
-  "Oi! 😊 Obrigada por comentar. Conta pra gente o que você achou!",
-  "Obrigada por passar por aqui! 💛 Se tiver dúvida, pode perguntar.",
-  "Valeu pela visita! 🥰 Conta pra gente se você usaria no seu dia a dia.",
-  "Oi! Obrigada por comentar 😊 Qualquer dúvida, é só chamar.",
-  "Que bom ter você por aqui! 💛 Fica à vontade para perguntar o que quiser.",
-  "Obrigada pelo recado! 🥰 Quer ver mais dicas assim? É só falar.",
-  "Oi, tudo bem? 😊 Obrigada por comentar, gostamos de ler vocês!",
-  "Passou por aqui, adoramos! 💛 Se quiser saber mais, é só perguntar.",
-  "Obrigada pela visita! 😊 Conta o que você quer ver nos próximos vídeos.",
-  "Oi! 💛 Obrigada por comentar, a gente lê tudo com carinho.",
-  "Valeu! 🥰 Qualquer dúvida sobre o produto, pergunta aqui."
+  "Obrigada pelo comentário! 💛 Se quiser conhecer nossos achadinhos, está tudo aqui: {VITRINE}",
+  "Oi! 😊 Obrigada por passar por aqui. Nossos achadinhos para a casa estão nesta vitrine: {VITRINE}",
+  "Obrigada por comentar! 🥰 Quer ver os produtos que mostramos? É só abrir: {VITRINE}",
+  "Valeu pela visita! 💛 Os produtos dos nossos vídeos ficam aqui: {VITRINE}",
+  "Oi! Obrigada pelo recado 😊 Deixamos a nossa vitrine aqui para você: {VITRINE}",
+  "Que bom ter você por aqui! 💛 Confira os achadinhos na nossa vitrine: {VITRINE}",
+  "Obrigada pela visita! 🥰 Todos os produtos estão na nossa vitrine: {VITRINE}",
+  "Oi, tudo bem? 😊 Obrigada por comentar! Nossa vitrine está aqui: {VITRINE}",
+  "Passou por aqui, adoramos! 💛 Se quiser ver os produtos, é só abrir: {VITRINE}",
+  "Obrigada pelo carinho! 🥰 Os achadinhos de casa estão aqui: {VITRINE}",
+  "Oi! 💛 A gente lê tudo com carinho. Nossa vitrine de achadinhos: {VITRINE}",
+  "Valeu! 😊 Se quiser ver mais produtos para a casa, é por aqui: {VITRINE}"
  ],
  "pedido": [
   "Oi! 💛 Aqui está o link da nossa vitrine, é só procurar o produto que você escolheu: {VITRINE}",

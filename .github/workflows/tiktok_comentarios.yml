@@ -2,7 +2,7 @@ name: Monitor de comentários do TikTok
 
 on:
   schedule:
-    - cron: "37 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
   push:
     paths:

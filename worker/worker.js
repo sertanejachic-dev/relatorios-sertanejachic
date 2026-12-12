@@ -283,8 +283,24 @@ export default {
     if (p === "/") return rotaVitrine(request, env);
     return html("Página não encontrada.", 404);
   },
-  // Gatilho diário: mantém o token renovado (renova se faltar menos de 2 dias).
+  // Gatilhos: "0 9 * * *" renova o token; "*/30 * * * *" acorda as respostas automáticas no GitHub
+  // (relógio mais confiável que o do GitHub). Segredo opcional: GH_TOKEN (acesso só a Actions deste repositório).
   async scheduled(event, env) {
+    if (event.cron === "*/30 * * * *") {
+      if (!env.GH_TOKEN) return;
+      const repo = "sertanejachic-dev/relatorios-sertanejachic";
+      const fluxos = ["instagram_comentarios.yml", "fb_comentarios.yml", "threads_respostas.yml", "tiktok_comentarios.yml", "comentarios.yml"];
+      for (const f of fluxos) {
+        try {
+          await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${f}/dispatches`, {
+            method: "POST",
+            headers: { Authorization: "Bearer " + env.GH_TOKEN, "User-Agent": "sertaneja-worker", Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+            body: JSON.stringify({ ref: "main" }),
+          });
+        } catch (e) { /* sem log de segredos */ }
+      }
+      return;
+    }
     try { await tokenValido(env, 2 * 86400); } catch (e) { /* sem log de segredos */ }
   },
 };

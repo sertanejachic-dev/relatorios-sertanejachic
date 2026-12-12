@@ -2,7 +2,7 @@ name: Monitor de comentários do YouTube
 
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "12,42 * * * *"
   workflow_dispatch:
   push:
     paths:

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T03:16:00Z",
+ "gerado_em": "2026-12-12T05:09:28Z",
  "seguidores": {
   "now": 13,
   "d1": 1,
@@ -72,38 +72,73 @@
   }
  ],
  "ult7": {
-  "posts": 24,
-  "views": 533,
-  "curtidas": 21,
-  "respostas": 1,
+  "posts": 29,
+  "views": 1051,
+  "curtidas": 35,
+  "respostas": 4,
   "reposts": 0,
-  "engajamento": 4.3
+  "engajamento": 3.8
  },
  "ult30": {
-  "posts": 47,
-  "views": 617,
-  "curtidas": 26,
-  "respostas": 1,
+  "posts": 52,
+  "views": 1135,
+  "curtidas": 40,
+  "respostas": 4,
   "reposts": 0,
-  "engajamento": 4.5
+  "engajamento": 4.0
  },
  "texto30": {
-  "posts": 14,
-  "views": 98,
-  "curtidas": 10,
-  "respostas": 1,
+  "posts": 17,
+  "views": 603,
+  "curtidas": 24,
+  "respostas": 4,
   "reposts": 0,
-  "engajamento": 11.2
+  "engajamento": 4.6
  },
  "video30": {
-  "posts": 33,
-  "views": 519,
+  "posts": 35,
+  "views": 532,
   "curtidas": 16,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 3.3
+  "engajamento": 3.2
  },
  "posts": [
+  {
+   "data": "11/12",
+   "tipo": "Texto",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "11/12",
+   "tipo": "Vídeo",
+   "views": 7,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "11/12",
+   "tipo": "Texto",
+   "views": 503,
+   "curtidas": 14,
+   "respostas": 3
+  },
+  {
+   "data": "11/12",
+   "tipo": "Vídeo",
+   "views": 6,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "data": "11/12",
+   "tipo": "Texto",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "data": "10/12",
    "tipo": "Texto",
@@ -436,6 +471,19 @@
  ],
  "melhores": [
   {
+   "ts": "2026-12-11T13:34:08-03:00",
+   "data": "11/12",
+   "hora": "13:34",
+   "tipo": "Texto",
+   "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
+   "views": 503,
+   "curtidas": 14,
+   "respostas": 3,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg0KyHPCHlG"
+  },
+  {
    "ts": "2026-12-08T17:04:19-03:00",
    "data": "08/12",
    "hora": "17:04",
@@ -486,22 +534,74 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DgnJQ9zDmzb"
-  },
-  {
-   "ts": "2026-12-06T11:53:03-03:00",
-   "data": "06/12",
-   "hora": "11:53",
-   "tipo": "Vídeo",
-   "texto": "✨ Permanganato de Sódio ✨ Um produto químico de ação…",
-   "views": 22,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgnHN4ckn5l"
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-11T19:07:39-03:00",
+   "data": "11/12",
+   "hora": "19:07",
+   "tipo": "Texto",
+   "texto": "O Natal está chegando e a casa pede um toque de decoração.…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg0w8owjAj8"
+  },
+  {
+   "ts": "2026-12-11T17:04:28-03:00",
+   "data": "11/12",
+   "hora": "17:04",
+   "tipo": "Vídeo",
+   "texto": "Régua de tomadas com 5 tomadas, 4 entradas USB, 1 entrada…",
+   "views": 7,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg0iz2OS8AS"
+  },
+  {
+   "ts": "2026-12-11T13:34:08-03:00",
+   "data": "11/12",
+   "hora": "13:34",
+   "tipo": "Texto",
+   "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
+   "views": 503,
+   "curtidas": 14,
+   "respostas": 3,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg0KyHPCHlG"
+  },
+  {
+   "ts": "2026-12-11T11:04:54-03:00",
+   "data": "11/12",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Esse pão fresquinho saiu de dentro dessa máquina.…",
+   "views": 6,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dgz5qaaOWyA"
+  },
+  {
+   "ts": "2026-12-11T09:27:04-03:00",
+   "data": "11/12",
+   "hora": "09:27",
+   "tipo": "Texto",
+   "texto": "Sexta! Tem coisa que você deixa para arrumar no fim de…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DgzugO7DON2"
+  },
   {
    "ts": "2026-12-10T19:19:15-03:00",
    "data": "10/12",
@@ -592,71 +692,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DgvZMVbhhwu"
-  },
-  {
-   "ts": "2026-12-09T13:46:24-03:00",
-   "data": "09/12",
-   "hora": "13:46",
-   "tipo": "Texto",
-   "texto": "Decoração sem gastar muito: mude de lugar os objetos que…",
-   "views": 3,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgvCmm7Dj7S"
-  },
-  {
-   "ts": "2026-12-09T11:03:10-03:00",
-   "data": "09/12",
-   "hora": "11:03",
-   "tipo": "Vídeo",
-   "texto": "Panela elétrica de arroz Mondial Bianca Rice 5: cozinha…",
-   "views": 21,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dguv367RS6m"
-  },
-  {
-   "ts": "2026-12-09T09:37:06-03:00",
-   "data": "09/12",
-   "hora": "09:37",
-   "tipo": "Texto",
-   "texto": "Bom dia! Casa arrumada começa com um gesto pequeno: guardar…",
-   "views": 3,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgumEOLAmlQ"
-  },
-  {
-   "ts": "2026-12-08T18:57:36-03:00",
-   "data": "08/12",
-   "hora": "18:57",
-   "tipo": "Texto",
-   "texto": "Quem gosta de ver o produto funcionando antes de decidir…",
-   "views": 3,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgtBahwiFj1"
-  },
-  {
-   "ts": "2026-12-08T17:04:19-03:00",
-   "data": "08/12",
-   "hora": "17:04",
-   "tipo": "Vídeo",
-   "texto": "Gancho verde para pendurar guirlanda de Natal na porta:…",
-   "views": 324,
-   "curtidas": 5,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 1,
-   "link": "https://www.threads.com/@sertanejachic/post/Dgs0aKyx8NZ"
   }
  ]
 }

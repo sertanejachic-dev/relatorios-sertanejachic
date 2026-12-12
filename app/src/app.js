@@ -198,58 +198,51 @@ $('#menu').onclick = () => menu(!$('#nav').classList.contains('aberto'));
 $('#veu').onclick = () => menu(false);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
 function rotulo() {
+  const r = D.relatorios[D.relatorios.length - 1] || {};
   const t = D.atualizadoEm || (D.aoVivo && D.aoVivo.gerado_em);
-  return t ? 'Dados lidos em ' + hora(t) : 'Relatório de ' + (ultimo().date || '–');
+  const iso = x => String(x || '').split('/').reverse().join('-');
+  const diaT = t ? new Date(Date.parse(t) - 3 * 3600e3).toISOString().slice(0, 10) : '';
+  if (t && diaT >= iso(r.date)) return 'Relatório de ' + (r.date || '–') + ' · números de ' + hora(t);
+  return 'Relatório de ' + (r.date || '–') + ' (manhã)';
 }
 async function carregar() {
   $('#main').innerHTML = '<p>Carregando…</p>';
   try { D = await window.api.dados(); $('#quando').textContent = rotulo(); desenhar(); }
-  catch (e) { pedirToken(String(e.message)); }
+  catch (e) { semDados(String(e.message)); }
 }
-function pedirToken(err) {
-  $('#main').innerHTML = `<div class="card"><b>Acesso ao GitHub</b><p class="mut">${esc(err)}. Cole um token do GitHub (fine-grained, só leitura de "Contents" neste repositório). Ele fica guardado criptografado neste PC.</p><input id="tk" type="password" placeholder="github_pat_..."><p><button id="ok">Salvar e abrir</button></p></div>`;
-  $('#ok').onclick = async () => { await window.api.setToken($('#tk').value); carregar(); };
-}
-const LINK_TOKEN = 'https://github.com/settings/personal-access-tokens/new?name=painel-atualizar&description=Bot%C3%A3o+Atualizar+do+app+Sertaneja+Chic&expires_in=366&actions=write&contents=read';
-function guiaToken(motivo) {
-  $('#main').innerHTML = `<div class="card"><b>Falta uma permissão para o botão Atualizar acionar o GitHub</b><p class="mut">${esc(motivo)}</p>
-  <p>Faça uma vez só, neste aparelho. A página do GitHub já abre preenchida:</p>
-  <ol><li>Clique em <button id="abrir">Abrir a página do GitHub</button> (entre na sua conta do GitHub se ela pedir).</li>
-  <li>Em <b>Repository access</b>, marque <b>Only select repositories</b> e escolha <b>relatorios-sertanejachic</b>.</li>
-  <li>Confira em <b>Permissions</b>: <b>Actions: Read and write</b> e <b>Contents: Read-only</b> (já vêm marcadas).</li>
-  <li>Clique em <b>Generate token</b> no fim da página e depois no botão de copiar ao lado do código que começa com github_pat_.</li>
-  <li>Volte aqui, cole o código no campo abaixo e clique em <b>Salvar e atualizar</b>.</li></ol>
-  <input id="tk" type="password" placeholder="github_pat_..."><p><button id="ok">Salvar e atualizar</button></p>
-  <p class="mut">Esse código só deixa o app pedir a atualização ao GitHub e ler os relatórios. Ele fica guardado criptografado neste aparelho.</p></div>`;
-  $('#abrir').onclick = () => window.api.abrir ? window.api.abrir(LINK_TOKEN) : window.open(LINK_TOKEN, '_blank');
-  $('#ok').onclick = async () => { const v = $('#tk').value.trim(); if (!/^(github_pat_|ghp_)/.test(v)) { alert('Cole o código que começa com github_pat_'); return; } await window.api.setToken(v); atualizar(); };
+function semDados(err) {
+  $('#main').innerHTML = `<div class="card"><b>Não consegui ler os relatórios agora</b><p class="mut">${esc(err)}. Confira a internet e tente de novo.</p><p><button id="ok">Tentar de novo</button></p></div>`;
+  $('#ok').onclick = () => carregar();
 }
 let ocupado = false;
 const dorme = ms => new Promise(f => setTimeout(f, ms));
+// Botão Atualizar: pede ao GitHub uma nova leitura de todas as fontes e mostra os números novos.
+// Nunca pede nada à usuária: se não der para pedir agora, só recarrega os números mais recentes já salvos.
 async function atualizar() {
   if (ocupado) return; ocupado = true; menu(false);
-  const bt = $('#atualizar'); bt.disabled = true; bt.textContent = 'Pedindo…';
+  const bt = $('#atualizar'); bt.disabled = true; bt.textContent = 'Atualizando…';
   try {
     const r = await window.api.disparar();
     if (!r.ok) {
-      if (r.motivo === 'sem-token' || /^http-(401|403|404)$/.test(r.motivo)) return guiaToken(r.motivo === 'sem-token' ? 'Este aparelho ainda não tem o token.' : 'O GitHub recusou o token (' + r.motivo + '). Gere um novo com as permissões abaixo.');
-      $('#quando').textContent = 'Não consegui pedir a atualização (' + r.motivo + ').'; return;
+      await carregar();
+      $('#quando').textContent = 'Números mais recentes já salvos. ' + rotulo();
+      return;
     }
     const ini = Date.now();
     while (Date.now() - ini < 6 * 60e3) {
-      bt.textContent = 'Processando… ' + Math.round((Date.now() - ini) / 1000) + 's';
-      $('#quando').textContent = 'O GitHub está lendo TikTok, Instagram, YouTube, Threads, Facebook, Shopee e cliques. Leva de 1 a 3 minutos.';
+      bt.textContent = 'Atualizando… ' + Math.round((Date.now() - ini) / 1000) + 's';
+      $('#quando').textContent = 'Lendo TikTok, Instagram, YouTube, Threads, Facebook, Shopee e cliques. Leva de 1 a 3 minutos.';
       await dorme(8000);
-      const s = await window.api.statusRun(r.desde);
+      const s = await window.api.statusRun(r.desde, r.via);
       if (s.estado === 'concluido') {
         await carregar();
-        $('#quando').textContent = (s.ok ? 'Atualizado agora. ' : 'Terminou com aviso (' + s.conclusao + '). ') + rotulo();
+        $('#quando').textContent = (s.ok ? 'Atualizado agora. ' : '') + rotulo();
         return;
       }
-      if (s.estado === 'erro') { $('#quando').textContent = 'Não consegui acompanhar (' + s.motivo + '); mostrando o que já está salvo.'; await carregar(); return; }
+      if (s.estado === 'erro') break;
     }
-    await carregar(); $('#quando').textContent = 'Ainda processando no GitHub. Toque em Atualizar de novo em 1 minuto.';
-  } catch (e) { $('#quando').textContent = 'Erro: ' + e.message; }
+    await carregar();
+  } catch (e) { await carregar().catch(() => {}); }
   finally { ocupado = false; bt.disabled = false; bt.textContent = 'Atualizar'; }
 }
 $('#atualizar').onclick = atualizar;

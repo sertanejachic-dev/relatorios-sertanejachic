@@ -1,7 +1,7 @@
 // Sertaneja Chic - coletor de vendas do TikTok Shop (Affiliate Creator API)
 // Cloudflare Worker. Segredos (Settings > Variables and secrets): APP_KEY, APP_SECRET, SYNC_KEY
 // Cofre KV (binding): TOKENS
-// Rotas: /auth?k=SYNC_KEY  /callback  /status  /vendas?dias=30
+// Rotas: /auth?k=SYNC_KEY  /callback  /status  /vendas?dias=30  /atualizar (botão Atualizar dos apps)
 // Nunca registra tokens, chaves nem URLs com segredos.
 
 const API = "https://open-api.tiktokglobalshop.com";
@@ -262,6 +262,43 @@ async function rotaCliques(request, env) {
 }
 
 // Links curtos: /ig, /yt, /pin... -> origem + destino. Tudo vai para o TikTok Shop, exceto /shopee (Shopee Vídeo).
+// ---------- botão Atualizar dos apps ----------
+// POST /atualizar: o Worker pede ao GitHub a atualização do painel (atualizar.yml) com o segredo GH_TOKEN.
+// O app não guarda token nenhum. Proteção: 1 pedido a cada 3 minutos (pedidos repetidos seguem o mesmo)
+// e no máximo 60 por dia. Só este fluxo pode ser acionado por aqui.
+// GET /atualizar?desde=<ms>: diz se a atualização pedida já terminou.
+const REPO_GH = "sertanejachic-dev/relatorios-sertanejachic";
+const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type" };
+const jsonCors = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...CORS } });
+const cabGh = env => ({ Authorization: "Bearer " + env.GH_TOKEN, "User-Agent": "sertaneja-worker", Accept: "application/vnd.github+json" });
+async function rotaAtualizar(request, env) {
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
+  if (!env.GH_TOKEN) return jsonCors({ ok: false, motivo: "sem-gh-token" }, 503);
+  const agora = Date.now();
+  if (request.method === "POST") {
+    const ult = parseInt((await env.TOKENS.get("atualizar:ultimo")) || "0", 10) || 0;
+    if (agora - ult < 3 * 60e3) return jsonCors({ ok: true, desde: ult, repetido: true });
+    const kd = "atualizar:dia:" + new Date(agora - 3 * 3600e3).toISOString().slice(0, 10);
+    const n = parseInt((await env.TOKENS.get(kd)) || "0", 10) || 0;
+    if (n >= 60) return jsonCors({ ok: false, motivo: "limite-do-dia" }, 429);
+    const r = await fetch(`https://api.github.com/repos/${REPO_GH}/actions/workflows/atualizar.yml/dispatches`, {
+      method: "POST", headers: { ...cabGh(env), "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main" }),
+    });
+    if (r.status !== 204) return jsonCors({ ok: false, motivo: "github-" + r.status }, 502);
+    await env.TOKENS.put("atualizar:ultimo", String(agora), { expirationTtl: 86400 });
+    await env.TOKENS.put(kd, String(n + 1), { expirationTtl: 2 * 86400 });
+    return jsonCors({ ok: true, desde: agora });
+  }
+  if (request.method !== "GET") return jsonCors({ ok: false, motivo: "metodo" }, 405);
+  const desde = parseInt(new URL(request.url).searchParams.get("desde") || "0", 10) || 0;
+  if (!desde) return jsonCors({ rota: "atualizar", pronto: true });
+  const r = await fetch(`https://api.github.com/repos/${REPO_GH}/actions/workflows/atualizar.yml/runs?event=workflow_dispatch&per_page=5`, { headers: cabGh(env) });
+  if (!r.ok) return jsonCors({ estado: "erro", motivo: "github-" + r.status });
+  const run = ((await r.json()).workflow_runs || []).find(x => Date.parse(x.created_at) >= desde - 20000);
+  if (!run) return jsonCors({ estado: "aguardando" });
+  return jsonCors(run.status === "completed" ? { estado: "concluido", ok: run.conclusion === "success", conclusao: run.conclusion } : { estado: "andando" });
+}
+
 const CURTOS = {
   ig: ["ig-bio", "tiktok"], igc: ["ig-comentario", "tiktok"],
   yt: ["yt-descricao", "tiktok"], ytc: ["yt-comentario", "tiktok"],
@@ -279,6 +316,7 @@ export default {
     if (p === "/status") return rotaStatus(request, env);
     if (p === "/vendas") return rotaVendas(request, env);
     if (p === "/cliques") return rotaCliques(request, env);
+    if (p === "/atualizar") return rotaAtualizar(request, env);
     if (p.startsWith("/go/")) return rotaGo(request, env, p);
     if (p === "/") return rotaVitrine(request, env);
     return html("Página não encontrada.", 404);

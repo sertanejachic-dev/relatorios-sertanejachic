@@ -8,16 +8,23 @@ const tentar=async p=>{try{return await arquivo(p)}catch{return null}};
 const hoje=()=>new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
 const API='https://api.github.com/repos/'+REPO;
 const cab=t=>({Authorization:'Bearer '+t,Accept:'application/vnd.github+json'});
-async function disparar(){const t=tk();if(!t)return{ok:false,motivo:'sem-token'};
- const desde=Date.now();
- const r=await fetch(API+'/actions/workflows/atualizar.yml/dispatches',{method:'POST',headers:{...cab(t),'Content-Type':'application/json'},body:JSON.stringify({ref:'main'})});
- return r.status===204?{ok:true,desde}:{ok:false,motivo:'http-'+r.status}}
-async function statusRun(desde){const t=tk();
- const r=await fetch(API+'/actions/workflows/atualizar.yml/runs?event=workflow_dispatch&per_page=5',{headers:cab(t),cache:'no-store'});
+// Botão Atualizar: o Worker do Cloudflare aciona o GitHub (ele guarda o token); o celular não precisa de token.
+const WORKER='https://sertaneja-tiktok.sertanejachic.workers.dev/atualizar';
+async function disparar(){let motivo='worker';
+ try{const r=await fetch(WORKER,{method:'POST'});const j=await r.json().catch(()=>({}));
+  if(r.ok&&j.ok)return{ok:true,desde:j.desde,via:'worker'};motivo=j.motivo||'worker-'+r.status}catch{motivo='sem-internet'}
+ const t=tk();if(t){try{const desde=Date.now();
+  const r=await fetch(API+'/actions/workflows/atualizar.yml/dispatches',{method:'POST',headers:{...cab(t),'Content-Type':'application/json'},body:JSON.stringify({ref:'main'})});
+  if(r.status===204)return{ok:true,desde,via:'token'}}catch{}}
+ return{ok:false,motivo}}
+async function statusRun(desde,via){try{
+ if(via!=='token'){const r=await fetch(WORKER+'?desde='+desde,{cache:'no-store'});if(!r.ok)return{estado:'erro',motivo:'worker-'+r.status};return await r.json()}
+ const r=await fetch(API+'/actions/workflows/atualizar.yml/runs?event=workflow_dispatch&per_page=5',{headers:cab(tk()),cache:'no-store'});
  if(!r.ok)return{estado:'erro',motivo:'http-'+r.status};
  const run=((await r.json()).workflow_runs||[]).find(x=>Date.parse(x.created_at)>=desde-20000);
  if(!run)return{estado:'aguardando'};
  return run.status==='completed'?{estado:'concluido',ok:run.conclusion==='success',conclusao:run.conclusion}:{estado:'andando'}}
+ catch{return{estado:'erro',motivo:'sem-internet'}}}
 window.api={disparar,statusRun,
  setToken:async t=>{localStorage.setItem('tk',t.trim());return true},hasToken:async()=>!!tk(),
  dados:async()=>{const dias=[];for(let i=0;i<30;i++)dias.push(new Date(Date.now()-3*3600e3-i*864e5).toISOString().slice(0,10));

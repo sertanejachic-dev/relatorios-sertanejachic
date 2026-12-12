@@ -1,4 +1,4 @@
-const { app, BrowserWindow, ipcMain, safeStorage, shell } = require('electron');
+const { app, BrowserWindow, ipcMain, safeStorage } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const REPO = 'sertanejachic-dev/relatorios-sertanejachic';
@@ -21,23 +21,41 @@ ipcMain.handle('token:set', (_e, t) => { fs.writeFileSync(cfgFile(), safeStorage
 const hojeStr = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 const API = 'https://api.github.com/repos/' + REPO;
 const cab = t => ({ Authorization: 'Bearer ' + t, Accept: 'application/vnd.github+json', 'User-Agent': 'sertaneja-painel' });
-ipcMain.handle('disparar', async () => {
-  const t = getToken(); if (!t) return { ok: false, motivo: 'sem-token' };
+// Botão Atualizar: quem aciona o GitHub é o Worker do Cloudflare (ele guarda o token); o app não precisa de token.
+const WORKER = 'https://sertaneja-tiktok.sertanejachic.workers.dev/atualizar';
+async function viaToken() {
+  const t = getToken(); if (!t) return null;
   const desde = Date.now();
   const r = await fetch(API + '/actions/workflows/atualizar.yml/dispatches', { method: 'POST',
     headers: { ...cab(t), 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) });
-  return r.status === 204 ? { ok: true, desde } : { ok: false, motivo: 'http-' + r.status };
+  return r.status === 204 ? { ok: true, desde, via: 'token' } : null;
+}
+ipcMain.handle('disparar', async () => {
+  let motivo = 'worker';
+  try {
+    const r = await fetch(WORKER, { method: 'POST', headers: { 'User-Agent': 'sertaneja-painel' } });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok && j.ok) return { ok: true, desde: j.desde, via: 'worker' };
+    motivo = j.motivo || 'worker-' + r.status;
+  } catch (e) { motivo = 'sem-internet'; }
+  try { const t = await viaToken(); if (t) return t; } catch {}
+  return { ok: false, motivo };
 });
-ipcMain.handle('status', async (_e, desde) => {
-  const t = getToken();
-  const r = await fetch(API + '/actions/workflows/atualizar.yml/runs?event=workflow_dispatch&per_page=5', { headers: cab(t), cache: 'no-store' });
-  if (!r.ok) return { estado: 'erro', motivo: 'http-' + r.status };
-  const run = ((await r.json()).workflow_runs || []).find(x => Date.parse(x.created_at) >= desde - 20000);
-  if (!run) return { estado: 'aguardando' };
-  return run.status === 'completed' ? { estado: 'concluido', ok: run.conclusion === 'success', conclusao: run.conclusion } : { estado: 'andando' };
+ipcMain.handle('status', async (_e, desde, via) => {
+  try {
+    if (via === 'token') {
+      const t = getToken();
+      const r = await fetch(API + '/actions/workflows/atualizar.yml/runs?event=workflow_dispatch&per_page=5', { headers: cab(t), cache: 'no-store' });
+      if (!r.ok) return { estado: 'erro', motivo: 'http-' + r.status };
+      const run = ((await r.json()).workflow_runs || []).find(x => Date.parse(x.created_at) >= desde - 20000);
+      if (!run) return { estado: 'aguardando' };
+      return run.status === 'completed' ? { estado: 'concluido', ok: run.conclusion === 'success', conclusao: run.conclusion } : { estado: 'andando' };
+    }
+    const r = await fetch(WORKER + '?desde=' + desde, { headers: { 'User-Agent': 'sertaneja-painel' } });
+    if (!r.ok) return { estado: 'erro', motivo: 'worker-' + r.status };
+    return await r.json();
+  } catch (e) { return { estado: 'erro', motivo: 'sem-internet' }; }
 });
-// abre no navegador só a página de criar o token do GitHub
-ipcMain.handle('abrir', (_e, u) => { if (/^https:\/\/github\.com\/settings\/personal-access-tokens\/new\?/.test(String(u))) shell.openExternal(u); return true; });
 ipcMain.handle('token:has', () => !!getToken());
 ipcMain.handle('dados', async () => {
   // sem a API do GitHub (que bloqueia após 60 consultas por hora): lê os últimos 30 dias direto pelos arquivos

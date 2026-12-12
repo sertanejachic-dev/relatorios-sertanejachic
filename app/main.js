@@ -47,6 +47,7 @@ ipcMain.handle('dados', async () => {
   const tentar = async p => { try { return await arquivo(p); } catch { return null; } };
   return {
     relatorios,
+    executivo: await tentar('data/executivo.json'),
     vendas: await tentar('data/vendas.json'),
     audiencia: await tentar('data/audiencia.json'),
     cliques: await tentar('data/cliques.json'),

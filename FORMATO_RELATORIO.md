@@ -2,6 +2,7 @@
 
 Todos os dias o Telegram recebe **somente imagens, sem texto embaixo**, sempre nesta ordem:
 
+0. **Relatório executivo** (`render_executivo.py`), sempre a 1ª imagem, uma página só.
 1. **Painel geral** (`render_geral.py`): resumo (destaque, atenção, ação) > seguidores das 5 redes (TikTok, Instagram, YouTube, Pinterest, Threads) > todos os vídeos desde o início (views por rede, `data/videos_hist.json`) > YouTube por dia > Pinterest e Threads > cliques por origem e vendas > abandono nos 3 primeiros segundos > insights de influencers > próximos posts > nota de leitura.
 2. **Inspiração do nicho** (`render2.py`), quando houver.
 3. **Vendas e campeões** (`render3.py`), quando houver.
@@ -25,3 +26,13 @@ Toda imagem do relatório sai em 1080x1920 (9:16), nunca maior. `paginar.py` cor
 
 ## YouTube por vídeo (08/12/2026)
 Todo vídeo dos últimos 7 dias precisa ter o campo "youtube" (views) no JSON do relatório. Fonte: Windsor, connector youtube, campos video_title, published_at, video_view_count (sem force_refresh). Casar com o vídeo pela DATA de publicação (published_at, fuso Fortaleza) e pelo assunto do título. Se houver dois uploads do mesmo vídeo no mesmo dia, usar o de mais views. Só deixar sem número se o vídeo realmente não foi ao YouTube. Em 08/12 o relatório das 06:40 saiu sem esses números por falha de casamento.
+
+## Relatório executivo (12/12/2026)
+Pedido dela: relatórios com formato fixo e executivo, ajustados juntos ao longo do tempo. A 1ª imagem do Telegram passa a ser o resumo executivo (`render_executivo.py`, uma página 1080x1920), sempre com os mesmos blocos e na mesma ordem:
+1. Cabeçalho com data e hora dos dados.
+2. Seis números: seguidores (todas as redes, com variação na semana), views dos vídeos da semana, cliques 7 dias, pedidos, vendas (GMV) e comissão (TikTok Shop + Shopee).
+3. Tabela "Redes": TikTok, Instagram, YouTube, Pinterest, Threads e Facebook, com seguidores, semana, views/alcance e cliques.
+4. Top 3 vídeos da semana.
+5. Leitura do dia: destaque, atenção e ação.
+6. Próximos posts.
+Bloco sem dado mostra "–". O painel geral e os demais painéis continuam depois dele, sem nada removido. O mesmo resumo é gravado em `data/executivo.json` (pelo envio ao Telegram e pelo botão Atualizar) e aparece na aba "Executivo", a primeira dos apps Android e Windows.

@@ -1,0 +1,231 @@
+#!/usr/bin/env python3
+"""Relatório executivo (1ª página fixa do relatório diário, decisão de 12/12/2026).
+
+Uso: render_executivo.py [relatorio.json] [saida.png] [--json data/executivo.json]
+- Sem relatorio.json: usa o mais recente de relatorios/.
+- Sem saida.png: só grava o JSON (usado pelo botão Atualizar dos apps).
+
+Formato fixo, sempre os mesmos blocos e na mesma ordem, uma única página 1080x1920:
+  1. Cabeçalho (data e hora dos dados)
+  2. Números da semana: seguidores, views dos vídeos, cliques, pedidos, vendas (GMV), comissão
+  3. Redes: seguidores, variação na semana, views/alcance e cliques de cada rede
+  4. Top 3 vídeos da semana
+  5. Destaque, atenção e ação
+  6. Próximos posts
+Bloco sem dado mostra "–", nunca some."""
+import json, sys, os, glob, datetime, textwrap
+
+FZ = datetime.timezone(datetime.timedelta(hours=-3))
+AQUI = os.path.dirname(os.path.abspath(__file__))
+REDES = [("tiktok", "TikTok"), ("instagram", "Instagram"), ("youtube", "YouTube"),
+         ("pinterest", "Pinterest"), ("threads", "Threads"), ("facebook", "Facebook")]
+ORIGEM_REDE = {"tt": "tiktok", "ig": "instagram", "yt": "youtube", "pin": "pinterest", "threads": "threads", "fb": "facebook"}
+
+
+def ler(p):
+    try:
+        return json.load(open(os.path.join(AQUI, p), encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def num(v):
+    return "–" if v is None else f"{int(round(v)):,}".replace(",", ".")
+
+
+def sg(v):
+    if v is None: return "–"
+    v = int(v)
+    return f"+{num(v)}" if v > 0 else (num(v) if v < 0 else "0")
+
+
+def brl(v):
+    return "–" if v is None else f"R$ {v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def montar(d):
+    """Junta o relatório do dia com os arquivos mais novos de data/ e calcula os números do executivo."""
+    agora = datetime.datetime.now(FZ)
+    d = json.loads(json.dumps(d))
+    # leitura ao vivo do botão Atualizar (TikTok e Instagram), se for do mesmo dia do relatório
+    av = ler("data/ao_vivo.json") or {}
+    if av.get("gerado_em"):
+        dia_av = datetime.datetime.fromisoformat(av["gerado_em"]).astimezone(FZ).strftime("%d/%m/%Y")
+        if dia_av == d.get("date"):
+            for k, v in (av.get("followers") or {}).items():
+                d.setdefault("followers", {})[k] = v
+            for x in d.get("videos", []):
+                y = next((z for z in av.get("videos", []) if z.get("nome") == x.get("nome") and z.get("data") == x.get("data")), None)
+                if y:
+                    for r in ("tiktok", "instagram"):
+                        if y.get(r) is not None: x[r] = y[r]
+    th = d.get("threads") or ler("data/threads.json") or {}
+    fb = ler("data/facebook.json") or d.get("facebook") or {}
+    if (d.get("facebook") or {}).get("alcance") and not fb.get("alcance"):
+        fb = dict(fb, alcance=d["facebook"]["alcance"])
+    pin = d.get("pinterest") or {}
+    cl = d.get("cliques") if (d.get("cliques") or {}).get("por_origem") else ((ler("data/cliques.json") or {}).get("d7") or {})
+    seg = dict(d.get("followers") or {})
+    if th.get("seguidores"): seg["threads"] = th["seguidores"]
+    if fb.get("seguidores"): seg["facebook"] = {"now": fb["seguidores"].get("now"), "d1": fb["seguidores"].get("d1"), "d7": fb["seguidores"].get("d7")}
+
+    vids = d.get("videos") or []
+    soma = lambda r: sum((v.get(r) or 0) for v in vids)
+    cli_rede = {k: 0 for k, _ in REDES}; cli_outros = 0
+    for o, n in (cl.get("por_origem") or {}).items():
+        r = ORIGEM_REDE.get(o.split("-")[0])
+        if r: cli_rede[r] += n
+        else: cli_outros += n
+    alcance = {"tiktok": soma("tiktok"), "instagram": soma("instagram"), "youtube": soma("youtube"),
+               "pinterest": pin.get("impressoes"), "threads": (th.get("perfil") or {}).get("views_7d"),
+               "facebook": fb.get("alcance") or None}
+    redes = [{"rede": n, "seguidores": (seg.get(k) or {}).get("now"), "semana": (seg.get(k) or {}).get("d7"),
+              "views": alcance[k], "cliques": cli_rede[k]} for k, n in REDES]
+
+    tk = d.get("vendas") or ler("data/vendas.json") or {}
+    sh = ler("data/vendas_shopee.json") or {}
+    vendas = {"pedidos": (tk.get("pedidos") or 0) + (sh.get("pedidos") or 0),
+              "gmv": (tk.get("gmv") or 0) + (sh.get("gmv") or 0),
+              "comissao": (tk.get("comissao") or 0) + (sh.get("comissao") or 0),
+              "tiktok": {"pedidos": tk.get("pedidos"), "gmv": tk.get("gmv"), "comissao": tk.get("comissao"), "periodo": tk.get("periodo")},
+              "shopee": {"pedidos": sh.get("pedidos"), "gmv": sh.get("gmv"), "comissao": sh.get("comissao"), "periodo": sh.get("periodo")}}
+
+    top = sorted(vids, key=lambda v: -sum((v.get(r) or 0) for r in ("tiktok", "instagram", "youtube")))[:3]
+    top = [{"nome": v.get("nome"), "data": v.get("data"), "tiktok": v.get("tiktok"), "instagram": v.get("instagram"),
+            "youtube": v.get("youtube"), "total": sum((v.get(r) or 0) for r in ("tiktok", "instagram", "youtube"))} for v in top]
+
+    rs = d.get("resumo") or []
+    resumo = {"destaque": d.get("destaque") or (rs[0] if len(rs) > 0 else None),
+              "atencao": d.get("alerta") or (rs[1] if len(rs) > 1 else None),
+              "acao": d.get("acao") or (rs[2] if len(rs) > 2 else None)}
+
+    def futuro(a):
+        try:
+            dd, hh = a[:5], a[6:11]
+            t = datetime.datetime(agora.year, int(dd[3:5]), int(dd[:2]), int(hh[:2]), int(hh[3:5]), tzinfo=FZ)
+            return t >= agora - datetime.timedelta(minutes=30)
+        except Exception:
+            return True
+    prox = [a for a in (d.get("agenda") or []) if futuro(a)][:5]
+
+    tot_seg = sum((r["seguidores"] or 0) for r in redes)
+    tot_sem = sum((r["semana"] or 0) for r in redes)
+    dias_cl = len(cl.get("por_dia") or {}) or 7
+    return {
+        "gerado_em": agora.isoformat(), "data": d.get("date"), "hora": agora.strftime("%H:%M"),
+        "kpis": {"seguidores": tot_seg, "seguidores_semana": tot_sem,
+                 "views_semana": soma("tiktok") + soma("instagram") + soma("youtube"), "videos_semana": len(vids),
+                 "cliques_7d": cl.get("total_cliques"), "cliques_dia": round((cl.get("total_cliques") or 0) / dias_cl, 1),
+                 "pedidos": vendas["pedidos"], "gmv": vendas["gmv"], "comissao": vendas["comissao"]},
+        "redes": redes, "cliques_outros": cli_outros, "vendas": vendas, "top": top, "resumo": resumo, "proximos": prox,
+    }
+
+
+def desenhar(e, out):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import FancyBboxPatch
+    BG = "#FBF7F4"; INK = "#2B2320"; MUTED = "#7A6D66"; CARD = "#FFFFFF"; LINE = "#E8DED8"
+    PINK = "#E5127D"; WINE = "#43122A"; GOOD = "#2E8B57"; BAD = "#C0392B"
+    W, H = 1080, 1920
+    fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=BG)
+    Y = lambda px: 1 - px / H
+    X = lambda px: px / W
+    esc = lambda s: str(s).replace("$", r"\$")
+    wrap = lambda t, w: "\n".join(textwrap.wrap(str(t or "–"), w)) or "–"
+
+    def card(x, top, w, h, titulo=None):
+        ax = fig.add_axes([X(x), Y(top + h), X(w), h / H]); ax.axis("off"); ax.set_xlim(0, w); ax.set_ylim(h, 0)
+        ax.add_patch(FancyBboxPatch((0, 0), w, h, boxstyle="round,pad=0,rounding_size=14", fc=CARD, ec=LINE))
+        if titulo: ax.text(28, 40, titulo, fontsize=15, fontweight="bold", color=WINE, va="center")
+        return ax
+
+    k = e["kpis"]
+    fig.text(X(56), Y(52), "Sertaneja Chic", fontsize=30, fontweight="bold", color=INK, va="center")
+    fig.text(X(56), Y(100), "Relatório executivo", fontsize=16, color=PINK, fontweight="bold", va="center")
+    fig.text(X(1024), Y(100), f"{e['data']} · dados de {e['hora']}", fontsize=13, color=MUTED, va="center", ha="right")
+
+    # 1 números da semana
+    tiles = [("Seguidores", num(k["seguidores"]), f"{sg(k['seguidores_semana'])} na semana", k["seguidores_semana"]),
+             ("Views dos vídeos", num(k["views_semana"]), f"{k['videos_semana']} vídeos da semana", None),
+             ("Cliques 7 dias", num(k["cliques_7d"]), f"média {str(k['cliques_dia']).replace('.', ',')} por dia", None),
+             ("Pedidos", num(k["pedidos"]), "TikTok Shop + Shopee", None),
+             ("Vendas (GMV)", brl(k["gmv"]), "total das 2 lojas", None),
+             ("Comissão", brl(k["comissao"]), "total das 2 lojas", None)]
+    tw, th, gap = 310, 150, 21
+    for i, (t, v, s, sinal) in enumerate(tiles):
+        x = 56 + (i % 3) * (tw + gap); top = 140 + (i // 3) * (th + 18)
+        ax = card(x, top, tw, th)
+        ax.add_patch(FancyBboxPatch((0, 0), 8, th, boxstyle="square,pad=0", fc=PINK if i < 3 else WINE, ec="none"))
+        ax.text(30, 34, t, fontsize=12.5, color=MUTED, va="center")
+        ax.text(30, 84, esc(v), fontsize=25 if len(v) < 11 else 21, fontweight="bold", color=INK, va="center")
+        cor = MUTED if sinal is None else (GOOD if sinal > 0 else BAD if sinal < 0 else MUTED)
+        ax.text(30, 126, esc(s), fontsize=11, color=cor, va="center")
+
+    # 2 redes
+    top = 488; h = 418
+    ax = card(56, top, 968, h, "Redes")
+    cols = [(28, "Rede", "left"), (380, "Seguidores", "right"), (540, "Semana", "right"), (770, "Views / alcance", "right"), (940, "Cliques", "right")]
+    for x, t, ha in cols: ax.text(x, 86, t, fontsize=11, color=MUTED, ha=ha, va="center")
+    ax.plot([28, 940], [104, 104], color=LINE, lw=1)
+    for i, r in enumerate(e["redes"]):
+        y = 140 + i * 44
+        ax.text(28, y, r["rede"], fontsize=13.5, color=INK, va="center", fontweight="bold")
+        ax.text(380, y, num(r["seguidores"]), fontsize=13.5, color=INK, va="center", ha="right")
+        s = r["semana"]; cor = GOOD if (s or 0) > 0 else BAD if (s or 0) < 0 else MUTED
+        ax.text(540, y, sg(s), fontsize=13.5, color=cor, va="center", ha="right")
+        ax.text(770, y, num(r["views"]), fontsize=13.5, color=INK, va="center", ha="right")
+        ax.text(940, y, num(r["cliques"]), fontsize=13.5, color=INK, va="center", ha="right")
+    ax.text(28, 398, "Views = vídeos da semana (TikTok, Instagram, YouTube) · Pinterest = impressões · Threads = views do perfil · Facebook = alcance"
+            + (f" · outros cliques: {e['cliques_outros']}" if e["cliques_outros"] else ""), fontsize=9, color=MUTED, va="center")
+
+    # 3 top vídeos
+    top = 924; h = 250
+    ax = card(56, top, 968, h, "Top 3 vídeos da semana")
+    if e["top"]:
+        m = max(v["total"] for v in e["top"]) or 1
+        for i, v in enumerate(e["top"]):
+            y = 100 + i * 52
+            ax.text(28, y, f"{i + 1}. {v['nome']} ({v['data']})", fontsize=13, color=INK, va="center", fontweight="bold")
+            ax.barh(y, 260 * v["total"] / m, left=470, height=22, color=PINK)
+            ax.text(470 + 260 * v["total"] / m + 12, y, num(v["total"]), fontsize=13, color=INK, va="center", fontweight="bold")
+            ax.text(28, y + 22, f"TikTok {num(v['tiktok'])} · Instagram {num(v['instagram'])} · YouTube {num(v['youtube'])}", fontsize=10, color=MUTED, va="center")
+    else:
+        ax.text(28, 110, "Sem vídeos na semana.", fontsize=12, color=MUTED, va="center")
+
+    # 4 destaque / atenção / ação
+    top = 1192; h = 400
+    ax = card(56, top, 968, h, "Leitura do dia (texto da manhã)")
+    for i, (rot, chave) in enumerate([("Destaque", "destaque"), ("Atenção", "atencao"), ("Ação", "acao")]):
+        y = 92 + i * 104
+        ax.text(28, y, rot, fontsize=13, color=PINK, fontweight="bold", va="top")
+        ax.text(170, y, esc(wrap(e["resumo"].get(chave), 82)), fontsize=12, color=INK, va="top", linespacing=1.4)
+
+    # 5 próximos posts
+    top = 1610; h = 250
+    ax = card(56, top, 968, h, "Próximos posts")
+    for i, a in enumerate(e["proximos"] or ["Sem agenda lida"]):
+        ax.text(28, 88 + i * 34, esc(textwrap.shorten(a, 90, placeholder="…")), fontsize=12, color=INK, va="center")
+
+    fig.text(X(56), Y(1890), "Página 1: resumo executivo. Nas próximas páginas: painel completo de cada rede, fontes e atrasos dos dados.",
+             fontsize=9.5, color=MUTED, va="center")
+    fig.savefig(out, facecolor=BG, dpi=100)
+
+
+def main(args):
+    js = None
+    if "--json" in args:
+        i = args.index("--json"); js = args[i + 1]; args = args[:i] + args[i + 2:]
+    src = args[0] if args else sorted(glob.glob(os.path.join(AQUI, "relatorios", "*.json")))[-1]
+    d = json.load(open(src, encoding="utf-8"))
+    e = montar(d)
+    if js:
+        json.dump(e, open(js, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("JSON", js)
+    if len(args) > 1:
+        desenhar(e, args[1]); print("PNG", args[1])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

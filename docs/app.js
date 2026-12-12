@@ -1,6 +1,6 @@
 const $ = s => document.querySelector(s);
-const abas = ['Views', 'Vídeos', 'Threads', 'Retenção', 'Cliques', 'Nosso Público', 'Vendas', 'Comentários', 'Nicho', 'Agenda', 'Links', 'Integrações'];
-let D = null, aba = 'Views';
+const abas = ['Executivo', 'Views', 'Vídeos', 'Threads', 'Retenção', 'Cliques', 'Nosso Público', 'Vendas', 'Comentários', 'Nicho', 'Agenda', 'Links', 'Integrações'];
+let D = null, aba = 'Executivo';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmt = n => Number(n || 0).toLocaleString('pt-BR');
 const brl = n => Number(n || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -23,6 +23,21 @@ function ultimo() {
   return c;
 }
 const telas = {
+  Executivo() {
+    const e = D.executivo;
+    if (!e || !e.kpis) return '<div class="card"><p class="mut">Resumo executivo ainda não gerado. Toque em Atualizar.</p></div>';
+    const k = e.kpis, n = v => v == null ? '–' : fmt(v), sinal = v => v == null ? '<span class="mut">–</span>' : delta(v);
+    const tile = (t, v, s) => `<div class="card"><div class="mut">${esc(t)}</div><div class="big">${v}</div><div class="mut">${s}</div></div>`;
+    const r = e.resumo || {};
+    return `<p class="mut">${esc(e.data)} · dados de ${esc(e.hora)}</p>
+    <div class="grid">${tile('Seguidores', n(k.seguidores), sinal(k.seguidores_semana) + ' na semana')}${tile('Views dos vídeos', n(k.views_semana), esc(k.videos_semana) + ' vídeos da semana')}${tile('Cliques 7 dias', n(k.cliques_7d), 'média ' + String(k.cliques_dia).replace('.', ',') + ' por dia')}
+    ${tile('Pedidos', n(k.pedidos), 'TikTok Shop + Shopee')}${tile('Vendas (GMV)', brl(k.gmv), 'total das 2 lojas')}${tile('Comissão', brl(k.comissao), 'total das 2 lojas')}</div>
+    <div class="card"><b>Redes</b><table><tr><th>Rede</th><th>Seguidores</th><th>Semana</th><th>Views / alcance</th><th>Cliques</th></tr>${(e.redes || []).map(x => `<tr><td>${esc(x.rede)}</td><td>${n(x.seguidores)}</td><td>${sinal(x.semana)}</td><td>${n(x.views)}</td><td>${n(x.cliques)}</td></tr>`).join('')}</table>
+    <p class="mut">Views = vídeos da semana (TikTok, Instagram, YouTube) · Pinterest = impressões · Threads = views do perfil · Facebook = alcance</p></div>
+    <div class="card"><b>Top 3 vídeos da semana</b>${(e.top || []).map((v, i) => `<p><b>${i + 1}. ${esc(v.nome)} (${esc(v.data)})</b> · ${n(v.total)} views<br><span class="mut">TikTok ${n(v.tiktok)} · Instagram ${n(v.instagram)} · YouTube ${n(v.youtube)}</span></p>`).join('') || '<p class="mut">Sem vídeos na semana.</p>'}</div>
+    <div class="card"><b>Leitura do dia (texto da manhã)</b><p><b>Destaque:</b> ${esc(r.destaque || '–')}</p><p><b>Atenção:</b> ${esc(r.atencao || '–')}</p><p><b>Ação:</b> ${esc(r.acao || '–')}</p></div>
+    <div class="card"><b>Próximos posts</b>${(e.proximos && e.proximos.length ? e.proximos : ['Sem agenda lida']).map(a => `<p>${esc(a)}</p>`).join('')}</div>`;
+  },
   Views() {
     const r = ultimo(), f = { ...(r.followers || {}) };
     if (D.threads && !f.threads) f.threads = D.threads.seguidores;

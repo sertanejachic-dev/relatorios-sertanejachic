@@ -34,6 +34,21 @@ jobs:
           fi
           echo "Arquivo: $f"
           cp "$f" relatorio_tmp.json
+          # leitura ao vivo do botão Atualizar (TikTok e Instagram), se for do mesmo dia: números mais novos em todos os painéis
+          python3 - <<'PY2' || echo 'Ao vivo: não misturou'
+          import json, datetime, os
+          if os.path.exists('data/ao_vivo.json'):
+              d=json.load(open('relatorio_tmp.json',encoding='utf-8')); v=json.load(open('data/ao_vivo.json',encoding='utf-8'))
+              dia=datetime.datetime.fromisoformat(v['gerado_em']).astimezone(datetime.timezone(datetime.timedelta(hours=-3))).strftime('%d/%m/%Y')
+              if dia==d.get('date'):
+                  d.setdefault('followers',{}).update(v.get('followers') or {})
+                  for x in d.get('videos',[]):
+                      y=next((z for z in v.get('videos',[]) if z.get('nome')==x.get('nome') and z.get('data')==x.get('data')),None)
+                      if y:
+                          for r in ('tiktok','instagram'):
+                              if y.get(r) is not None: x[r]=y[r]
+                  json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False); print('Ao vivo misturado:',v['gerado_em'])
+          PY2
           # cliques por origem (7 dias), lidos do Worker; se falhar, o relatório sai sem esse bloco
           if [ -n "$WORKER_URL" ] && [ -n "$WORKER_SYNC_KEY" ]; then
             code=$(curl -s -o cliques.json -w "%{http_code}" -H "Authorization: Bearer $WORKER_SYNC_KEY" "$WORKER_URL/cliques?dias=7" || echo 000)
@@ -53,6 +68,8 @@ jobs:
           # Facebook (API da Meta): dados da página no lugar dos zeros do Metricool; se falhar, usa o último arquivo salvo
           if [ -f data/facebook.json ]; then python3 -c "import json;d=json.load(open('relatorio_tmp.json',encoding='utf-8'));f=json.load(open('data/facebook.json',encoding='utf-8'));f.pop('dia',None);f['seguidores'].pop('base',None);d['facebook']=f;json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False)"; fi
           python3 hist_videos.py relatorio_tmp.json || echo 'Histórico de vídeos: falhou'
+          # página 1 fixa: relatório executivo (12/12/2026); também grava data/executivo.json para os apps
+          python3 render_executivo.py relatorio_tmp.json painel_exec.png --json data/executivo.json || echo 'Executivo falhou'
           python3 render_geral.py relatorio_tmp.json painel.png
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('relatorio_tmp.json',encoding='utf-8')).get('inspiracao') else 1)"; then python3 render2.py relatorio_tmp.json painel2.png; fi
           if [ -f data/audiencia.json ]; then python3 render_publico.py data/audiencia.json painel_publico.png || echo 'Painel de público falhou'; fi
@@ -61,13 +78,14 @@ jobs:
         run: |
           git config user.name "Claude"; git config user.email "noreply@anthropic.com"
           git add data/videos_hist.json
-          git commit -m "Histórico de vídeos atualizado" || echo "nada novo"
+          [ -f data/executivo.json ] && git add data/executivo.json || true
+          git commit -m "Histórico de vídeos e executivo atualizados" || echo "nada novo"
           for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done || true
 
       - name: Formato 9:16 (1080x1920, sem exceder)
         run: |
           pip install pillow
-          for f in painel.png painel2.png painel3.png painel_publico.png painel_carrossel.png; do
+          for f in painel_exec.png painel.png painel2.png painel3.png painel_publico.png painel_carrossel.png; do
             [ -f "$f" ] && python3 paginar.py "$f"
           done
           ls -1 painel*_p*.png
@@ -80,7 +98,7 @@ jobs:
           if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: segredo TELEGRAM_TOKEN vazio ou inexistente."; exit 1; fi
           if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: segredo TELEGRAM_CHAT_ID vazio ou inexistente."; exit 1; fi
           falhou=0
-          for base in painel painel2 painel3 painel_publico painel_carrossel; do
+          for base in painel_exec painel painel2 painel3 painel_publico painel_carrossel; do
             for f in $(ls -1 ${base}_p[0-9]*.png 2>/dev/null | sort -V); do
               code=$(curl -s -o resp.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" -F "photo=@${f}")
               echo "$f -> HTTP $code"

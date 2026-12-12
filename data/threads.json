@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T10:52:46Z",
+ "gerado_em": "2026-12-12T11:59:30Z",
  "seguidores": {
   "now": 13,
   "d1": 1,
@@ -73,31 +73,31 @@
  ],
  "ult7": {
   "posts": 29,
-  "views": 1051,
-  "curtidas": 35,
-  "respostas": 4,
-  "reposts": 0,
-  "engajamento": 3.8
- },
- "ult30": {
-  "posts": 52,
-  "views": 1135,
-  "curtidas": 40,
-  "respostas": 4,
+  "views": 1154,
+  "curtidas": 38,
+  "respostas": 7,
   "reposts": 0,
   "engajamento": 4.0
  },
+ "ult30": {
+  "posts": 52,
+  "views": 1238,
+  "curtidas": 43,
+  "respostas": 7,
+  "reposts": 0,
+  "engajamento": 4.1
+ },
  "texto30": {
   "posts": 17,
-  "views": 603,
-  "curtidas": 24,
-  "respostas": 4,
+  "views": 704,
+  "curtidas": 27,
+  "respostas": 7,
   "reposts": 0,
-  "engajamento": 4.6
+  "engajamento": 4.8
  },
  "video30": {
   "posts": 35,
-  "views": 532,
+  "views": 534,
   "curtidas": 16,
   "respostas": 0,
   "reposts": 0,
@@ -114,21 +114,21 @@
   {
    "data": "11/12",
    "tipo": "Vídeo",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "respostas": 0
   },
   {
    "data": "11/12",
    "tipo": "Texto",
-   "views": 503,
-   "curtidas": 14,
-   "respostas": 3
+   "views": 604,
+   "curtidas": 17,
+   "respostas": 6
   },
   {
    "data": "11/12",
    "tipo": "Vídeo",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "respostas": 0
   },
@@ -476,9 +476,9 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 503,
-   "curtidas": 14,
-   "respostas": 3,
+   "views": 604,
+   "curtidas": 17,
+   "respostas": 6,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg0KyHPCHlG"
@@ -556,7 +556,7 @@
    "hora": "17:04",
    "tipo": "Vídeo",
    "texto": "Régua de tomadas com 5 tomadas, 4 entradas USB, 1 entrada…",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -569,9 +569,9 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 503,
-   "curtidas": 14,
-   "respostas": 3,
+   "views": 604,
+   "curtidas": 17,
+   "respostas": 6,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg0KyHPCHlG"
@@ -582,7 +582,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Esse pão fresquinho saiu de dentro dessa máquina.…",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

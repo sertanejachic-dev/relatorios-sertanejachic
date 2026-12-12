@@ -1,0 +1,24 @@
+name: Vendas da Shopee (API de afiliados)
+on:
+  schedule:
+    - cron: "20 9 * * *"   # 06:20 em Fortaleza, antes do relatório das 06:40
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  shopee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler a Shopee
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python3 shopee_dados.py
+      - name: Salvar
+        run: |
+          git config user.email noreply@anthropic.com
+          git config user.name Claude
+          git add data/vendas_shopee.json data/shopee_status.json
+          git diff --cached --quiet || git commit -m "Shopee atualizado"
+          git pull -q --rebase && git push -q

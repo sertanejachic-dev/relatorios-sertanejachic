@@ -1,0 +1,114 @@
+{
+ "gerado_em": "2026-12-12T20:01:20.225793-03:00",
+ "data": "12/12/2026",
+ "hora": "20:01",
+ "kpis": {
+  "seguidores": 2376,
+  "seguidores_semana": 19,
+  "views_semana": 8771,
+  "videos_semana": 7,
+  "cliques_7d": 144,
+  "cliques_dia": 20.6,
+  "pedidos": 23,
+  "gmv": 877.5899999999999,
+  "comissao": 57.69
+ },
+ "redes": [
+  {
+   "rede": "TikTok",
+   "seguidores": 2085,
+   "semana": -2,
+   "views": 547,
+   "cliques": 2
+  },
+  {
+   "rede": "Instagram",
+   "seguidores": 226,
+   "semana": 0,
+   "views": 2715,
+   "cliques": 22
+  },
+  {
+   "rede": "YouTube",
+   "seguidores": 34,
+   "semana": 21,
+   "views": 5509,
+   "cliques": 1
+  },
+  {
+   "rede": "Pinterest",
+   "seguidores": 3,
+   "semana": 0,
+   "views": 429,
+   "cliques": 1
+  },
+  {
+   "rede": "Threads",
+   "seguidores": 13,
+   "semana": 0,
+   "views": 1705,
+   "cliques": 55
+  },
+  {
+   "rede": "Facebook",
+   "seguidores": 15,
+   "semana": null,
+   "views": 5202,
+   "cliques": 57
+  }
+ ],
+ "cliques_outros": 6,
+ "vendas": {
+  "pedidos": 23,
+  "gmv": 877.5899999999999,
+  "comissao": 57.69,
+  "tiktok": {
+   "pedidos": 17,
+   "gmv": 672.18,
+   "comissao": 47.72,
+   "periodo": "06/11 a 01/12/2026"
+  },
+  "shopee": {
+   "pedidos": 6,
+   "gmv": 205.41,
+   "comissao": 9.97,
+   "periodo": "07/11 a 12/12/2026"
+  }
+ },
+ "top": [
+  {
+   "nome": "Gancho de guirlanda",
+   "data": "08/12",
+   "tiktok": 67,
+   "instagram": 1873,
+   "youtube": 1532,
+   "total": 3472
+  },
+  {
+   "nome": "Porta-temperos",
+   "data": "09/12",
+   "tiktok": 77,
+   "instagram": 123,
+   "youtube": 1047,
+   "total": 1247
+  },
+  {
+   "nome": "Máquina de pão",
+   "data": "11/12",
+   "tiktok": 79,
+   "instagram": 384,
+   "youtube": 486,
+   "total": 949
+  }
+ ],
+ "resumo": {
+  "destaque": "Máquina de pão (resultado no 1º segundo) fez 305 views no IG e 486 no YouTube; guirlanda segue campeã com 1.873 no IG.",
+  "atencao": "Vendas das 2 lojas: 26 pedidos, R$ 962,18, comissão R$ 60,93; planilha TikTok Shop é de 01/12, envie nova; Shopee vende outros produtos.",
+  "acao": "Panela de arroz repetiu o gancho proibido e fez 17 views no IG; hoje a escova de ventilador abre com resultado e pergunta A, B ou C."
+ },
+ "proximos": [
+  "13/12 10:00 pastilha de máquina de lavar (YT)",
+  "13/12 11:00 pastilha de máquina de lavar (IG, Pinterest, Threads, Facebook)",
+  "13/12 12:00 carrossel: achados da semana"
+ ]
+}

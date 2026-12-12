@@ -1,0 +1,23 @@
+name: video-capa-colchao-1412
+on:
+  push:
+    branches: [video-capa-colchao-1412]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar videos agendados do Metricool
+        run: |
+          for f in 9853491908268185600 5226361568810837755 5401482042894873241 12508665132861570487; do
+            curl -fsSL -o "metricool-$f.mp4" "https://static.metricool.com/planner/202612/8393597-file-$f.mp4"
+          done
+          ls -la
+      - name: Guardar na release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view video-capa-colchao-1412 -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create video-capa-colchao-1412 -R "$GITHUB_REPOSITORY" --target video-capa-colchao-1412 --prerelease --title "Video capa de colchao 14/12" --notes "Arquivos de trabalho do video da capa de colchao de 14/12."
+          gh release upload video-capa-colchao-1412 metricool-*.mp4 -R "$GITHUB_REPOSITORY" --clobber

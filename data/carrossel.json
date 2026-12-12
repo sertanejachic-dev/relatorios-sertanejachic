@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-12T05:04:54Z",
+ "gerado_em": "2026-12-12T07:02:53Z",
  "carrosseis": {
-  "posts": 5,
-  "views": 125,
-  "alcance": 32,
-  "curtidas": 13,
+  "posts": 6,
+  "views": 141,
+  "alcance": 37,
+  "curtidas": 14,
   "comentarios": 2,
   "salvos": 1,
   "envios": 0,
-  "views_media": 25.0,
-  "engajamento": 12.8
+  "views_media": 23.5,
+  "engajamento": 12.1
  },
  "reels": {
-  "posts": 34,
-  "views_media": 133.8,
-  "alcance_media": 108.0,
-  "salvos_media": 0.3,
-  "engajamento": 2.8
+  "posts": 36,
+  "views_media": 137.9,
+  "alcance_media": 111.1,
+  "salvos_media": 0.4,
+  "engajamento": 2.9
  },
  "melhor": {
   "data": "21/11",
@@ -83,13 +83,25 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "titulo": "Qual eletro falta na sua cozinha? Separei 4…",
-   "views": 17,
+   "views": 18,
    "alcance": 5,
    "curtidas": 3,
    "comentarios": 2,
    "salvos": 1,
    "envios": 0,
    "link": "https://www.instagram.com/p/DgxcICiDSpr/"
+  },
+  {
+   "data": "11/12",
+   "iso": "2026-12-11",
+   "titulo": "Seu quarto está pronto para descansar? Separei…",
+   "views": 15,
+   "alcance": 5,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "link": "https://www.instagram.com/p/Dg0BLMKDu2Y/"
   }
  ]
 }

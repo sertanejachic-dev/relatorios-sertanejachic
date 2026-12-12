@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T11:48:29.651943+00:00",
+ "gerado_em": "2026-12-12T12:43:29.924303+00:00",
  "instagram": [
   {
    "data": "07/11",
@@ -293,25 +293,25 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Escuta esse barulho: é gelo sendo feito!",
-   "views": 125,
-   "abandono": 79.3,
+   "views": 126,
+   "abandono": 79.5,
    "tempo": 2.8
   },
   {
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Régua de tomadas com 5 tomadas, 4 entradas",
-   "views": 134,
-   "abandono": 69.6,
-   "tempo": 3.8
+   "views": 140,
+   "abandono": 70.0,
+   "tempo": 4.0
   },
   {
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Esse pão fresquinho saiu de dentro dessa",
-   "views": 266,
-   "abandono": 72.1,
-   "tempo": 5.3
+   "views": 351,
+   "abandono": 65.6,
+   "tempo": 6.3
   }
  ],
  "tiktok": [
@@ -597,8 +597,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 59.3,
-  "ig_30d": 60.7,
+  "ig_7d": 59.0,
+  "ig_30d": 60.5,
   "tt_tempo_30d": 4.2
  }
 }

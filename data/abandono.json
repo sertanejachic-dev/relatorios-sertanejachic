@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T18:38:09.155903+00:00",
+ "gerado_em": "2026-12-12T20:00:38.315036+00:00",
  "instagram": [
   {
    "data": "07/11",
@@ -269,8 +269,8 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Porta-temperos giratório com potes de vidro",
-   "views": 122,
-   "abandono": 70.5,
+   "views": 123,
+   "abandono": 69.9,
    "tempo": 3.1
   },
   {
@@ -301,17 +301,17 @@
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Régua de tomadas com 5 tomadas, 4 entradas",
-   "views": 140,
-   "abandono": 70.0,
-   "tempo": 4.0
+   "views": 141,
+   "abandono": 70.2,
+   "tempo": 3.9
   },
   {
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Esse pão fresquinho saiu de dentro dessa",
-   "views": 351,
-   "abandono": 65.6,
-   "tempo": 6.3
+   "views": 383,
+   "abandono": 66.2,
+   "tempo": 6.4
   }
  ],
  "tiktok": [
@@ -597,8 +597,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 59.0,
-  "ig_30d": 60.5,
+  "ig_7d": 59.1,
+  "ig_30d": 60.6,
   "tt_tempo_30d": 4.2
  }
 }

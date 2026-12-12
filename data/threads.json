@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-12T01:04:20Z",
+ "gerado_em": "2026-12-12T03:16:00Z",
  "seguidores": {
-  "now": 12,
-  "d1": 0,
+  "now": 13,
+  "d1": 1,
   "d7": 0
  },
  "perfil": {
-  "views_7d": 1165,
-  "views_30d": 1233,
-  "curtidas_7d": 16,
-  "curtidas_30d": 16,
-  "respostas_7d": 0,
-  "respostas_30d": 0
+  "views_7d": 1656,
+  "views_30d": 1736,
+  "curtidas_7d": 28,
+  "curtidas_30d": 28,
+  "respostas_7d": 2,
+  "respostas_30d": 2
  },
  "serie": [
-  {
-   "data": "27/11",
-   "views": 0
-  },
   {
    "data": "28/11",
    "views": 0
@@ -69,15 +65,19 @@
   {
    "data": "10/12",
    "views": 35
+  },
+  {
+   "data": "11/12",
+   "views": 503
   }
  ],
  "ult7": {
-  "posts": 26,
-  "views": 570,
-  "curtidas": 23,
+  "posts": 24,
+  "views": 533,
+  "curtidas": 21,
   "respostas": 1,
   "reposts": 0,
-  "engajamento": 4.4
+  "engajamento": 4.3
  },
  "ult30": {
   "posts": 47,

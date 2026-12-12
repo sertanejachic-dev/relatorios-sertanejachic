@@ -50,14 +50,16 @@ def montar(d):
     # leitura ao vivo do botão Atualizar (TikTok e Instagram), se for do mesmo dia do relatório
     av = ler("data/ao_vivo.json") or {}
     if av.get("gerado_em"):
-        dia_av = datetime.datetime.fromisoformat(av["gerado_em"]).astimezone(FZ).strftime("%d/%m/%Y")
-        if dia_av == d.get("date"):
+        dia_av = datetime.datetime.fromisoformat(av["gerado_em"]).astimezone(FZ).date()
+        try: dia_rel = datetime.datetime.strptime(d.get("date") or "", "%d/%m/%Y").date()
+        except Exception: dia_rel = dia_av
+        if dia_av >= dia_rel:  # leitura ao vivo igual ou mais nova que o relatório
             for k, v in (av.get("followers") or {}).items():
                 d.setdefault("followers", {})[k] = v
             for x in d.get("videos", []):
                 y = next((z for z in av.get("videos", []) if z.get("nome") == x.get("nome") and z.get("data") == x.get("data")), None)
                 if y:
-                    for r in ("tiktok", "instagram"):
+                    for r in ("tiktok", "instagram", "youtube"):
                         if y.get(r) is not None: x[r] = y[r]
     th = d.get("threads") or ler("data/threads.json") or {}
     fb = ler("data/facebook.json") or d.get("facebook") or {}

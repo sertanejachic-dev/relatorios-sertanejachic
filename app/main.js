@@ -1,4 +1,4 @@
-const { app, BrowserWindow, ipcMain, safeStorage } = require('electron');
+const { app, BrowserWindow, ipcMain, safeStorage, shell } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const REPO = 'sertanejachic-dev/relatorios-sertanejachic';
@@ -36,6 +36,8 @@ ipcMain.handle('status', async (_e, desde) => {
   if (!run) return { estado: 'aguardando' };
   return run.status === 'completed' ? { estado: 'concluido', ok: run.conclusion === 'success', conclusao: run.conclusion } : { estado: 'andando' };
 });
+// abre no navegador só a página de criar o token do GitHub
+ipcMain.handle('abrir', (_e, u) => { if (/^https:\/\/github\.com\/settings\/personal-access-tokens\/new\?/.test(String(u))) shell.openExternal(u); return true; });
 ipcMain.handle('token:has', () => !!getToken());
 ipcMain.handle('dados', async () => {
   // sem a API do GitHub (que bloqueia após 60 consultas por hora): lê os últimos 30 dias direto pelos arquivos

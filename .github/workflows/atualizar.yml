@@ -1,7 +1,7 @@
 name: Atualizar painel (botão Atualizar do app)
 
 # Acionado pelo botão "Atualizar" dos apps (Android e Windows).
-# Relê todas as fontes (Windsor, Meta, Worker) e grava só em data/*.json.
+# Relê todas as fontes (Windsor, YouTube, Meta, Shopee, Worker) e grava só em data/*.json.
 # NÃO grava em relatorios/*.json, então NADA é enviado ao Telegram.
 
 on:
@@ -20,10 +20,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Ler TikTok e Instagram agora
+      - name: Ler TikTok, Instagram e YouTube agora
         env:
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python3 ao_vivo.py
+
+      - name: Vendas da Shopee
+        continue-on-error: true
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python3 shopee_dados.py || echo "Shopee falhou"
 
       - name: Threads, retenção e carrosséis
         continue-on-error: true

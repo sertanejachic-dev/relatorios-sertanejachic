@@ -69,5 +69,58 @@ else:
         out["videos"] = vids; out["fontes"].append("views dos vídeos")
     except Exception as e:
         out["erros"].append("Vídeos: " + type(e).__name__)
+# ---- YouTube (13/12/2026): inscritos pela API do Google e views por vídeo pelo Windsor ----
+YK = os.environ.get("YOUTUBE_API_KEY", "")
+if YK:
+    try:
+        u = "https://www.googleapis.com/youtube/v3/channels?" + urllib.parse.urlencode({"part": "statistics", "forHandle": "SertanejaChic", "key": YK})
+        with urllib.request.urlopen(u, timeout=30) as r:
+            subs = int(json.load(r)["items"][0]["statistics"]["subscriberCount"])
+        yh = json.load(open("data/youtube_historico.json")) if os.path.exists("data/youtube_historico.json") else {}
+        def ya(n):
+            x = yh.get((hoje - datetime.timedelta(days=n)).isoformat()); return x and x.get("subs")
+        ant = base.get("followers", {}).get("youtube", {})
+        out.setdefault("followers", {})["youtube"] = {"now": subs,
+            "d1": subs - ya(1) if ya(1) is not None else ant.get("d1", 0),
+            "d7": subs - ya(7) if ya(7) is not None else ant.get("d7", 0)}
+        out["fontes"].append("YouTube inscritos")
+    except Exception as e:
+        out["erros"].append("YouTube inscritos: " + type(e).__name__)
+if WK:
+    try:
+        linhas = windsor("youtube", ["video_title", "published_at", "video_view_count"])
+        yv = []
+        for x in linhas:
+            pa = str(x.get("published_at") or "")
+            if not pa or x.get("video_view_count") is None: continue
+            try:
+                dt = datetime.datetime.fromisoformat(pa.replace("Z", "+00:00"))
+                if dt.tzinfo is None: dt = dt.replace(tzinfo=datetime.timezone.utc)
+                k = dt.astimezone(fz).strftime("%d/%m")
+            except Exception:
+                k = pa[8:10] + "/" + pa[5:7]
+            yv.append({"k": k, "v": int(float(x["video_view_count"])), "t": norm(x.get("video_title"))})
+        # o Windsor pode repetir o mesmo vídeo em várias linhas: fica o maior número de cada título no dia
+        mx = {}
+        for i in yv:
+            c = (i["k"], i["t"])
+            if c not in mx or i["v"] > mx[c]["v"]: mx[c] = i
+        yv = list(mx.values())
+        n = 0
+        for v in base.get("videos", []):
+            dia = [i for i in yv if i["k"] == v["data"]]
+            if not dia: continue
+            toks = [w for w in norm(v["nome"]).split() if len(w) > 3]
+            pont = sorted(((sum(w in i["t"] for w in toks), i["v"]) for i in dia), reverse=True)
+            val = pont[0][1] if pont[0][0] > 0 else (dia[0]["v"] if len(dia) == 1 else None)
+            if val is None: continue
+            e = next((z for z in out.setdefault("videos", []) if z["nome"] == v["nome"] and z["data"] == v["data"]), None)
+            if e is None:
+                e = {"nome": v["nome"], "data": v["data"]}; out["videos"].append(e)
+            e["youtube"] = val; n += 1
+        if n: out["fontes"].append("YouTube por vídeo")
+    except Exception as e:
+        out["erros"].append("YouTube por vídeo: " + type(e).__name__)
+
 json.dump(out, open("data/ao_vivo.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("ao_vivo:", out["fontes"], out["erros"])

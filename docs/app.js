@@ -15,11 +15,12 @@ function ultimo() {
   const r = D.relatorios[D.relatorios.length - 1] || {}, v = D.aoVivo;
   if (!v || !v.gerado_em) return r;
   const dia = new Date(Date.parse(v.gerado_em) - 3 * 3600e3).toISOString().slice(0, 10).split('-').reverse().join('/');
-  if (dia !== r.date) return r;
+  const iso = x => String(x || '').split('/').reverse().join('-');
+  if (iso(dia) < iso(r.date)) return r; // leitura ao vivo mais velha que o relatório
   const c = JSON.parse(JSON.stringify(r));
   c.followers = Object.assign(c.followers || {}, v.followers || {});
   (c.videos || []).forEach(x => { const y = (v.videos || []).find(z => z.nome === x.nome && z.data === x.data);
-    if (y) { if (y.tiktok != null) x.tiktok = y.tiktok; if (y.instagram != null) x.instagram = y.instagram; } });
+    if (y) { ['tiktok', 'instagram', 'youtube'].forEach(k => { if (y[k] != null) x[k] = y[k]; }); } });
   return c;
 }
 const telas = {
@@ -209,13 +210,19 @@ function pedirToken(err) {
   $('#main').innerHTML = `<div class="card"><b>Acesso ao GitHub</b><p class="mut">${esc(err)}. Cole um token do GitHub (fine-grained, só leitura de "Contents" neste repositório). Ele fica guardado criptografado neste PC.</p><input id="tk" type="password" placeholder="github_pat_..."><p><button id="ok">Salvar e abrir</button></p></div>`;
   $('#ok').onclick = async () => { await window.api.setToken($('#tk').value); carregar(); };
 }
+const LINK_TOKEN = 'https://github.com/settings/personal-access-tokens/new?name=painel-atualizar&description=Bot%C3%A3o+Atualizar+do+app+Sertaneja+Chic&expires_in=366&actions=write&contents=read';
 function guiaToken(motivo) {
-  $('#main').innerHTML = `<div class="card"><b>Falta uma permissão para pedir o relatório novo</b><p class="mut">${esc(motivo)}</p>
-  <p>Faça uma vez só (no navegador, logada no GitHub):</p>
-  <ol><li>Abra github.com/settings/personal-access-tokens/new</li><li>Nome: painel. Em "Repository access" escolha só o repositório relatorios-sertanejachic.</li>
-  <li>Em "Permissions" &gt; "Repository permissions": <b>Actions: Read and write</b> e <b>Contents: Read-only</b>.</li><li>Clique em Generate token, copie e cole abaixo.</li></ol>
-  <input id="tk" type="password" placeholder="github_pat_..."><p><button id="ok">Salvar e atualizar</button></p></div>`;
-  $('#ok').onclick = async () => { await window.api.setToken($('#tk').value); atualizar(); };
+  $('#main').innerHTML = `<div class="card"><b>Falta uma permissão para o botão Atualizar acionar o GitHub</b><p class="mut">${esc(motivo)}</p>
+  <p>Faça uma vez só, neste aparelho. A página do GitHub já abre preenchida:</p>
+  <ol><li>Clique em <button id="abrir">Abrir a página do GitHub</button> (entre na sua conta do GitHub se ela pedir).</li>
+  <li>Em <b>Repository access</b>, marque <b>Only select repositories</b> e escolha <b>relatorios-sertanejachic</b>.</li>
+  <li>Confira em <b>Permissions</b>: <b>Actions: Read and write</b> e <b>Contents: Read-only</b> (já vêm marcadas).</li>
+  <li>Clique em <b>Generate token</b> no fim da página e depois no botão de copiar ao lado do código que começa com github_pat_.</li>
+  <li>Volte aqui, cole o código no campo abaixo e clique em <b>Salvar e atualizar</b>.</li></ol>
+  <input id="tk" type="password" placeholder="github_pat_..."><p><button id="ok">Salvar e atualizar</button></p>
+  <p class="mut">Esse código só deixa o app pedir a atualização ao GitHub e ler os relatórios. Ele fica guardado criptografado neste aparelho.</p></div>`;
+  $('#abrir').onclick = () => window.api.abrir ? window.api.abrir(LINK_TOKEN) : window.open(LINK_TOKEN, '_blank');
+  $('#ok').onclick = async () => { const v = $('#tk').value.trim(); if (!/^(github_pat_|ghp_)/.test(v)) { alert('Cole o código que começa com github_pat_'); return; } await window.api.setToken(v); atualizar(); };
 }
 let ocupado = false;
 const dorme = ms => new Promise(f => setTimeout(f, ms));
@@ -231,7 +238,7 @@ async function atualizar() {
     const ini = Date.now();
     while (Date.now() - ini < 6 * 60e3) {
       bt.textContent = 'Processando… ' + Math.round((Date.now() - ini) / 1000) + 's';
-      $('#quando').textContent = 'O GitHub está lendo TikTok, Instagram, Threads, Facebook e cliques. Leva de 1 a 3 minutos.';
+      $('#quando').textContent = 'O GitHub está lendo TikTok, Instagram, YouTube, Threads, Facebook, Shopee e cliques. Leva de 1 a 3 minutos.';
       await dorme(8000);
       const s = await window.api.statusRun(r.desde);
       if (s.estado === 'concluido') {

@@ -39,13 +39,13 @@ jobs:
           import json, datetime, os
           if os.path.exists('data/ao_vivo.json'):
               d=json.load(open('relatorio_tmp.json',encoding='utf-8')); v=json.load(open('data/ao_vivo.json',encoding='utf-8'))
-              dia=datetime.datetime.fromisoformat(v['gerado_em']).astimezone(datetime.timezone(datetime.timedelta(hours=-3))).strftime('%d/%m/%Y')
-              if dia==d.get('date'):
+              dia=datetime.datetime.fromisoformat(v['gerado_em']).astimezone(datetime.timezone(datetime.timedelta(hours=-3))).date()
+              if dia>=datetime.datetime.strptime(d.get('date'),'%d/%m/%Y').date():
                   d.setdefault('followers',{}).update(v.get('followers') or {})
                   for x in d.get('videos',[]):
                       y=next((z for z in v.get('videos',[]) if z.get('nome')==x.get('nome') and z.get('data')==x.get('data')),None)
                       if y:
-                          for r in ('tiktok','instagram'):
+                          for r in ('tiktok','instagram','youtube'):
                               if y.get(r) is not None: x[r]=y[r]
                   json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False); print('Ao vivo misturado:',v['gerado_em'])
           PY2

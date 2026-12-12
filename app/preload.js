@@ -4,5 +4,6 @@ contextBridge.exposeInMainWorld('api', {
   setToken: t => ipcRenderer.invoke('token:set', t),
   disparar: () => ipcRenderer.invoke('disparar'),
   statusRun: d => ipcRenderer.invoke('status', d),
-  hasToken: () => ipcRenderer.invoke('token:has')
+  hasToken: () => ipcRenderer.invoke('token:has'),
+  abrir: u => ipcRenderer.invoke('abrir', u)
 });

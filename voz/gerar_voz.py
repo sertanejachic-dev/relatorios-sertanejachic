@@ -22,7 +22,14 @@ from pathlib import Path
 import torch
 import torchaudio as ta
 
+from safetensors.torch import load_file as load_safetensors
+
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+from chatterbox.models.s3gen import S3Gen
+from chatterbox.models.t3 import T3
+from chatterbox.models.t3.modules.t3_config import T3Config
+from chatterbox.models.tokenizers import MTLTokenizer
+from chatterbox.models.voice_encoder import VoiceEncoder
 
 VARIANTES = {
     # pacote dedicado ao português do Brasil (ResembleAI/Chatterbox-Multilingual-pt-br)
@@ -33,11 +40,33 @@ VARIANTES = {
 
 
 def carregar(modelo_dir: str, variante: str) -> ChatterboxMultilingualTTS:
-    base = Path(modelo_dir)
-    pasta = base / variante
+    """Igual ao from_local do Chatterbox, mas aceita o decodificador v3 do pacote pt-BR,
+    que não traz dois buffers fixos do tokenizador (eles são recalculados na criação)."""
+    pasta = Path(modelo_dir) / variante
     torch.set_num_threads(os.cpu_count() or 4)
     dev = "cuda" if torch.cuda.is_available() else "cpu"
-    return ChatterboxMultilingualTTS.from_local(pasta, dev, t3_model=VARIANTES[variante])
+    mapa = None if dev == "cuda" else torch.device("cpu")
+
+    ve = VoiceEncoder()
+    ve.load_state_dict(torch.load(pasta / "ve.pt", map_location=mapa, weights_only=True))
+    ve.to(dev).eval()
+
+    t3 = T3(T3Config.multilingual())
+    estado = load_safetensors(pasta / VARIANTES[variante])
+    if "model" in estado.keys():
+        estado = estado["model"][0]
+    t3.load_state_dict(estado)
+    t3.to(dev).eval()
+
+    s3gen = S3Gen()
+    res = s3gen.load_state_dict(torch.load(pasta / "s3gen.pt", map_location=mapa, weights_only=True), strict=False)
+    aceitos = {"tokenizer._mel_filters", "tokenizer.window"}
+    if res.unexpected_keys or set(res.missing_keys) - aceitos:
+        raise RuntimeError(f"s3gen incompatível: faltam {res.missing_keys[:5]}, sobram {res.unexpected_keys[:5]}")
+    s3gen.to(dev).eval()
+
+    tok = MTLTokenizer(str(pasta / "grapheme_mtl_merged_expanded_v1.json"))
+    return ChatterboxMultilingualTTS(t3, s3gen, ve, tok, dev, conds=None)
 
 
 def finalizar(wav_bruto: Path, saida: Path) -> None:

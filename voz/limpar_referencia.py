@@ -81,7 +81,10 @@ def boas_leituras(audio_path: Path, whisper_dir: str, frases: list[str]):
     from faster_whisper import WhisperModel
 
     m = WhisperModel(whisper_dir, device="cpu", compute_type="int8")
-    segs, _ = m.transcribe(str(audio_path), language="pt", word_timestamps=True,
+    # lê o áudio aqui mesmo (evita a leitura do PyAV, que mudou de versão)
+    a16 = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(audio_path), "-ac", "1", "-ar", "16000",
+                          "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    segs, _ = m.transcribe(np.frombuffer(a16, dtype=np.float32), language="pt", word_timestamps=True,
                            vad_filter=False, beam_size=5)
     words = [(w.word, w.start, w.end) for s in segs for w in s.words]
     toks = [palavras(w[0]) for w in words]

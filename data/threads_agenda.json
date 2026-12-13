@@ -1,145 +1,271 @@
 {
- "aprovado": true,
- "inicio": "2026-12-06",
- "fuso": "America/Fortaleza",
- "posts": [
-  {
-   "dia": 1,
-   "rotulo": "dom 06/12",
-   "hora": 12,
-   "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de casa, cozinha e decoração e mostro em vídeo como cada um funciona. Se você cuida da casa e de um sonho ao mesmo tempo, esse perfil é para você. Me conta aqui: qual cômodo você quer arrumar primeiro?"
-  },
-  {
-   "dia": 1,
-   "rotulo": "dom 06/12",
-   "hora": 18,
-   "texto": "Domingo à noite pede casa em ordem para começar a semana. Qual é a primeira coisa que você vai arrumar amanhã? Escreve aqui.\n\nEstamos também no Instagram, TikTok, YouTube e Pinterest, sempre como Sertaneja Chic. Segue a gente por lá."
-  },
-  {
-   "dia": 2,
-   "rotulo": "seg 07/12",
-   "hora": 8,
-   "texto": "Bom dia! Segunda-feira começou. Qual cômodo você quer arrumar primeiro nesta semana? Responde aqui.\n\nA Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
-  },
-  {
-   "dia": 2,
-   "rotulo": "seg 07/12",
-   "hora": 12,
-   "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a gaveta de talheres ou o armário de potes? Responde com 1 para gaveta ou 2 para armário."
-  },
-  {
-   "dia": 2,
-   "rotulo": "seg 07/12",
-   "hora": 18,
-   "texto": "Você já conhece a vitrine da Sertaneja Chic? Reuni ali os produtos de casa, cozinha e organização que aparecem nos meus vídeos, tudo num lugar só. Dá uma olhada quando tiver um minutinho.\n\nVocê encontra a Sertaneja Chic ainda no Instagram, TikTok, YouTube e Pinterest. Segue por lá também."
-  },
-  {
-   "dia": 3,
-   "rotulo": "ter 08/12",
-   "hora": 8,
-   "texto": "Bom dia, mulher que empreende! Começar pequeno também é começar. A Sertaneja Chic nasceu mostrando um achadinho por vez e continua assim. Qual é o seu negócio? Deixa o nome aqui nos comentários que eu quero conhecer.\n\nTem vídeo novo da Sertaneja Chic no Instagram, TikTok, YouTube e Pinterest. Segue a gente em todas."
-  },
-  {
-   "dia": 3,
-   "rotulo": "ter 08/12",
-   "hora": 12,
-   "texto": "Dica de organização: guarde cada pote junto com a própria tampa. Na hora de cozinhar, você não perde tempo procurando. Compartilha com aquela amiga que vive atrás de tampa."
-  },
-  {
-   "dia": 3,
-   "rotulo": "ter 08/12",
-   "hora": 18,
-   "texto": "Quem gosta de ver o produto funcionando antes de decidir encontra isso nos vídeos curtos da Sertaneja Chic, sempre sobre casa, cozinha e decoração. Segue o perfil para ver o próximo.\n\nEstamos também no Instagram, TikTok, YouTube e Pinterest, sempre como Sertaneja Chic. Segue a gente por lá."
-  },
-  {
-   "dia": 4,
-   "rotulo": "qua 09/12",
-   "hora": 8,
-   "texto": "Bom dia! Casa arrumada começa com um gesto pequeno: guardar uma coisa no lugar agora. Qual é a sua coisa de hoje? Escreve aqui.\n\nA Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
-  },
-  {
-   "dia": 4,
-   "rotulo": "qua 09/12",
-   "hora": 12,
-   "texto": "Decoração sem gastar muito: mude de lugar os objetos que você já tem. Um vaso novo na mesa de centro já muda o clima da sala. Qual objeto você vai trocar de lugar hoje?"
-  },
-  {
-   "dia": 4,
-   "rotulo": "qua 09/12",
-   "hora": 18,
-   "texto": "Mulher que vende, cria ou presta serviço também precisa ser vista. Se você tem um negócio ligado a casa, decoração ou limpeza, deixa aqui o @ do seu perfil. Eu vou passar por lá.\n\nVocê encontra a Sertaneja Chic ainda no Instagram, TikTok, YouTube e Pinterest. Segue por lá também."
-  },
-  {
-   "dia": 5,
-   "rotulo": "qui 10/12",
-   "hora": 8,
-   "texto": "Quem somos: a Sertaneja Chic reúne achadinhos para casa, cozinha e decoração e mostra cada um em vídeo curto, do jeito que é. Compartilha com uma amiga que gosta de casa bonita.\n\nTem vídeo novo da Sertaneja Chic no Instagram, TikTok, YouTube e Pinterest. Segue a gente em todas."
-  },
-  {
-   "dia": 5,
-   "rotulo": "qui 10/12",
-   "hora": 12,
-   "texto": "Limpeza do dia a dia rende mais quando o que você usa mais fica à mão. Qual item de limpeza você não larga de jeito nenhum?"
-  },
-  {
-   "dia": 5,
-   "rotulo": "qui 10/12",
-   "hora": 18,
-   "texto": "Casa, cozinha, decoração e organização reunidas num lugar só. A vitrine da Sertaneja Chic está aqui. Dá uma olhada, sem compromisso.\n\nEstamos também no Instagram, TikTok, YouTube e Pinterest, sempre como Sertaneja Chic. Segue a gente por lá."
-  },
-  {
-   "dia": 6,
-   "rotulo": "sex 11/12",
-   "hora": 8,
-   "texto": "Sexta! Tem coisa que você deixa para arrumar no fim de semana? Eu deixo o armário de panelas. Responde aqui qual é o seu.\n\nA Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
-  },
-  {
-   "dia": 6,
-   "rotulo": "sex 11/12",
-   "hora": 12,
-   "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha que faz doce, indicar a amiga que costura, comentar no post de quem está começando. Marca aqui uma mulher que tem um negócio que você admira."
-  },
-  {
-   "dia": 6,
-   "rotulo": "sex 11/12",
-   "hora": 18,
-   "texto": "O Natal está chegando e a casa pede um toque de decoração. Luzes e enfeites mudam o ambiente sem obra. Quer ver ideias em vídeo? Segue @sertanejachic no Instagram.\n\nVocê encontra a Sertaneja Chic ainda no Instagram, TikTok, YouTube e Pinterest. Segue por lá também."
-  },
-  {
-   "dia": 7,
-   "rotulo": "sáb 12/12",
-   "hora": 8,
-   "texto": "Sábado de faxina leve: coloca uma música, escolhe um cômodo só e termina antes do almoço. Qual cômodo você escolheu? Comenta aqui.\n\nTem vídeo novo da Sertaneja Chic no Instagram, TikTok, YouTube e Pinterest. Segue a gente em todas."
-  },
-  {
-   "dia": 7,
-   "rotulo": "sáb 12/12",
-   "hora": 12,
-   "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que uso todo dia e guardo o resto. Compartilha com quem está arrumando a cozinha agora."
-  },
-  {
-   "dia": 7,
-   "rotulo": "sáb 12/12",
-   "hora": 18,
-   "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de casa e cozinha organizados num lugar só. Passa por lá amanhã com calma.\n\nEstamos também no Instagram, TikTok, YouTube e Pinterest, sempre como Sertaneja Chic. Segue a gente por lá."
-  },
-  {
-   "dia": 8,
-   "rotulo": "dom 13/12",
-   "hora": 8,
-   "texto": "Domingo é dia de descansar e também de planejar a semana da casa. Eu faço uma listinha curta. Qual é o primeiro item da sua?\n\nA Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
-  },
-  {
-   "dia": 8,
-   "rotulo": "dom 13/12",
-   "hora": 12,
-   "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo um perfil pequeno. Cada resposta sua ajuda a gente a seguir. Conta aqui de onde você nos acompanha."
-  },
-  {
-   "dia": 8,
-   "rotulo": "dom 13/12",
-   "hora": 18,
-   "texto": "Semana nova chegando. Se tem um achadinho de casa que você quer ver em vídeo, escreve o nome dele aqui que eu considero para os próximos.\n\nVocê encontra a Sertaneja Chic ainda no Instagram, TikTok, YouTube e Pinterest. Segue por lá também."
-  }
- ]
+  "aprovado": true,
+  "inicio": "2026-12-06",
+  "fuso": "America/Fortaleza",
+  "posts": [
+    {
+      "dia": 1,
+      "rotulo": "dom 06/12",
+      "hora": 12,
+      "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de casa, cozinha e decoração e mostro em vídeo como cada um funciona. Se você cuida da casa e de um sonho ao mesmo tempo, esse perfil é para você. Me conta aqui: qual cômodo você quer arrumar primeiro?"
+    },
+    {
+      "dia": 1,
+      "rotulo": "dom 06/12",
+      "hora": 18,
+      "texto": "Domingo à noite pede casa em ordem para começar a semana. Qual é a primeira coisa que você vai arrumar amanhã? Escreve aqui.\n\nEstamos também no Instagram, TikTok, YouTube e Pinterest, sempre como Sertaneja Chic. Segue a gente por lá."
+    },
+    {
+      "dia": 2,
+      "rotulo": "seg 07/12",
+      "hora": 8,
+      "texto": "Bom dia! Segunda-feira começou. Qual cômodo você quer arrumar primeiro nesta semana? Responde aqui.\n\nA Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
+    },
+    {
+      "dia": 2,
+      "rotulo": "seg 07/12",
+      "hora": 12,
+      "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a gaveta de talheres ou o armário de potes? Responde com 1 para gaveta ou 2 para armário."
+    },
+    {
+      "dia": 2,
+      "rotulo": "seg 07/12",
+      "hora": 18,
+      "texto": "Você já conhece a vitrine da Sertaneja Chic? Reuni ali os produtos de casa, cozinha e organização que aparecem nos meus vídeos, tudo num lugar só. Dá uma olhada quando tiver um minutinho.\n\nVocê encontra a Sertaneja Chic ainda no Instagram, TikTok, YouTube e Pinterest. Segue por lá também."
+    },
+    {
+      "dia": 3,
+      "rotulo": "ter 08/12",
+      "hora": 8,
+      "texto": "Bom dia, mulher que empreende! Começar pequeno também é começar. A Sertaneja Chic nasceu mostrando um achadinho por vez e continua assim. Qual é o seu negócio? Deixa o nome aqui nos comentários que eu quero conhecer.\n\nTem vídeo novo da Sertaneja Chic no Instagram, TikTok, YouTube e Pinterest. Segue a gente em todas."
+    },
+    {
+      "dia": 3,
+      "rotulo": "ter 08/12",
+      "hora": 12,
+      "texto": "Dica de organização: guarde cada pote junto com a própria tampa. Na hora de cozinhar, você não perde tempo procurando. Compartilha com aquela amiga que vive atrás de tampa."
+    },
+    {
+      "dia": 3,
+      "rotulo": "ter 08/12",
+      "hora": 18,
+      "texto": "Quem gosta de ver o produto funcionando antes de decidir encontra isso nos vídeos curtos da Sertaneja Chic, sempre sobre casa, cozinha e decoração. Segue o perfil para ver o próximo.\n\nEstamos também no Instagram, TikTok, YouTube e Pinterest, sempre como Sertaneja Chic. Segue a gente por lá."
+    },
+    {
+      "dia": 4,
+      "rotulo": "qua 09/12",
+      "hora": 8,
+      "texto": "Bom dia! Casa arrumada começa com um gesto pequeno: guardar uma coisa no lugar agora. Qual é a sua coisa de hoje? Escreve aqui.\n\nA Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
+    },
+    {
+      "dia": 4,
+      "rotulo": "qua 09/12",
+      "hora": 12,
+      "texto": "Decoração sem gastar muito: mude de lugar os objetos que você já tem. Um vaso novo na mesa de centro já muda o clima da sala. Qual objeto você vai trocar de lugar hoje?"
+    },
+    {
+      "dia": 4,
+      "rotulo": "qua 09/12",
+      "hora": 18,
+      "texto": "Mulher que vende, cria ou presta serviço também precisa ser vista. Se você tem um negócio ligado a casa, decoração ou limpeza, deixa aqui o @ do seu perfil. Eu vou passar por lá.\n\nVocê encontra a Sertaneja Chic ainda no Instagram, TikTok, YouTube e Pinterest. Segue por lá também."
+    },
+    {
+      "dia": 5,
+      "rotulo": "qui 10/12",
+      "hora": 8,
+      "texto": "Quem somos: a Sertaneja Chic reúne achadinhos para casa, cozinha e decoração e mostra cada um em vídeo curto, do jeito que é. Compartilha com uma amiga que gosta de casa bonita.\n\nTem vídeo novo da Sertaneja Chic no Instagram, TikTok, YouTube e Pinterest. Segue a gente em todas."
+    },
+    {
+      "dia": 5,
+      "rotulo": "qui 10/12",
+      "hora": 12,
+      "texto": "Limpeza do dia a dia rende mais quando o que você usa mais fica à mão. Qual item de limpeza você não larga de jeito nenhum?"
+    },
+    {
+      "dia": 5,
+      "rotulo": "qui 10/12",
+      "hora": 18,
+      "texto": "Casa, cozinha, decoração e organização reunidas num lugar só. A vitrine da Sertaneja Chic está aqui. Dá uma olhada, sem compromisso.\n\nEstamos também no Instagram, TikTok, YouTube e Pinterest, sempre como Sertaneja Chic. Segue a gente por lá."
+    },
+    {
+      "dia": 6,
+      "rotulo": "sex 11/12",
+      "hora": 8,
+      "texto": "Sexta! Tem coisa que você deixa para arrumar no fim de semana? Eu deixo o armário de panelas. Responde aqui qual é o seu.\n\nA Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
+    },
+    {
+      "dia": 6,
+      "rotulo": "sex 11/12",
+      "hora": 12,
+      "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha que faz doce, indicar a amiga que costura, comentar no post de quem está começando. Marca aqui uma mulher que tem um negócio que você admira."
+    },
+    {
+      "dia": 6,
+      "rotulo": "sex 11/12",
+      "hora": 18,
+      "texto": "O Natal está chegando e a casa pede um toque de decoração. Luzes e enfeites mudam o ambiente sem obra. Quer ver ideias em vídeo? Segue @sertanejachic no Instagram.\n\nVocê encontra a Sertaneja Chic ainda no Instagram, TikTok, YouTube e Pinterest. Segue por lá também."
+    },
+    {
+      "dia": 7,
+      "rotulo": "sáb 12/12",
+      "hora": 8,
+      "texto": "Sábado de faxina leve: coloca uma música, escolhe um cômodo só e termina antes do almoço. Qual cômodo você escolheu? Comenta aqui.\n\nTem vídeo novo da Sertaneja Chic no Instagram, TikTok, YouTube e Pinterest. Segue a gente em todas."
+    },
+    {
+      "dia": 7,
+      "rotulo": "sáb 12/12",
+      "hora": 12,
+      "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que uso todo dia e guardo o resto. Compartilha com quem está arrumando a cozinha agora."
+    },
+    {
+      "dia": 7,
+      "rotulo": "sáb 12/12",
+      "hora": 18,
+      "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de casa e cozinha organizados num lugar só. Passa por lá amanhã com calma.\n\nEstamos também no Instagram, TikTok, YouTube e Pinterest, sempre como Sertaneja Chic. Segue a gente por lá."
+    },
+    {
+      "dia": 8,
+      "rotulo": "dom 13/12",
+      "hora": 8,
+      "texto": "Domingo é dia de descansar e também de planejar a semana da casa. Eu faço uma listinha curta. Qual é o primeiro item da sua?\n\nA Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
+    },
+    {
+      "dia": 8,
+      "rotulo": "dom 13/12",
+      "hora": 12,
+      "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo um perfil pequeno. Cada resposta sua ajuda a gente a seguir. Conta aqui de onde você nos acompanha."
+    },
+    {
+      "dia": 8,
+      "rotulo": "dom 13/12",
+      "hora": 18,
+      "texto": "Semana nova chegando. Se tem um achadinho de casa que você quer ver em vídeo, escreve o nome dele aqui que eu considero para os próximos.\n\nVocê encontra a Sertaneja Chic ainda no Instagram, TikTok, YouTube e Pinterest. Segue por lá também."
+    },
+    {
+      "dia": 9,
+      "rotulo": "seg 14/12",
+      "hora": 8,
+      "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de casa, cozinha e decoração, feito por uma mulher que acredita em começar com o que tem. Toda segunda eu lembro disso para mim também. Estamos também no Instagram, TikTok, YouTube e Pinterest. Segue a gente por lá."
+    },
+    {
+      "dia": 9,
+      "rotulo": "seg 14/12",
+      "hora": 12,
+      "texto": "Pergunta da segunda: qual parte da casa você quer deixar pronta para o Natal? Responde com sala, cozinha ou quarto."
+    },
+    {
+      "dia": 9,
+      "rotulo": "seg 14/12",
+      "hora": 18,
+      "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e cozinha que aparecem nos vídeos. Ela está no perfil, é só abrir quando quiser. Siga a gente também no Instagram, TikTok, YouTube e Pinterest."
+    },
+    {
+      "dia": 10,
+      "rotulo": "ter 15/12",
+      "hora": 8,
+      "texto": "Mulher que empreende também cuida da casa, da família, das contas e ainda cria conteúdo. A Sertaneja Chic nasceu assim, aos poucos. Se você é uma dessas, parabéns pela força. A gente também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir por lá."
+    },
+    {
+      "dia": 10,
+      "rotulo": "ter 15/12",
+      "hora": 12,
+      "texto": "Marca aqui uma mulher que tem um negócio e merece ser vista. Pode ser doceira, manicure, artesã ou revendedora. Hoje o post é dela."
+    },
+    {
+      "dia": 10,
+      "rotulo": "ter 15/12",
+      "hora": 18,
+      "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic junta o que a gente mostra nos vídeos, e ela está no perfil. Estamos também no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente."
+    },
+    {
+      "dia": 11,
+      "rotulo": "qua 16/12",
+      "hora": 8,
+      "texto": "Quem somos: uma página de achadinhos para casa, cozinha e decoração, com vídeo curto mostrando cada item como ele é. A Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Segue a gente em uma delas."
+    },
+    {
+      "dia": 11,
+      "rotulo": "qua 16/12",
+      "hora": 12,
+      "texto": "Dica de organização: coloque etiqueta nas prateleiras do armário. Assim qualquer pessoa da casa devolve cada coisa ao lugar. Compartilha com quem mora com gente bagunceira."
+    },
+    {
+      "dia": 11,
+      "rotulo": "qua 16/12",
+      "hora": 18,
+      "texto": "Os produtos que aparecem nos vídeos da Sertaneja Chic ficam reunidos na vitrine, que está no perfil. Dá para olhar com calma. Seguindo a gente no Instagram, TikTok, YouTube e Pinterest, você não perde o próximo vídeo."
+    },
+    {
+      "dia": 12,
+      "rotulo": "qui 17/12",
+      "hora": 8,
+      "texto": "Bom dia! Cada mulher que começa um negócio em casa abre caminho para outra. Aqui na Sertaneja Chic a gente torce por todas. Estamos também no Instagram, TikTok, YouTube e Pinterest. Segue a gente por lá."
+    },
+    {
+      "dia": 12,
+      "rotulo": "qui 17/12",
+      "hora": 12,
+      "texto": "Pergunta de limpeza: qual é o canto da casa que mais junta sujeira na sua? Conta aqui."
+    },
+    {
+      "dia": 12,
+      "rotulo": "qui 17/12",
+      "hora": 18,
+      "texto": "Um item de organização, um enfeite ou um utensílio de cozinha também pode ser presente de Natal para a casa. A vitrine da Sertaneja Chic está no perfil, para você olhar com calma. Estamos também no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente."
+    },
+    {
+      "dia": 13,
+      "rotulo": "sex 18/12",
+      "hora": 8,
+      "texto": "Sexta! A Sertaneja Chic começou pequena e segue assim, um vídeo por dia. Obrigada a quem acompanha. A gente também está no Instagram, TikTok, YouTube e Pinterest. Vem seguir a gente nessas redes."
+    },
+    {
+      "dia": 13,
+      "rotulo": "sex 18/12",
+      "hora": 12,
+      "texto": "Quem é a mulher empreendedora que mais te inspira? Marca ela aqui para a gente conhecer o trabalho dela."
+    },
+    {
+      "dia": 13,
+      "rotulo": "sex 18/12",
+      "hora": 18,
+      "texto": "Fim de semana é bom para olhar produtos de casa com calma. A vitrine da Sertaneja Chic está no perfil. Estamos também no Instagram, TikTok, YouTube e Pinterest. Segue a gente por lá."
+    },
+    {
+      "dia": 14,
+      "rotulo": "sáb 19/12",
+      "hora": 8,
+      "texto": "Bom dia, sábado! A Sertaneja Chic mostra achadinhos de casa e cozinha em vídeo curto, para você ver como cada produto é. Tem vídeo novo no Instagram, TikTok, YouTube e Pinterest. Segue a gente em todas."
+    },
+    {
+      "dia": 14,
+      "rotulo": "sáb 19/12",
+      "hora": 12,
+      "texto": "Faxina de sábado rende mais com uma regra: um cômodo por vez. Qual cômodo você escolheu hoje? Comenta aqui."
+    },
+    {
+      "dia": 14,
+      "rotulo": "sáb 19/12",
+      "hora": 18,
+      "texto": "Sábado à noite, casa arrumada e vitrine aberta: os produtos dos vídeos da Sertaneja Chic estão reunidos no perfil. Estamos também no Instagram, TikTok, YouTube e Pinterest. Segue a gente por lá."
+    },
+    {
+      "dia": 15,
+      "rotulo": "dom 20/12",
+      "hora": 8,
+      "texto": "Domingo é dia de descansar, e a mulher que empreende também merece pausa. Se você tem um negócio, hoje respira. A Sertaneja Chic também está no Instagram, TikTok, YouTube e Pinterest. Segue a gente por lá."
+    },
+    {
+      "dia": 15,
+      "rotulo": "dom 20/12",
+      "hora": 12,
+      "texto": "Dica de Natal: guarde os enfeites e as luzes numa caixa só, com etiqueta. Em janeiro você agradece. Compartilha com quem vai montar a árvore."
+    },
+    {
+      "dia": 15,
+      "rotulo": "dom 20/12",
+      "hora": 18,
+      "texto": "Semana de Natal chegando. Os achadinhos de casa e cozinha que a Sertaneja Chic mostra estão na vitrine do perfil. Estamos também no Instagram, TikTok, YouTube e Pinterest. Segue a gente."
+    }
+  ]
 }

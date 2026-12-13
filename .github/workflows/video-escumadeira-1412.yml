@@ -1,0 +1,37 @@
+name: video-escumadeira-1412
+on:
+  push:
+    branches: [video-escumadeira-1412]
+permissions:
+  contents: write
+jobs:
+  materiais:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Ferramentas
+        run: pip install -q yt-dlp edge-tts
+      - name: Baixar clipes de referencia
+        if: hashFiles('clipes.txt') != ''
+        run: |
+          mkdir -p saida
+          i=0
+          while read -r u; do
+            [ -z "$u" ] && continue
+            i=$((i+1))
+            yt-dlp -q --no-warnings -f 'bv*+ba/b' --merge-output-format mp4 -o "saida/clipe$i-%(id)s.%(ext)s" "$u" || echo "falhou $u"
+          done < clipes.txt
+          ls -la saida
+      - name: Gerar voz Thalita
+        if: hashFiles('tts/fala.txt') != ''
+        run: python tts/gerar.py
+      - name: Subir para a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view video-escumadeira-1412 -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create video-escumadeira-1412 -R "$GITHUB_REPOSITORY" --title "Video escumadeira 14/12" --notes "Materiais de trabalho do video da escumadeira (nao e relatorio)." --target video-escumadeira-1412
+          if ls saida/* >/dev/null 2>&1; then gh release upload video-escumadeira-1412 saida/* -R "$GITHUB_REPOSITORY" --clobber; fi
+          if ls video/*.mp4 >/dev/null 2>&1; then gh release upload video-escumadeira-1412 video/*.mp4 -R "$GITHUB_REPOSITORY" --clobber; fi

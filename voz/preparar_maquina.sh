@@ -10,13 +10,10 @@ mkdir -p "$DEST/baixados"
 cd "$DEST/baixados"
 
 if [ ! -f "$DEST/geral/ve.pt" ] || [ ! -f "$DEST/ptbr/t3_pt_br.safetensors" ]; then
-  if command -v gh >/dev/null; then
-    gh release download voz-modelo -R "$REPO" --skip-existing -p 'chatterbox.tar.part-*' -p 'whisper-small.tgz' -p '*.whl' -p 'SHA256SUMS.txt'
-  else  # Kaggle e outras máquinas sem o gh: a release é pública
-    curl -sSL "https://api.github.com/repos/$REPO/releases/tags/voz-modelo" \
-      | python3 -c "import json,sys;[print(a['browser_download_url']) for a in json.load(sys.stdin)['assets'] if not a['name'].endswith(('.mp3','.json'))]" \
-      | while read -r u; do [ -f "$(basename "$u")" ] || curl -sSLO "$u"; done
-  fi
+  # a release é pública: baixa pela API REST (funciona aqui, no Kaggle e em qualquer Linux)
+  curl -sSL "https://api.github.com/repos/$REPO/releases/tags/voz-modelo" \
+    | python3 -c "import json,sys;[print(a['name'],a['browser_download_url']) for a in json.load(sys.stdin)['assets'] if not a['name'].endswith(('.mp3','.json'))]" \
+    | while read -r n u; do [ -f "$n" ] || curl -sSL --retry 3 -o "$n" "$u"; done
   sha256sum -c SHA256SUMS.txt
   cat chatterbox.tar.part-* | tar -xf - -C "$DEST"
   tar -xzf whisper-small.tgz -C "$DEST"

@@ -11,6 +11,7 @@ A saída final já sai pronta para os vídeos 1080x1920: 48 kHz, mono,
 volume normalizado em -16 LUFS (padrão de Reels/TikTok/Shorts), sem som de fundo.
 """
 import argparse
+import difflib
 import os
 import shutil
 import subprocess
@@ -18,6 +19,8 @@ import sys
 import tempfile
 import time
 from pathlib import Path
+
+os.environ.setdefault("HF_HUB_OFFLINE", "1")  # tudo vem da pasta do modelo
 
 import torch
 import torchaudio as ta
@@ -70,16 +73,22 @@ def carregar(modelo_dir: str, variante: str) -> ChatterboxMultilingualTTS:
 
 
 def finalizar(wav_bruto: Path, saida: Path) -> None:
-    """Deixa o áudio pronto para o vídeo: 48 kHz mono, -16 LUFS, sem cortes no começo/fim."""
-    filtro = (
+    """Deixa o áudio pronto para o vídeo: 48 kHz mono, -16 LUFS (2 passadas), sem sobras no começo/fim."""
+    import json
+    corte = (
         "highpass=f=60,"
         "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
-        "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse,"
-        "loudnorm=I=-16:TP=-1.5:LRA=11,"
-        "apad=pad_dur=0.25"
+        "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse"
     )
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav_bruto), "-af", filtro,
-                    "-ar", "48000", "-ac", "1", str(saida.with_suffix(".wav"))], check=True)
+    medida = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(wav_bruto), "-af",
+                             corte + ",loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                            capture_output=True, text=True).stderr
+    m = json.loads(medida[medida.rindex("{"):medida.rindex("}") + 1])
+    norma = (f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+             f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav_bruto), "-af",
+                    f"{corte},{norma},apad=pad_dur=0.25", "-ar", "48000", "-ac", "1",
+                    str(saida.with_suffix(".wav"))], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(saida.with_suffix(".wav")),
                     "-c:a", "libmp3lame", "-b:a", "192k", str(saida.with_suffix(".mp3"))], check=True)
 
@@ -97,6 +106,7 @@ def main() -> None:
     ap.add_argument("--cfg", type=float, default=0.5)
     ap.add_argument("--temperatura", type=float, default=0.8)
     ap.add_argument("--semente", type=int, default=7)
+    ap.add_argument("--whisper", help="pasta do Whisper: confere se a fala saiu igual ao texto")
     a = ap.parse_args()
 
     if a.texto_arquivo:
@@ -127,6 +137,25 @@ def main() -> None:
         ta.save(str(bruto), audio, modelo.sr)
         finalizar(bruto, saida)
     print(f"ok: {saida.with_suffix('.wav')} e {saida.with_suffix('.mp3')}")
+    if a.whisper:
+        conferir(a.whisper, saida.with_suffix(".wav"), " ".join(linhas))
+
+
+def conferir(whisper_dir: str, wav: Path, texto: str) -> None:
+    """Transcreve a narração e compara com o texto pedido (pega palavras trocadas ou engolidas)."""
+    import numpy as np
+    from faster_whisper import WhisperModel
+
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-ar", "16000",
+                          "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    m = WhisperModel(whisper_dir, device="cpu", compute_type="int8")
+    segs, _ = m.transcribe(np.frombuffer(pcm, dtype=np.float32), language="pt")
+    ouvido = " ".join(x.text.strip() for x in segs)
+    norm = lambda t: "".join(c for c in t.lower() if c.isalnum() or c == " ").split()
+    nota = difflib.SequenceMatcher(None, norm(texto), norm(ouvido)).ratio()
+    print(f"conferência: {nota:.0%} igual | ouvido: {ouvido}")
+    if nota < 0.9:
+        print("ATENÇÃO: a fala saiu diferente do texto; gere de novo com outra --semente")
 
 
 if __name__ == "__main__":

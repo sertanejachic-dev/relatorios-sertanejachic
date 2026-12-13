@@ -1,18 +1,18 @@
 {
- "gerado_em": "2026-12-13T10:32:26.149Z",
+ "gerado_em": "2026-12-13T12:07:31.019Z",
  "d7": {
-  "total_cliques": 111,
+  "total_cliques": 113,
   "por_origem": {
    "ig-bio": 15,
    "threads": 30,
    "fb-comentario": 3,
    "fb-post": 54,
    "pin-shopee": 1,
-   "vitrine": 5,
+   "vitrine": 7,
    "ig-comentario": 3
   },
   "por_destino": {
-   "tiktok": 110,
+   "tiktok": 112,
    "shopee": 1
   },
   "por_dia": {
@@ -21,14 +21,15 @@
    "2026-12-09": 13,
    "2026-12-10": 22,
    "2026-12-11": 17,
-   "2026-12-12": 15
+   "2026-12-12": 15,
+   "2026-12-13": 2
   }
  },
  "d30": {
-  "total_cliques": 211,
+  "total_cliques": 213,
   "por_origem": {
    "teste": 6,
-   "vitrine": 12,
+   "vitrine": 14,
    "ig-bio": 47,
    "origem": 1,
    "pin": 2,
@@ -43,7 +44,7 @@
    "pin-shopee": 1
   },
   "por_destino": {
-   "tiktok": 208,
+   "tiktok": 210,
    "shopee": 3
   },
   "por_dia": {
@@ -57,7 +58,8 @@
    "2026-12-09": 13,
    "2026-12-10": 22,
    "2026-12-11": 17,
-   "2026-12-12": 15
+   "2026-12-12": 15,
+   "2026-12-13": 2
   }
  }
 }

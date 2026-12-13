@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T03:26:43.045377+00:00",
+ "gerado_em": "2026-12-13T05:49:02.365298+00:00",
  "instagram": [
   {
    "data": "08/11",
@@ -324,14 +324,6 @@
  ],
  "tiktok": [
   {
-   "data": "07/11",
-   "iso": "2026-11-07",
-   "nome": "Limpeza prática e sem esforço! O espanador",
-   "views": 832,
-   "tempo": 5.1,
-   "completo": 0.0
-  },
-  {
    "data": "08/11",
    "iso": "2026-11-08",
    "nome": "Elegância e charme em cada detalhe! Vasos",
@@ -431,7 +423,7 @@
    "data": "28/11",
    "iso": "2026-11-28",
    "nome": "Organizador de talheres com 5 divisórias,",
-   "views": 129,
+   "views": 131,
    "tempo": 1.5,
    "completo": 0.0
   },
@@ -480,7 +472,7 @@
    "iso": "2026-12-04",
    "nome": "Mais organização e praticidade para o seu",
    "views": 164,
-   "tempo": 4.4,
+   "tempo": 4.6,
    "completo": 0.1
   },
   {
@@ -488,14 +480,14 @@
    "iso": "2026-12-04",
    "nome": "Elegância e charme em cada detalhe! O",
    "views": 224,
-   "tempo": 4.4,
+   "tempo": 5.5,
    "completo": 0.1
   },
   {
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Churrasco perfeito começa com os utensílios",
-   "views": 217,
+   "views": 218,
    "tempo": 3.2,
    "completo": 0.1
   },
@@ -519,15 +511,15 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 626,
-   "tempo": 4.9,
+   "views": 630,
+   "tempo": 5.0,
    "completo": 0.1
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "️ Mais praticidade e limpeza na sua",
-   "views": 109,
+   "views": 115,
    "tempo": 5.6,
    "completo": 0.1
   },
@@ -535,8 +527,8 @@
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Air Fryer Elgin: praticidade e sabor para",
-   "views": 394,
-   "tempo": 3.5,
+   "views": 401,
+   "tempo": 3.6,
    "completo": 0.1
   },
   {
@@ -551,9 +543,9 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco Baú: beleza, praticidade e",
-   "views": 115,
+   "views": 118,
    "tempo": 3.5,
-   "completo": 0.1
+   "completo": 0.0
   },
   {
    "data": "09/12",
@@ -567,7 +559,7 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Mais praticidade e sabor para o seu dia a",
-   "views": 75,
+   "views": 78,
    "tempo": 3.0,
    "completo": 0.1
   },
@@ -575,7 +567,7 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Deixe sua mesa ainda mais linda e",
-   "views": 64,
+   "views": 65,
    "tempo": 3.0,
    "completo": 0.0
   },
@@ -583,30 +575,46 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Gelo sempre à mão! ️ Com a máquina de gelo,",
-   "views": 105,
-   "tempo": 4.8,
+   "views": 107,
+   "tempo": 4.7,
    "completo": 0.1
   },
   {
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Chega de ficar disputando tomadas! Essa",
-   "views": 73,
-   "tempo": 5.7,
+   "views": 76,
+   "tempo": 4.6,
    "completo": 0.1
   },
   {
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Pão quentinho feito em casa, a qualquer",
-   "views": 77,
-   "tempo": 4.4,
+   "views": 88,
+   "tempo": 4.2,
+   "completo": 0.1
+  },
+  {
+   "data": "12/12",
+   "iso": "2026-12-12",
+   "nome": "️ Limpeza fácil e sem complicação! Com a",
+   "views": 69,
+   "tempo": 5.1,
+   "completo": 0.1
+  },
+  {
+   "data": "12/12",
+   "iso": "2026-12-12",
+   "nome": "Mais praticidade e sabor para sua cozinha!",
+   "views": 59,
+   "tempo": 3.6,
    "completo": 0.1
   }
  ],
  "resumo": {
   "ig_7d": 58.7,
   "ig_30d": 61.6,
-  "tt_tempo_30d": 4.2
+  "tt_tempo_30d": 4.1
  }
 }

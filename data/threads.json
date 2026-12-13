@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T11:06:23Z",
+ "gerado_em": "2026-12-13T12:21:29Z",
  "seguidores": {
   "now": 13,
   "d1": 0,
@@ -8,8 +8,8 @@
  "perfil": {
   "views_7d": 1488,
   "views_30d": 2179,
-  "curtidas_7d": 46,
-  "curtidas_30d": 46,
+  "curtidas_7d": 45,
+  "curtidas_30d": 45,
   "respostas_7d": 6,
   "respostas_30d": 6
  },
@@ -73,27 +73,27 @@
  ],
  "ult7": {
   "posts": 30,
-  "views": 1351,
-  "curtidas": 53,
-  "respostas": 7,
-  "reposts": 0,
-  "engajamento": 4.5
- },
- "ult30": {
-  "posts": 55,
-  "views": 1515,
-  "curtidas": 62,
+  "views": 1355,
+  "curtidas": 54,
   "respostas": 7,
   "reposts": 0,
   "engajamento": 4.6
  },
- "texto30": {
-  "posts": 20,
-  "views": 963,
-  "curtidas": 40,
+ "ult30": {
+  "posts": 55,
+  "views": 1519,
+  "curtidas": 63,
   "respostas": 7,
   "reposts": 0,
-  "engajamento": 4.9
+  "engajamento": 4.7
+ },
+ "texto30": {
+  "posts": 20,
+  "views": 967,
+  "curtidas": 41,
+  "respostas": 7,
+  "reposts": 0,
+  "engajamento": 5.0
  },
  "video30": {
   "posts": 35,
@@ -107,8 +107,8 @@
   {
    "data": "12/12",
    "tipo": "Texto",
-   "views": 0,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -564,8 +564,8 @@
    "hora": "19:11",
    "tipo": "Texto",
    "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de…",
-   "views": 0,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,

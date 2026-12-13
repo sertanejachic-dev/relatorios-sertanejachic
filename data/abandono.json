@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T10:59:03.266892+00:00",
+ "gerado_em": "2026-12-13T12:21:35.329510+00:00",
  "instagram": [
   {
    "data": "08/11",
@@ -221,8 +221,8 @@
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Tampa transparente para micro-ondas, com",
-   "views": 35,
-   "abandono": 77.4,
+   "views": 36,
+   "abandono": 78.1,
    "tempo": 3.5
   },
   {
@@ -309,16 +309,16 @@
    "data": "12/12",
    "iso": "2026-12-12",
    "nome": "Escova para limpar ventilador sem",
-   "views": 148,
-   "abandono": 74.6,
+   "views": 150,
+   "abandono": 74.1,
    "tempo": 3.6
   },
   {
    "data": "12/12",
    "iso": "2026-12-12",
    "nome": "Air fryer Elgin Facilita Fry preta de 3,5",
-   "views": 122,
-   "abandono": 72.7,
+   "views": 129,
+   "abandono": 73.0,
    "tempo": 3.4
   }
  ],
@@ -613,7 +613,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 58.7,
+  "ig_7d": 58.8,
   "ig_30d": 61.6,
   "tt_tempo_30d": 4.1
  }

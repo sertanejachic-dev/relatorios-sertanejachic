@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T23:23:31.439694+00:00",
+ "gerado_em": "2026-12-13T12:21:10.370676+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -12,46 +12,33 @@
   "tiktok": {
    "now": 2085,
    "d1": 0,
-   "d7": -2
+   "d7": -1
   },
   "instagram": {
    "now": 226,
-   "d1": 0,
-   "d7": 0
+   "d1": 2,
+   "d7": 3
   },
   "youtube": {
    "now": 35,
-   "d1": 3,
-   "d7": 18
+   "d1": 0,
+   "d7": 10
   }
  },
  "videos": [
-  {
-   "nome": "Gancho de guirlanda",
-   "data": "08/12",
-   "tiktok": 67,
-   "youtube": 1544
-  },
-  {
-   "nome": "Panela de arroz",
-   "data": "09/12",
-   "tiktok": 77,
-   "instagram": 17,
-   "youtube": 826
-  },
   {
    "nome": "Porta-temperos",
    "data": "09/12",
    "tiktok": 77,
    "instagram": 123,
-   "youtube": 1066
+   "youtube": 1090
   },
   {
    "nome": "Máquina de gelo",
    "data": "10/12",
    "tiktok": 107,
    "instagram": 126,
-   "youtube": 582
+   "youtube": 584
   },
   {
    "nome": "Caminho de mesa de Natal",
@@ -63,16 +50,30 @@
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
-   "tiktok": 75,
+   "tiktok": 76,
    "instagram": 141,
-   "youtube": 1056
+   "youtube": 1152
   },
   {
    "nome": "Máquina de pão",
    "data": "11/12",
-   "tiktok": 79,
-   "instagram": 384,
-   "youtube": 903
+   "tiktok": 89,
+   "instagram": 386,
+   "youtube": 1008
+  },
+  {
+   "nome": "Escova de ventilador",
+   "data": "12/12",
+   "tiktok": 71,
+   "instagram": 150,
+   "youtube": 269
+  },
+  {
+   "nome": "Air fryer Elgin",
+   "data": "12/12",
+   "tiktok": 62,
+   "instagram": 129,
+   "youtube": 201
   }
  ]
 }

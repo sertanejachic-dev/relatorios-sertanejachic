@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-13T10:41:01.526868-03:00",
+ "gerado_em": "2026-12-13T11:51:00.425548-03:00",
  "data": "13/12/2026",
- "hora": "10:41",
+ "hora": "11:51",
  "kpis": {
   "seguidores": 2377,
   "seguidores_semana": 13,
-  "views_semana": 6497,
+  "views_semana": 6551,
   "videos_semana": 7,
-  "cliques_7d": 117,
-  "cliques_dia": 16.7,
+  "cliques_7d": 126,
+  "cliques_dia": 18.0,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -32,7 +32,7 @@
    "rede": "YouTube",
    "seguidores": 35,
    "semana": 10,
-   "views": 4844,
+   "views": 4898,
    "cliques": 0
   },
   {
@@ -47,14 +47,14 @@
    "seguidores": 13,
    "semana": 1,
    "views": 1488,
-   "cliques": 30
+   "cliques": 33
   },
   {
    "rede": "Facebook",
    "seguidores": 15,
    "semana": null,
    "views": 5686,
-   "cliques": 57
+   "cliques": 63
   }
  ],
  "cliques_outros": 11,
@@ -89,16 +89,16 @@
    "data": "11/12",
    "tiktok": 76,
    "instagram": 141,
-   "youtube": 1154,
-   "total": 1371
+   "youtube": 1160,
+   "total": 1377
   },
   {
    "nome": "Porta-temperos",
    "data": "09/12",
    "tiktok": 77,
    "instagram": 123,
-   "youtube": 1090,
-   "total": 1290
+   "youtube": 1091,
+   "total": 1291
   }
  ],
  "resumo": {
@@ -107,10 +107,10 @@
   "acao": "Hoje a pastilha de máquina de lavar abre com o tambor limpo no 1º segundo e pede só uma ação: salvar."
  },
  "proximos": [
-  "13/12 11:00 pastilha de máquina de lavar (IG, Pinterest, Threads, Facebook)",
   "13/12 12:00 carrossel: achados da semana",
   "13/12 16:00 filtro de torneira (YT)",
   "13/12 17:00 filtro de torneira (Pinterest, Threads)",
-  "13/12 18:30 filtro de torneira (IG, Facebook)"
+  "13/12 18:30 filtro de torneira (IG, Facebook)",
+  "14/12 10:00 protetor de colchão (YT)"
  ]
 }

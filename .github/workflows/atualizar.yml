@@ -1,11 +1,14 @@
 name: Atualizar painel (botão Atualizar do app)
 
-# Acionado pelo botão "Atualizar" dos apps (Android e Windows).
+# Acionado pelo botão "Atualizar" dos apps (Android e Windows), pelo Worker do Cloudflare (rota /atualizar),
+# e sozinho a cada 2 horas das 7h às 23h de Fortaleza, para os apps sempre terem números recentes.
 # Relê todas as fontes (Windsor, YouTube, Meta, Shopee, Worker) e grava só em data/*.json.
 # NÃO grava em relatorios/*.json, então NADA é enviado ao Telegram.
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '20 0,2,10,12,14,16,18,20,22 * * *'
 
 permissions:
   contents: write
@@ -85,5 +88,6 @@ jobs:
           git config user.email noreply@anthropic.com && git config user.name Claude
           git add data/*.json
           git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
-          git commit -q -m "painel atualizado pelo app"
+          if [ "${{ github.event_name }}" = "schedule" ]; then m="painel atualizado (automático)"; else m="painel atualizado pelo app"; fi
+          git commit -q -m "$m"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

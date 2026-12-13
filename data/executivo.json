@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-13T16:29:16.136392-03:00",
+ "gerado_em": "2026-12-13T18:14:54.310326-03:00",
  "data": "13/12/2026",
- "hora": "16:29",
+ "hora": "18:14",
  "kpis": {
   "seguidores": 2378,
   "seguidores_semana": 14,
   "views_semana": 6605,
   "videos_semana": 7,
-  "cliques_7d": 126,
-  "cliques_dia": 18.0,
+  "cliques_7d": 129,
+  "cliques_dia": 18.4,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -47,7 +47,7 @@
    "seguidores": 13,
    "semana": 1,
    "views": 1488,
-   "cliques": 33
+   "cliques": 36
   },
   {
    "rede": "Facebook",
@@ -107,8 +107,6 @@
   "acao": "Hoje a pastilha de máquina de lavar abre com o tambor limpo no 1º segundo e pede só uma ação: salvar."
  },
  "proximos": [
-  "13/12 16:00 filtro de torneira (YT)",
-  "13/12 17:00 filtro de torneira (Pinterest, Threads)",
   "13/12 18:30 filtro de torneira (IG, Facebook)",
   "14/12 10:00 protetor de colchão (YT)",
   "14/12 11:00 protetor de colchão (IG, Pinterest, Threads, Facebook)"

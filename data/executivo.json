@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-13T09:21:41.084092-03:00",
+ "gerado_em": "2026-12-13T10:41:01.526868-03:00",
  "data": "13/12/2026",
- "hora": "09:21",
+ "hora": "10:41",
  "kpis": {
   "seguidores": 2377,
   "seguidores_semana": 13,
-  "views_semana": 6471,
+  "views_semana": 6497,
   "videos_semana": 7,
   "cliques_7d": 117,
   "cliques_dia": 16.7,
@@ -32,7 +32,7 @@
    "rede": "YouTube",
    "seguidores": 35,
    "semana": 10,
-   "views": 4818,
+   "views": 4844,
    "cliques": 0
   },
   {
@@ -81,16 +81,16 @@
    "data": "11/12",
    "tiktok": 89,
    "instagram": 386,
-   "youtube": 1008,
-   "total": 1483
+   "youtube": 1010,
+   "total": 1485
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
    "tiktok": 76,
    "instagram": 141,
-   "youtube": 1152,
-   "total": 1369
+   "youtube": 1154,
+   "total": 1371
   },
   {
    "nome": "Porta-temperos",
@@ -107,10 +107,10 @@
   "acao": "Hoje a pastilha de máquina de lavar abre com o tambor limpo no 1º segundo e pede só uma ação: salvar."
  },
  "proximos": [
-  "13/12 10:00 pastilha de máquina de lavar (YT)",
   "13/12 11:00 pastilha de máquina de lavar (IG, Pinterest, Threads, Facebook)",
   "13/12 12:00 carrossel: achados da semana",
   "13/12 16:00 filtro de torneira (YT)",
-  "13/12 17:00 filtro de torneira (Pinterest, Threads)"
+  "13/12 17:00 filtro de torneira (Pinterest, Threads)",
+  "13/12 18:30 filtro de torneira (IG, Facebook)"
  ]
 }

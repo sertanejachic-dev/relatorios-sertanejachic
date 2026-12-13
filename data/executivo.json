@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-13T18:14:54.310326-03:00",
+ "gerado_em": "2026-12-13T18:56:15.310873-03:00",
  "data": "13/12/2026",
- "hora": "18:14",
+ "hora": "18:56",
  "kpis": {
   "seguidores": 2378,
   "seguidores_semana": 14,
-  "views_semana": 6605,
+  "views_semana": 6859,
   "videos_semana": 7,
-  "cliques_7d": 129,
-  "cliques_dia": 18.4,
+  "cliques_7d": 137,
+  "cliques_dia": 19.6,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -32,7 +32,7 @@
    "rede": "YouTube",
    "seguidores": 35,
    "semana": 10,
-   "views": 4908,
+   "views": 5162,
    "cliques": 0
   },
   {
@@ -54,7 +54,7 @@
    "seguidores": 15,
    "semana": null,
    "views": 5686,
-   "cliques": 63
+   "cliques": 71
   }
  ],
  "cliques_outros": 11,
@@ -81,24 +81,24 @@
    "data": "11/12",
    "tiktok": 96,
    "instagram": 387,
-   "youtube": 1010,
-   "total": 1493
+   "youtube": 1023,
+   "total": 1506
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
    "tiktok": 78,
    "instagram": 142,
-   "youtube": 1160,
-   "total": 1380
+   "youtube": 1212,
+   "total": 1432
   },
   {
    "nome": "Porta-temperos",
    "data": "09/12",
    "tiktok": 77,
    "instagram": 123,
-   "youtube": 1091,
-   "total": 1291
+   "youtube": 1120,
+   "total": 1320
   }
  ],
  "resumo": {

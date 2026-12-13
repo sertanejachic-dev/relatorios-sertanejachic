@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-13T12:24:37.115642-03:00",
+ "gerado_em": "2026-12-13T13:46:30.001405-03:00",
  "data": "13/12/2026",
- "hora": "12:24",
+ "hora": "13:46",
  "kpis": {
   "seguidores": 2377,
   "seguidores_semana": 13,
@@ -107,10 +107,10 @@
   "acao": "Hoje a pastilha de máquina de lavar abre com o tambor limpo no 1º segundo e pede só uma ação: salvar."
  },
  "proximos": [
-  "13/12 12:00 carrossel: achados da semana",
   "13/12 16:00 filtro de torneira (YT)",
   "13/12 17:00 filtro de torneira (Pinterest, Threads)",
   "13/12 18:30 filtro de torneira (IG, Facebook)",
-  "14/12 10:00 protetor de colchão (YT)"
+  "14/12 10:00 protetor de colchão (YT)",
+  "14/12 11:00 protetor de colchão (IG, Pinterest, Threads, Facebook)"
  ]
 }

@@ -1,8 +1,13 @@
 """Gera narração com a voz clonada da Sertaneja Chic (Chatterbox, licença MIT).
 
 Uso:
-  python3 gerar_voz.py --modelo DIR --variante ptbr|geral --ref referencia.wav \
+  python3 gerar_voz.py --modelo DIR --ref referencia.wav --media falas.wav \
       --texto "Frase do vídeo" --saida narracao   (gera narracao.wav e narracao.mp3)
+
+  Padrão aprovado por ela em 13/12/2026 (nova amostra 2): modelo geral, trecho
+  de referência de ~10 s sem filtro de ruído, voz média da leitura inteira
+  (--media), exaggeration 0.35, cfg 0.5, temperatura 0.6, semente 7.
+  O pacote "ptbr" deixava a voz com cara de mais velha; não usar.
 
   --texto-arquivo arquivo.txt  lê o texto de um arquivo (uma frase por linha;
                                cada linha vira um trecho, com pausa curta entre eles)
@@ -96,15 +101,16 @@ def finalizar(wav_bruto: Path, saida: Path) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--modelo", required=True)
-    ap.add_argument("--variante", default="ptbr", choices=list(VARIANTES))
-    ap.add_argument("--ref", required=True, help="trecho limpo de 8 a 12 s da voz dela")
+    ap.add_argument("--variante", default="geral", choices=list(VARIANTES))
+    ap.add_argument("--ref", required=True, help="trecho de ~10 s da voz dela (sem filtro de ruído)")
+    ap.add_argument("--media", help="todas as falas dela num arquivo: tira a média da voz (fica mais parecida)")
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--texto")
     g.add_argument("--texto-arquivo")
     ap.add_argument("--saida", required=True, help="caminho sem extensão")
-    ap.add_argument("--exaggeration", type=float, default=0.5)
+    ap.add_argument("--exaggeration", type=float, default=0.35)
     ap.add_argument("--cfg", type=float, default=0.5)
-    ap.add_argument("--temperatura", type=float, default=0.8)
+    ap.add_argument("--temperatura", type=float, default=0.6)
     ap.add_argument("--semente", type=int, default=7)
     ap.add_argument("--whisper", help="pasta do Whisper: confere se a fala saiu igual ao texto")
     a = ap.parse_args()
@@ -118,12 +124,13 @@ def main() -> None:
     modelo = carregar(a.modelo, a.variante)
     print(f"modelo {a.variante} carregado em {time.time() - t0:.0f} s", flush=True)
 
+    preparar_voz(modelo, a.ref, a.media, a.exaggeration)
     torch.manual_seed(a.semente)
     pedacos = []
     pausa = torch.zeros(1, int(modelo.sr * 0.18))
     t1 = time.time()
     for i, linha in enumerate(linhas):
-        wav = modelo.generate(linha, language_id="pt", audio_prompt_path=a.ref if i == 0 else None,
+        wav = modelo.generate(linha, language_id="pt",
                               exaggeration=a.exaggeration, cfg_weight=a.cfg, temperature=a.temperatura)
         pedacos += [wav, pausa]
     audio = torch.cat(pedacos[:-1], dim=1)
@@ -139,6 +146,24 @@ def main() -> None:
     print(f"ok: {saida.with_suffix('.wav')} e {saida.with_suffix('.mp3')}")
     if a.whisper:
         conferir(a.whisper, saida.with_suffix(".wav"), " ".join(linhas))
+
+
+def preparar_voz(modelo, ref: str, media: str | None, exaggeration: float) -> None:
+    """Prepara a voz a partir do trecho de referência. Com --media, troca as duas
+    "impressões da voz" (a do texto e a do som) pela média da leitura inteira dela,
+    em vez de só os primeiros 10 s, o que deixa o timbre bem mais parecido."""
+    modelo.prepare_conditionals(ref, exaggeration=exaggeration)
+    if not media:
+        return
+    import librosa
+    falas, _ = librosa.load(media, sr=16000)
+    ve = torch.from_numpy(modelo.ve.embeds_from_wavs([falas], sample_rate=16000)).mean(0, keepdim=True)
+    passo, janela = 16000 * 8, 16000 * 10
+    xs = [modelo.s3gen.speaker_encoder.inference(torch.from_numpy(falas[i:i + janela]).float().unsqueeze(0))
+          for i in range(0, max(1, len(falas) - 16000 * 4), passo)]
+    xv = torch.cat(xs).mean(0, keepdim=True)
+    modelo.conds.t3.speaker_emb = ve.to(modelo.conds.t3.speaker_emb)
+    modelo.conds.gen["embedding"] = xv.to(modelo.conds.gen["embedding"])
 
 
 def conferir(whisper_dir: str, wav: Path, texto: str) -> None:

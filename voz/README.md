@@ -42,3 +42,10 @@ Ajustes finos: `--exaggeration` (0.5 normal; mais alto = mais animado e mais rá
 (0.5 normal; 0.3 deixa o ritmo mais calmo).
 
 Tempo medido (13/12/2026, CPU de 4 núcleos): cerca de 40 a 70 s para 6 a 7 s de fala.
+
+## Voz aprovada (13/12/2026)
+
+Ela escolheu os ajustes: modelo **geral** (o pacote pt-br deixava a voz com cara de mais velha),
+trecho de referência de ~10 s **sem filtro de ruído**, média da voz com `--media` (todas as falas da leitura),
+exaggeration 0.35, cfg 0.5, temperatura 0.6, semente 7. Esses já são os padrões do `gerar_voz.py`.
+Os arquivos da voz e o atalho `narrar.sh` ficam só na pasta privada do projeto, nunca aqui.

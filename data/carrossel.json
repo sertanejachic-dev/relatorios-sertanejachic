@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-13T03:28:51Z",
+ "gerado_em": "2026-12-13T05:50:51Z",
  "carrosseis": {
-  "posts": 6,
-  "views": 151,
-  "alcance": 39,
-  "curtidas": 14,
+  "posts": 7,
+  "views": 175,
+  "alcance": 44,
+  "curtidas": 16,
   "comentarios": 2,
   "salvos": 1,
   "envios": 0,
-  "views_media": 25.2,
-  "engajamento": 11.3
+  "views_media": 25.0,
+  "engajamento": 10.9
  },
  "reels": {
-  "posts": 36,
-  "views_media": 141.1,
-  "alcance_media": 113.1,
+  "posts": 37,
+  "views_media": 144.6,
+  "alcance_media": 116.9,
   "salvos_media": 0.4,
-  "engajamento": 2.9
+  "engajamento": 2.8
  },
  "melhor": {
   "data": "21/11",
@@ -102,6 +102,18 @@
    "salvos": 0,
    "envios": 0,
    "link": "https://www.instagram.com/p/Dg0BLMKDu2Y/"
+  },
+  {
+   "data": "12/12",
+   "iso": "2026-12-12",
+   "titulo": "Sua rotina pede mais praticidade? Separei 3…",
+   "views": 24,
+   "alcance": 5,
+   "curtidas": 2,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "link": "https://www.instagram.com/p/Dg2ln-HF-fQ/"
   }
  ]
 }

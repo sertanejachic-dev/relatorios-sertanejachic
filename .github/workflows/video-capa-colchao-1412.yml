@@ -5,12 +5,16 @@ on:
 permissions:
   contents: write
 jobs:
-  publicar:
+  vozes:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Guardar o video narrado na release
+      - name: Gerar vozes brasileiras
+        run: |
+          pip install -q edge-tts
+          python tts/gerar.py
+          ls -la saida
+      - name: Guardar na release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release upload video-capa-colchao-1412 video/*.mp4 -R "$GITHUB_REPOSITORY" --clobber
+        run: gh release upload video-capa-colchao-1412 saida/*.mp3 -R "$GITHUB_REPOSITORY" --clobber

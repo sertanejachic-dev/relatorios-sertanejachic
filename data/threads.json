@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-13T01:27:12Z",
+ "gerado_em": "2026-12-13T03:33:01Z",
  "seguidores": {
   "now": 13,
-  "d1": 1,
-  "d7": 0
+  "d1": 0,
+  "d7": 1
  },
  "perfil": {
-  "views_7d": 1705,
+  "views_7d": 1094,
   "views_30d": 1785,
   "curtidas_7d": 21,
   "curtidas_30d": 21,
@@ -72,9 +72,9 @@
   }
  ],
  "ult7": {
-  "posts": 34,
-  "views": 1431,
-  "curtidas": 57,
+  "posts": 30,
+  "views": 1351,
+  "curtidas": 53,
   "respostas": 7,
   "reposts": 0,
   "engajamento": 4.5

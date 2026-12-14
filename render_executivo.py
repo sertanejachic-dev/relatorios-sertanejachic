@@ -14,11 +14,12 @@ Formato fixo, sempre os mesmos blocos e na mesma ordem, uma única página 1080x
   6. Próximos posts
 Bloco sem dado mostra "–", nunca some."""
 import json, sys, os, glob, datetime, textwrap
+from paleta import COR, NOME as NOME_REDE, ORDEM, MARCA, OURO, legenda
 
 FZ = datetime.timezone(datetime.timedelta(hours=-3))
 AQUI = os.path.dirname(os.path.abspath(__file__))
-REDES = [("tiktok", "TikTok"), ("instagram", "Instagram"), ("youtube", "YouTube"),
-         ("pinterest", "Pinterest"), ("threads", "Threads"), ("facebook", "Facebook")]
+# ordem da paleta única (14/12/2026): TikTok, Instagram, YouTube, Facebook, Threads, Pinterest
+REDES = [(k, NOME_REDE[k]) for k in ORDEM]
 ORIGEM_REDE = {"tt": "tiktok", "ig": "instagram", "yt": "youtube", "pin": "pinterest", "threads": "threads", "fb": "facebook"}
 
 
@@ -81,7 +82,7 @@ def montar(d):
     alcance = {"tiktok": soma("tiktok"), "instagram": soma("instagram"), "youtube": soma("youtube"),
                "pinterest": pin.get("impressoes"), "threads": (th.get("perfil") or {}).get("views_7d"),
                "facebook": fb.get("alcance") or None}
-    redes = [{"rede": n, "seguidores": (seg.get(k) or {}).get("now"), "semana": (seg.get(k) or {}).get("d7"),
+    redes = [{"rede": n, "chave": k, "seguidores": (seg.get(k) or {}).get("now"), "semana": (seg.get(k) or {}).get("d7"),
               "views": alcance[k], "cliques": cli_rede[k]} for k, n in REDES]
 
     tk = d.get("vendas") or ler("data/vendas.json") or {}
@@ -112,9 +113,16 @@ def montar(d):
         redes.append({"rede": "Loja Arno (Awin)", "seguidores": None, "semana": None, "views": None,
                       "cliques": awin["arno"]["cliques_7d"]})
 
-    top = sorted(vids, key=lambda v: -sum((v.get(r) or 0) for r in ("tiktok", "instagram", "youtube")))[:3]
-    top = [{"nome": v.get("nome"), "data": v.get("data"), "tiktok": v.get("tiktok"), "instagram": v.get("instagram"),
-            "youtube": v.get("youtube"), "total": sum((v.get(r) or 0) for r in ("tiktok", "instagram", "youtube"))} for v in top]
+    # top 3: soma das 6 redes; Facebook, Threads e Pinterest por vídeo vêm de data/videos_hist.json (hist_videos.py)
+    hist = ler("data/videos_hist.json") or []
+    def completo(v):
+        x = {"nome": v.get("nome"), "data": v.get("data")}
+        h = next((z for z in hist if z.get("data") == v.get("data") and z.get("nome") == v.get("nome")), None) or {}
+        for r in ORDEM:
+            x[r] = v.get(r) if v.get(r) is not None else h.get(r)
+        x["total"] = sum((x[r] or 0) for r in ORDEM)
+        return x
+    top = sorted((completo(v) for v in vids), key=lambda v: -v["total"])[:3]
 
     rs = d.get("resumo") or []
     resumo = {"destaque": d.get("destaque") or (rs[0] if len(rs) > 0 else None),
@@ -149,7 +157,7 @@ def desenhar(e, out):
     import matplotlib.pyplot as plt
     from matplotlib.patches import FancyBboxPatch
     BG = "#FBF7F4"; INK = "#2B2320"; MUTED = "#7A6D66"; CARD = "#FFFFFF"; LINE = "#E8DED8"
-    PINK = "#E5127D"; WINE = "#43122A"; GOOD = "#2E8B57"; BAD = "#C0392B"
+    PINK = MARCA; WINE = MARCA; GOOD = "#2E8B57"; BAD = "#C0392B"
     W, H = 1080, 1920
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=BG)
     Y = lambda px: 1 - px / H
@@ -166,7 +174,7 @@ def desenhar(e, out):
     k = e["kpis"]
     aw = (e.get("vendas") or {}).get("awin")
     fig.text(X(56), Y(52), "Sertaneja Chic", fontsize=30, fontweight="bold", color=INK, va="center")
-    fig.text(X(56), Y(100), "Relatório executivo", fontsize=16, color=PINK, fontweight="bold", va="center")
+    fig.text(X(56), Y(100), "Relatório executivo", fontsize=16, color=MARCA, fontweight="bold", va="center")
     fig.text(X(1024), Y(100), f"{e['data']} · dados de {e['hora']}", fontsize=13, color=MUTED, va="center", ha="right")
 
     # 1 números da semana
@@ -180,7 +188,7 @@ def desenhar(e, out):
     for i, (t, v, s, sinal) in enumerate(tiles):
         x = 56 + (i % 3) * (tw + gap); top = 140 + (i // 3) * (th + 18)
         ax = card(x, top, tw, th)
-        ax.add_patch(FancyBboxPatch((0, 0), 8, th, boxstyle="square,pad=0", fc=PINK if i < 3 else WINE, ec="none"))
+        ax.add_patch(FancyBboxPatch((0, 0), 8, th, boxstyle="square,pad=0", fc=MARCA if i < 3 else OURO, ec="none"))
         ax.text(30, 34, t, fontsize=12.5, color=MUTED, va="center")
         ax.text(30, 84, esc(v), fontsize=25 if len(v) < 11 else 21, fontweight="bold", color=INK, va="center")
         cor = MUTED if sinal is None else (GOOD if sinal > 0 else BAD if sinal < 0 else MUTED)
@@ -194,7 +202,10 @@ def desenhar(e, out):
     ax.plot([28, 940], [104, 104], color=LINE, lw=1)
     for i, r in enumerate(e["redes"]):
         y = 136 + i * (44 if len(e["redes"]) <= 6 else 37)
-        ax.text(28, y, r["rede"], fontsize=13.5, color=INK, va="center", fontweight="bold")
+        cor_r = COR.get(r.get("chave") or "", None)
+        if cor_r:
+            ax.add_patch(FancyBboxPatch((28, y - 9), 18, 18, boxstyle="round,pad=0,rounding_size=3", fc=cor_r, ec="none"))
+        ax.text(56, y, r["rede"], fontsize=13.5, color=INK, va="center", fontweight="bold")
         ax.text(380, y, num(r["seguidores"]), fontsize=13.5, color=INK, va="center", ha="right")
         s = r["semana"]; cor = GOOD if (s or 0) > 0 else BAD if (s or 0) < 0 else MUTED
         ax.text(540, y, sg(s), fontsize=13.5, color=cor, va="center", ha="right")
@@ -213,18 +224,22 @@ def desenhar(e, out):
         for i, v in enumerate(e["top"]):
             y = 100 + i * 52
             ax.text(28, y, f"{i + 1}. {v['nome']} ({v['data']})", fontsize=13, color=INK, va="center", fontweight="bold")
-            ax.barh(y, 260 * v["total"] / m, left=470, height=22, color=PINK)
-            ax.text(470 + 260 * v["total"] / m + 12, y, num(v["total"]), fontsize=13, color=INK, va="center", fontweight="bold")
-            ax.text(28, y + 22, f"TikTok {num(v['tiktok'])} · Instagram {num(v['instagram'])} · YouTube {num(v['youtube'])}", fontsize=10, color=MUTED, va="center")
+            x0 = 470
+            for r in ORDEM:
+                w = 260 * (v.get(r) or 0) / m
+                if w > 0: ax.barh(y, w, left=x0, height=22, color=COR[r]); x0 += w
+            ax.text(x0 + 12, y, num(v["total"]), fontsize=13, color=INK, va="center", fontweight="bold")
+            ax.text(28, y + 22, " · ".join(f"{NOME_REDE[r]} {num(v.get(r))}" for r in ORDEM), fontsize=9.3, color=MUTED, va="center")
     else:
         ax.text(28, 110, "Sem vídeos na semana.", fontsize=12, color=MUTED, va="center")
+    legenda(ax, 330, 40, passo=105, fs=9.5, transform=ax.transData)
 
     # 4 destaque / atenção / ação
     top = 1192; h = 400
     ax = card(56, top, 968, h, "Leitura do dia (texto da manhã)")
     for i, (rot, chave) in enumerate([("Destaque", "destaque"), ("Atenção", "atencao"), ("Ação", "acao")]):
         y = 92 + i * 104
-        ax.text(28, y, rot, fontsize=13, color=PINK, fontweight="bold", va="top")
+        ax.text(28, y, rot, fontsize=13, color=MARCA, fontweight="bold", va="top")
         ax.text(170, y, esc(wrap(e["resumo"].get(chave), 82)), fontsize=12, color=INK, va="top", linespacing=1.4)
 
     # 5 próximos posts

@@ -78,9 +78,23 @@ jobs:
           AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
         run: python3 awin_dados.py || echo "Awin falhou"
 
-      - name: Resumo executivo para os apps
+      - name: Resumo executivo para os apps (mesma imagem do Telegram)
         continue-on-error: true
-        run: python3 render_executivo.py --json data/executivo.json
+        run: |
+          pip install -q matplotlib pillow
+          ult=$(ls -1 relatorios/*.json | sort | tail -1)
+          # vídeos com as 6 redes (barras da aba Views)
+          python3 hist_videos.py "$ult" || echo "Histórico de vídeos: falhou"
+          python3 render_executivo.py "$ult" executivo_full.png --json data/executivo.json
+          python3 paginar.py executivo_full.png
+          # a aba Executivo dos apps lê esta imagem do branch "imagens" (sempre 1 só versão, sem histórico)
+          cp executivo_full_p1.png executivo.png
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          blob=$(git hash-object -w executivo.png)
+          tree=$(printf "100644 blob %s\texecutivo.png\n" "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m "imagem do executivo")
+          git push -f -q origin "$commit:refs/heads/imagens" || echo "Imagem do executivo: falhou"
+          rm -f executivo_full*.png executivo.png
 
       - name: Marcar a hora da atualização
         run: |

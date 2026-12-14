@@ -3,7 +3,7 @@
 Todos os dias o Telegram recebe **somente imagens, sem texto embaixo**, sempre nesta ordem:
 
 0. **Relatório executivo** (`render_executivo.py`), sempre a 1ª imagem, uma página só.
-1. **Painel geral** (`render_geral.py`): resumo (destaque, atenção, ação) > seguidores das 5 redes (TikTok, Instagram, YouTube, Pinterest, Threads) > todos os vídeos desde o início (views por rede, `data/videos_hist.json`) > YouTube por dia > Pinterest e Threads > cliques por origem e vendas > abandono nos 3 primeiros segundos > insights de influencers > próximos posts > nota de leitura.
+1. **Painel geral** (`render_geral.py`): resumo (destaque, atenção, ação) > seguidores das 6 redes > Views (números de cada rede e todos os vídeos desde o início, barras somando as 6 redes, `data/videos_hist.json`) > YouTube por dia > Facebook > cliques por origem (vendas e Awin ficam na página de Vendas desde 14/12/2026) > abandono nos 3 primeiros segundos > insights de influencers > próximos posts > nota de leitura.
 2. **Inspiração do nicho** (`render2.py`), quando houver.
 3. **Vendas e campeões** (`render3.py`), quando houver.
 4. **Nosso público** (`render_publico.py`).
@@ -43,3 +43,12 @@ Aprovado por ela em 14/12/2026. Fonte: `data/awin.json` (`awin_dados.py`, a cada
 - Painel geral: cartão "Awin · lojas parceiras" logo depois de Cliques por origem / Vendas: cliques hoje, 7 e 30 dias, vendas e comissão 30 dias (pendente e confirmada), cliques e vendas por loja e vendas vindas da página Arno (clickref pagina-arno). Sem token ou sem dado = "Awin sem dado hoje".
 - Linha "Loja Arno (Awin)" na tabela Redes do executivo (14/12/2026, pedido dela): cliques nos links de afiliado da Arno em 7 dias. Vai em `data/executivo.json` (redes), então os apps mostram sem atualizar o app. O botão Atualizar e a rotina de 2 em 2 horas (atualizar.yml) também releem a Awin.
 - Cliques nos links curtos da página (Bitly e TinyURL) não entram: o plano grátis do Bitly não libera os números pela API (erro UPGRADE_REQUIRED em 14/12/2026) e o TinyURL não foi lido.
+
+## Paleta única, Views com 6 redes e página de vendas (14/12/2026)
+Pedidos dela em 14/12/2026:
+- **Paleta única** em todos os relatórios e apps, sempre com legenda: TikTok preto `#111111`, Instagram rosa `#E1306C`, YouTube vermelho `#E52D27`, Facebook azul `#1877F2`, Threads amarelo `#F2B400`, Pinterest verde `#2E9E44`. As cores ficam em `paleta.py` (relatórios) e em `CORES_REDE` (`app/src/app.js` e `docs/app.js`). Títulos usam o vinho `#43122A`, para não confundir com o rosa do Instagram.
+- **Ordem do Telegram**: executivo > painel geral > **Vendas** (página própria, `render_vendas.py`, no formato da aba Vendas dos apps: total das 2 lojas, TikTok Shop e Shopee com pedidos, GMV, comissão, reembolsos e produtos, e o cartão da Awin) > inspiração do nicho > nosso público > carrosséis do Instagram.
+- **Painel geral**: a seção Views tem os números de cada uma das 6 redes (o antigo cartão "Pinterest e Threads" do Nosso público entrou aqui) e uma barra por vídeo somando TikTok, Instagram, YouTube, Facebook, Threads e Pinterest, cada parte na cor da rede (`data/videos_hist.json`, gravado por `hist_videos.py`). Facebook não informa views por vídeo (falta a permissão de insights da Meta): aparece "–". Cliques por origem: cada barra na cor da rede de onde veio o clique. Vendas e Awin saíram do painel geral e foram para a página de Vendas.
+- **Executivo**: Top 3 soma as 6 redes, em barras empilhadas com legenda; a tabela de redes tem o quadradinho da cor de cada rede.
+- **Apps (1.8.0)**: a aba Executivo mostra a mesma imagem do Telegram (publicada no branch `imagens` pelo envio ao Telegram e pelo botão Atualizar; toque para ampliar). A aba Views segue o formato do painel geral, com as mesmas cores e legenda.
+- **Ficam como estão** (pedido dela): as páginas "Inspiração do nicho" (`render2.py`) e "Carrosséis do Instagram" (`render_carrossel.py`). Não mudar layout, cores nem conteúdo delas.

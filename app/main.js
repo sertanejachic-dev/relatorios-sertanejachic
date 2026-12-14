@@ -17,6 +17,16 @@ async function raw(p) {
   return JSON.parse(await r.text());
 }
 const arquivo = raw;
+// imagem do relatório executivo (a mesma do Telegram), no branch "imagens"; vira data: URL por causa da CSP da janela
+async function imagemExecutivo() {
+  const url = 'https://raw.githubusercontent.com/' + REPO + '/imagens/executivo.png?t=' + Date.now();
+  const base = { 'User-Agent': 'sertaneja-painel' };
+  let r = await fetch(url, { headers: base, cache: 'no-store' });
+  const t = getToken();
+  if (!r.ok && t) r = await fetch(url, { headers: { ...base, Authorization: 'Bearer ' + t }, cache: 'no-store' });
+  if (!r.ok) return null;
+  return 'data:image/png;base64,' + Buffer.from(await r.arrayBuffer()).toString('base64');
+}
 ipcMain.handle('token:set', (_e, t) => { fs.writeFileSync(cfgFile(), safeStorage.encryptString(t.trim())); return true; });
 const hojeStr = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 const API = 'https://api.github.com/repos/' + REPO;
@@ -68,6 +78,9 @@ ipcMain.handle('dados', async () => {
   return {
     relatorios,
     executivo: await tentar('data/executivo.json'),
+    executivoImg: await imagemExecutivo().catch(() => null),
+    videosHist: await tentar('data/videos_hist.json'),
+    facebook: await tentar('data/facebook.json'),
     vendas: await tentar('data/vendas.json'),
     audiencia: await tentar('data/audiencia.json'),
     cliques: await tentar('data/cliques.json'),

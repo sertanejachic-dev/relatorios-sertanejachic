@@ -71,6 +71,8 @@ jobs:
           # página 1 fixa: relatório executivo (12/12/2026); também grava data/executivo.json para os apps
           python3 render_executivo.py relatorio_tmp.json painel_exec.png --json data/executivo.json || echo 'Executivo falhou'
           python3 render_geral.py relatorio_tmp.json painel.png
+          # vendas em página própria (14/12/2026), no formato da aba Vendas dos apps
+          python3 render_vendas.py relatorio_tmp.json painel_vendas.png || echo 'Painel de vendas falhou'
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('relatorio_tmp.json',encoding='utf-8')).get('inspiracao') else 1)"; then python3 render2.py relatorio_tmp.json painel2.png; fi
           if [ -f data/audiencia.json ]; then python3 render_publico.py data/audiencia.json painel_publico.png || echo 'Painel de público falhou'; fi
 
@@ -85,10 +87,18 @@ jobs:
       - name: Formato 9:16 (1080x1920, sem exceder)
         run: |
           pip install pillow
-          for f in painel_exec.png painel.png painel2.png painel3.png painel_publico.png painel_carrossel.png; do
+          for f in painel_exec.png painel.png painel_vendas.png painel2.png painel3.png painel_publico.png painel_carrossel.png; do
             [ -f "$f" ] && python3 paginar.py "$f"
           done
           ls -1 painel*_p*.png
+          # a aba Executivo dos apps mostra esta mesma imagem (branch "imagens", sempre com 1 só versão)
+          if [ -f painel_exec_p1.png ]; then
+            cp painel_exec_p1.png executivo.png
+            blob=$(git hash-object -w executivo.png)
+            tree=$(printf "100644 blob %s\texecutivo.png\n" "$blob" | git mktree)
+            commit=$(git commit-tree "$tree" -m "imagem do executivo")
+            git push -f -q origin "$commit:refs/heads/imagens" || echo 'Imagem do executivo para os apps: falhou'
+          fi
 
       - name: Enviar relatórios ao Telegram (só imagens, sem texto)
         env:
@@ -98,7 +108,7 @@ jobs:
           if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: segredo TELEGRAM_TOKEN vazio ou inexistente."; exit 1; fi
           if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: segredo TELEGRAM_CHAT_ID vazio ou inexistente."; exit 1; fi
           falhou=0
-          for base in painel_exec painel painel2 painel3 painel_publico painel_carrossel; do
+          for base in painel_exec painel painel_vendas painel2 painel3 painel_publico painel_carrossel; do
             for f in $(ls -1 ${base}_p[0-9]*.png 2>/dev/null | sort -V); do
               # 14/12/2026: uma falha de rede momentânea (curl código 35) parava o envio no meio; agora tenta de novo e segue para as próximas imagens
               code=000

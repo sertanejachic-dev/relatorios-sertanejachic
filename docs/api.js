@@ -5,6 +5,10 @@ async function arquivo(p){const url='https://raw.githubusercontent.com/'+REPO+'/
  let r=await fetch(url,{cache:'no-store'});if(!r.ok&&tk())r=await fetch(url,{headers:{Authorization:'Bearer '+tk()},cache:'no-store'});
  if(!r.ok)throw new Error('GitHub '+r.status+' em '+p);return JSON.parse(await r.text())}
 const tentar=async p=>{try{return await arquivo(p)}catch{return null}};
+// imagem do relatório executivo (a mesma do Telegram), no branch "imagens"
+async function imagemExecutivo(){try{const url='https://raw.githubusercontent.com/'+REPO+'/imagens/executivo.png?t='+Date.now();
+ let r=await fetch(url,{cache:'no-store'});if(!r.ok&&tk())r=await fetch(url,{headers:{Authorization:'Bearer '+tk()},cache:'no-store'});
+ if(!r.ok)return null;const b=await r.blob();return await new Promise(ok=>{const f=new FileReader();f.onload=()=>ok(f.result);f.onerror=()=>ok(null);f.readAsDataURL(b)})}catch{return null}}
 const hoje=()=>new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
 const API='https://api.github.com/repos/'+REPO;
 const cab=t=>({Authorization:'Bearer '+t,Accept:'application/vnd.github+json'});
@@ -30,8 +34,8 @@ window.api={disparar,statusRun,
  dados:async()=>{const dias=[];for(let i=0;i<30;i++)dias.push(new Date(Date.now()-3*3600e3-i*864e5).toISOString().slice(0,10));
   const relatorios=(await Promise.all(dias.map(d=>tentar('relatorios/'+d+'.json')))).filter(Boolean).reverse();
   if(!relatorios.length)throw new Error('Nenhum relatório encontrado');
-  const [vendas,audiencia,cliques,abandono,threads,h1,h2,thAgenda,thPostados,agendaVideos,t1,i1,y1,t2,i2,y2,aoVivo,marca,executivo]=await Promise.all(['data/vendas.json','data/audiencia.json','data/cliques.json','data/abandono.json','data/threads.json','data/threads_respondidos.json','data/threads_comentarios_vistos.json','data/threads_agenda.json','data/threads_postados.json','data/agenda_videos.json','data/tiktok_respondidos.json','data/instagram_respondidos.json','data/youtube_respondidos.json','data/tiktok_comentarios_vistos.json','data/instagram_comentarios_vistos.json','data/youtube_comentarios_vistos.json','data/ao_vivo.json','data/atualizado.json','data/executivo.json'].map(tentar));
-  return{relatorios,executivo,aoVivo,atualizadoEm:marca&&marca.gerado_em,vendas,audiencia,cliques,abandono,threads,thAgenda,thPostados,agendaVideos,
+  const [vendas,audiencia,cliques,abandono,threads,h1,h2,thAgenda,thPostados,agendaVideos,t1,i1,y1,t2,i2,y2,aoVivo,marca,executivo,videosHist,facebook,executivoImg]=await Promise.all(['data/vendas.json','data/audiencia.json','data/cliques.json','data/abandono.json','data/threads.json','data/threads_respondidos.json','data/threads_comentarios_vistos.json','data/threads_agenda.json','data/threads_postados.json','data/agenda_videos.json','data/tiktok_respondidos.json','data/instagram_respondidos.json','data/youtube_respondidos.json','data/tiktok_comentarios_vistos.json','data/instagram_comentarios_vistos.json','data/youtube_comentarios_vistos.json','data/ao_vivo.json','data/atualizado.json','data/executivo.json','data/videos_hist.json','data/facebook.json'].map(tentar).concat([imagemExecutivo()]));
+  return{relatorios,executivo,executivoImg,videosHist,facebook,aoVivo,atualizadoEm:marca&&marca.gerado_em,vendas,audiencia,cliques,abandono,threads,thAgenda,thPostados,agendaVideos,
    respondidos:(t1||[]).map(x=>({...x,rede:'TikTok'})).concat((i1||[]).map(x=>({...x,rede:'Instagram'})),(y1||[]).map(x=>({...x,rede:'YouTube'})),(h1||[]).map(x=>({...x,rede:'Threads'}))),
    vistos:(t2||[]).concat(i2||[],y2||[],h2||[]),atualizado:new Date().toISOString()}}};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});

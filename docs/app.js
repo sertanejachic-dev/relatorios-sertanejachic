@@ -4,12 +4,19 @@ let D = null, aba = 'Executivo';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmt = n => Number(n || 0).toLocaleString('pt-BR');
 const brl = n => Number(n || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+// paleta única (14/12/2026), a mesma do paleta.py dos relatórios do Telegram
+const CORES_REDE = { tiktok: '#111111', instagram: '#E1306C', youtube: '#E52D27', facebook: '#1877F2', threads: '#F2B400', pinterest: '#2E9E44' };
+const NOME_REDE = { tiktok: 'TikTok', instagram: 'Instagram', youtube: 'YouTube', facebook: 'Facebook', threads: 'Threads', pinterest: 'Pinterest' };
+const SIGLA_REDE = { tiktok: 'TT', instagram: 'IG', youtube: 'YT', facebook: 'FB', threads: 'TH', pinterest: 'PI' };
+const ORDEM_REDES = ['tiktok', 'instagram', 'youtube', 'facebook', 'threads', 'pinterest'];
+const legendaRedes = () => `<div class="leg">${ORDEM_REDES.map(k => `<span><i style="background:${CORES_REDE[k]}"></i>${NOME_REDE[k]}</span>`).join('')}</div>`;
+const corOrigem = k => { const o = String(k).split('-')[0]; return CORES_REDE[{ tt: 'tiktok', ig: 'instagram', yt: 'youtube', pin: 'pinterest', threads: 'threads', th: 'threads', fb: 'facebook' }[o]] || '#b9ada6'; };
 const delta = n => `<span class="${n > 0 ? 'up' : n < 0 ? 'dn' : 'mut'}">${n > 0 ? '+' : ''}${n || 0}</span>`;
-function linha(pontos, rot) {
+function linha(pontos, rot, cor = '#b5651d') {
   if (!pontos.length) return '<p class="mut">Sem dados.</p>';
   const w = 600, h = 140, max = Math.max(...pontos, 1);
   const pts = pontos.map((v, i) => `${(i / Math.max(pontos.length - 1, 1)) * (w - 20) + 10},${h - 10 - (v / max) * (h - 30)}`).join(' ');
-  return `<svg viewBox="0 0 ${w} ${h}"><polyline fill="none" stroke="#b5651d" stroke-width="2.5" points="${pts}"/></svg><div class="mut">${esc(rot)} · máx ${fmt(max)}</div>`;
+  return `<svg viewBox="0 0 ${w} ${h}"><polyline fill="none" stroke="${cor}" stroke-width="2.5" points="${pts}"/></svg><div class="mut">${esc(rot)} · máx ${fmt(max)}</div>`;
 }
 function ultimo() {
   const r = D.relatorios[D.relatorios.length - 1] || {}, v = D.aoVivo;
@@ -25,6 +32,12 @@ function ultimo() {
 }
 const telas = {
   Executivo() {
+    const e = D.executivo || {};
+    if (D.executivoImg) return `<p class="mut">${esc(e.data || '')}${e.hora ? ' · dados de ' + esc(e.hora) : ''} · a mesma imagem do Telegram (toque para ampliar)</p>
+    <img class="exec" src="${D.executivoImg}" alt="Relatório executivo">`;
+    return telas.ExecutivoTexto();
+  },
+  ExecutivoTexto() {
     const e = D.executivo;
     if (!e || !e.kpis) return '<div class="card"><p class="mut">Resumo executivo ainda não gerado. Toque em Atualizar.</p></div>';
     const k = e.kpis, n = v => v == null ? '–' : fmt(v), sinal = v => v == null ? '<span class="mut">–</span>' : delta(v);
@@ -42,20 +55,47 @@ const telas = {
   Views() {
     const r = ultimo(), f = { ...(r.followers || {}) };
     if (D.threads && !f.threads) f.threads = D.threads.seguidores;
-    const cards = Object.entries(f).map(([k, v]) => `<div class="card"><div class="mut">${esc(k)}</div><div class="big">${fmt(v.now)}</div><div>1 dia ${delta(v.d1)} · 7 dias ${delta(v.d7)}</div></div>`).join('');
-    const serie = D.relatorios.map(x => x.followers?.tiktok?.now || 0);
+    if (D.facebook && D.facebook.seguidores && !f.facebook) f.facebook = D.facebook.seguidores;
     const rs = r.resumo || [r.destaque, r.alerta, r.acao];
-    return `<div class="card"><b>Resumo executivo</b>${rs.filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('')}</div><div class="grid">${cards}</div>
-    <div class="card"><b>Seguidores TikTok (dias)</b>${linha(serie, 'relatórios diários')}</div>
-    <div class="card"><b>Views do YouTube por dia</b>${linha((r.youtube_dia || []).map(x => x.views), (r.youtube_dia || []).map(x => x.d).join(' ') )}</div>
+    const seg = ORDEM_REDES.map(k => { const v = f[k]; return `<div class="card rede" style="border-left-color:${CORES_REDE[k]}"><div class="mut">${NOME_REDE[k]}</div>${v ? `<div class="big">${fmt(v.now)}</div><div>1 dia ${delta(v.d1)} · 7 dias ${v.d7 == null ? '<span class="mut">–</span>' : delta(v.d7)}</div>` : '<div class="mut">sem dado</div>'}</div>`; }).join('');
+    // vídeos com as 6 redes (data/videos_hist.json); sem ele, usa os vídeos do último relatório
+    const chave = v => { const [dd, mm] = String(v.data).split('/').map(Number); return (mm >= 6 ? mm : mm + 12) * 100 + dd; };
+    const hist = [...(D.videosHist || r.videos || [])].sort((x, y) => chave(y) - chave(x));
+    const tot = k => hist.reduce((s, v) => s + (v[k] || 0), 0), com = k => hist.filter(v => v[k] != null).length;
+    const th = D.threads || {}, pf = th.perfil || {}, pin = r.pinterest, fb = D.facebook || r.facebook || {};
+    const det = {
+      tiktok: [fmt(tot('tiktok')), `views dos vídeos (${com('tiktok')} com número)`],
+      instagram: [fmt(tot('instagram')), `views dos vídeos (${com('instagram')} com número)`],
+      youtube: [fmt(tot('youtube')), `views dos vídeos (${com('youtube')} com número)`],
+      facebook: com('facebook') ? [fmt(tot('facebook')), 'views dos vídeos'] : (fb.alcance ? [fmt(fb.alcance), 'alcance 7 dias · views por vídeo sem dado'] : ['–', 'views por vídeo sem dado']),
+      threads: D.threads ? [fmt(tot('threads')), `views dos vídeos<br>perfil 7 dias: ${fmt(pf.views_7d)} views · ${fmt(pf.curtidas_7d)} curtidas`] : ['–', 'Threads sem dado hoje'],
+      pinterest: pin ? [fmt(pin.impressoes), `impressões · ${fmt(pin.cliques)} cliques · ${fmt(pin.saida)} saídas<br>${fmt(pin.saves)} salvamentos · ${fmt(pin.pins)} pins · ${esc(String(pin.periodo || '7 dias').split(' (')[0])}`] : ['–', 'Pinterest sem dado hoje']
+    };
+    const mini = ORDEM_REDES.map(k => `<div class="card rede" style="border-left-color:${CORES_REDE[k]}"><div class="mut"><b>${NOME_REDE[k]}</b></div><div class="big">${det[k][0]}</div><div class="mut sub2">${det[k][1]}</div></div>`).join('');
+    const soma = v => ORDEM_REDES.reduce((s, k) => s + (v[k] || 0), 0), mx = Math.max(...hist.map(soma), 1);
+    const barras = hist.map(v => { const t = soma(v);
+      return `<div class="vb"><div class="vn">${t === mx ? '<b>' : ''}${esc(String(v.nome).slice(0, 34))} <span class="mut">(${esc(v.data)})</span>${t === mx ? '</b>' : ''}</div>
+      <div class="vl"><div class="stk" style="width:${(t / mx) * 100}%">${ORDEM_REDES.map(k => v[k] ? `<i title="${NOME_REDE[k]}: ${fmt(v[k])}" style="width:${(v[k] / (t || 1)) * 100}%;background:${CORES_REDE[k]}"></i>` : '').join('')}</div>
+      <b>${fmt(t)}</b></div><div class="mut sub2">${ORDEM_REDES.map(k => `${SIGLA_REDE[k]} ${v[k] == null ? '–' : fmt(v[k])}`).join(' · ')}</div></div>`; }).join('');
+    const yt = r.youtube_dia || [], mxy = Math.max(...yt.map(x => x.views), 1);
+    const ytBar = yt.length ? `<div class="hrs">${yt.map(x => `<div class="hc"><i title="${esc(x.d)}: ${fmt(x.views)}" style="height:${Math.max((x.views / mxy) * 100, 3)}%;background:${CORES_REDE.youtube}"></i><span>${esc(x.d)}</span></div>`).join('')}</div>` : '<p class="mut">Sem dados.</p>';
+    const serie = D.relatorios.map(x => x.followers?.tiktok?.now || 0);
+    return `<div class="card"><b>Resumo</b>${rs.filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('')}</div>
+    <h3>Seguidores</h3><div class="grid">${seg}</div>
+    <div class="card"><b>Views · todos os vídeos desde ${esc(hist.length ? hist[hist.length - 1].data : '–')} (${hist.length} vídeos)</b>${legendaRedes()}
+    <div class="grid">${mini}</div>
+    <p class="mut" style="margin-top:14px">Vídeo · views somando as 6 redes</p>${barras}
+    <p class="mut">TT TikTok · IG Instagram · YT YouTube · FB Facebook · TH Threads · PI Pinterest (impressões) · “–” = rede sem dado ou vídeo não postado nela</p></div>
+    <div class="card"><b>YouTube · views do canal por dia</b>${ytBar}</div>
+    <div class="card"><b>Seguidores TikTok (dias)</b>${linha(serie, 'relatórios diários', CORES_REDE.tiktok)}</div>
     <p class="mut">${esc(r.youtube_nota)}</p>`;
   },
   'Vídeos'() {
     const v = ultimo().videos || [];
     const th = {}; ((D.threads || {}).posts || []).filter(p => p.tipo !== 'Texto').forEach(p => { th[p.data] = (th[p.data] || 0) + p.views; });
-    return `<div class="card"><table><tr><th>Vídeo</th><th>Data</th><th>TikTok</th><th>Instagram</th><th>Threads</th></tr>${v.map(x => `<tr><td>${esc(x.nome)}</td><td>${esc(x.data)}</td><td>${fmt(x.tiktok)}</td><td>${fmt(x.instagram)}</td><td>${th[x.data] === undefined ? '–' : fmt(th[x.data])}</td></tr>`).join('')}</table>
+    return `<div class="card"><table><tr><th>Vídeo</th><th>Data</th><th style="color:${CORES_REDE.tiktok}">TikTok</th><th style="color:${CORES_REDE.instagram}">Instagram</th><th style="color:${CORES_REDE.threads}">Threads</th></tr>${v.map(x => `<tr><td>${esc(x.nome)}</td><td>${esc(x.data)}</td><td>${fmt(x.tiktok)}</td><td>${fmt(x.instagram)}</td><td>${th[x.data] === undefined ? '–' : fmt(th[x.data])}</td></tr>`).join('')}</table>
     <p class="mut">Threads: soma das views dos vídeos publicados naquele dia (Windsor). Traço: nenhum vídeo naquele dia.</p></div>
-    <div class="card"><b>Pinterest (7 dias)</b><p>${(() => { const p = ultimo().pinterest; return p ? `Impressões ${fmt(p.impressoes)} · Saves ${fmt(p.saves)} · Cliques ${fmt(p.cliques)} · Saídas ${fmt(p.saida)}` : 'Sem dados'; })()}</p></div>`;
+    <div class="card"><b style="color:${CORES_REDE.pinterest}">Pinterest (7 dias)</b><p>${(() => { const p = ultimo().pinterest; return p ? `Impressões ${fmt(p.impressoes)} · Saves ${fmt(p.saves)} · Cliques ${fmt(p.cliques)} · Saídas ${fmt(p.saida)}` : 'Sem dados'; })()}</p></div>`;
   },
   Threads() {
     const T = D.threads; if (!T) return '<p>Sem dados do Threads ainda. Eles são atualizados a cada hora.</p>';
@@ -97,14 +137,14 @@ const telas = {
   },
   'Nosso Público'() {
     const A = D.audiencia; if (!A) return '<p>Sem dados de público.</p>';
-    const R = [['tiktok', 'TikTok', '#1f1f1f'], ['instagram', 'Instagram', '#c13584'], ['youtube', 'YouTube', '#d62828']];
+    const R = [['tiktok', 'TikTok', CORES_REDE.tiktok], ['instagram', 'Instagram', CORES_REDE.instagram], ['youtube', 'YouTube', CORES_REDE.youtube]];
     const gen = R.map(([k, n]) => { const g = A.genero[k]; return `<div class="rw"><span class="rn">${n} <span class="mut">(${esc(g.rotulo)})</span></span><div class="bar"><i style="width:${g.f}%;background:#e5127d">${g.f}%</i><i style="width:${g.m}%;background:#43122a">${g.m}%</i><i style="width:${g.o || 0}%;background:#bbb"></i></div></div>`; }).join('');
-    const idade = R.map(([k, n, c]) => { const l = A.idade[k] || [], mx = Math.max(...l.map(x => x[1]), 1); return `<div class="card"><b style="color:${c}">${n}</b>${l.map(([f, v]) => `<div class="rw"><span class="rf">${esc(f)}</span><div class="bar1"><i style="width:${(v / mx) * 100}%;background:${v === mx ? c : '#f3c4dc'}"></i></div><span class="mut">${Math.round(v)}%</span></div>`).join('')}</div>`; }).join('');
+    const idade = R.map(([k, n, c]) => { const l = A.idade[k] || [], mx = Math.max(...l.map(x => x[1]), 1); return `<div class="card"><b style="color:${c}">${n}</b>${l.map(([f, v]) => `<div class="rw"><span class="rf">${esc(f)}</span><div class="bar1"><i style="width:${(v / mx) * 100}%;background:${v === mx ? c : '#e6ded9'}"></i></div><span class="mut">${Math.round(v)}%</span></div>`).join('')}</div>`; }).join('');
     const onde = R.map(([k, n, c]) => `<div class="card"><b style="color:${c}">${n}</b><p>${(A.paises[k] || []).slice(0, 3).map(x => `${esc(x[0])} ${Math.round(x[1])}%`).join('<br>')}</p><p class="mut">${A.cidades[k] ? A.cidades[k].map(x => `${esc(x[0])} ${String(x[1]).replace('.', ',')}%`).join('<br>') : 'Cidades: não informado'}</p></div>`).join('');
     const horas = R.map(([k, n, c]) => { const h = A.horas[k] || [], top = h.map((v, i) => [v, i]).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => x[1]);
-      return `<div class="card"><b style="color:${c}">${n}: picos às ${top.sort((x, y) => x - y).map(x => x + 'h').join(', ')}</b><div class="hrs">${h.map((v, i) => `<div class="hc"><i style="height:${Math.max(v, 3)}%;background:${top.includes(i) ? c : '#f3c4dc'}"></i><span>${i % 3 === 0 ? i : ''}</span></div>`).join('')}</div></div>`; }).join('');
+      return `<div class="card"><b style="color:${c}">${n}: picos às ${top.sort((x, y) => x - y).map(x => x + 'h').join(', ')}</b><div class="hrs">${h.map((v, i) => `<div class="hc"><i style="height:${Math.max(v, 3)}%;background:${top.includes(i) ? c : '#e6ded9'}"></i><span>${i % 3 === 0 ? i : ''}</span></div>`).join('')}</div></div>`; }).join('');
     const T = D.threads, sg = T ? T.seguidores.now : 0;
-    const thBloco = `<h3>Threads</h3><div class="card"><b>Seguidores: ${fmt(sg)}</b><div class="bar1"><i style="width:${Math.min(sg, 100)}%;background:#000"></i></div><p class="mut">A Meta só libera idade, gênero, cidade e país dos seguidores quando o perfil chega a 100 seguidores (faltam ${Math.max(100 - sg, 0)}). Assim que chegar, esses dados entram aqui sozinhos.</p><p class="mut">Views do perfil: ${fmt(T?.perfil?.views_7d)} em 7 dias e ${fmt(T?.perfil?.views_30d)} em 30 dias.</p></div>`;
+    const thBloco = `<h3>Threads</h3><div class="card"><b>Seguidores: ${fmt(sg)}</b><div class="bar1"><i style="width:${Math.min(sg, 100)}%;background:${CORES_REDE.threads}"></i></div><p class="mut">A Meta só libera idade, gênero, cidade e país dos seguidores quando o perfil chega a 100 seguidores (faltam ${Math.max(100 - sg, 0)}). Assim que chegar, esses dados entram aqui sozinhos.</p><p class="mut">Views do perfil: ${fmt(T?.perfil?.views_7d)} em 7 dias e ${fmt(T?.perfil?.views_30d)} em 30 dias.</p></div>`;
     return `<div class="card"><b>Homens e mulheres</b><p class="mut"><span style="color:#e5127d">■</span> mulheres <span style="color:#43122a">■</span> homens</p>${gen}</div>
     <div class="card"><b>O que isso mostra</b><p>${esc(A.leitura)}</p></div>
     <h3>Faixas de idade</h3><div class="grid">${idade}</div><h3>De onde assistem</h3><div class="grid">${onde}</div><h3>Melhores horas</h3>${horas}${thBloco}
@@ -119,7 +159,7 @@ const telas = {
     const hojeStr = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
     const ontemStr = new Date(Date.now() - 27 * 3600e3).toISOString().slice(0, 10);
     const o7 = limpa(C.d7.por_origem), o30 = limpa(C.d30.por_origem);
-    const barras = (l, tot) => { const mx = Math.max(...l.map(x => x[1]), 1); return l.length ? l.map(([k, v]) => `<div class="rw"><span class="rn">${esc(NOMES[k] || k)}</span><div class="bar1"><i style="width:${(v / mx) * 100}%;background:#e5127d"></i></div><b>${fmt(v)}</b> <span class="mut">${tot ? Math.round((v / tot) * 100) : 0}%</span></div>`).join('') : '<p class="mut">Sem cliques.</p>'; };
+    const barras = (l, tot) => { const mx = Math.max(...l.map(x => x[1]), 1); return l.length ? l.map(([k, v]) => `<div class="rw"><span class="rn">${esc(NOMES[k] || k)}</span><div class="bar1"><i style="width:${(v / mx) * 100}%;background:${corOrigem(k)}"></i></div><b>${fmt(v)}</b> <span class="mut">${tot ? Math.round((v / tot) * 100) : 0}%</span></div>`).join('') : '<p class="mut">Sem cliques.</p>'; };
     const dias = Object.entries(C.d30.por_dia || {}).sort();
     const serie = []; for (let i = 13; i >= 0; i--) { const d = new Date(Date.now() - 3 * 3600e3 - i * 864e5).toISOString().slice(0, 10); serie.push([d, (C.d30.por_dia || {})[d] || 0]); }
     const mxd = Math.max(...serie.map(x => x[1]), 1);
@@ -130,7 +170,7 @@ const telas = {
     <div class="card"><div class="mut">Últimos 7 dias</div><div class="big">${fmt(soma(o7))}</div></div>
     <div class="card"><div class="mut">Últimos 30 dias</div><div class="big">${fmt(soma(o30))}</div></div></div>
     <div class="card"><b>Cliques por dia (14 dias)</b><div class="hrs">${serie.map(([d, v]) => `<div class="hc"><i title="${d}: ${v}" style="height:${Math.max((v / mxd) * 100, 3)}%;background:${d === hojeStr ? '#e5127d' : '#f3c4dc'}"></i><span>${d.slice(8)}</span></div>`).join('')}</div></div>
-    <div class="card"><b>De onde vêm os cliques (7 dias)</b>${barras(o7, soma(o7))}</div>
+    <div class="card"><b>De onde vêm os cliques (7 dias)</b>${legendaRedes()}${barras(o7, soma(o7))}<p class="mut">Cada barra tem a cor da rede de onde veio o clique; cinza = outros.</p></div>
     <div class="card"><b>De onde vêm os cliques (30 dias)</b>${barras(o30, soma(o30))}</div>
     <div class="card"><b>Destino (7 dias, inclui testes)</b><p>${destino || 'Sem dados'}</p></div>
     <p class="mut">Atualizado em ${esc(quando)} (a cada hora). Cliques de teste ficam de fora. Cliques não são vendas: confira as vendas na aba Vendas.</p>`;
@@ -197,6 +237,8 @@ function desenhar() {
 $('#menu').onclick = () => menu(!$('#nav').classList.contains('aberto'));
 $('#veu').onclick = () => menu(false);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
+// aba Executivo: toque na imagem para ampliar ou voltar ao tamanho normal
+document.addEventListener('click', e => { if (e.target.matches && e.target.matches('img.exec')) e.target.classList.toggle('zoom'); });
 function rotulo() {
   const r = D.relatorios[D.relatorios.length - 1] || {};
   const t = D.atualizadoEm || (D.aoVivo && D.aoVivo.gerado_em);

@@ -83,10 +83,12 @@ def categoria(p):
     if len(partes) < 2:
         return "Cozinha"
     nome = partes[1]
+    if partes[0].lower() != "arno":
+        return "Cozinha"  # Tefal, Rochedo e Krups vendidos na loja Arno são de cozinha
     if nome.startswith("Para "):
         nome = nome[5:]
         return {"Você": "Bem-estar"}.get(nome, nome[:1].upper() + nome[1:])
-    return "Cozinha"  # Tefal, Rochedo e Krups vendidos na loja Arno são de cozinha
+    return nome
 
 
 def resumir(p):

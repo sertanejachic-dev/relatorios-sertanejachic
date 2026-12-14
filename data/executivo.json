@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-13T20:49:08.632642-03:00",
+ "gerado_em": "2026-12-13T22:57:59.143273-03:00",
  "data": "13/12/2026",
- "hora": "20:49",
+ "hora": "22:57",
  "kpis": {
   "seguidores": 2379,
   "seguidores_semana": 15,
-  "views_semana": 6865,
+  "views_semana": 6891,
   "videos_semana": 7,
-  "cliques_7d": 137,
-  "cliques_dia": 19.6,
+  "cliques_7d": 143,
+  "cliques_dia": 20.4,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -18,7 +18,7 @@
    "rede": "TikTok",
    "seguidores": 2085,
    "semana": -1,
-   "views": 583,
+   "views": 609,
    "cliques": 0
   },
   {
@@ -46,7 +46,7 @@
    "rede": "Threads",
    "seguidores": 13,
    "semana": 1,
-   "views": 1488,
+   "views": 1617,
    "cliques": 36
   },
   {
@@ -54,7 +54,7 @@
    "seguidores": 15,
    "semana": null,
    "views": 5686,
-   "cliques": 71
+   "cliques": 77
   }
  ],
  "cliques_outros": 11,
@@ -79,18 +79,18 @@
   {
    "nome": "Máquina de pão",
    "data": "11/12",
-   "tiktok": 96,
+   "tiktok": 103,
    "instagram": 387,
    "youtube": 1029,
-   "total": 1512
+   "total": 1519
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
-   "tiktok": 78,
+   "tiktok": 86,
    "instagram": 142,
    "youtube": 1212,
-   "total": 1432
+   "total": 1440
   },
   {
    "nome": "Porta-temperos",

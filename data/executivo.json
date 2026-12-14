@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-14T00:51:38.282766-03:00",
+ "gerado_em": "2026-12-14T00:52:39.589686-03:00",
  "data": "13/12/2026",
- "hora": "00:51",
+ "hora": "00:52",
  "kpis": {
   "seguidores": 2378,
   "seguidores_semana": 3,
@@ -55,6 +55,13 @@
    "semana": null,
    "views": 5686,
    "cliques": 77
+  },
+  {
+   "rede": "Loja Arno (Awin)",
+   "seguidores": null,
+   "semana": null,
+   "views": null,
+   "cliques": 1
   }
  ],
  "cliques_outros": 11,
@@ -81,7 +88,14 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-14T00:15-03:00"
+   "atualizado": "2026-12-14T00:52-03:00",
+   "arno": {
+    "cliques_hoje": 0,
+    "cliques_7d": 1,
+    "cliques_30d": 1,
+    "vendas_30d": 0,
+    "comissao_30d": 0
+   }
   }
  },
  "top": [

@@ -39,7 +39,7 @@ def main(src,out):
     th=d.get("threads") or {}; pin=d.get("pinterest") or {}
     RH=29; NV=len(hist)
     hv=145+NV*RH+55
-    secs=[("resumo",175),("seg",120),("vid",hv),("yt",250),("pt",215),("fb",170),("cv",290)]
+    secs=[("resumo",175),("seg",120),("vid",hv),("yt",250),("pt",215),("fb",170),("cv",290),("aw",200)]
     if ig_ab: secs.append(("ab",215))
     secs+= [("inf",270),("ag",100),("nota",45)]
     GAP=14; y0=105
@@ -175,6 +175,31 @@ def main(src,out):
         pr=(v.get("produtos") or [])[:2]
         ax.text(0.04,0.11,wrap("TikTok: "+" · ".join(f"{p['nome']} {p['pedidos']}" for p in pr),62),fontsize=8.6,color=INK,va="center",transform=ax.transAxes)
     else: ax.text(0.04,0.60,"Sem dado de vendas.".replace("$",r"\$"),fontsize=11,color=MUTED,transform=ax.transAxes)
+
+    # 6b Awin (lojas parceiras), de data/awin.json (awin_dados.py, a cada 2 horas)
+    ap=os.path.join(here,"data","awin.json")
+    aw=json.load(open(ap,encoding="utf-8")) if os.path.exists(ap) else {}
+    ax=C("aw","Awin · lojas parceiras (Arno, Kabum, Stanley...)")
+    if aw.get("status")=="ok":
+        so=lambda per,c:sum((x.get(c) or 0) for x in (aw.get(per) or []))
+        cards_aw=[("Cliques hoje",num(so("hoje","cliques")),""),("Cliques 7 dias",num(so("ultimos_7_dias","cliques")),""),
+                  ("Cliques 30 dias",num(so("ultimos_30_dias","cliques")),""),("Vendas 30 dias",num(so("ultimos_30_dias","vendas")),brl(so("ultimos_30_dias","valor_vendido"))),
+                  ("Comissão 30 dias",brl(so("ultimos_30_dias","comissao")),f"pendente {brl(so('ultimos_30_dias','comissao_pendente'))}"),
+                  ("Confirmada",brl(so("ultimos_30_dias","comissao_confirmada")),"30 dias")]
+        for i,(r,val,sub_) in enumerate(cards_aw):
+            xx=0.04+i*0.158
+            ax.text(xx,0.66,val.replace("$",r"\$"),fontsize=17 if len(val)<9 else 13,fontweight="bold",color=INK,va="center",transform=ax.transAxes)
+            ax.text(xx,0.50,r,fontsize=9,color=MUTED,va="center",transform=ax.transAxes)
+            if sub_: ax.text(xx,0.39,sub_.replace("$",r"\$"),fontsize=8.4,color=MUTED,va="center",transform=ax.transAxes)
+        lojas=sorted(aw.get("ultimos_30_dias") or [],key=lambda x:-(x.get("cliques") or 0))
+        txt="Por loja (30 dias): "+(" · ".join(f"{x['anunciante'].replace(' BR','')} {num(x.get('cliques') or 0)} clique{'' if (x.get('cliques') or 0)==1 else 's'}, {num(x.get('vendas') or 0)} venda{'' if (x.get('vendas') or 0)==1 else 's'}" for x in lojas[:5]) or "sem cliques")
+        orig=aw.get("vendas_30_dias_por_origem") or {}
+        pa=orig.get("pagina-arno") or {}
+        txt2=f"Página Arno: {num(pa.get('vendas') or 0)} vendas em 30 dias · dados da Awin de {str(aw.get('atualizado') or '')[8:10]}/{str(aw.get('atualizado') or '')[5:7]} às {str(aw.get('atualizado') or '')[11:16]}"
+        ax.text(0.04,0.22,wrap(txt,140).splitlines()[0],fontsize=9,color=INK,va="center",transform=ax.transAxes)
+        ax.text(0.04,0.09,txt2,fontsize=8.6,color=MUTED,va="center",transform=ax.transAxes)
+    else:
+        ax.text(0.04,0.55,"Awin sem dado hoje.",fontsize=11,color=MUTED,transform=ax.transAxes)
 
     # 7 abandono
     if ig_ab:

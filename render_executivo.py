@@ -92,6 +92,18 @@ def montar(d):
               "tiktok": {"pedidos": tk.get("pedidos"), "gmv": tk.get("gmv"), "comissao": tk.get("comissao"), "periodo": tk.get("periodo")},
               "shopee": {"pedidos": sh.get("pedidos"), "gmv": sh.get("gmv"), "comissao": sh.get("comissao"), "periodo": sh.get("periodo")}}
 
+    # Awin (lojas parceiras: Arno, Kabum, Stanley...), de data/awin.json (awin_dados.py, a cada 2 horas)
+    aw = ler("data/awin.json") or {}
+    def aw_soma(per, campo):
+        return sum((x.get(campo) or 0) for x in (aw.get(per) or []))
+    awin = None
+    if aw.get("status") == "ok":
+        awin = {"cliques_hoje": aw_soma("hoje", "cliques"), "cliques_7d": aw_soma("ultimos_7_dias", "cliques"),
+                "cliques_30d": aw_soma("ultimos_30_dias", "cliques"), "vendas_30d": aw_soma("ultimos_30_dias", "vendas"),
+                "valor_30d": aw_soma("ultimos_30_dias", "valor_vendido"), "comissao_30d": aw_soma("ultimos_30_dias", "comissao"),
+                "atualizado": aw.get("atualizado")}
+    vendas["awin"] = awin
+
     top = sorted(vids, key=lambda v: -sum((v.get(r) or 0) for r in ("tiktok", "instagram", "youtube")))[:3]
     top = [{"nome": v.get("nome"), "data": v.get("data"), "tiktok": v.get("tiktok"), "instagram": v.get("instagram"),
             "youtube": v.get("youtube"), "total": sum((v.get(r) or 0) for r in ("tiktok", "instagram", "youtube"))} for v in top]
@@ -144,6 +156,7 @@ def desenhar(e, out):
         return ax
 
     k = e["kpis"]
+    aw = (e.get("vendas") or {}).get("awin")
     fig.text(X(56), Y(52), "Sertaneja Chic", fontsize=30, fontweight="bold", color=INK, va="center")
     fig.text(X(56), Y(100), "Relatório executivo", fontsize=16, color=PINK, fontweight="bold", va="center")
     fig.text(X(1024), Y(100), f"{e['data']} · dados de {e['hora']}", fontsize=13, color=MUTED, va="center", ha="right")
@@ -151,10 +164,10 @@ def desenhar(e, out):
     # 1 números da semana
     tiles = [("Seguidores", num(k["seguidores"]), f"{sg(k['seguidores_semana'])} na semana", k["seguidores_semana"]),
              ("Views dos vídeos", num(k["views_semana"]), f"{k['videos_semana']} vídeos da semana", None),
-             ("Cliques 7 dias", num(k["cliques_7d"]), f"média {str(k['cliques_dia']).replace('.', ',')} por dia", None),
-             ("Pedidos", num(k["pedidos"]), "TikTok Shop + Shopee", None),
-             ("Vendas (GMV)", brl(k["gmv"]), "total das 2 lojas", None),
-             ("Comissão", brl(k["comissao"]), "total das 2 lojas", None)]
+             ("Cliques 7 dias", num(k["cliques_7d"]), f"média {str(k['cliques_dia']).replace('.', ',')} por dia" + (f" · Awin {num(aw['cliques_7d'])}" if aw else ""), None),
+             ("Pedidos", num(k["pedidos"]), "TikTok Shop + Shopee" + (f" · Awin {num(aw['vendas_30d'])}" if aw else ""), None),
+             ("Vendas (GMV)", brl(k["gmv"]), "total das 2 lojas" + (f" · Awin {brl(aw['valor_30d'])}" if aw else ""), None),
+             ("Comissão", brl(k["comissao"]), "total das 2 lojas" + (f" · Awin {brl(aw['comissao_30d'])}" if aw else ""), None)]
     tw, th, gap = 310, 150, 21
     for i, (t, v, s, sinal) in enumerate(tiles):
         x = 56 + (i % 3) * (tw + gap); top = 140 + (i // 3) * (th + 18)

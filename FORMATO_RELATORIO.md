@@ -36,3 +36,8 @@ Pedido dela: relatórios com formato fixo e executivo, ajustados juntos ao longo
 5. Leitura do dia: destaque, atenção e ação.
 6. Próximos posts.
 Bloco sem dado mostra "–". O painel geral e os demais painéis continuam depois dele, sem nada removido. O mesmo resumo é gravado em `data/executivo.json` (pelo envio ao Telegram e pelo botão Atualizar) e aparece na aba "Executivo", a primeira dos apps Android e Windows.
+
+## Awin (14/12/2026)
+Aprovado por ela em 14/12/2026. Fonte: `data/awin.json` (`awin_dados.py`, a cada 2 horas, segredo AWIN_API_TOKEN).
+- Relatório executivo: nenhum bloco novo. Os totais continuam sendo TikTok Shop + Shopee; a linha de baixo dos cartões "Cliques 7 dias", "Pedidos", "Vendas (GMV)" e "Comissão" ganha "· Awin N" (cliques 7 dias; vendas, valor e comissão 30 dias).
+- Painel geral: cartão "Awin · lojas parceiras" logo depois de Cliques por origem / Vendas: cliques hoje, 7 e 30 dias, vendas e comissão 30 dias (pendente e confirmada), cliques e vendas por loja e vendas vindas da página Arno (clickref pagina-arno). Sem token ou sem dado = "Awin sem dado hoje".

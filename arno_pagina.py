@@ -226,8 +226,11 @@ def main():
         print("A loja não devolveu produtos; página antiga mantida.")
         sys.exit(1)
     no_ar = [p for p in produtos if p["disponivel"] and p["imagens"] and p["url"].startswith(LOJA)]
-    # marca Arno primeiro, depois as outras marcas vendidas na loja Arno
-    no_ar.sort(key=lambda p: (0 if (p["marca"] or "").lower() == "arno" else 1, p["categoria"], p["nome"]))
+    # cozinha primeiro, marca Arno antes das outras marcas da loja, acessórios no fim
+    ordem = ["Cozinha", "Casa", "Lavanderia", "Ventilação", "Bem-estar"]
+    no_ar.sort(key=lambda p: (p["categoria"] == "Acessórios",
+                              ordem.index(p["categoria"]) if p["categoria"] in ordem else len(ordem),
+                              0 if (p["marca"] or "").lower() == "arno" else 1, p["nome"]))
     agora = datetime.now(timezone(timedelta(hours=-3)))
     quando = agora.strftime("%d/%m/%Y às %Hh%M")
     os.makedirs(SAIDA, exist_ok=True)

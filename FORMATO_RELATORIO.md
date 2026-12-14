@@ -58,3 +58,6 @@ Ordem das páginas no Telegram: Executivo > Views (painel geral, só a parte de 
 "Próximos posts" saiu do painel: a aba Agenda dos apps já mostra.
 Nos apps: aba Retenção mostra todos os vídeos (Instagram em rosa, TikTok em preto), as outras abas já seguem a mesma divisão.
 paginar.py: cartão maior que a página é cortado numa faixa clara entre linhas, nunca no meio de um texto.
+
+## PADRÃO APROVADO EM 14/12/2026 (manter fixo)
+Ela aprovou as 10 páginas e o app 1.8.0 e pediu: "aplique as modificações e faça manter neste formato atual". Este é o formato fixo dos relatórios do Telegram e dos apps (Windows e Android) daqui em diante: ordem das páginas, paleta única por rede, legenda, divisão do painel geral e conteúdo de cada página como descrito nas duas seções acima. Mudanças só com ela, combinadas antes.

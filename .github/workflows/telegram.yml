@@ -80,7 +80,7 @@ jobs:
           git add data/videos_hist.json
           [ -f data/executivo.json ] && git add data/executivo.json || true
           git commit -m "Histórico de vídeos e executivo atualizados" || echo "nada novo"
-          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done || true
+          for i in 1 2 3 4; do git pull --rebase --autostash -q && git push -q && break; sleep $((i*3)); done || true
 
       - name: Formato 9:16 (1080x1920, sem exceder)
         run: |
@@ -100,9 +100,16 @@ jobs:
           falhou=0
           for base in painel_exec painel painel2 painel3 painel_publico painel_carrossel; do
             for f in $(ls -1 ${base}_p[0-9]*.png 2>/dev/null | sort -V); do
-              code=$(curl -s -o resp.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" -F "photo=@${f}")
+              # 14/12/2026: uma falha de rede momentânea (curl código 35) parava o envio no meio; agora tenta de novo e segue para as próximas imagens
+              code=000
+              for t in 1 2 3 4; do
+                rm -f resp.json
+                code=$(curl -s --connect-timeout 20 --max-time 90 --retry 3 --retry-all-errors --retry-delay 5 -o resp.json -w "%{http_code}" "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" -F "photo=@${f}") || code=000
+                [ "$code" = "200" ] && break
+                echo "$f -> HTTP $code (tentativa $t)"; sleep $((t*5))
+              done
               echo "$f -> HTTP $code"
-              [ "$code" = "200" ] || { python3 -c "import json;print(json.load(open('resp.json')).get('description'))"; falhou=1; }
+              [ "$code" = "200" ] || { [ -f resp.json ] && python3 -c "import json;print(json.load(open('resp.json')).get('description'))" || true; falhou=1; }
             done
           done
           exit $falhou

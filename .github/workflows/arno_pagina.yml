@@ -1,0 +1,51 @@
+name: Página Arno (achadinhos com links de afiliado)
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # a cada 6 horas: tira esgotados e coloca novidades
+  workflow_dispatch:
+  push:
+    branches: [arno-pagina, main]
+    paths: [arno_pagina.py, arno_previa.py, arno_publicar.txt, .github/workflows/arno_pagina.yml]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: arno-pagina
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    outputs:
+      publicar: ${{ steps.flag.outputs.publicar }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: flag
+        run: echo "publicar=$([ -f arno_publicar.txt ] && echo sim || echo nao)" >> "$GITHUB_OUTPUT"
+      - name: Ler os produtos na loja Arno e montar a página
+        run: python3 arno_pagina.py
+      - name: Fotos da prévia (só no ramo de teste)
+        if: github.ref == 'refs/heads/arno-pagina'
+        run: |
+          pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+          python3 arno_previa.py
+      - name: Salvar no repositório
+        run: |
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add site-arno
+          [ -d previa-arno ] && git add previa-arno
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          git commit -q -m "página Arno atualizada (automático)"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done
+      - name: Preparar o pacote da página
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-arno
+  publicar:
+    # só publica depois do sim dela: o arquivo arno_publicar.txt liga a publicação
+    needs: gerar
+    if: github.ref == 'refs/heads/main' && needs.gerar.outputs.publicar == 'sim'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

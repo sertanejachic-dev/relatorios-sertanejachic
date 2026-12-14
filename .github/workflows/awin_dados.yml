@@ -1,0 +1,23 @@
+name: Cliques e vendas da Awin (Arno)
+on:
+  schedule:
+    - cron: "40 */2 * * *"   # a cada 2 horas
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: awin-dados
+jobs:
+  salvar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler cliques, vendas e comissões na API da Awin
+        env:
+          AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
+        run: python3 awin_dados.py
+      - name: Salvar no repositório
+        run: |
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add data/awin.json
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          git commit -q -m "awin atualizado (automático)"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

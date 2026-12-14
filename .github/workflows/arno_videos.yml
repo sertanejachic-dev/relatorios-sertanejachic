@@ -1,0 +1,26 @@
+name: Vídeos oficiais Arno (busca para os carrosséis)
+on:
+  workflow_dispatch:
+    inputs:
+      baixar:
+        description: "sim para baixar"
+        default: "sim"
+  push:
+    branches: [arno-videos]
+    paths: [arno_videos.py, .github/workflows/arno_videos.yml]
+permissions:
+  contents: read
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q yt-dlp
+      - run: python3 arno_videos.py
+        env:
+          BAIXAR: ${{ github.event.inputs.baixar || 'sim' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: videos-arno
+          path: videos-arno
+          retention-days: 7

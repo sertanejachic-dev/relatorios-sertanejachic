@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-14T14:48:37.302959-03:00",
+ "gerado_em": "2026-12-14T16:39:56.907532-03:00",
  "data": "14/12/2026",
- "hora": "14:48",
+ "hora": "16:39",
  "kpis": {
   "seguidores": 2378,
   "seguidores_semana": 22,
-  "views_semana": 6695,
+  "views_semana": 6719,
   "videos_semana": 7,
   "cliques_7d": 144,
   "cliques_dia": 20.6,
@@ -32,7 +32,7 @@
    "rede": "YouTube",
    "seguidores": 35,
    "semana": 18,
-   "views": 4828,
+   "views": 4852,
    "cliques": 0
   },
   {
@@ -61,7 +61,7 @@
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 7
+   "cliques": 8
   }
  ],
  "cliques_outros": 11,
@@ -82,17 +82,17 @@
    "periodo": "09/11 a 14/12/2026"
   },
   "awin": {
-   "cliques_hoje": 6,
-   "cliques_7d": 14,
-   "cliques_30d": 85,
+   "cliques_hoje": 7,
+   "cliques_7d": 15,
+   "cliques_30d": 86,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-14T14:48-03:00",
+   "atualizado": "2026-12-14T16:39-03:00",
    "arno": {
-    "cliques_hoje": 6,
-    "cliques_7d": 7,
-    "cliques_30d": 7,
+    "cliques_hoje": 7,
+    "cliques_7d": 8,
+    "cliques_30d": 8,
     "vendas_30d": 0,
     "comissao_30d": 0
    }
@@ -104,24 +104,24 @@
    "data": "11/12",
    "tiktok": 107,
    "instagram": 390,
-   "youtube": 1052,
-   "total": 1549
+   "youtube": 1053,
+   "total": 1550
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
    "tiktok": 86,
    "instagram": 142,
-   "youtube": 1273,
-   "total": 1501
+   "youtube": 1276,
+   "total": 1504
   },
   {
    "nome": "Filtro de torneira",
    "data": "13/12",
    "tiktok": 72,
    "instagram": 140,
-   "youtube": 1013,
-   "total": 1225
+   "youtube": 1018,
+   "total": 1230
   }
  ],
  "resumo": {

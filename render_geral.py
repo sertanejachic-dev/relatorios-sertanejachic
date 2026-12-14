@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""PAINEL GERAL (padrão fixo, igual todos os dias): todas as redes + todos os vídeos desde o início.
+"""PAINEL GERAL = página de Views (padrão fixo, igual todos os dias): todas as redes + todos os vídeos desde o início.
 Uso: render_geral.py relatorio.json saida.png   (lê data/videos_hist.json ao lado deste arquivo)
 Ordem fixa (14/12/2026): resumo > seguidores (6 redes) > Views: números de cada rede (inclui Pinterest e Threads)
-e todos os vídeos com barras somando as 6 redes > YouTube por dia > Facebook > cliques por origem >
-abandono (se houver) > influencers > próximos posts > nota de leitura.
-Vendas e Awin saíram daqui para a página própria de vendas (render_vendas.py), pedido dela em 14/12/2026.
+e todos os vídeos com barras somando as 6 redes > YouTube por dia > Facebook > nota de leitura.
+Pedido dela em 14/12/2026: o resto virou página própria: vendas e Awin (render_vendas.py), cliques por plataforma
+(render_cliques.py), abandono (render_abandono.py); insights dos influencers vão para a Inspiração do nicho
+(inspiracao_insights.py); próximos posts ficam só na aba Agenda dos apps.
 Cores: paleta única (paleta.py), com legenda."""
 import json, sys, os, textwrap
 import matplotlib
@@ -43,9 +44,7 @@ def main(src,out):
     RH=29; NV=len(hist)
     HV_TOPO=352  # título, legenda e os 6 cartões de rede antes das barras
     hv=HV_TOPO+NV*RH+60
-    secs=[("resumo",175),("seg",120),("vid",hv),("yt",250),("fb",170),("cl",250)]
-    if ig_ab: secs.append(("ab",215))
-    secs+= [("inf",270),("ag",100),("nota",45)]
+    secs=[("resumo",175),("seg",120),("vid",hv),("yt",250),("fb",170),("nota",45)]
     GAP=14; y0=105
     pos={}; y=y0
     for k,h in secs: pos[k]=(y,h); y+=h+GAP
@@ -140,7 +139,8 @@ def main(src,out):
         sub.set_ylim(0,m*1.25); sub.set_yticks([]); sub.tick_params(axis="x",labelsize=9.5,colors=INK,length=0)
         for s in ["top","right","left"]: sub.spines[s].set_visible(False)
         sub.spines["bottom"].set_color("#D9CFC8")
-    ax.text(0.03,0.07,wrap(d.get("youtube_nota",""),130).splitlines()[0] if d.get("youtube_nota") else "",fontsize=8.4,color=MUTED,va="center",transform=ax.transAxes)
+    # (nota do YouTube só no rodapé da página, inteira)
+    #    ax.text(0.03,0.07,wrap(d.get("youtube_nota",""),130).splitlines()[0] if d.get("youtube_nota") else "",fontsize=8.4,color=MUTED,va="center",transform=ax.transAxes)
 
     # 5 Facebook
     ax=C("fb","Facebook · "+((d.get("facebook") or {}).get("periodo") or "7 dias"))
@@ -155,64 +155,8 @@ def main(src,out):
         if sub_: ax.text(xx,0.36,sub_,fontsize=8.4,color=MUTED,va="center",transform=ax.transAxes)
     ax.text(0.04,0.18,wrap(fb.get("nota") or ("Facebook sem dado hoje." if not fb else ""),130).splitlines()[0] if (fb.get("nota") or not fb) else "",fontsize=8.6,color=MUTED,va="center",transform=ax.transAxes)
 
-    # 6 cliques por origem (largura toda; cada barra na cor da rede de onde veio o clique)
-    ax=C("cl","Cliques por origem (7 dias)")
-    cl=d.get("cliques")
-    if cl and cl.get("por_origem"):
-        it=sorted(cl["por_origem"].items(),key=lambda x:-x[1])[:7]
-        ax.text(0.97,0.92,f"{num(cl.get('total_cliques',0))} cliques no total",fontsize=11,color=INK,fontweight="bold",va="top",ha="right",transform=ax.transAxes)
-        m=max(v for _,v in it) or 1
-        for i,(k,v) in enumerate(it):
-            yy=0.74-i*0.095
-            ax.text(0.03,yy,ORIGEM.get(k,k),fontsize=10,color=INK,va="center",transform=ax.transAxes)
-            rr=rede_da_origem(k)
-            ax.barh(yy,0.50*v/m,left=0.30,height=0.055,color=COR[rr] if rr else NEUTRO,transform=ax.transAxes)
-            ax.text(0.30+0.50*v/m+0.01,yy,str(v),fontsize=10,color=INK,va="center",transform=ax.transAxes)
-        ax.text(0.03,0.06,"Cor da barra = rede de onde veio o clique (cinza = WhatsApp, vitrine, Shopee e outros). Vendas: página própria de vendas.",fontsize=8.4,color=MUTED,va="center",transform=ax.transAxes)
-    else: ax.text(0.04,0.55,"Sem dado de cliques hoje.",fontsize=11,color=MUTED,transform=ax.transAxes)
-
-    # 7 abandono
-    if ig_ab:
-        ax=C("ab","Abandono nos 3 primeiros segundos (Instagram) · menor é melhor")
-        r=ab.get("resumo") or {}
-        ax.text(0.97,0.93,f"média 7 dias {r.get('ig_7d','–')}% · 30 dias {r.get('ig_30d','–')}%",fontsize=9.5,color=MUTED,va="top",ha="right",transform=ax.transAxes)
-        import unicodedata, re as _re
-        def _tk(t):
-            t=unicodedata.normalize("NFD",str(t).lower()); t="".join(c for c in t if unicodedata.category(c)!="Mn")
-            return {w for w in _re.findall(r"[a-z0-9]+",t) if len(w)>3}
-        usados=set(); nomes={}
-        for x in ig_ab:
-            cand=[v for v in d.get("videos",[]) if v["data"]==x["data"] and v["nome"] not in usados]
-            pts=sorted(((len(_tk(v["nome"])&_tk(x["nome"])),v["nome"]) for v in cand),reverse=True)
-            if pts and pts[0][0]>0: nomes[id(x)]=pts[0][1]; usados.add(pts[0][1])
-        for x in ig_ab:
-            if id(x) in nomes: continue
-            cand=[v for v in d.get("videos",[]) if v["data"]==x["data"] and v["nome"] not in usados]
-            if len(cand)==1: nomes[id(x)]=cand[0]["nome"]; usados.add(cand[0]["nome"])
-        for i,x in enumerate(ig_ab):
-            yy=0.76-i*0.105
-            ax.text(0.03,yy,f"{nomes.get(id(x)) or x['nome'][:26]}  ({x['data']})",fontsize=10,color=INK,va="center",transform=ax.transAxes)
-            cor=GOOD if x["abandono"]<55 else (BAD if x["abandono"]>70 else "#D98E04")
-            # barra na cor do Instagram (paleta única); o número fica verde, amarelo ou vermelho
-            ax.barh(yy,0.34*x["abandono"]/100,left=0.30,height=0.05,color=COR["instagram"],transform=ax.transAxes)
-            ax.text(0.30+0.34*x["abandono"]/100+0.01,yy,f"{x['abandono']:.0f}%",fontsize=9.5,color=cor,va="center",transform=ax.transAxes,fontweight="bold")
-            ax.text(0.73,yy,f"{x['views']} views · assistem {x['tempo']:.0f} s",fontsize=8.8,color=MUTED,va="center",transform=ax.transAxes)
-
-    # 8 influencers
-    infl=d.get("influencers") or [{"tema":x.get("tema"),"criador":x.get("criador"),"views":x.get("views"),"gancho":x.get("porque"),"aplicar":x.get("ideia")} for x in (d.get("inspiracao",{}).get("videos") or [])]
-    ax=C("inf","Insights de outros influencers (ganchos dos 3 primeiros segundos)")
-    for i,x in enumerate(infl[:2]):
-        xx=0.03+i*0.49
-        ax.text(xx,0.82,f"{x.get('tema')} · {x.get('criador')} · {x.get('views')}",fontsize=10.5,fontweight="bold",color=INK,va="top",transform=ax.transAxes)
-        ax.text(xx,0.68,"Gancho: "+wrap(x.get("gancho"),52),fontsize=9.5,color=INK,va="top",transform=ax.transAxes)
-        ax.text(xx,0.40,"Nosso uso: "+wrap(str(x.get("aplicar") or "").replace("Nosso: ","").replace("Nosso 15 s: ",""),50),fontsize=9.5,color=PINK,va="top",transform=ax.transAxes)
-    sug=(d.get("inspiracao") or {}).get("sugeridas")
-    if sug: ax.text(0.03,0.07,f"Hashtags sugeridas: {sug}",fontsize=8.8,color=MUTED,transform=ax.transAxes)
-
-    # 9 agenda e nota
-    ax=C("ag","Próximos posts")
-    ag=(d.get("agenda") or [])[:9]
-    ax.text(0.03,0.36,wrap("   ·   ".join(ag),150),fontsize=9,color=INK,va="center",transform=ax.transAxes)
+    # cliques, abandono, insights e próximos posts saíram daqui (pedido de 14/12/2026): cada um tem página própria
+    # (render_cliques.py, render_abandono.py, insights na Inspiração do nicho) e a agenda fica na aba Agenda dos apps.
     t,h=pos["nota"]
     fig.text(0.05,Y(t+4),wrap(d.get("youtube_nota",""),150),fontsize=8,color=MUTED,va="top")
     fig.savefig(out,facecolor=BG)

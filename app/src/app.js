@@ -116,24 +116,31 @@ const telas = {
     <p class="mut">Fonte: Windsor.ai (Threads). Atualizado em ${esc(quando)} (a cada hora). Texto: 08h, 12h e 18h. Respostas automáticas de hora em hora nos nossos posts.</p>`;
   },
   'Retenção'() {
-    const A = D.abandono; if (!A || !(A.instagram || []).length) return '<p>Sem dados de retenção ainda. Eles são atualizados a cada hora.</p>';
+    const A = D.abandono; if (!A || !((A.instagram || []).length || (A.tiktok || []).length)) return '<p>Sem dados de retenção ainda. Eles são atualizados a cada hora.</p>';
     const cor = v => v < 55 ? '#2e7d32' : v > 70 ? '#c62828' : '#d98e04';
-    const ig = [...A.instagram].sort((a, b) => b.iso.localeCompare(a.iso)).slice(0, 14);
-    const tk = t => new Set((String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length > 3));
-    const vids = ultimo().videos || [], usados = new Set(), nomes = new Map();
-    ig.forEach(x => { const c = tk(x.nome); let best = null, bs = 0;
-      vids.filter(v => v.data === x.data && !usados.has(v.nome)).forEach(v => { const sc = [...tk(v.nome)].filter(w => c.has(w)).length; if (sc > bs) { bs = sc; best = v.nome; } });
-      if (best) { nomes.set(x, best); usados.add(best); } });
-    ig.forEach(x => { if (nomes.has(x)) return; const r = vids.filter(v => v.data === x.data && !usados.has(v.nome));
-      if (r.length === 1) { nomes.set(x, r[0].nome); usados.add(r[0].nome); } });
-    const r = A.resumo || {};
-    const linhas = ig.map(x => `<div class="rw ab"><span class="rn">${esc(nomes.get(x) || x.nome)} <span class="mut">(${esc(x.data)})</span></span><div class="bar1"><i style="width:${x.abandono}%;background:${cor(x.abandono)}"></i></div><b>${x.abandono.toFixed(0)}%</b></div><div class="mut sub">${fmt(x.views)} views · assistem em média ${String(x.tempo).replace('.', ',')} s</div>`).join('');
+    const ig = [...(A.instagram || [])].sort((a, b) => b.iso.localeCompare(a.iso));
+    const tt = [...(A.tiktok || [])].sort((a, b) => b.iso.localeCompare(a.iso));
+    const tk = t => new Set((String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length > 3));
+    const vids = (D.videosHist && D.videosHist.length ? D.videosHist : ultimo().videos) || [];
+    const nomear = lista => { const usados = new Set(), nomes = new Map();
+      lista.forEach(x => { const c = tk(x.nome); let best = null, bs = 0;
+        vids.filter(v => v.data === x.data && !usados.has(v.nome)).forEach(v => { const sc = [...tk(v.nome)].filter(w => c.has(w)).length; if (sc > bs) { bs = sc; best = v.nome; } });
+        if (best) { nomes.set(x, best); usados.add(best); } });
+      lista.forEach(x => { if (nomes.has(x)) return; const r = vids.filter(v => v.data === x.data && !usados.has(v.nome));
+        if (r.length === 1) { nomes.set(x, r[0].nome); usados.add(r[0].nome); } });
+      return x => nomes.get(x) || x.nome; };
+    const r = A.resumo || {}, nIg = nomear(ig), nTt = nomear(tt);
+    const seg = v => String(v ?? '–').replace('.', ',');
+    const linhas = ig.map(x => `<div class="rw ab"><span class="rn">${esc(nIg(x))} <span class="mut">(${esc(x.data)})</span></span><div class="bar1"><i style="width:${x.abandono}%;background:${CORES_REDE.instagram}"></i></div><b style="color:${cor(x.abandono)}">${x.abandono.toFixed(0)}%</b></div><div class="mut sub">${fmt(x.views)} views · assistem em média ${seg(x.tempo)} s</div>`).join('');
+    const mt = Math.max(1, ...tt.map(x => x.tempo || 0));
+    const linhasTt = tt.map(x => `<div class="rw ab"><span class="rn">${esc(nTt(x))} <span class="mut">(${esc(x.data)})</span></span><div class="bar1"><i style="width:${100 * (x.tempo || 0) / mt}%;background:${CORES_REDE.tiktok}"></i></div><b>${seg(x.tempo)} s</b></div><div class="mut sub">${fmt(x.views)} views</div>`).join('');
     const quando = new Date(A.gerado_em).toLocaleString('pt-BR', { timeZone: 'America/Fortaleza' });
-    return `<div class="grid"><div class="card"><div class="mut">Abandono médio, 7 dias</div><div class="big">${r.ig_7d ?? '–'}%</div></div>
-    <div class="card"><div class="mut">Abandono médio, 30 dias</div><div class="big">${r.ig_30d ?? '–'}%</div></div>
-    <div class="card"><div class="mut">TikTok: tempo médio assistido (30 dias)</div><div class="big">${String(r.tt_tempo_30d ?? '–').replace('.', ',')} s</div></div></div>
-    <div class="card"><b>Abandono nos 3 primeiros segundos (Instagram)</b><p class="mut">Percentual das views que saíram nos 3 primeiros segundos. Menor é melhor: verde até 55%, amarelo de 55 a 70%, vermelho acima de 70%.</p>${linhas}</div>
-    <p class="mut">Fonte: Windsor.ai (Instagram). Atualizado em ${esc(quando)} (a cada hora). O TikTok não informa abandono nos 3 s; mostramos o tempo médio assistido.</p>`;
+    return `<div class="grid"><div class="card"><div class="mut">Instagram: abandono médio, 7 dias</div><div class="big">${seg(r.ig_7d)}%</div></div>
+    <div class="card"><div class="mut">Instagram: abandono médio, 30 dias</div><div class="big">${seg(r.ig_30d)}%</div></div>
+    <div class="card"><div class="mut">TikTok: tempo médio assistido (30 dias)</div><div class="big">${seg(r.tt_tempo_30d)} s</div></div></div>
+    <div class="card rede" style="border-left-color:${CORES_REDE.instagram}"><b>Instagram · saíram nos 3 primeiros segundos (${ig.length} vídeos)</b><p class="mut">Menor é melhor. Número verde até 55%, amarelo de 55 a 70%, vermelho acima de 70%.</p>${linhas || '<p class="mut">Sem dado do Instagram.</p>'}</div>
+    <div class="card rede" style="border-left-color:${CORES_REDE.tiktok}"><b>TikTok · tempo médio assistido (${tt.length} vídeos)</b><p class="mut">Maior é melhor. O TikTok não informa quem sai nos 3 primeiros segundos.</p>${linhasTt || '<p class="mut">Sem dado do TikTok.</p>'}</div>
+    <p class="mut">Fonte: Windsor.ai (Instagram e TikTok). Atualizado em ${esc(quando)}. YouTube, Facebook, Threads e Pinterest não informam abandono por vídeo.</p>`;
   },
   'Nosso Público'() {
     const A = D.audiencia; if (!A) return '<p>Sem dados de público.</p>';

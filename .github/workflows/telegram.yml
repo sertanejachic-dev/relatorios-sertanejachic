@@ -73,7 +73,12 @@ jobs:
           python3 render_geral.py relatorio_tmp.json painel.png
           # vendas em página própria (14/12/2026), no formato da aba Vendas dos apps
           python3 render_vendas.py relatorio_tmp.json painel_vendas.png || echo 'Painel de vendas falhou'
+          # cliques por plataforma e abandono em páginas próprias (14/12/2026)
+          python3 render_cliques.py relatorio_tmp.json painel_cliques.png || echo 'Painel de cliques falhou'
+          python3 render_abandono.py relatorio_tmp.json painel_abandono.png || echo 'Painel de abandono falhou'
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('relatorio_tmp.json',encoding='utf-8')).get('inspiracao') else 1)"; then python3 render2.py relatorio_tmp.json painel2.png; fi
+          # insights de outros influencers entram embaixo da Inspiração do nicho (render2.py fica como está)
+          if [ -f painel2.png ]; then pip install -q pillow; python3 inspiracao_insights.py relatorio_tmp.json painel2.png || echo 'Insights falharam'; fi
           if [ -f data/audiencia.json ]; then python3 render_publico.py data/audiencia.json painel_publico.png || echo 'Painel de público falhou'; fi
 
       - name: Guardar histórico de vídeos
@@ -87,7 +92,7 @@ jobs:
       - name: Formato 9:16 (1080x1920, sem exceder)
         run: |
           pip install pillow
-          for f in painel_exec.png painel.png painel_vendas.png painel2.png painel3.png painel_publico.png painel_carrossel.png; do
+          for f in painel_exec.png painel.png painel_cliques.png painel_vendas.png painel_abandono.png painel2.png painel3.png painel_publico.png painel_carrossel.png; do
             [ -f "$f" ] && python3 paginar.py "$f"
           done
           ls -1 painel*_p*.png
@@ -108,7 +113,7 @@ jobs:
           if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: segredo TELEGRAM_TOKEN vazio ou inexistente."; exit 1; fi
           if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: segredo TELEGRAM_CHAT_ID vazio ou inexistente."; exit 1; fi
           falhou=0
-          for base in painel_exec painel painel_vendas painel2 painel3 painel_publico painel_carrossel; do
+          for base in painel_exec painel painel_cliques painel_vendas painel_abandono painel2 painel3 painel_publico painel_carrossel; do
             for f in $(ls -1 ${base}_p[0-9]*.png 2>/dev/null | sort -V); do
               # 14/12/2026: uma falha de rede momentânea (curl código 35) parava o envio no meio; agora tenta de novo e segue para as próximas imagens
               code=000

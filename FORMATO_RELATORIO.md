@@ -52,3 +52,9 @@ Pedidos dela em 14/12/2026:
 - **Executivo**: Top 3 soma as 6 redes, em barras empilhadas com legenda; a tabela de redes tem o quadradinho da cor de cada rede.
 - **Apps (1.8.0)**: a aba Executivo mostra a mesma imagem do Telegram (publicada no branch `imagens` pelo envio ao Telegram e pelo botão Atualizar; toque para ampliar). A aba Views segue o formato do painel geral, com as mesmas cores e legenda.
 - **Ficam como estão** (pedido dela): as páginas "Inspiração do nicho" (`render2.py`) e "Carrosséis do Instagram" (`render_carrossel.py`). Não mudar layout, cores nem conteúdo delas.
+
+## Painel geral dividido (14/12/2026, pedido dela com riscos na imagem)
+Ordem das páginas no Telegram: Executivo > Views (painel geral, só a parte de cima: resumo, seguidores das 6 redes, Views com barras somando as 6 redes, YouTube por dia, Facebook) > Cliques por plataforma (render_cliques.py) > Vendas (render_vendas.py, TikTok Shop + Shopee + Awin só aqui) > Abandono e retenção (render_abandono.py, todos os vídeos com dado: Instagram abandono nos 3 s, TikTok tempo médio) > Inspiração do nicho (render2.py sem mudança + cartão "Insights de outros influencers" grudado embaixo por inspiracao_insights.py) > Nosso público > Carrosséis do Instagram (sem mudança).
+"Próximos posts" saiu do painel: a aba Agenda dos apps já mostra.
+Nos apps: aba Retenção mostra todos os vídeos (Instagram em rosa, TikTok em preto), as outras abas já seguem a mesma divisão.
+paginar.py: cartão maior que a página é cortado numa faixa clara entre linhas, nunca no meio de um texto.

@@ -150,7 +150,8 @@ CUPONS = [
 CSS = """
 :root{--rosa:#E5127D;--tinta:#2b2230;--suave:#6f6375;--fundo:#fbf7f4;--card:#fff;--linha:#eee3e8}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fundo)}
-header{padding:28px 18px 10px;text-align:center}
+header{padding:22px 18px 10px;text-align:center}
+header .logo{width:96px;height:96px;border-radius:50%;display:block;margin:0 auto 10px;box-shadow:0 2px 10px rgba(67,18,42,.18)}
 header h1{margin:0;font-size:1.6rem}header h1 span{color:var(--rosa)}
 header p{margin:8px auto 0;max-width:640px;color:var(--suave);line-height:1.45}
 .aviso{max-width:760px;margin:14px auto;padding:12px 16px;border:1px solid var(--linha);border-radius:12px;background:#fff;font-size:.86rem;color:var(--suave);line-height:1.45}
@@ -229,16 +230,17 @@ def montar_html(produtos, quando, hoje="0000-00-00"):
     cards = "".join(cartao(p) for p in produtos)
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="favicon.png">
 <title>Achadinhos da loja Arno | Sertaneja Chic</title>
 <meta name="description" content="Dicas de eletroportáteis e utilidades da loja Arno selecionadas pela Sertaneja Chic: fotos, nomes e características, com link para comprar na loja oficial.">
 <style>{CSS}</style></head><body>
-<header><h1>Achadinhos da loja <span>Arno</span></h1>
+<header><img class="logo" src="logo.png" alt="Logo da Sertaneja Chic" width="96" height="96"><h1>Achadinhos da loja <span>Arno</span></h1>
 <p>Dicas de produtos para casa e cozinha selecionadas pela Sertaneja Chic. Toque em "Ver na loja Arno" para ver preço e comprar na loja oficial.</p></header>
 <div class="aviso"><strong>Aviso:</strong> esta página é da Sertaneja Chic, criadora de conteúdo independente, e não é o site oficial da Arno. Os botões levam à loja oficial arno.com.br por meio de links de afiliado: podemos receber uma comissão pelas compras, sem custo extra para você. Preço, estoque, entrega e garantia são informados e de responsabilidade da loja. Imagens e nomes dos produtos são da loja Arno.</div>
 {bloco_cupons(hoje)}
 <nav class="filtros">{filtros}</nav>
 <main>{cards}</main>
-<footer>Sertaneja Chic · página de dicas com links de afiliado (publicidade) · lista conferida com a loja em {quando}</footer>
+<footer>© {quando[6:10]} Sertaneja Chic. Todos os direitos reservados.<br>A marca Arno e os nomes e fotos dos produtos pertencem aos seus donos e aparecem aqui só para divulgação, como afiliada.<br>Página de dicas com links de afiliado (publicidade) · lista conferida com a loja em {quando}</footer>
 <script>{JS}</script></body></html>"""
 
 

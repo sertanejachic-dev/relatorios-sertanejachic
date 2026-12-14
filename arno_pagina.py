@@ -152,6 +152,7 @@ header p{margin:8px auto 0;max-width:640px;color:var(--suave);line-height:1.45}
 .filtros button.ativo{background:var(--rosa);border-color:var(--rosa);color:#fff}
 main{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;max-width:1180px;margin:0 auto;padding:0 14px 30px}
 .card{background:var(--card);border:1px solid var(--linha);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card[hidden]{display:none}
 .foto{aspect-ratio:1/1;background:#fff;display:flex;align-items:center;justify-content:center}
 .foto img{width:100%;height:100%;object-fit:contain}
 .mini{display:flex;gap:6px;padding:6px 12px 0}

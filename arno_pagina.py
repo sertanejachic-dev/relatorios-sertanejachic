@@ -140,6 +140,13 @@ def resumir(p):
     }
 
 
+# Cupons divulgados pela Awin/Arno. Cada um aparece só até a data "ate" (inclusive, horário de Brasília)
+# e some sozinho depois: a página é refeita a cada 6 horas e o navegador também esconde o cupom vencido.
+CUPONS = [
+    {"codigo": "LANCAMENTO15", "desconto": "15% de desconto", "vale": "só para produtos de lançamento da loja Arno",
+     "ate": "2026-12-31", "fonte": "Awin, 10/03/2026"},
+]
+
 CSS = """
 :root{--rosa:#E5127D;--tinta:#2b2230;--suave:#6f6375;--fundo:#fbf7f4;--card:#fff;--linha:#eee3e8}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fundo)}
@@ -147,6 +154,9 @@ header{padding:28px 18px 10px;text-align:center}
 header h1{margin:0;font-size:1.6rem}header h1 span{color:var(--rosa)}
 header p{margin:8px auto 0;max-width:640px;color:var(--suave);line-height:1.45}
 .aviso{max-width:760px;margin:14px auto;padding:12px 16px;border:1px solid var(--linha);border-radius:12px;background:#fff;font-size:.86rem;color:var(--suave);line-height:1.45}
+.cupom{max-width:760px;margin:0 auto 14px;padding:12px 16px;border:2px dashed var(--rosa);border-radius:12px;background:#fff0f7;font-size:.92rem;line-height:1.45;text-align:center}
+.cupom b.codigo{font-size:1.08rem;letter-spacing:.04em;color:var(--rosa)}
+.cupom button{margin-left:8px;border:0;background:var(--rosa);color:#fff;border-radius:999px;padding:5px 12px;font-size:.82rem;cursor:pointer}
 .filtros{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:6px 12px 16px}
 .filtros button{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:7px 14px;font-size:.88rem;cursor:pointer;color:var(--tinta)}
 .filtros button.ativo{background:var(--rosa);border-color:var(--rosa);color:#fff}
@@ -173,6 +183,9 @@ document.querySelectorAll('.mini img').forEach(m=>m.addEventListener('click',()=
 const bs=document.querySelectorAll('.filtros button');
 bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.classList.remove('ativo'));b.classList.add('ativo');
 const c=b.dataset.cat;document.querySelectorAll('.card').forEach(k=>{k.hidden=!(c==='todos'||k.dataset.cat===c)})}));
+const hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
+document.querySelectorAll('.cupom').forEach(c=>{if(hoje>c.dataset.ate)c.remove()});
+document.querySelectorAll('.cupom button').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(b.dataset.codigo);b.textContent='Copiado!'}));
 """
 
 
@@ -193,7 +206,20 @@ def cartao(p):
             + "</div></article>")
 
 
-def montar_html(produtos, quando):
+def bloco_cupons(hoje):
+    e = html.escape
+    out = []
+    for c in CUPONS:
+        if hoje > c["ate"]:
+            continue
+        d = c["ate"].split("-")
+        out.append(f'<div class="cupom" data-ate="{e(c["ate"])}">Cupom <b class="codigo">{e(c["codigo"])}</b>'
+                   f'<button data-codigo="{e(c["codigo"])}">Copiar</button><br>{e(c["desconto"])}, {e(c["vale"])}, '
+                   f'válido até {d[2]}/{d[1]}/{d[0]}. Use o cupom no carrinho da loja Arno; as regras do desconto são da loja.</div>')
+    return "".join(out)
+
+
+def montar_html(produtos, quando, hoje="0000-00-00"):
     cats = []
     for p in produtos:
         if p["categoria"] and p["categoria"] not in cats:
@@ -209,6 +235,7 @@ def montar_html(produtos, quando):
 <header><h1>Achadinhos da loja <span>Arno</span></h1>
 <p>Dicas de produtos para casa e cozinha selecionadas pela Sertaneja Chic. Toque em "Ver na loja Arno" para ver preço e comprar na loja oficial.</p></header>
 <div class="aviso"><strong>Aviso:</strong> esta página é da Sertaneja Chic, criadora de conteúdo independente, e não é o site oficial da Arno. Os botões levam à loja oficial arno.com.br por meio de links de afiliado: podemos receber uma comissão pelas compras, sem custo extra para você. Preço, estoque, entrega e garantia são informados e de responsabilidade da loja. Imagens e nomes dos produtos são da loja Arno.</div>
+{bloco_cupons(hoje)}
 <nav class="filtros">{filtros}</nav>
 <main>{cards}</main>
 <footer>Sertaneja Chic · página de dicas com links de afiliado (publicidade) · lista conferida com a loja em {quando}</footer>
@@ -236,7 +263,7 @@ def main():
     quando = agora.strftime("%d/%m/%Y às %Hh%M")
     os.makedirs(SAIDA, exist_ok=True)
     with open(os.path.join(SAIDA, "index.html"), "w", encoding="utf-8") as f:
-        f.write(montar_html(no_ar, quando))
+        f.write(montar_html(no_ar, quando, agora.strftime("%Y-%m-%d")))
     with open(os.path.join(SAIDA, "produtos.json"), "w", encoding="utf-8") as f:
         json.dump({"atualizado": agora.isoformat(timespec="minutes"), "colecoes": COLECOES,
                    "no_ar": len(no_ar), "fora_por_esgotado": len(produtos) - len(no_ar),

@@ -1,0 +1,83 @@
+{
+ "atualizado": "2026-12-14T00:15-03:00",
+ "status": "ok",
+ "hoje": [],
+ "ontem": [
+  {
+   "anunciante": "Arno BR",
+   "id": 108626,
+   "cliques": 1,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  }
+ ],
+ "ultimos_7_dias": [
+  {
+   "anunciante": "Kabum BR",
+   "id": 17729,
+   "cliques": 6,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  },
+  {
+   "anunciante": "Stanley BR",
+   "id": 30599,
+   "cliques": 1,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  },
+  {
+   "anunciante": "Arno BR",
+   "id": 108626,
+   "cliques": 1,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  }
+ ],
+ "ultimos_30_dias": [
+  {
+   "anunciante": "Kabum BR",
+   "id": 17729,
+   "cliques": 66,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  },
+  {
+   "anunciante": "Stanley BR",
+   "id": 30599,
+   "cliques": 12,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  },
+  {
+   "anunciante": "Arno BR",
+   "id": 108626,
+   "cliques": 1,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  }
+ ],
+ "vendas_30_dias_por_origem": {},
+ "transacoes_30_dias": []
+}

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T19:39:42Z",
+ "gerado_em": "2026-12-14T20:07:28Z",
  "seguidores": {
   "now": 13,
   "d1": 0,
@@ -73,55 +73,55 @@
  ],
  "ult7": {
   "posts": 30,
-  "views": 1444,
-  "curtidas": 51,
+  "views": 1461,
+  "curtidas": 54,
   "respostas": 6,
   "reposts": 0,
-  "engajamento": 4.0
+  "engajamento": 4.2
  },
  "ult30": {
   "posts": 60,
-  "views": 1643,
-  "curtidas": 65,
-  "respostas": 7,
-  "reposts": 0,
-  "engajamento": 4.4
- },
- "texto30": {
-  "posts": 23,
-  "views": 1084,
-  "curtidas": 43,
+  "views": 1660,
+  "curtidas": 68,
   "respostas": 7,
   "reposts": 0,
   "engajamento": 4.6
  },
+ "texto30": {
+  "posts": 23,
+  "views": 1095,
+  "curtidas": 44,
+  "respostas": 7,
+  "reposts": 0,
+  "engajamento": 4.7
+ },
  "video30": {
   "posts": 37,
-  "views": 559,
-  "curtidas": 22,
+  "views": 565,
+  "curtidas": 24,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 4.1
+  "engajamento": 4.4
  },
  "posts": [
   {
    "data": "13/12",
    "tipo": "Texto",
-   "views": 25,
+   "views": 29,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "13/12",
    "tipo": "Vídeo",
-   "views": 7,
-   "curtidas": 0,
+   "views": 10,
+   "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "13/12",
    "tipo": "Texto",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "respostas": 0
   },
@@ -129,14 +129,14 @@
    "data": "13/12",
    "tipo": "Vídeo",
    "views": 0,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "13/12",
    "tipo": "Texto",
-   "views": 88,
-   "curtidas": 0,
+   "views": 90,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -156,49 +156,49 @@
   {
    "data": "12/12",
    "tipo": "Texto",
-   "views": 64,
+   "views": 65,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "12/12",
    "tipo": "Vídeo",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "12/12",
    "tipo": "Texto",
-   "views": 18,
+   "views": 19,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "11/12",
    "tipo": "Texto",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "11/12",
    "tipo": "Vídeo",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "respostas": 0
   },
   {
    "data": "11/12",
    "tipo": "Texto",
-   "views": 773,
+   "views": 774,
    "curtidas": 22,
    "respostas": 6
   },
   {
    "data": "11/12",
    "tipo": "Vídeo",
-   "views": 9,
+   "views": 10,
    "curtidas": 1,
    "respostas": 0
   },
@@ -532,7 +532,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 773,
+   "views": 774,
    "curtidas": 22,
    "respostas": 6,
    "reposts": 0,
@@ -558,8 +558,8 @@
    "hora": "09:05",
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 88,
-   "curtidas": 0,
+   "views": 90,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -571,7 +571,7 @@
    "hora": "13:04",
    "tipo": "Texto",
    "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que…",
-   "views": 64,
+   "views": 65,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -579,17 +579,17 @@
    "link": "https://www.threads.com/@sertanejachic/post/Dg2sNwVjr4c"
   },
   {
-   "ts": "2026-12-06T17:03:22-03:00",
-   "data": "06/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 27,
+   "ts": "2026-12-13T19:04:34-03:00",
+   "data": "13/12",
+   "hora": "19:04",
+   "tipo": "Texto",
+   "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
+   "views": 29,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DgnqtTLhro4"
+   "link": "https://www.threads.com/@sertanejachic/post/Dg56MZCEZ0_"
   }
  ],
  "recentes": [
@@ -599,7 +599,7 @@
    "hora": "19:04",
    "tipo": "Texto",
    "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 25,
+   "views": 29,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -612,8 +612,8 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Olha o que cabe na torneira da sua pia! Filtro para…",
-   "views": 7,
-   "curtidas": 0,
+   "views": 10,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -625,7 +625,7 @@
    "hora": "13:04",
    "tipo": "Texto",
    "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo…",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -639,7 +639,7 @@
    "tipo": "Vídeo",
    "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
    "views": 0,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -651,8 +651,8 @@
    "hora": "09:05",
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 88,
-   "curtidas": 0,
+   "views": 90,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -690,7 +690,7 @@
    "hora": "13:04",
    "tipo": "Texto",
    "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que…",
-   "views": 64,
+   "views": 65,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -703,7 +703,7 @@
    "hora": "11:05",
    "tipo": "Vídeo",
    "texto": "Air fryer Elgin Facilita Fry preta de 3,5 litros e 1.400 W,…",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -716,7 +716,7 @@
    "hora": "09:07",
    "tipo": "Texto",
    "texto": "Sábado de faxina leve: coloca uma música, escolhe um cômodo…",
-   "views": 18,
+   "views": 19,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -729,7 +729,7 @@
    "hora": "19:07",
    "tipo": "Texto",
    "texto": "O Natal está chegando e a casa pede um toque de decoração.…",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -742,7 +742,7 @@
    "hora": "17:04",
    "tipo": "Vídeo",
    "texto": "Régua de tomadas com 5 tomadas, 4 entradas USB, 1 entrada…",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,

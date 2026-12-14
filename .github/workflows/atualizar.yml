@@ -72,6 +72,12 @@ jobs:
           fi
           rm -f c7.json c30.json
 
+      - name: Awin (cliques e vendas das lojas parceiras, como a Arno)
+        continue-on-error: true
+        env:
+          AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
+        run: python3 awin_dados.py || echo "Awin falhou"
+
       - name: Resumo executivo para os apps
         continue-on-error: true
         run: python3 render_executivo.py --json data/executivo.json

@@ -103,6 +103,14 @@ def montar(d):
                 "valor_30d": aw_soma("ultimos_30_dias", "valor_vendido"), "comissao_30d": aw_soma("ultimos_30_dias", "comissao"),
                 "atualizado": aw.get("atualizado")}
     vendas["awin"] = awin
+    # linha "Loja Arno": cliques nos links de afiliado da Arno (Awin, 7 dias); aparece também nos apps sem atualizá-los
+    if aw.get("status") == "ok":
+        arno = lambda per, c: sum((x.get(c) or 0) for x in (aw.get(per) or []) if x.get("id") == 108626 or "arno" in str(x.get("anunciante", "")).lower())
+        awin["arno"] = {"cliques_hoje": arno("hoje", "cliques"), "cliques_7d": arno("ultimos_7_dias", "cliques"),
+                        "cliques_30d": arno("ultimos_30_dias", "cliques"), "vendas_30d": arno("ultimos_30_dias", "vendas"),
+                        "comissao_30d": arno("ultimos_30_dias", "comissao")}
+        redes.append({"rede": "Loja Arno (Awin)", "seguidores": None, "semana": None, "views": None,
+                      "cliques": awin["arno"]["cliques_7d"]})
 
     top = sorted(vids, key=lambda v: -sum((v.get(r) or 0) for r in ("tiktok", "instagram", "youtube")))[:3]
     top = [{"nome": v.get("nome"), "data": v.get("data"), "tiktok": v.get("tiktok"), "instagram": v.get("instagram"),
@@ -185,14 +193,16 @@ def desenhar(e, out):
     for x, t, ha in cols: ax.text(x, 86, t, fontsize=11, color=MUTED, ha=ha, va="center")
     ax.plot([28, 940], [104, 104], color=LINE, lw=1)
     for i, r in enumerate(e["redes"]):
-        y = 140 + i * 44
+        y = 136 + i * (44 if len(e["redes"]) <= 6 else 37)
         ax.text(28, y, r["rede"], fontsize=13.5, color=INK, va="center", fontweight="bold")
         ax.text(380, y, num(r["seguidores"]), fontsize=13.5, color=INK, va="center", ha="right")
         s = r["semana"]; cor = GOOD if (s or 0) > 0 else BAD if (s or 0) < 0 else MUTED
         ax.text(540, y, sg(s), fontsize=13.5, color=cor, va="center", ha="right")
         ax.text(770, y, num(r["views"]), fontsize=13.5, color=INK, va="center", ha="right")
         ax.text(940, y, num(r["cliques"]), fontsize=13.5, color=INK, va="center", ha="right")
-    ax.text(28, 398, "Views = vídeos da semana (TikTok, Instagram, YouTube) · Pinterest = impressões · Threads = views do perfil · Facebook = alcance"
+    tem_arno = any(r["rede"].startswith("Loja Arno") for r in e["redes"])
+    ax.text(28, 398, ("Views = vídeos da semana · Pinterest = impressões · Threads = views do perfil · Facebook = alcance · Loja Arno = cliques nos links da Awin"
+            if tem_arno else "Views = vídeos da semana (TikTok, Instagram, YouTube) · Pinterest = impressões · Threads = views do perfil · Facebook = alcance")
             + (f" · outros cliques: {e['cliques_outros']}" if e["cliques_outros"] else ""), fontsize=9, color=MUTED, va="center")
 
     # 3 top vídeos

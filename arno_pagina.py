@@ -72,9 +72,10 @@ def produtos_da_colecao(colecao):
     return todos
 
 
-def link_afiliado(url_produto):
+def link_afiliado(url_produto, origem="pagina-arno"):
+    # clickref marca de onde veio o clique; aparece nos relatórios da Awin
     return ("https://www.awin1.com/cread.php?awinmid=" + AWIN_MID + "&awinaffid=" + AWIN_AFF
-            + "&ued=" + urllib.parse.quote(url_produto, safe=""))
+            + "&clickref=" + origem + "&ued=" + urllib.parse.quote(url_produto, safe=""))
 
 
 def categoria(p):

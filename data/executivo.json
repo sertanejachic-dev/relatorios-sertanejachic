@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-14T18:23:45.390941-03:00",
+ "gerado_em": "2026-12-14T19:44:06.328234-03:00",
  "data": "14/12/2026",
- "hora": "18:23",
+ "hora": "19:44",
  "kpis": {
   "seguidores": 2379,
   "seguidores_semana": 22,
-  "views_semana": 6751,
+  "views_semana": 6799,
   "videos_semana": 7,
   "cliques_7d": 144,
   "cliques_dia": 20.6,
@@ -25,14 +25,14 @@
    "rede": "Instagram",
    "seguidores": 228,
    "semana": 4,
-   "views": 1240,
+   "views": 1252,
    "cliques": 9
   },
   {
    "rede": "YouTube",
    "seguidores": 35,
    "semana": 18,
-   "views": 4884,
+   "views": 4920,
    "cliques": 0
   },
   {
@@ -88,7 +88,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-14T18:23-03:00",
+   "atualizado": "2026-12-14T19:44-03:00",
    "arno": {
     "cliques_hoje": 7,
     "cliques_7d": 8,
@@ -103,25 +103,25 @@
    "nome": "Máquina de pão",
    "data": "11/12",
    "tiktok": 107,
-   "instagram": 390,
-   "youtube": 1057,
-   "total": 1554
+   "instagram": 391,
+   "youtube": 1062,
+   "total": 1560
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
    "tiktok": 86,
    "instagram": 142,
-   "youtube": 1282,
-   "total": 1510
+   "youtube": 1298,
+   "total": 1526
   },
   {
    "nome": "Filtro de torneira",
    "data": "13/12",
    "tiktok": 72,
-   "instagram": 140,
-   "youtube": 1018,
-   "total": 1230
+   "instagram": 141,
+   "youtube": 1026,
+   "total": 1239
   }
  ],
  "resumo": {

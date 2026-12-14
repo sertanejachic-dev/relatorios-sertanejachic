@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-13T23:49:02.474594+00:00",
+ "gerado_em": "2026-12-14T00:48:14.014167+00:00",
  "instagram": [
-  {
-   "data": "08/11",
-   "iso": "2026-11-08",
-   "nome": "Vasos decorativos que transformam qualquer",
-   "views": 13,
-   "abandono": 80.0,
-   "tempo": 2.2
-  },
   {
    "data": "09/11",
    "iso": "2026-11-09",
@@ -317,9 +309,25 @@
    "data": "12/12",
    "iso": "2026-12-12",
    "nome": "Air fryer Elgin Facilita Fry preta de 3,5",
-   "views": 131,
-   "abandono": 73.3,
+   "views": 133,
+   "abandono": 73.5,
    "tempo": 3.4
+  },
+  {
+   "data": "13/12",
+   "iso": "2026-12-13",
+   "nome": "Olha o que cabe na torneira da sua pia!",
+   "views": 137,
+   "abandono": 74.2,
+   "tempo": 3.0
+  },
+  {
+   "data": "13/12",
+   "iso": "2026-12-13",
+   "nome": "Sua máquina de lavar está limpa por dentro?",
+   "views": 147,
+   "abandono": 78.9,
+   "tempo": 3.3
   }
  ],
  "tiktok": [
@@ -614,7 +622,7 @@
  ],
  "resumo": {
   "ig_7d": 58.8,
-  "ig_30d": 61.6,
+  "ig_30d": 62.3,
   "tt_tempo_30d": 4.1
  }
 }

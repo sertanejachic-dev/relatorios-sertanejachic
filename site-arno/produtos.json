@@ -1,193 +1,11 @@
 {
- "atualizado": "2026-12-13T23:47-03:00",
+ "atualizado": "2026-12-13T23:50-03:00",
  "colecoes": [
   "249"
  ],
  "no_ar": 43,
  "fora_por_esgotado": 6,
  "produtos": [
-  {
-   "id": "1033",
-   "nome": "Filtro 3 em 1 Hepa Allergy+ para Mini Purificador de Ar Arno",
-   "marca": "Arno",
-   "categoria": "Acessórios",
-   "url": "https://www.arno.com.br/filtro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffiltro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185941/3121040098417_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185942/3121040098417_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185943/3121040098417_3.jpg"
-   ],
-   "resumo": "Filtro HEPA Allergy+, Filtro HEPA, Filtro para purificador de ar, Filtro de reposição, Filtro de carvão ativado, Filtragem de partículas finas, Filtragem de alérgenos, Redução de odores, Purificação do ar, Qualidade do ar, Ar mais puro, Retenção de partículas,",
-   "destaques": [
-    "Sistema de filtragem em 3 etapas: pré-filtro, filtro Allergy+ e filtro de carvão ativado",
-    "Pré-filtro: ajuda a reter pelos de animais e poeira",
-    "Filtro Allergy+: captura partículas finas (PM2.5), vírus e pólen",
-    "Filtro de carvão ativado: atua sobre fumaça, odores e formaldeído"
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "957",
-   "nome": "Kit de Acessórios de Reposição para Limpadora X-CLEAN 7",
-   "marca": "Arno",
-   "categoria": "Acessórios",
-   "url": "https://www.arno.com.br/kit-de-acessorios-de-reposicao-para-limpadora-x-clean-7/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-acessorios-de-reposicao-para-limpadora-x-clean-7%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183111/3221616163300_01.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183112/3221616163300_02.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183113/3221616163300_03.png"
-   ],
-   "resumo": "Mantenha o desempenho do seu X-CLEAN 7 com o Kit de Reposição completo. Inclui 2 rolos e 2 filtros para uma limpeza eficiente e duradoura.",
-   "destaques": [
-    "Otimize o desempenho e a durabilidade do seu X-CLEAN 7 com o kit de reposição completo.",
-    "Melhore a eficiência da limpeza com rolos e filtros projetados para máxima performance.",
-    "Rolos de microfibra laváveis para diferentes tipos de piso.",
-    "Filtros de partículas finas que protegem o motor e garantem filtragem eficiente da poeira."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "12 meses"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "999",
-   "nome": "Tábua 2 em 1 Arno para Passar e Vaporizar Roupas Compacta e Fácil de Guardar",
-   "marca": "Arno",
-   "categoria": "Acessórios",
-   "url": "https://www.arno.com.br/tabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ftabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184734/3121040098400_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184735/3121040098400_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184736/3121040098400_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184737/3121040098400_4.jpg"
-   ],
-   "resumo": "Praticidade e versatilidade em um único produto. A Tábua 2 em 1 para Vaporizar e Passar Roupas pode ser usada na posição vertical para vaporizar facilmente ou horizontal para passar com eficiência. Leve, compacta e fácil de guardar, é ideal para otimizar espaç",
-   "destaques": [
-    "Solução 2 em 1 para vaporizar e passar roupas com praticidade e eficiência.",
-    "Uso em duas posições: vertical para vaporizar e horizontal para passar.",
-    "Base rígida, lisa e espessa para melhores resultados e proteção contra calor e vapor.",
-    "Design funcional com gancho para porta, suporte para cabides e presilhas para calças."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Cor",
-     "Preto"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "967",
-   "nome": "Aspirador de Pó Sem Fio Arno X-FORCE FLEX 10.80 XF10 Bivolt",
-   "marca": "Arno",
-   "categoria": "Casa",
-   "url": "https://www.arno.com.br/aspirador-de-po-sem-fio-arno-x-force-flex-10-80-xf10-bivolt-7211005514/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Faspirador-de-po-sem-fio-arno-x-force-flex-10-80-xf10-bivolt-7211005514%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183751/3221616185319_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183752/3221616185319_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183753/3221616185319_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183754/3221616185319_4.jpg"
-   ],
-   "resumo": "Descubra a potência do Aspirador de Pó Sem Fio Arno X-FORCE FLEX 10.80. Leve e ultra potente, com 300W de sucção e 99,9% de filtragem. A bateria removível oferece até 1 hora de autonomia. O tubo flexível e ajuste automático de sucção garantem limpeza fácil e e",
-   "destaques": [
-    "Máximo de versatilidade para limpar todos os cantos de sua casa.",
-    "Tudo em um: diversas formatos de uso, para te ajudar na limpeza do dia-a-dia.",
-    "Incrivelmente leve: apenas 1,1kg no formato aspirador de mão e 2,2kg no total.",
-    "Ultra potente: 300W para alto poder de sucção."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "300W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "0,037 kW/h"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "949",
-   "nome": "Limpadora de Pisos Sem Fio Arno X-CLEAN 7 LXC7",
-   "marca": "Arno",
-   "categoria": "Casa",
-   "url": "https://www.arno.com.br/-limpadora-de-pisos-sem-fio-arno-x-clean-7--lxc7--1-p-p/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2F-limpadora-de-pisos-sem-fio-arno-x-clean-7--lxc7--1-p-p%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182988/3221616177963_01.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182989/3221616177963_02.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182990/3221616177963_03.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182991/3221616177963_04.jpg"
-   ],
-   "resumo": "A Limpadora de Pisos Arno X-CLEAN 7 aspira e lava ao mesmo tempo, oferecendo limpeza prática para diferentes tipos de pisos duros. Possui detecção inteligente de sujeira, até 50 minutos de autonomia e design 180° reclinável para alcançar áreas difíceis. Conta ",
-   "destaques": [
-    "Solução completa de limpeza: aspira e lava em uma só passada, economizando tempo no dia a dia.",
-    "Remove todo tipo de sujeira, sólida ou líquida, grande ou pequena.",
-    "Limpeza inteligente com detecção automática de sujeira, que ajusta a velocidade do rolo e o fluxo de água para resultados ideais.",
-    "Autonomia de até 50 minutos para sessões de limpeza mais longas."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico, Metal e Tecido"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Características",
-     "Tipo de Plugue: 10A"
-    ],
-    [
-     "Potência (Watts)",
-     "250W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "0,0888 kW/h"
-    ],
-    [
-     "Largura (cm)",
-     "32,5"
-    ]
-   ],
-   "disponivel": true
-  },
   {
    "id": "926",
    "nome": "Batedeira Planetária Arno Bake Easy 500W Marfim KM14",
@@ -531,6 +349,693 @@
     [
      "Número de Velocidades",
      "2 velocidades"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "951",
+   "nome": "Balança de Cozinha Tefal Essential Branca com Precisão de 1g, KSE1",
+   "marca": "Tefal",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/balanca-de-cozinha-fefal-essential-branca-com-precisao-de-1g--kse1-1830009528/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-de-cozinha-fefal-essential-branca-com-precisao-de-1g--kse1-1830009528%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183036/3121040095287_01.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183037/3121040095287_02.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183038/3121040095287_03.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183039/3121040095287_04.jpg"
+   ],
+   "resumo": "A Balança de Cozinha Digital Tefal Essential oferece desempenho confiável dia após dia, com ampla capacidade de 5kg para atender a todas as suas necessidades de preparo. Esta balança de alimentos fácil de usar proporciona resultados com precisão de 1g e pode s",
+   "destaques": [
+    "Suporta até 5kg, ideal para todas as suas receitas, desde pequenas porções de biscoitos até massas grandes de pão ou pizza caseira.",
+    "Oferece medições precisas de 1g, garantindo resultados confiáveis e exatos para preparos que exigem atenção aos detalhes.",
+    "Design compacto que ocupa pouco espaço na bancada, combina com qualquer cozinha e possui superfície lisa e resistente, fácil de limpar.",
+    "2 Pilhas AAA inclusas, para que você comece a usar a balança imediatamente, sem preocupações."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico e Vidro"
+    ],
+    [
+     "Cor",
+     "Branco"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Capacidade total",
+     "5kg"
+    ],
+    [
+     "Largura (cm)",
+     "15"
+    ],
+    [
+     "Altura (cm)",
+     "21"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "952",
+   "nome": "Balança de Cozinha Tefal Optiss Prata com Precisão de 0,5g, KSO1",
+   "marca": "Tefal",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/balanca-de-cozinha-tefal-optiss-prata-com-precisao-de-0-5g--kso1-1-1830009242/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-de-cozinha-tefal-optiss-prata-com-precisao-de-0-5g--kso1-1-1830009242%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183045/3121040092422_01.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183046/3121040092422_02.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183047/3121040092422_03.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183048/3121040092422_04.jpg"
+   ],
+   "resumo": "A Balança de Cozinha Digital Tefal Optiss oferece desempenho confiável dia após dia, com ampla capacidade de 5kg para atender a todas as suas necessidades de preparo. Esta balança de alimentos fácil de usar proporciona resultados com alta precisão de 0,5g e po",
+   "destaques": [
+    "Suporta até 5kg, ideal para todas as suas receitas, desde pequenas porções de biscoitos até massas grandes de pão ou pizza caseira.",
+    "Oferece medições muito precisas de 0,5g, garantindo resultados confiáveis e exatos para preparos que exigem atenção aos detalhes.",
+    "Conta com gancho retrátil para pendurar ou guardar, facilitando o armazenamento e economizando espaço.",
+    "Design compacto que ocupa pouco espaço na bancada, combina com qualquer cozinha e possui superfície lisa e resistente, fácil de limpar."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico e Vidro"
+    ],
+    [
+     "Cor",
+     "Prateado"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Capacidade total",
+     "5kg"
+    ],
+    [
+     "Largura (cm)",
+     "17,5"
+    ],
+    [
+     "Altura (cm)",
+     "21,6"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1001",
+   "nome": "Caçarola Rochedo Zen Lovers Off White 20cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/cacarola-rochedo-zen-lovers-off-white-20cm-5861037810/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fcacarola-rochedo-zen-lovers-off-white-20cm-5861037810%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184842/7702073029713_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184843/7702073029713_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184844/7702073029713_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184845/7702073029713_4.jpg"
+   ],
+   "resumo": "Prepare refeições completas com a Caçarola Rochedo Zen Lovers 20 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno para a cozinha. Ac",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "3L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1008",
+   "nome": "Caçarola Rochedo Zen Lovers Off White 24cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/cacarola-rochedo-zen-lovers-off-white-24cm-5861037811/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fcacarola-rochedo-zen-lovers-off-white-24cm-5861037811%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184853/7702073029720_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184854/7702073029720_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184855/7702073029720_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184856/7702073029720_4.jpg"
+   ],
+   "resumo": "Prepare receitas maiores e refeições para compartilhar com a Caçarola Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "4,6L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1011",
+   "nome": "Frigideira Rochedo Zen Lovers Off White 20cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-20cm-5861037813/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-20cm-5861037813%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184820/7702073029782_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184821/7702073029782_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184822/7702073029782_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184823/7702073029782_4.jpg"
+   ],
+   "resumo": "Prepare porções menores e receitas rápidas com a Frigideira Rochedo Zen Lovers 20 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno p",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1010",
+   "nome": "Frigideira Rochedo Zen Lovers Off White 24cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-24cm-5861037814/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-24cm-5861037814%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184798/7702073029799_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184799/7702073029799_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184800/7702073029799_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184801/7702073029799_4.jpg"
+   ],
+   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1,7L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1005",
+   "nome": "Frigideira Rochedo Zen Lovers Off White 26cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-26cm-5861037815/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-26cm-5861037815%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184809/7702073029966_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184810/7702073029966_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184811/7702073029966_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184812/7702073029966_4.jpg"
+   ],
+   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 26 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "2,2L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "970",
+   "nome": "Kit de Facas Antiaderente Tefal Fresh Kitchen com 3 peças e Capas Protetoras",
+   "marca": "Tefal",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/kit-de-facas-antiaderente-tefal-fresh-kitchen-com-3-pecas-e-capas-protetoras-9295307107/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-facas-antiaderente-tefal-fresh-kitchen-com-3-pecas-e-capas-protetoras-9295307107%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186205/3168430373754_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186206/3168430373754_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186207/3168430373754_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186208/3168430373754_4.jpg"
+   ],
+   "resumo": "O Kit 3 Facas Tefal Fresh Kitchen (Chef 15cm, Universal 12cm e Descascador 9cm) oferece lâminas com revestimento antiaderente titanium, cabos ergonômicos e capas protetoras coloridas, além de serem compatíveis com lava-louças. Mais praticidade e desempenho com",
+   "destaques": [
+    "Cabo Ergonômico: Toque macio para mais conforto no uso e controle perfeito de corte.",
+    "Seguro de usar e armazenar: Capas individuais e coloridas para maior proteção, além de armazenamento seguro e fácil.",
+    "Compatível com lava-louças: Seguro para ser utilizado em máquina de lavar louças para mais facilidade e praticidade.\""
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Aço Inox"
+    ],
+    [
+     "Revestimento Interno",
+     "Antiaderente Titanium"
+    ],
+    [
+     "Garantia",
+     "10 anos de garantia"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "971",
+   "nome": "Kit de Facas Antiaderente Tefal Fresh Kitchen com 5 Peças e Bloco de Madeira",
+   "marca": "Tefal",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/kit-de-facas-antiaderente-tefal-fresh-kitchen-com-5-pecas-e-bloco-de-madeira-9295307108/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-facas-antiaderente-tefal-fresh-kitchen-com-5-pecas-e-bloco-de-madeira-9295307108%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186196/3168430354289_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186197/3168430354289_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186198/3168430354289_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186199/3168430354289_4.jpg"
+   ],
+   "resumo": "O Kit 5 Facas com Bloco Tefal Fresh Kitchen (Slicing 20cm, Pão 20cm, Chef 15cm, Universal 12cm e Descascador 9cm) oferece lâminas com revestimento titanium, cabos ergonômicos e um bloco que garante organização e estilo. Mais praticidade e desempenho com a qual",
+   "destaques": [
+    "Cabo Ergonômico: Toque macio para mais conforto no uso e controle perfeito de corte.",
+    "Compatível com lava-louças: Seguro para ser utilizado em máquina de lavar louças para mais facilidade e praticidade.\""
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Aço Inox"
+    ],
+    [
+     "Revestimento Interno",
+     "Antiaderente Titanium"
+    ],
+    [
+     "Garantia",
+     "10 anos de garantia"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "979",
+   "nome": "Máquina de Café Automática Krups Coffee Crush Experience CCE1",
+   "marca": "Krups",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/maquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fmaquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186044/3016661184079_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186045/3016661184079_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186046/3016661184079_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186047/3016661184079_4.jpg"
+   ],
+   "resumo": "Krups Coffee Crush Experience é a máquina de café automática ideal para quem valoriza sabor e sofisticação no dia a dia. Com moagem na hora e pressão de 15 bares, entrega cafés personalizáveis, saborosos, aromáticos e com crema perfeita e aveludada. Desenvolvi",
+   "destaques": [
+    "Design super compacto: com apenas 15 cm de largura, ocupa menos espaço sem abrir mão de sofisticação e performance",
+    "Multibebidas para todos os momentos: prepare espresso, lungo, cappuccino, cold brew, café filtrado e até água quente para chá",
+    "Controle intuitivo e personalizado: ajuste intensidade, tamanho e temperatura com facilidade para criar seus cafés como numa cafeteria",
+    "Moagem ajustável: escolha entre 5 níveis de moagem para garantir a extração ideal em cada tipo de preparo"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1,8L (reservatório)"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Garantia",
+     "2 anos (15 anos de assistência técnica)"
+    ],
+    [
+     "Potência (Watts)",
+     "1490W"
+    ],
+    [
+     "Largura (cm)",
+     "15"
+    ],
+    [
+     "Altura (cm)",
+     "36"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1003",
+   "nome": "Panela Rochedo Zen Lovers Off White 18cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/panela-rochedo-zen-lovers-off-white-18cm-5861037812/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fpanela-rochedo-zen-lovers-off-white-18cm-5861037812%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184831/7702073029737_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184832/7702073029737_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184833/7702073029737_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184834/7702073029737_4.jpg"
+   ],
+   "resumo": "Prepare diferentes receitas do dia a dia com a Panela Rochedo Zen Lovers 18 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno para a ",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1,92L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "870",
+   "nome": "Panela de Pressão Rochedo Segura Fechamento Externo 4,5 Litros Stone Pro",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/-panela-de-pressao-rochedo-segura-fechamento-externo-45-litros-stone-pro-5861035623-p/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2F-panela-de-pressao-rochedo-segura-fechamento-externo-45-litros-stone-pro-5861035623-p%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/178645/7702073031679_01.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/178646/7702073031679_02.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/178647/7702073031679_03.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/178648/7702073031679_04.jpg"
+   ],
+   "resumo": "A Panela de Pressão Rochedo Segura de Fechamento Externo une segurança, praticidade e performance. Com 5 sistemas de segurança e fechamento externo, oferece tranquilidade no preparo. Possui tecnologia Turbo para um cozimento mais rápido, capacidade de 4,5L e c",
+   "destaques": [
+    "Mais segurança e rapidez na sua cozinha"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "4,5l"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Antiaderente"
+    ],
+    [
+     "Cor",
+     "Preto"
+    ],
+    [
+     "Garantia",
+     "Corpo: 10 anos / Tampa: 2 anos"
+    ],
+    [
+     "Base do Produto",
+     "Limpa Fácil"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "929",
+   "nome": "Panela de Pressão Tefal Unique 6L Inox Fechamento Externo Versátil 2 em 1",
+   "marca": "Tefal",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/panela-de-pressao-tefal-unique-6l-inox-fechamento-externo-versatil-2-em-1-7114000728/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fpanela-de-pressao-tefal-unique-6l-inox-fechamento-externo-versatil-2-em-1-7114000728%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/181658/3045384363935_01.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/181659/3045384363935_02.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/181660/3045384363935_03.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/181661/3045384363935_04.jpg"
+   ],
+   "resumo": "A Panela de Pressão Tefal Unique 6L combina versatilidade e praticidade no dia a dia. Ela permite cozinhar sob pressão e também usar a tampa de vidro para preparos no modo tradicional, em momentos diferentes da rotina. Feita em aço inox, acompanha cesta de vap",
+   "destaques": [
+    "Abertura Inteligente, Segurança Máxima e Versatilidade"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "6L"
+    ],
+    [
+     "Tipo de Material",
+     "Aço Inox"
+    ],
+    [
+     "Revestimento Interno",
+     "Inox Natural"
+    ],
+    [
+     "Cor",
+     "Inox Natural"
+    ],
+    [
+     "Garantia",
+     "10 anos de garantia"
+    ],
+    [
+     "Base do Produto",
+     "Indução"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "967",
+   "nome": "Aspirador de Pó Sem Fio Arno X-FORCE FLEX 10.80 XF10 Bivolt",
+   "marca": "Arno",
+   "categoria": "Casa",
+   "url": "https://www.arno.com.br/aspirador-de-po-sem-fio-arno-x-force-flex-10-80-xf10-bivolt-7211005514/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Faspirador-de-po-sem-fio-arno-x-force-flex-10-80-xf10-bivolt-7211005514%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183751/3221616185319_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183752/3221616185319_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183753/3221616185319_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183754/3221616185319_4.jpg"
+   ],
+   "resumo": "Descubra a potência do Aspirador de Pó Sem Fio Arno X-FORCE FLEX 10.80. Leve e ultra potente, com 300W de sucção e 99,9% de filtragem. A bateria removível oferece até 1 hora de autonomia. O tubo flexível e ajuste automático de sucção garantem limpeza fácil e e",
+   "destaques": [
+    "Máximo de versatilidade para limpar todos os cantos de sua casa.",
+    "Tudo em um: diversas formatos de uso, para te ajudar na limpeza do dia-a-dia.",
+    "Incrivelmente leve: apenas 1,1kg no formato aspirador de mão e 2,2kg no total.",
+    "Ultra potente: 300W para alto poder de sucção."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "300W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "0,037 kW/h"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "949",
+   "nome": "Limpadora de Pisos Sem Fio Arno X-CLEAN 7 LXC7",
+   "marca": "Arno",
+   "categoria": "Casa",
+   "url": "https://www.arno.com.br/-limpadora-de-pisos-sem-fio-arno-x-clean-7--lxc7--1-p-p/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2F-limpadora-de-pisos-sem-fio-arno-x-clean-7--lxc7--1-p-p%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182988/3221616177963_01.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182989/3221616177963_02.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182990/3221616177963_03.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182991/3221616177963_04.jpg"
+   ],
+   "resumo": "A Limpadora de Pisos Arno X-CLEAN 7 aspira e lava ao mesmo tempo, oferecendo limpeza prática para diferentes tipos de pisos duros. Possui detecção inteligente de sujeira, até 50 minutos de autonomia e design 180° reclinável para alcançar áreas difíceis. Conta ",
+   "destaques": [
+    "Solução completa de limpeza: aspira e lava em uma só passada, economizando tempo no dia a dia.",
+    "Remove todo tipo de sujeira, sólida ou líquida, grande ou pequena.",
+    "Limpeza inteligente com detecção automática de sujeira, que ajusta a velocidade do rolo e o fluxo de água para resultados ideais.",
+    "Autonomia de até 50 minutos para sessões de limpeza mais longas."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico, Metal e Tecido"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Características",
+     "Tipo de Plugue: 10A"
+    ],
+    [
+     "Potência (Watts)",
+     "250W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "0,0888 kW/h"
+    ],
+    [
+     "Largura (cm)",
+     "32,5"
     ]
    ],
    "disponivel": true
@@ -1307,543 +1812,87 @@
    "disponivel": true
   },
   {
-   "id": "951",
-   "nome": "Balança de Cozinha Tefal Essential Branca com Precisão de 1g, KSE1",
-   "marca": "Tefal",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/balanca-de-cozinha-fefal-essential-branca-com-precisao-de-1g--kse1-1830009528/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-de-cozinha-fefal-essential-branca-com-precisao-de-1g--kse1-1830009528%2Fp",
+   "id": "1033",
+   "nome": "Filtro 3 em 1 Hepa Allergy+ para Mini Purificador de Ar Arno",
+   "marca": "Arno",
+   "categoria": "Acessórios",
+   "url": "https://www.arno.com.br/filtro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffiltro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841%2Fp",
    "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183036/3121040095287_01.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183037/3121040095287_02.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183038/3121040095287_03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183039/3121040095287_04.jpg"
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185941/3121040098417_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185942/3121040098417_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185943/3121040098417_3.jpg"
    ],
-   "resumo": "A Balança de Cozinha Digital Tefal Essential oferece desempenho confiável dia após dia, com ampla capacidade de 5kg para atender a todas as suas necessidades de preparo. Esta balança de alimentos fácil de usar proporciona resultados com precisão de 1g e pode s",
+   "resumo": "Filtro HEPA Allergy+, Filtro HEPA, Filtro para purificador de ar, Filtro de reposição, Filtro de carvão ativado, Filtragem de partículas finas, Filtragem de alérgenos, Redução de odores, Purificação do ar, Qualidade do ar, Ar mais puro, Retenção de partículas,",
    "destaques": [
-    "Suporta até 5kg, ideal para todas as suas receitas, desde pequenas porções de biscoitos até massas grandes de pão ou pizza caseira.",
-    "Oferece medições precisas de 1g, garantindo resultados confiáveis e exatos para preparos que exigem atenção aos detalhes.",
-    "Design compacto que ocupa pouco espaço na bancada, combina com qualquer cozinha e possui superfície lisa e resistente, fácil de limpar.",
-    "2 Pilhas AAA inclusas, para que você comece a usar a balança imediatamente, sem preocupações."
+    "Sistema de filtragem em 3 etapas: pré-filtro, filtro Allergy+ e filtro de carvão ativado",
+    "Pré-filtro: ajuda a reter pelos de animais e poeira",
+    "Filtro Allergy+: captura partículas finas (PM2.5), vírus e pólen",
+    "Filtro de carvão ativado: atua sobre fumaça, odores e formaldeído"
    ],
    "caracteristicas": [
     [
      "Tipo de Material",
-     "Plástico e Vidro"
-    ],
+     "Plástico"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "957",
+   "nome": "Kit de Acessórios de Reposição para Limpadora X-CLEAN 7",
+   "marca": "Arno",
+   "categoria": "Acessórios",
+   "url": "https://www.arno.com.br/kit-de-acessorios-de-reposicao-para-limpadora-x-clean-7/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-acessorios-de-reposicao-para-limpadora-x-clean-7%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183111/3221616163300_01.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183112/3221616163300_02.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183113/3221616163300_03.png"
+   ],
+   "resumo": "Mantenha o desempenho do seu X-CLEAN 7 com o Kit de Reposição completo. Inclui 2 rolos e 2 filtros para uma limpeza eficiente e duradoura.",
+   "destaques": [
+    "Otimize o desempenho e a durabilidade do seu X-CLEAN 7 com o kit de reposição completo.",
+    "Melhore a eficiência da limpeza com rolos e filtros projetados para máxima performance.",
+    "Rolos de microfibra laváveis para diferentes tipos de piso.",
+    "Filtros de partículas finas que protegem o motor e garantem filtragem eficiente da poeira."
+   ],
+   "caracteristicas": [
     [
-     "Cor",
-     "Branco"
+     "Tipo de Material",
+     "12 meses"
     ],
     [
      "Garantia",
      "12 meses"
-    ],
-    [
-     "Capacidade total",
-     "5kg"
-    ],
-    [
-     "Largura (cm)",
-     "15"
-    ],
-    [
-     "Altura (cm)",
-     "21"
     ]
    ],
    "disponivel": true
   },
   {
-   "id": "952",
-   "nome": "Balança de Cozinha Tefal Optiss Prata com Precisão de 0,5g, KSO1",
-   "marca": "Tefal",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/balanca-de-cozinha-tefal-optiss-prata-com-precisao-de-0-5g--kso1-1-1830009242/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-de-cozinha-tefal-optiss-prata-com-precisao-de-0-5g--kso1-1-1830009242%2Fp",
+   "id": "999",
+   "nome": "Tábua 2 em 1 Arno para Passar e Vaporizar Roupas Compacta e Fácil de Guardar",
+   "marca": "Arno",
+   "categoria": "Acessórios",
+   "url": "https://www.arno.com.br/tabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ftabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840%2Fp",
    "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183045/3121040092422_01.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183046/3121040092422_02.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183047/3121040092422_03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183048/3121040092422_04.jpg"
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184734/3121040098400_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184735/3121040098400_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184736/3121040098400_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184737/3121040098400_4.jpg"
    ],
-   "resumo": "A Balança de Cozinha Digital Tefal Optiss oferece desempenho confiável dia após dia, com ampla capacidade de 5kg para atender a todas as suas necessidades de preparo. Esta balança de alimentos fácil de usar proporciona resultados com alta precisão de 0,5g e po",
+   "resumo": "Praticidade e versatilidade em um único produto. A Tábua 2 em 1 para Vaporizar e Passar Roupas pode ser usada na posição vertical para vaporizar facilmente ou horizontal para passar com eficiência. Leve, compacta e fácil de guardar, é ideal para otimizar espaç",
    "destaques": [
-    "Suporta até 5kg, ideal para todas as suas receitas, desde pequenas porções de biscoitos até massas grandes de pão ou pizza caseira.",
-    "Oferece medições muito precisas de 0,5g, garantindo resultados confiáveis e exatos para preparos que exigem atenção aos detalhes.",
-    "Conta com gancho retrátil para pendurar ou guardar, facilitando o armazenamento e economizando espaço.",
-    "Design compacto que ocupa pouco espaço na bancada, combina com qualquer cozinha e possui superfície lisa e resistente, fácil de limpar."
+    "Solução 2 em 1 para vaporizar e passar roupas com praticidade e eficiência.",
+    "Uso em duas posições: vertical para vaporizar e horizontal para passar.",
+    "Base rígida, lisa e espessa para melhores resultados e proteção contra calor e vapor.",
+    "Design funcional com gancho para porta, suporte para cabides e presilhas para calças."
    ],
    "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico e Vidro"
-    ],
-    [
-     "Cor",
-     "Prateado"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Capacidade total",
-     "5kg"
-    ],
-    [
-     "Largura (cm)",
-     "17,5"
-    ],
-    [
-     "Altura (cm)",
-     "21,6"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1001",
-   "nome": "Caçarola Rochedo Zen Lovers Off White 20cm",
-   "marca": "Rochedo",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/cacarola-rochedo-zen-lovers-off-white-20cm-5861037810/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fcacarola-rochedo-zen-lovers-off-white-20cm-5861037810%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184842/7702073029713_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184843/7702073029713_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184844/7702073029713_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184845/7702073029713_4.jpg"
-   ],
-   "resumo": "Prepare refeições completas com a Caçarola Rochedo Zen Lovers 20 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno para a cozinha. Ac",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "3L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1008",
-   "nome": "Caçarola Rochedo Zen Lovers Off White 24cm",
-   "marca": "Rochedo",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/cacarola-rochedo-zen-lovers-off-white-24cm-5861037811/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fcacarola-rochedo-zen-lovers-off-white-24cm-5861037811%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184853/7702073029720_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184854/7702073029720_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184855/7702073029720_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184856/7702073029720_4.jpg"
-   ],
-   "resumo": "Prepare receitas maiores e refeições para compartilhar com a Caçarola Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "4,6L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1011",
-   "nome": "Frigideira Rochedo Zen Lovers Off White 20cm",
-   "marca": "Rochedo",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-20cm-5861037813/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-20cm-5861037813%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184820/7702073029782_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184821/7702073029782_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184822/7702073029782_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184823/7702073029782_4.jpg"
-   ],
-   "resumo": "Prepare porções menores e receitas rápidas com a Frigideira Rochedo Zen Lovers 20 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno p",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "1L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1010",
-   "nome": "Frigideira Rochedo Zen Lovers Off White 24cm",
-   "marca": "Rochedo",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-24cm-5861037814/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-24cm-5861037814%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184798/7702073029799_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184799/7702073029799_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184800/7702073029799_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184801/7702073029799_4.jpg"
-   ],
-   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "1,7L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1005",
-   "nome": "Frigideira Rochedo Zen Lovers Off White 26cm",
-   "marca": "Rochedo",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-26cm-5861037815/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-26cm-5861037815%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184809/7702073029966_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184810/7702073029966_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184811/7702073029966_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184812/7702073029966_4.jpg"
-   ],
-   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 26 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "2,2L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "970",
-   "nome": "Kit de Facas Antiaderente Tefal Fresh Kitchen com 3 peças e Capas Protetoras",
-   "marca": "Tefal",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/kit-de-facas-antiaderente-tefal-fresh-kitchen-com-3-pecas-e-capas-protetoras-9295307107/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-facas-antiaderente-tefal-fresh-kitchen-com-3-pecas-e-capas-protetoras-9295307107%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186205/3168430373754_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186206/3168430373754_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186207/3168430373754_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186208/3168430373754_4.jpg"
-   ],
-   "resumo": "O Kit 3 Facas Tefal Fresh Kitchen (Chef 15cm, Universal 12cm e Descascador 9cm) oferece lâminas com revestimento antiaderente titanium, cabos ergonômicos e capas protetoras coloridas, além de serem compatíveis com lava-louças. Mais praticidade e desempenho com",
-   "destaques": [
-    "Cabo Ergonômico: Toque macio para mais conforto no uso e controle perfeito de corte.",
-    "Seguro de usar e armazenar: Capas individuais e coloridas para maior proteção, além de armazenamento seguro e fácil.",
-    "Compatível com lava-louças: Seguro para ser utilizado em máquina de lavar louças para mais facilidade e praticidade.\""
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Aço Inox"
-    ],
-    [
-     "Revestimento Interno",
-     "Antiaderente Titanium"
-    ],
-    [
-     "Garantia",
-     "10 anos de garantia"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "971",
-   "nome": "Kit de Facas Antiaderente Tefal Fresh Kitchen com 5 Peças e Bloco de Madeira",
-   "marca": "Tefal",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/kit-de-facas-antiaderente-tefal-fresh-kitchen-com-5-pecas-e-bloco-de-madeira-9295307108/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-facas-antiaderente-tefal-fresh-kitchen-com-5-pecas-e-bloco-de-madeira-9295307108%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186196/3168430354289_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186197/3168430354289_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186198/3168430354289_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186199/3168430354289_4.jpg"
-   ],
-   "resumo": "O Kit 5 Facas com Bloco Tefal Fresh Kitchen (Slicing 20cm, Pão 20cm, Chef 15cm, Universal 12cm e Descascador 9cm) oferece lâminas com revestimento titanium, cabos ergonômicos e um bloco que garante organização e estilo. Mais praticidade e desempenho com a qual",
-   "destaques": [
-    "Cabo Ergonômico: Toque macio para mais conforto no uso e controle perfeito de corte.",
-    "Compatível com lava-louças: Seguro para ser utilizado em máquina de lavar louças para mais facilidade e praticidade.\""
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Aço Inox"
-    ],
-    [
-     "Revestimento Interno",
-     "Antiaderente Titanium"
-    ],
-    [
-     "Garantia",
-     "10 anos de garantia"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "979",
-   "nome": "Máquina de Café Automática Krups Coffee Crush Experience CCE1",
-   "marca": "Krups",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/maquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fmaquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186044/3016661184079_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186045/3016661184079_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186046/3016661184079_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186047/3016661184079_4.jpg"
-   ],
-   "resumo": "Krups Coffee Crush Experience é a máquina de café automática ideal para quem valoriza sabor e sofisticação no dia a dia. Com moagem na hora e pressão de 15 bares, entrega cafés personalizáveis, saborosos, aromáticos e com crema perfeita e aveludada. Desenvolvi",
-   "destaques": [
-    "Design super compacto: com apenas 15 cm de largura, ocupa menos espaço sem abrir mão de sofisticação e performance",
-    "Multibebidas para todos os momentos: prepare espresso, lungo, cappuccino, cold brew, café filtrado e até água quente para chá",
-    "Controle intuitivo e personalizado: ajuste intensidade, tamanho e temperatura com facilidade para criar seus cafés como numa cafeteria",
-    "Moagem ajustável: escolha entre 5 níveis de moagem para garantir a extração ideal em cada tipo de preparo"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "1,8L (reservatório)"
-    ],
     [
      "Tipo de Material",
      "Plástico e Metal"
-    ],
-    [
-     "Garantia",
-     "2 anos (15 anos de assistência técnica)"
-    ],
-    [
-     "Potência (Watts)",
-     "1490W"
-    ],
-    [
-     "Largura (cm)",
-     "15"
-    ],
-    [
-     "Altura (cm)",
-     "36"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1003",
-   "nome": "Panela Rochedo Zen Lovers Off White 18cm",
-   "marca": "Rochedo",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/panela-rochedo-zen-lovers-off-white-18cm-5861037812/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fpanela-rochedo-zen-lovers-off-white-18cm-5861037812%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184831/7702073029737_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184832/7702073029737_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184833/7702073029737_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184834/7702073029737_4.jpg"
-   ],
-   "resumo": "Prepare diferentes receitas do dia a dia com a Panela Rochedo Zen Lovers 18 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno para a ",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "1,92L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "870",
-   "nome": "Panela de Pressão Rochedo Segura Fechamento Externo 4,5 Litros Stone Pro",
-   "marca": "Rochedo",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/-panela-de-pressao-rochedo-segura-fechamento-externo-45-litros-stone-pro-5861035623-p/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2F-panela-de-pressao-rochedo-segura-fechamento-externo-45-litros-stone-pro-5861035623-p%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/178645/7702073031679_01.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/178646/7702073031679_02.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/178647/7702073031679_03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/178648/7702073031679_04.jpg"
-   ],
-   "resumo": "A Panela de Pressão Rochedo Segura de Fechamento Externo une segurança, praticidade e performance. Com 5 sistemas de segurança e fechamento externo, oferece tranquilidade no preparo. Possui tecnologia Turbo para um cozimento mais rápido, capacidade de 4,5L e c",
-   "destaques": [
-    "Mais segurança e rapidez na sua cozinha"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "4,5l"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Antiaderente"
     ],
     [
      "Cor",
@@ -1851,56 +1900,7 @@
     ],
     [
      "Garantia",
-     "Corpo: 10 anos / Tampa: 2 anos"
-    ],
-    [
-     "Base do Produto",
-     "Limpa Fácil"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "929",
-   "nome": "Panela de Pressão Tefal Unique 6L Inox Fechamento Externo Versátil 2 em 1",
-   "marca": "Tefal",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/panela-de-pressao-tefal-unique-6l-inox-fechamento-externo-versatil-2-em-1-7114000728/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fpanela-de-pressao-tefal-unique-6l-inox-fechamento-externo-versatil-2-em-1-7114000728%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/181658/3045384363935_01.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/181659/3045384363935_02.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/181660/3045384363935_03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/181661/3045384363935_04.jpg"
-   ],
-   "resumo": "A Panela de Pressão Tefal Unique 6L combina versatilidade e praticidade no dia a dia. Ela permite cozinhar sob pressão e também usar a tampa de vidro para preparos no modo tradicional, em momentos diferentes da rotina. Feita em aço inox, acompanha cesta de vap",
-   "destaques": [
-    "Abertura Inteligente, Segurança Máxima e Versatilidade"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "6L"
-    ],
-    [
-     "Tipo de Material",
-     "Aço Inox"
-    ],
-    [
-     "Revestimento Interno",
-     "Inox Natural"
-    ],
-    [
-     "Cor",
-     "Inox Natural"
-    ],
-    [
-     "Garantia",
-     "10 anos de garantia"
-    ],
-    [
-     "Base do Produto",
-     "Indução"
+     "12 meses"
     ]
    ],
    "disponivel": true

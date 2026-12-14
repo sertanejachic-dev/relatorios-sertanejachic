@@ -77,6 +77,18 @@ def link_afiliado(url_produto):
             + "&ued=" + urllib.parse.quote(url_produto, safe=""))
 
 
+def categoria(p):
+    caminhos = sorted(p.get("categories") or ["/"], key=len, reverse=True)
+    partes = caminhos[0].strip("/").split("/")
+    if len(partes) < 2:
+        return "Cozinha"
+    nome = partes[1]
+    if nome.startswith("Para "):
+        nome = nome[5:]
+        return {"Você": "Bem-estar"}.get(nome, nome[:1].upper() + nome[1:])
+    return "Cozinha"  # Tefal, Rochedo e Krups vendidos na loja Arno são de cozinha
+
+
 def resumir(p):
     item = (p.get("items") or [{}])[0]
 
@@ -114,7 +126,7 @@ def resumir(p):
         "id": p.get("productId"),
         "nome": p.get("productName"),
         "marca": p.get("brand"),
-        "categoria": ((p.get("categories") or ["/"])[0].strip("/").split("/") or [""])[0],
+        "categoria": categoria(p),
         "url": url,
         "link": link_afiliado(url),
         "imagens": imagens[:4],
@@ -169,7 +181,7 @@ def cartao(p):
     return (f'<article class="card" data-cat="{e(p["categoria"])}">'
             f'<div class="foto"><img src="{e(capa)}" alt="{e(p["nome"])}" loading="lazy"></div>'
             + (f'<div class="mini">{mini}</div>' if mini else "")
-            + f'<div class="info"><div class="marca">{e(p["marca"] or "")}</div><h2>{e(p["nome"])}</h2>'
+            + f'<div class="info"><h2>{e(p["nome"])}</h2>'
             + (f'<p>{e(p["resumo"])}</p>' if p["resumo"] else "")
             + (f"<ul>{dest}</ul>" if dest else "")
             + (f"<dl>{car}</dl>" if car else "")

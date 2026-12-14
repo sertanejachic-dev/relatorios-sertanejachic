@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T23:42-03:00",
+ "atualizado": "2026-12-13T23:43-03:00",
  "colecoes": [
   "249"
  ],
@@ -10,7 +10,7 @@
    "id": "967",
    "nome": "Aspirador de Pó Sem Fio Arno X-FORCE FLEX 10.80 XF10 Bivolt",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Casa",
    "url": "https://www.arno.com.br/aspirador-de-po-sem-fio-arno-x-force-flex-10-80-xf10-bivolt-7211005514/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Faspirador-de-po-sem-fio-arno-x-force-flex-10-80-xf10-bivolt-7211005514%2Fp",
    "imagens": [
@@ -47,10 +47,58 @@
    "disponivel": true
   },
   {
+   "id": "949",
+   "nome": "Limpadora de Pisos Sem Fio Arno X-CLEAN 7 LXC7",
+   "marca": "Arno",
+   "categoria": "Casa",
+   "url": "https://www.arno.com.br/-limpadora-de-pisos-sem-fio-arno-x-clean-7--lxc7--1-p-p/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2F-limpadora-de-pisos-sem-fio-arno-x-clean-7--lxc7--1-p-p%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182988/3221616177963_01.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182989/3221616177963_02.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182990/3221616177963_03.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182991/3221616177963_04.jpg"
+   ],
+   "resumo": "A Limpadora de Pisos Arno X-CLEAN 7 aspira e lava ao mesmo tempo, oferecendo limpeza prática para diferentes tipos de pisos duros. Possui detecção inteligente de sujeira, até 50 minutos de autonomia e design 180° reclinável para alcançar áreas difíceis. Conta ",
+   "destaques": [
+    "Solução completa de limpeza: aspira e lava em uma só passada, economizando tempo no dia a dia.",
+    "Remove todo tipo de sujeira, sólida ou líquida, grande ou pequena.",
+    "Limpeza inteligente com detecção automática de sujeira, que ajusta a velocidade do rolo e o fluxo de água para resultados ideais.",
+    "Autonomia de até 50 minutos para sessões de limpeza mais longas."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico, Metal e Tecido"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Características",
+     "Tipo de Plugue: 10A"
+    ],
+    [
+     "Potência (Watts)",
+     "250W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "0,0888 kW/h"
+    ],
+    [
+     "Largura (cm)",
+     "32,5"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
    "id": "926",
    "nome": "Batedeira Planetária Arno Bake Easy 500W Marfim KM14",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/batedeira-planetaria-arno-bake-easy-500w-12-veloc-3-batedores-arno-8010001506/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fbatedeira-planetaria-arno-bake-easy-500w-12-veloc-3-batedores-arno-8010001506%2Fp",
    "imagens": [
@@ -95,146 +143,10 @@
    "disponivel": true
   },
   {
-   "id": "966",
-   "nome": "Ferro a Vapor Arno Steamgliss, Base Antiaderente, Ed. Limitada, FSGE",
-   "marca": "Arno",
-   "categoria": "Arno",
-   "url": "https://www.arno.com.br/ferro-a-vapor-arno-steamgliss--base-antiaderente--ed-limitada--fsge-1830010009/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fferro-a-vapor-arno-steamgliss--base-antiaderente--ed-limitada--fsge-1830010009%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185867/1830010009.01.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185868/1830010009.02.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185869/1830010009.03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185870/1830010009.08.jpg"
-   ],
-   "resumo": "Ferro a Vapor Arno Steamgliss Edição Limitada une alta performance e impacto social. Parte das vendas destinada à TETO*, que atua em iniciativas de moradia e habitat. Com base antiaderente de sola ampla, 1200W, vapor contínuo de até 20g/min e vapor extra de 10",
-   "destaques": [
-    "A cada ferro vendido, a Arno doará parte das vendas para a TETO, que atua em iniciativas de moradia e habitat.*",
-    "Base Antiaderente que não gruda nos tecidos, com sola de tamanho grande e robusto.",
-    "Resultados eficientes através do vapor contínuo de 20g/min e 1200W de potência.",
-    "Desamassa os tecidos com mais facilidade com o uso do vapor extra de 100g/min."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "1200W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "1,20 kW/h"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "904",
-   "nome": "Ferro a Vapor Arno Ultragliss com Base Durilium Airglide FU02",
-   "marca": "Arno",
-   "categoria": "Arno",
-   "url": "https://www.arno.com.br/ferro-a-vapor-arno-ultragliss-com-base-durilium-airglide-fu02-127v-1830009812/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fferro-a-vapor-arno-ultragliss-com-base-durilium-airglide-fu02-127v-1830009812%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183575/3121040098127_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183576/3121040098127_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183577/3121040098127_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183578/3121040098127_4.jpg"
-   ],
-   "resumo": "Ferro a Vapor Arno Ultragliss: deslizamento até 33% mais rápido* e maior resistência superior a riscos, com a tecnologia exclusiva da base Durilium Airglide. Aproveite o vapor poderoso para desamassar suas roupas com mais facilidade e rapidez. *Versus versão a",
-   "destaques": [
-    "Maior resistência a riscos e arranhões.**",
-    "Resultados rápidos e perfeitos através do vapor contínuo de 25g/min.",
-    "1520W para um aquecimento rápido.",
-    "Desamassa até os tecidos mais difíceis com o uso do vapor extra poderoso de 110g/min."
-   ],
-   "caracteristicas": [
-    [
-     "Voltagem",
-     "127V"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Cor",
-     "Azul e Branco"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "1520W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "1,52 kW/h"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "903",
-   "nome": "Ferro a Vapor de Viagem Arno Travelgliss Bivolt FVTB",
-   "marca": "Arno",
-   "categoria": "Arno",
-   "url": "https://www.arno.com.br/ferro-a-vapor-de-viagem-arno-travelgliss-bivolt-fvtb-1830009819/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fferro-a-vapor-de-viagem-arno-travelgliss-bivolt-fvtb-1830009819%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/180938/3121040098196_01.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/180939/3121040098196_02.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/180940/3121040098196_03.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/180941/3121040098196_04.png"
-   ],
-   "resumo": "Ferro a Vapor de Viagem Arno Travelgliss: leve, compacto e ideal para qualquer destino. Bivolt com chave seletora de voltagem, oferece praticidade e segurança em qualquer lugar. Sua base em aço inoxidável garante durabilidade, e o vapor extra de até 45g/min pr",
-   "destaques": [
-    "Bivolt, para utilizar onde quer que você vá.",
-    "Possui alça dobrável, sendo compacto e leve, ideal para levar para onde precisar.",
-    "Durabilidade superior e resistência a riscos e arranhões com a base de Aço Inoxidável.",
-    "Excelente distribuição de vapor através da base com 200 furos ativos."
-   ],
-   "caracteristicas": [
-    [
-     "Voltagem",
-     "Bivolt"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Cor",
-     "Azul e Branco"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "1000W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "1,00 kW/h"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "1033",
    "nome": "Filtro 3 em 1 Hepa Allergy+ para Mini Purificador de Ar Arno",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/filtro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffiltro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841%2Fp",
    "imagens": [
@@ -261,7 +173,7 @@
    "id": "993",
    "nome": "Fritadeira sem óleo Air Fryer Arno Easy Fry Digital 6L AFE6",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/fritadeira-sem-oleo-air-fryer-arno-easy-fry-digital-6l-afe6-1510003257/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffritadeira-sem-oleo-air-fryer-arno-easy-fry-digital-6l-afe6-1510003257%2Fp",
    "imagens": [
@@ -300,7 +212,7 @@
    "id": "994",
    "nome": "Fritadeira sem óleo Air Fryer Arno Mega Compact 7,5L AFC7",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/fritadeira-sem-oleo-air-fryer-arno-mega-compact-7-5l-afc7-3214000254/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffritadeira-sem-oleo-air-fryer-arno-mega-compact-7-5l-afc7-3214000254%2Fp",
    "imagens": [
@@ -339,7 +251,7 @@
    "id": "753",
    "nome": "Grill Arno Perfect Grill GP01",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/-grill-arno-perfect-grill-gp01-7211005240-p/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2F-grill-arno-perfect-grill-gp01-7211005240-p%2Fp",
    "imagens": [
@@ -387,7 +299,7 @@
    "id": "957",
    "nome": "Kit de Acessórios de Reposição para Limpadora X-CLEAN 7",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/kit-de-acessorios-de-reposicao-para-limpadora-x-clean-7/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-acessorios-de-reposicao-para-limpadora-x-clean-7%2Fp",
    "imagens": [
@@ -415,58 +327,10 @@
    "disponivel": true
   },
   {
-   "id": "949",
-   "nome": "Limpadora de Pisos Sem Fio Arno X-CLEAN 7 LXC7",
-   "marca": "Arno",
-   "categoria": "Arno",
-   "url": "https://www.arno.com.br/-limpadora-de-pisos-sem-fio-arno-x-clean-7--lxc7--1-p-p/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2F-limpadora-de-pisos-sem-fio-arno-x-clean-7--lxc7--1-p-p%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182988/3221616177963_01.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182989/3221616177963_02.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182990/3221616177963_03.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182991/3221616177963_04.jpg"
-   ],
-   "resumo": "A Limpadora de Pisos Arno X-CLEAN 7 aspira e lava ao mesmo tempo, oferecendo limpeza prática para diferentes tipos de pisos duros. Possui detecção inteligente de sujeira, até 50 minutos de autonomia e design 180° reclinável para alcançar áreas difíceis. Conta ",
-   "destaques": [
-    "Solução completa de limpeza: aspira e lava em uma só passada, economizando tempo no dia a dia.",
-    "Remove todo tipo de sujeira, sólida ou líquida, grande ou pequena.",
-    "Limpeza inteligente com detecção automática de sujeira, que ajusta a velocidade do rolo e o fluxo de água para resultados ideais.",
-    "Autonomia de até 50 minutos para sessões de limpeza mais longas."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico, Metal e Tecido"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Características",
-     "Tipo de Plugue: 10A"
-    ],
-    [
-     "Potência (Watts)",
-     "250W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "0,0888 kW/h"
-    ],
-    [
-     "Largura (cm)",
-     "32,5"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "968",
    "nome": "Liquidificador Arno Actimix Light Personal Blender LQ02",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/liquidificador-arno-actimix-light-personal-blender-lq02-8010001510/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fliquidificador-arno-actimix-light-personal-blender-lq02-8010001510%2Fp",
    "imagens": [
@@ -508,7 +372,7 @@
    "id": "981",
    "nome": "Liquidificador Portátil Arno Lightmix Lilás Copo Ultrarresistente 300ml LP02",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/liquidificador-portatil-arno-lightmix-lilas-copo-ultrarresistente-300ml-lp02-8010001574/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fliquidificador-portatil-arno-lightmix-lilas-copo-ultrarresistente-300ml-lp02-8010001574%2Fp",
    "imagens": [
@@ -548,7 +412,7 @@
    "id": "950",
    "nome": "Mixer Arno Quickchef 20 Velocidades 500W MX42",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/mixer-arno-quickchef-20-velocidades-500w-mx42-7211420197/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fmixer-arno-quickchef-20-velocidades-500w-mx42-7211420197%2Fp",
    "imagens": [
@@ -591,7 +455,7 @@
    "id": "996",
    "nome": "Mixer de Mão Arno Daily Chef 2 Velocidades 400W MX51",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/mixer-de-mao-arno-saily-chef-2-velocidades-400w-mx51-7211420195/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fmixer-de-mao-arno-saily-chef-2-velocidades-400w-mx51-7211420195%2Fp",
    "imagens": [
@@ -636,47 +500,10 @@
    "disponivel": true
   },
   {
-   "id": "947",
-   "nome": "Papa Bolinhas e Fiapos Recarregável Arno Azul PBRA",
-   "marca": "Arno",
-   "categoria": "Arno",
-   "url": "https://www.arno.com.br/papa-bolinhas-e-fiapos-recarregavel-arno-azul-pbra-1830009912/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fpapa-bolinhas-e-fiapos-recarregavel-arno-azul-pbra-1830009912%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182939/3121040099124_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182940/3121040099124_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182941/3121040099124_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182942/3121040099124_4.jpg"
-   ],
-   "resumo": "O Papa Bolinhas Recarregável Arno remove bolinhas, fiapos e pelos das roupas de forma rápida e eficiente, renovando tecidos e prolongando a vida útil das peças. Com bateria recarregável e design ergonômico, é ideal para manter roupas, casacos e estofados sempr",
-   "destaques": [
-    "Suas roupas com aparência de novas outra vez"
-   ],
-   "caracteristicas": [
-    [
-     "Voltagem",
-     "Bivolt"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Cor",
-     "Azul"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "999",
    "nome": "Tábua 2 em 1 Arno para Passar e Vaporizar Roupas Compacta e Fácil de Guardar",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/tabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ftabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840%2Fp",
    "imagens": [
@@ -709,106 +536,10 @@
    "disponivel": true
   },
   {
-   "id": "959",
-   "nome": "Vaporizador Arno Pure Force, Higieniza, Azul Marinho, HS82",
-   "marca": "Arno",
-   "categoria": "Arno",
-   "url": "https://www.arno.com.br/vaporizador-arno-pure-force--higieniza--azul-marinho--hs82/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fvaporizador-arno-pure-force--higieniza--azul-marinho--hs82%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183138/3121040098905_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183139/3121040098905_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183140/3121040098905_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183141/3121040098905_4.jpg"
-   ],
-   "resumo": "O Vaporizador de Roupas Arno Pure Force oferece vapor poderoso de até 35g/min e vapor extra de 90g/min extra para remover vincos com eficiência. Com 4 níveis de vapor e uso vertical ou horizontal, adapta-se a todos os tipos de tecidos. Sua tecnologia exclusiva",
-   "destaques": [
-    "Resultados rápidos e eficientes com o vapor contínuo ultra poderoso de até 35g/min, vapor extra de até 90g/min e 1700W de potência.",
-    "Eficiente em toda posição, vaporizando na vertical ou na horizontal.",
-    "Pronto para uso em 25 segundos, graças a seu aquecimento rápido. Ideal para retoques nas roupas de última hora.",
-    "Amplo tanque removível com capacidade para 180ml de água, para grande autonomia de uso."
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "180ml"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Cor",
-     "Azul Marinho"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "1700W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "1,7 kW/h"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "958",
-   "nome": "Vaporizador Arno Steam Travel Bivolt, Dobrável e Portátil HS12",
-   "marca": "Arno",
-   "categoria": "Arno",
-   "url": "https://www.arno.com.br/vaporizador-arno-steam-travel-bivolt--dobravel-e-portatil-hs12/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fvaporizador-arno-steam-travel-bivolt--dobravel-e-portatil-hs12%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185106/3121040098844_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185107/3121040098844_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185108/3121040098844_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185109/3121040098844_4.jpg"
-   ],
-   "resumo": "Vaporizador de Roupas Arno Steam Travel Bivolt é compacto, dobrável e leve, ideal para viagens e retoques rápidos. Com vapor contínuo de até 20g/min e aquecimento em 25 segundos, desamassa roupas facilmente. Além disso, é bivolt, para ser utilizado onde quer q",
-   "destaques": [
-    "Leve para onde precisar, graças a seu design compacto, dobrável e leve.",
-    "Bivolt, com chave de seleção de voltagem, podendo ser utilizado em qualquer lugar do Brasil e do mundo.",
-    "Desamasse com facilidade com o vapor contínuo de até 20g/min e 1236W/1190W de potência.",
-    "Pronto para uso em apenas 25 segundos, graças a seu aquecimento super rápido. Ideal para retoques nas roupas de última hora."
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "110ml"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Cor",
-     "Cinza Chumbo"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "1236W (127V) | 1190W (220V)"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "1,236 kW/h (127V) | 1,19 kW/h (220V)"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "629",
    "nome": "Ventilador Arno X-treme 9 2 em 1 40cm VE9M",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/ventilador-arno-x-treme-9-2-em-1-40cm-ve9m-2720017493_pai/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-x-treme-9-2-em-1-40cm-ve9m-2720017493_pai%2Fp",
    "imagens": [
@@ -851,7 +582,7 @@
    "id": "596",
    "nome": "Ventilador Arno X-treme 9 Mesa 40cm VE90",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/ventilador-arno-x-treme-9-mesa-40cm-ve90-2720017485/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-x-treme-9-mesa-40cm-ve90-2720017485%2Fp",
    "imagens": [
@@ -899,7 +630,7 @@
    "id": "982",
    "nome": "Ventilador Torre Arno Eole Essential Preto,  NEO1",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/ventilador-torre-arno-eole-essential-preto---neo1-2720019291/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-torre-arno-eole-essential-preto---neo1-2720019291%2Fp",
    "imagens": [
@@ -939,7 +670,7 @@
    "id": "984",
    "nome": "Ventilador de Coluna 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE52",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/ventilador-de-coluna-50cm-arno-xtreme-maxx-6-pas-160w-ve52-2720019547/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-coluna-50cm-arno-xtreme-maxx-6-pas-160w-ve52-2720019547%2Fp",
    "imagens": [
@@ -987,7 +718,7 @@
    "id": "986",
    "nome": "Ventilador de Mesa 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE50",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/ventilador-de-mesa-50cm-arno-xtreme-maxx-6-pas-160w-ve50-2720019538/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-mesa-50cm-arno-xtreme-maxx-6-pas-160w-ve50-2720019538%2Fp",
    "imagens": [
@@ -1035,7 +766,7 @@
    "id": "985",
    "nome": "Ventilador de Parede 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE51",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/ventilador-de-parede-50cm-arno-xtreme-maxx-6-pas-160w-ve51-2720019543/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-parede-50cm-arno-xtreme-maxx-6-pas-160w-ve51-2720019543%2Fp",
    "imagens": [
@@ -1083,7 +814,7 @@
    "id": "991",
    "nome": "Ventilador de Teto Arno Ultimate LED Bivolt Prata 3 Pás transparentes com Controle VL02",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/ventilador-de-teto-arno-ultimate-led-bivolt-prata-3-pas-transparentes-com-controle-vl02-2720019385/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-teto-arno-ultimate-led-bivolt-prata-3-pas-transparentes-com-controle-vl02-2720019385%2Fp",
    "imagens": [
@@ -1118,7 +849,7 @@
    "id": "923",
    "nome": "Ventilador de Torre Arno Eole Ultra NEO3",
    "marca": "Arno",
-   "categoria": "Arno",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/ventilador-de-torre-arno-eole-ultra-neo3-1830009725/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-torre-arno-eole-ultra-neo3-1830009725%2Fp",
    "imagens": [
@@ -1163,10 +894,279 @@
    "disponivel": true
   },
   {
+   "id": "966",
+   "nome": "Ferro a Vapor Arno Steamgliss, Base Antiaderente, Ed. Limitada, FSGE",
+   "marca": "Arno",
+   "categoria": "Lavanderia",
+   "url": "https://www.arno.com.br/ferro-a-vapor-arno-steamgliss--base-antiaderente--ed-limitada--fsge-1830010009/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fferro-a-vapor-arno-steamgliss--base-antiaderente--ed-limitada--fsge-1830010009%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185867/1830010009.01.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185868/1830010009.02.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185869/1830010009.03.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185870/1830010009.08.jpg"
+   ],
+   "resumo": "Ferro a Vapor Arno Steamgliss Edição Limitada une alta performance e impacto social. Parte das vendas destinada à TETO*, que atua em iniciativas de moradia e habitat. Com base antiaderente de sola ampla, 1200W, vapor contínuo de até 20g/min e vapor extra de 10",
+   "destaques": [
+    "A cada ferro vendido, a Arno doará parte das vendas para a TETO, que atua em iniciativas de moradia e habitat.*",
+    "Base Antiaderente que não gruda nos tecidos, com sola de tamanho grande e robusto.",
+    "Resultados eficientes através do vapor contínuo de 20g/min e 1200W de potência.",
+    "Desamassa os tecidos com mais facilidade com o uso do vapor extra de 100g/min."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "1200W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "1,20 kW/h"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "904",
+   "nome": "Ferro a Vapor Arno Ultragliss com Base Durilium Airglide FU02",
+   "marca": "Arno",
+   "categoria": "Lavanderia",
+   "url": "https://www.arno.com.br/ferro-a-vapor-arno-ultragliss-com-base-durilium-airglide-fu02-127v-1830009812/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fferro-a-vapor-arno-ultragliss-com-base-durilium-airglide-fu02-127v-1830009812%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183575/3121040098127_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183576/3121040098127_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183577/3121040098127_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183578/3121040098127_4.jpg"
+   ],
+   "resumo": "Ferro a Vapor Arno Ultragliss: deslizamento até 33% mais rápido* e maior resistência superior a riscos, com a tecnologia exclusiva da base Durilium Airglide. Aproveite o vapor poderoso para desamassar suas roupas com mais facilidade e rapidez. *Versus versão a",
+   "destaques": [
+    "Maior resistência a riscos e arranhões.**",
+    "Resultados rápidos e perfeitos através do vapor contínuo de 25g/min.",
+    "1520W para um aquecimento rápido.",
+    "Desamassa até os tecidos mais difíceis com o uso do vapor extra poderoso de 110g/min."
+   ],
+   "caracteristicas": [
+    [
+     "Voltagem",
+     "127V"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Cor",
+     "Azul e Branco"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "1520W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "1,52 kW/h"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "903",
+   "nome": "Ferro a Vapor de Viagem Arno Travelgliss Bivolt FVTB",
+   "marca": "Arno",
+   "categoria": "Lavanderia",
+   "url": "https://www.arno.com.br/ferro-a-vapor-de-viagem-arno-travelgliss-bivolt-fvtb-1830009819/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fferro-a-vapor-de-viagem-arno-travelgliss-bivolt-fvtb-1830009819%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/180938/3121040098196_01.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/180939/3121040098196_02.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/180940/3121040098196_03.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/180941/3121040098196_04.png"
+   ],
+   "resumo": "Ferro a Vapor de Viagem Arno Travelgliss: leve, compacto e ideal para qualquer destino. Bivolt com chave seletora de voltagem, oferece praticidade e segurança em qualquer lugar. Sua base em aço inoxidável garante durabilidade, e o vapor extra de até 45g/min pr",
+   "destaques": [
+    "Bivolt, para utilizar onde quer que você vá.",
+    "Possui alça dobrável, sendo compacto e leve, ideal para levar para onde precisar.",
+    "Durabilidade superior e resistência a riscos e arranhões com a base de Aço Inoxidável.",
+    "Excelente distribuição de vapor através da base com 200 furos ativos."
+   ],
+   "caracteristicas": [
+    [
+     "Voltagem",
+     "Bivolt"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Cor",
+     "Azul e Branco"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "1000W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "1,00 kW/h"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "947",
+   "nome": "Papa Bolinhas e Fiapos Recarregável Arno Azul PBRA",
+   "marca": "Arno",
+   "categoria": "Lavanderia",
+   "url": "https://www.arno.com.br/papa-bolinhas-e-fiapos-recarregavel-arno-azul-pbra-1830009912/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fpapa-bolinhas-e-fiapos-recarregavel-arno-azul-pbra-1830009912%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182939/3121040099124_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182940/3121040099124_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182941/3121040099124_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182942/3121040099124_4.jpg"
+   ],
+   "resumo": "O Papa Bolinhas Recarregável Arno remove bolinhas, fiapos e pelos das roupas de forma rápida e eficiente, renovando tecidos e prolongando a vida útil das peças. Com bateria recarregável e design ergonômico, é ideal para manter roupas, casacos e estofados sempr",
+   "destaques": [
+    "Suas roupas com aparência de novas outra vez"
+   ],
+   "caracteristicas": [
+    [
+     "Voltagem",
+     "Bivolt"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Cor",
+     "Azul"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "959",
+   "nome": "Vaporizador Arno Pure Force, Higieniza, Azul Marinho, HS82",
+   "marca": "Arno",
+   "categoria": "Lavanderia",
+   "url": "https://www.arno.com.br/vaporizador-arno-pure-force--higieniza--azul-marinho--hs82/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fvaporizador-arno-pure-force--higieniza--azul-marinho--hs82%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183138/3121040098905_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183139/3121040098905_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183140/3121040098905_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183141/3121040098905_4.jpg"
+   ],
+   "resumo": "O Vaporizador de Roupas Arno Pure Force oferece vapor poderoso de até 35g/min e vapor extra de 90g/min extra para remover vincos com eficiência. Com 4 níveis de vapor e uso vertical ou horizontal, adapta-se a todos os tipos de tecidos. Sua tecnologia exclusiva",
+   "destaques": [
+    "Resultados rápidos e eficientes com o vapor contínuo ultra poderoso de até 35g/min, vapor extra de até 90g/min e 1700W de potência.",
+    "Eficiente em toda posição, vaporizando na vertical ou na horizontal.",
+    "Pronto para uso em 25 segundos, graças a seu aquecimento rápido. Ideal para retoques nas roupas de última hora.",
+    "Amplo tanque removível com capacidade para 180ml de água, para grande autonomia de uso."
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "180ml"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Cor",
+     "Azul Marinho"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "1700W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "1,7 kW/h"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "958",
+   "nome": "Vaporizador Arno Steam Travel Bivolt, Dobrável e Portátil HS12",
+   "marca": "Arno",
+   "categoria": "Lavanderia",
+   "url": "https://www.arno.com.br/vaporizador-arno-steam-travel-bivolt--dobravel-e-portatil-hs12/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fvaporizador-arno-steam-travel-bivolt--dobravel-e-portatil-hs12%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185106/3121040098844_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185107/3121040098844_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185108/3121040098844_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185109/3121040098844_4.jpg"
+   ],
+   "resumo": "Vaporizador de Roupas Arno Steam Travel Bivolt é compacto, dobrável e leve, ideal para viagens e retoques rápidos. Com vapor contínuo de até 20g/min e aquecimento em 25 segundos, desamassa roupas facilmente. Além disso, é bivolt, para ser utilizado onde quer q",
+   "destaques": [
+    "Leve para onde precisar, graças a seu design compacto, dobrável e leve.",
+    "Bivolt, com chave de seleção de voltagem, podendo ser utilizado em qualquer lugar do Brasil e do mundo.",
+    "Desamasse com facilidade com o vapor contínuo de até 20g/min e 1236W/1190W de potência.",
+    "Pronto para uso em apenas 25 segundos, graças a seu aquecimento super rápido. Ideal para retoques nas roupas de última hora."
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "110ml"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Cor",
+     "Cinza Chumbo"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "1236W (127V) | 1190W (220V)"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "1,236 kW/h (127V) | 1,19 kW/h (220V)"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
    "id": "953",
    "nome": "Balança Bioimpedância Rowenta GoodVibes Life+ Azul Marinho, BSGV",
    "marca": "Tefal",
-   "categoria": "Arno",
+   "categoria": "Bem-estar",
    "url": "https://www.arno.com.br/balanca-bioimpedancia-rowenta-goodvibes-life--azul-marinho--bsgv_2720019464/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-bioimpedancia-rowenta-goodvibes-life--azul-marinho--bsgv_2720019464%2Fp",
    "imagens": [
@@ -1214,7 +1214,7 @@
    "id": "954",
    "nome": "Balança Corporal Digital Rowenta Classic Verde Eucaliptus, BSC1",
    "marca": "Tefal",
-   "categoria": "Arno",
+   "categoria": "Bem-estar",
    "url": "https://www.arno.com.br/balanca-corporal-digital-rowenta-classic-verde-eucaliptus--bsc1_1830009548/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-corporal-digital-rowenta-classic-verde-eucaliptus--bsc1_1830009548%2Fp",
    "imagens": [
@@ -1262,7 +1262,7 @@
    "id": "955",
    "nome": "Balança Digital Bioimpedância Rowenta Body Up Chumbo Esverdeado, BSBU",
    "marca": "Tefal",
-   "categoria": "Arno",
+   "categoria": "Bem-estar",
    "url": "https://www.arno.com.br/balanca-digital-bioimpedancia-rowenta-body-up-chumbo-esverdeado--bsbu_1830009717/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-digital-bioimpedancia-rowenta-body-up-chumbo-esverdeado--bsbu_1830009717%2Fp",
    "imagens": [
@@ -1307,391 +1307,10 @@
    "disponivel": true
   },
   {
-   "id": "979",
-   "nome": "Máquina de Café Automática Krups Coffee Crush Experience CCE1",
-   "marca": "Krups",
-   "categoria": "Krups",
-   "url": "https://www.arno.com.br/maquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fmaquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186044/3016661184079_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186045/3016661184079_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186046/3016661184079_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/186047/3016661184079_4.jpg"
-   ],
-   "resumo": "Krups Coffee Crush Experience é a máquina de café automática ideal para quem valoriza sabor e sofisticação no dia a dia. Com moagem na hora e pressão de 15 bares, entrega cafés personalizáveis, saborosos, aromáticos e com crema perfeita e aveludada. Desenvolvi",
-   "destaques": [
-    "Design super compacto: com apenas 15 cm de largura, ocupa menos espaço sem abrir mão de sofisticação e performance",
-    "Multibebidas para todos os momentos: prepare espresso, lungo, cappuccino, cold brew, café filtrado e até água quente para chá",
-    "Controle intuitivo e personalizado: ajuste intensidade, tamanho e temperatura com facilidade para criar seus cafés como numa cafeteria",
-    "Moagem ajustável: escolha entre 5 níveis de moagem para garantir a extração ideal em cada tipo de preparo"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "1,8L (reservatório)"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Garantia",
-     "2 anos (15 anos de assistência técnica)"
-    ],
-    [
-     "Potência (Watts)",
-     "1490W"
-    ],
-    [
-     "Largura (cm)",
-     "15"
-    ],
-    [
-     "Altura (cm)",
-     "36"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1001",
-   "nome": "Caçarola Rochedo Zen Lovers Off White 20cm",
-   "marca": "Rochedo",
-   "categoria": "Rochedo",
-   "url": "https://www.arno.com.br/cacarola-rochedo-zen-lovers-off-white-20cm-5861037810/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fcacarola-rochedo-zen-lovers-off-white-20cm-5861037810%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184842/7702073029713_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184843/7702073029713_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184844/7702073029713_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184845/7702073029713_4.jpg"
-   ],
-   "resumo": "Prepare refeições completas com a Caçarola Rochedo Zen Lovers 20 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno para a cozinha. Ac",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "3L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1008",
-   "nome": "Caçarola Rochedo Zen Lovers Off White 24cm",
-   "marca": "Rochedo",
-   "categoria": "Rochedo",
-   "url": "https://www.arno.com.br/cacarola-rochedo-zen-lovers-off-white-24cm-5861037811/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fcacarola-rochedo-zen-lovers-off-white-24cm-5861037811%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184853/7702073029720_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184854/7702073029720_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184855/7702073029720_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184856/7702073029720_4.jpg"
-   ],
-   "resumo": "Prepare receitas maiores e refeições para compartilhar com a Caçarola Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "4,6L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1011",
-   "nome": "Frigideira Rochedo Zen Lovers Off White 20cm",
-   "marca": "Rochedo",
-   "categoria": "Rochedo",
-   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-20cm-5861037813/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-20cm-5861037813%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184820/7702073029782_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184821/7702073029782_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184822/7702073029782_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184823/7702073029782_4.jpg"
-   ],
-   "resumo": "Prepare porções menores e receitas rápidas com a Frigideira Rochedo Zen Lovers 20 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno p",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "1L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1010",
-   "nome": "Frigideira Rochedo Zen Lovers Off White 24cm",
-   "marca": "Rochedo",
-   "categoria": "Rochedo",
-   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-24cm-5861037814/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-24cm-5861037814%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184798/7702073029799_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184799/7702073029799_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184800/7702073029799_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184801/7702073029799_4.jpg"
-   ],
-   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "1,7L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1005",
-   "nome": "Frigideira Rochedo Zen Lovers Off White 26cm",
-   "marca": "Rochedo",
-   "categoria": "Rochedo",
-   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-26cm-5861037815/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-26cm-5861037815%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184809/7702073029966_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184810/7702073029966_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184811/7702073029966_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184812/7702073029966_4.jpg"
-   ],
-   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 26 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "2,2L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1003",
-   "nome": "Panela Rochedo Zen Lovers Off White 18cm",
-   "marca": "Rochedo",
-   "categoria": "Rochedo",
-   "url": "https://www.arno.com.br/panela-rochedo-zen-lovers-off-white-18cm-5861037812/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fpanela-rochedo-zen-lovers-off-white-18cm-5861037812%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184831/7702073029737_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184832/7702073029737_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184833/7702073029737_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184834/7702073029737_4.jpg"
-   ],
-   "resumo": "Prepare diferentes receitas do dia a dia com a Panela Rochedo Zen Lovers 18 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno para a ",
-   "destaques": [
-    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
-    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
-    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
-    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "1,92L"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Titanium 3x"
-    ],
-    [
-     "Garantia",
-     "3 meses"
-    ],
-    [
-     "Base do Produto",
-     "Base limpa fácil"
-    ],
-    [
-     "Revestimento Externo",
-     "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "870",
-   "nome": "Panela de Pressão Rochedo Segura Fechamento Externo 4,5 Litros Stone Pro",
-   "marca": "Rochedo",
-   "categoria": "Rochedo",
-   "url": "https://www.arno.com.br/-panela-de-pressao-rochedo-segura-fechamento-externo-45-litros-stone-pro-5861035623-p/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2F-panela-de-pressao-rochedo-segura-fechamento-externo-45-litros-stone-pro-5861035623-p%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/178645/7702073031679_01.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/178646/7702073031679_02.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/178647/7702073031679_03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/178648/7702073031679_04.jpg"
-   ],
-   "resumo": "A Panela de Pressão Rochedo Segura de Fechamento Externo une segurança, praticidade e performance. Com 5 sistemas de segurança e fechamento externo, oferece tranquilidade no preparo. Possui tecnologia Turbo para um cozimento mais rápido, capacidade de 4,5L e c",
-   "destaques": [
-    "Mais segurança e rapidez na sua cozinha"
-   ],
-   "caracteristicas": [
-    [
-     "Volume",
-     "4,5l"
-    ],
-    [
-     "Tipo de Material",
-     "Alumínio"
-    ],
-    [
-     "Revestimento Interno",
-     "Antiaderente"
-    ],
-    [
-     "Cor",
-     "Preto"
-    ],
-    [
-     "Garantia",
-     "Corpo: 10 anos / Tampa: 2 anos"
-    ],
-    [
-     "Base do Produto",
-     "Limpa Fácil"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "951",
    "nome": "Balança de Cozinha Tefal Essential Branca com Precisão de 1g, KSE1",
    "marca": "Tefal",
-   "categoria": "Tefal",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/balanca-de-cozinha-fefal-essential-branca-com-precisao-de-1g--kse1-1830009528/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-de-cozinha-fefal-essential-branca-com-precisao-de-1g--kse1-1830009528%2Fp",
    "imagens": [
@@ -1739,7 +1358,7 @@
    "id": "952",
    "nome": "Balança de Cozinha Tefal Optiss Prata com Precisão de 0,5g, KSO1",
    "marca": "Tefal",
-   "categoria": "Tefal",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/balanca-de-cozinha-tefal-optiss-prata-com-precisao-de-0-5g--kso1-1-1830009242/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fbalanca-de-cozinha-tefal-optiss-prata-com-precisao-de-0-5g--kso1-1-1830009242%2Fp",
    "imagens": [
@@ -1784,10 +1403,250 @@
    "disponivel": true
   },
   {
+   "id": "1001",
+   "nome": "Caçarola Rochedo Zen Lovers Off White 20cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/cacarola-rochedo-zen-lovers-off-white-20cm-5861037810/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fcacarola-rochedo-zen-lovers-off-white-20cm-5861037810%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184842/7702073029713_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184843/7702073029713_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184844/7702073029713_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184845/7702073029713_4.jpg"
+   ],
+   "resumo": "Prepare refeições completas com a Caçarola Rochedo Zen Lovers 20 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno para a cozinha. Ac",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "3L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1008",
+   "nome": "Caçarola Rochedo Zen Lovers Off White 24cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/cacarola-rochedo-zen-lovers-off-white-24cm-5861037811/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fcacarola-rochedo-zen-lovers-off-white-24cm-5861037811%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184853/7702073029720_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184854/7702073029720_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184855/7702073029720_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184856/7702073029720_4.jpg"
+   ],
+   "resumo": "Prepare receitas maiores e refeições para compartilhar com a Caçarola Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "4,6L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1011",
+   "nome": "Frigideira Rochedo Zen Lovers Off White 20cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-20cm-5861037813/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-20cm-5861037813%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184820/7702073029782_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184821/7702073029782_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184822/7702073029782_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184823/7702073029782_4.jpg"
+   ],
+   "resumo": "Prepare porções menores e receitas rápidas com a Frigideira Rochedo Zen Lovers 20 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno p",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1010",
+   "nome": "Frigideira Rochedo Zen Lovers Off White 24cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-24cm-5861037814/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-24cm-5861037814%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184798/7702073029799_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184799/7702073029799_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184800/7702073029799_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184801/7702073029799_4.jpg"
+   ],
+   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1,7L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1005",
+   "nome": "Frigideira Rochedo Zen Lovers Off White 26cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-26cm-5861037815/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-26cm-5861037815%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184809/7702073029966_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184810/7702073029966_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184811/7702073029966_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184812/7702073029966_4.jpg"
+   ],
+   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 26 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "2,2L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
    "id": "970",
    "nome": "Kit de Facas Antiaderente Tefal Fresh Kitchen com 3 peças e Capas Protetoras",
    "marca": "Tefal",
-   "categoria": "Tefal",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/kit-de-facas-antiaderente-tefal-fresh-kitchen-com-3-pecas-e-capas-protetoras-9295307107/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-facas-antiaderente-tefal-fresh-kitchen-com-3-pecas-e-capas-protetoras-9295307107%2Fp",
    "imagens": [
@@ -1826,7 +1685,7 @@
    "id": "971",
    "nome": "Kit de Facas Antiaderente Tefal Fresh Kitchen com 5 Peças e Bloco de Madeira",
    "marca": "Tefal",
-   "categoria": "Tefal",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/kit-de-facas-antiaderente-tefal-fresh-kitchen-com-5-pecas-e-bloco-de-madeira-9295307108/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-facas-antiaderente-tefal-fresh-kitchen-com-5-pecas-e-bloco-de-madeira-9295307108%2Fp",
    "imagens": [
@@ -1861,10 +1720,151 @@
    "disponivel": true
   },
   {
+   "id": "979",
+   "nome": "Máquina de Café Automática Krups Coffee Crush Experience CCE1",
+   "marca": "Krups",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/maquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fmaquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186044/3016661184079_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186045/3016661184079_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186046/3016661184079_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/186047/3016661184079_4.jpg"
+   ],
+   "resumo": "Krups Coffee Crush Experience é a máquina de café automática ideal para quem valoriza sabor e sofisticação no dia a dia. Com moagem na hora e pressão de 15 bares, entrega cafés personalizáveis, saborosos, aromáticos e com crema perfeita e aveludada. Desenvolvi",
+   "destaques": [
+    "Design super compacto: com apenas 15 cm de largura, ocupa menos espaço sem abrir mão de sofisticação e performance",
+    "Multibebidas para todos os momentos: prepare espresso, lungo, cappuccino, cold brew, café filtrado e até água quente para chá",
+    "Controle intuitivo e personalizado: ajuste intensidade, tamanho e temperatura com facilidade para criar seus cafés como numa cafeteria",
+    "Moagem ajustável: escolha entre 5 níveis de moagem para garantir a extração ideal em cada tipo de preparo"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1,8L (reservatório)"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Garantia",
+     "2 anos (15 anos de assistência técnica)"
+    ],
+    [
+     "Potência (Watts)",
+     "1490W"
+    ],
+    [
+     "Largura (cm)",
+     "15"
+    ],
+    [
+     "Altura (cm)",
+     "36"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1003",
+   "nome": "Panela Rochedo Zen Lovers Off White 18cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/panela-rochedo-zen-lovers-off-white-18cm-5861037812/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fpanela-rochedo-zen-lovers-off-white-18cm-5861037812%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184831/7702073029737_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184832/7702073029737_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184833/7702073029737_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184834/7702073029737_4.jpg"
+   ],
+   "resumo": "Prepare diferentes receitas do dia a dia com a Panela Rochedo Zen Lovers 18 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno para a ",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1,92L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "870",
+   "nome": "Panela de Pressão Rochedo Segura Fechamento Externo 4,5 Litros Stone Pro",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/-panela-de-pressao-rochedo-segura-fechamento-externo-45-litros-stone-pro-5861035623-p/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2F-panela-de-pressao-rochedo-segura-fechamento-externo-45-litros-stone-pro-5861035623-p%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/178645/7702073031679_01.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/178646/7702073031679_02.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/178647/7702073031679_03.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/178648/7702073031679_04.jpg"
+   ],
+   "resumo": "A Panela de Pressão Rochedo Segura de Fechamento Externo une segurança, praticidade e performance. Com 5 sistemas de segurança e fechamento externo, oferece tranquilidade no preparo. Possui tecnologia Turbo para um cozimento mais rápido, capacidade de 4,5L e c",
+   "destaques": [
+    "Mais segurança e rapidez na sua cozinha"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "4,5l"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Antiaderente"
+    ],
+    [
+     "Cor",
+     "Preto"
+    ],
+    [
+     "Garantia",
+     "Corpo: 10 anos / Tampa: 2 anos"
+    ],
+    [
+     "Base do Produto",
+     "Limpa Fácil"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
    "id": "929",
    "nome": "Panela de Pressão Tefal Unique 6L Inox Fechamento Externo Versátil 2 em 1",
    "marca": "Tefal",
-   "categoria": "Tefal",
+   "categoria": "Cozinha",
    "url": "https://www.arno.com.br/panela-de-pressao-tefal-unique-6l-inox-fechamento-externo-versatil-2-em-1-7114000728/p",
    "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fpanela-de-pressao-tefal-unique-6l-inox-fechamento-externo-versatil-2-em-1-7114000728%2Fp",
    "imagens": [

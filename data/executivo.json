@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-14T00:53:40.594252-03:00",
- "data": "13/12/2026",
- "hora": "00:53",
+ "gerado_em": "2026-12-14T08:07:04.863680-03:00",
+ "data": "14/12/2026",
+ "hora": "08:07",
  "kpis": {
   "seguidores": 2378,
-  "seguidores_semana": 3,
-  "views_semana": 6891,
+  "seguidores_semana": 22,
+  "views_semana": 6616,
   "videos_semana": 7,
   "cliques_7d": 135,
   "cliques_dia": 19.3,
@@ -18,42 +18,42 @@
    "rede": "TikTok",
    "seguidores": 2085,
    "semana": -1,
-   "views": 609,
+   "views": 604,
    "cliques": 0
   },
   {
    "rede": "Instagram",
    "seguidores": 227,
-   "semana": 3,
-   "views": 1114,
+   "semana": 4,
+   "views": 1240,
    "cliques": 9
   },
   {
    "rede": "YouTube",
    "seguidores": 35,
-   "semana": 0,
-   "views": 5168,
+   "semana": 18,
+   "views": 4772,
    "cliques": 0
   },
   {
    "rede": "Pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 502,
+   "views": 527,
    "cliques": 1
   },
   {
    "rede": "Threads",
    "seguidores": 13,
    "semana": 1,
-   "views": 1520,
+   "views": 1521,
    "cliques": 37
   },
   {
    "rede": "Facebook",
    "seguidores": 15,
    "semana": null,
-   "views": 5686,
+   "views": 6323,
    "cliques": 77
   },
   {
@@ -61,7 +61,7 @@
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 1
+   "cliques": 7
   }
  ],
  "cliques_outros": 11,
@@ -82,17 +82,17 @@
    "periodo": "09/11 a 14/12/2026"
   },
   "awin": {
-   "cliques_hoje": 0,
-   "cliques_7d": 8,
-   "cliques_30d": 79,
+   "cliques_hoje": 6,
+   "cliques_7d": 14,
+   "cliques_30d": 85,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-14T00:53-03:00",
+   "atualizado": "2026-12-14T08:07-03:00",
    "arno": {
-    "cliques_hoje": 0,
-    "cliques_7d": 1,
-    "cliques_30d": 1,
+    "cliques_hoje": 6,
+    "cliques_7d": 7,
+    "cliques_30d": 7,
     "vendas_30d": 0,
     "comissao_30d": 0
    }
@@ -102,35 +102,36 @@
   {
    "nome": "Máquina de pão",
    "data": "11/12",
-   "tiktok": 103,
-   "instagram": 387,
-   "youtube": 1029,
-   "total": 1519
+   "tiktok": 105,
+   "instagram": 390,
+   "youtube": 1052,
+   "total": 1547
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
    "tiktok": 86,
    "instagram": 142,
-   "youtube": 1212,
-   "total": 1440
+   "youtube": 1253,
+   "total": 1481
   },
   {
-   "nome": "Porta-temperos",
-   "data": "09/12",
-   "tiktok": 77,
-   "instagram": 123,
-   "youtube": 1120,
-   "total": 1320
+   "nome": "Filtro de torneira",
+   "data": "13/12",
+   "tiktok": 64,
+   "instagram": 140,
+   "youtube": 1011,
+   "total": 1215
   }
  ],
  "resumo": {
-  "destaque": "Máquina de pão lidera com 386 views no IG; o pior foi o caminho de mesa de Natal, 51 no IG e 65 no TikTok.",
+  "destaque": "Máquina de pão lidera: 390 views no IG e 1.051 no YouTube; o filtro de torneira foi o mais fraco no TikTok, 64.",
   "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; envie planilha TikTok Shop nova.",
-  "acao": "Hoje a pastilha de máquina de lavar abre com o tambor limpo no 1º segundo e pede só uma ação: salvar."
+  "acao": "Hoje o protetor de colchão abre com a cama pronta no 1º segundo e pede só uma ação: salvar."
  },
  "proximos": [
   "14/12 10:00 protetor de colchão (YT)",
-  "14/12 11:00 protetor de colchão (IG, Pinterest, Threads, Facebook)"
+  "14/12 11:00 protetor de colchão (IG, Pinterest, Threads, Facebook)",
+  "14/12 12:00 carrossel: 5 achados de cozinha (IG)"
  ]
 }

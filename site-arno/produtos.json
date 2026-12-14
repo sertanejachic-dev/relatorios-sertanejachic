@@ -1,11 +1,105 @@
 {
- "atualizado": "2026-12-13T23:43-03:00",
+ "atualizado": "2026-12-13T23:44-03:00",
  "colecoes": [
   "249"
  ],
  "no_ar": 43,
  "fora_por_esgotado": 6,
  "produtos": [
+  {
+   "id": "1033",
+   "nome": "Filtro 3 em 1 Hepa Allergy+ para Mini Purificador de Ar Arno",
+   "marca": "Arno",
+   "categoria": "Acessórios",
+   "url": "https://www.arno.com.br/filtro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffiltro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185941/3121040098417_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185942/3121040098417_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/185943/3121040098417_3.jpg"
+   ],
+   "resumo": "Filtro HEPA Allergy+, Filtro HEPA, Filtro para purificador de ar, Filtro de reposição, Filtro de carvão ativado, Filtragem de partículas finas, Filtragem de alérgenos, Redução de odores, Purificação do ar, Qualidade do ar, Ar mais puro, Retenção de partículas,",
+   "destaques": [
+    "Sistema de filtragem em 3 etapas: pré-filtro, filtro Allergy+ e filtro de carvão ativado",
+    "Pré-filtro: ajuda a reter pelos de animais e poeira",
+    "Filtro Allergy+: captura partículas finas (PM2.5), vírus e pólen",
+    "Filtro de carvão ativado: atua sobre fumaça, odores e formaldeído"
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "957",
+   "nome": "Kit de Acessórios de Reposição para Limpadora X-CLEAN 7",
+   "marca": "Arno",
+   "categoria": "Acessórios",
+   "url": "https://www.arno.com.br/kit-de-acessorios-de-reposicao-para-limpadora-x-clean-7/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-acessorios-de-reposicao-para-limpadora-x-clean-7%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183111/3221616163300_01.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183112/3221616163300_02.png",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183113/3221616163300_03.png"
+   ],
+   "resumo": "Mantenha o desempenho do seu X-CLEAN 7 com o Kit de Reposição completo. Inclui 2 rolos e 2 filtros para uma limpeza eficiente e duradoura.",
+   "destaques": [
+    "Otimize o desempenho e a durabilidade do seu X-CLEAN 7 com o kit de reposição completo.",
+    "Melhore a eficiência da limpeza com rolos e filtros projetados para máxima performance.",
+    "Rolos de microfibra laváveis para diferentes tipos de piso.",
+    "Filtros de partículas finas que protegem o motor e garantem filtragem eficiente da poeira."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "12 meses"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "999",
+   "nome": "Tábua 2 em 1 Arno para Passar e Vaporizar Roupas Compacta e Fácil de Guardar",
+   "marca": "Arno",
+   "categoria": "Acessórios",
+   "url": "https://www.arno.com.br/tabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ftabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184734/3121040098400_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184735/3121040098400_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184736/3121040098400_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184737/3121040098400_4.jpg"
+   ],
+   "resumo": "Praticidade e versatilidade em um único produto. A Tábua 2 em 1 para Vaporizar e Passar Roupas pode ser usada na posição vertical para vaporizar facilmente ou horizontal para passar com eficiência. Leve, compacta e fácil de guardar, é ideal para otimizar espaç",
+   "destaques": [
+    "Solução 2 em 1 para vaporizar e passar roupas com praticidade e eficiência.",
+    "Uso em duas posições: vertical para vaporizar e horizontal para passar.",
+    "Base rígida, lisa e espessa para melhores resultados e proteção contra calor e vapor.",
+    "Design funcional com gancho para porta, suporte para cabides e presilhas para calças."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Cor",
+     "Preto"
+    ],
+    [
+     "Garantia",
+     "12 meses"
+    ]
+   ],
+   "disponivel": true
+  },
   {
    "id": "967",
    "nome": "Aspirador de Pó Sem Fio Arno X-FORCE FLEX 10.80 XF10 Bivolt",
@@ -143,33 +237,6 @@
    "disponivel": true
   },
   {
-   "id": "1033",
-   "nome": "Filtro 3 em 1 Hepa Allergy+ para Mini Purificador de Ar Arno",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/filtro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ffiltro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185941/3121040098417_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185942/3121040098417_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185943/3121040098417_3.jpg"
-   ],
-   "resumo": "Filtro HEPA Allergy+, Filtro HEPA, Filtro para purificador de ar, Filtro de reposição, Filtro de carvão ativado, Filtragem de partículas finas, Filtragem de alérgenos, Redução de odores, Purificação do ar, Qualidade do ar, Ar mais puro, Retenção de partículas,",
-   "destaques": [
-    "Sistema de filtragem em 3 etapas: pré-filtro, filtro Allergy+ e filtro de carvão ativado",
-    "Pré-filtro: ajuda a reter pelos de animais e poeira",
-    "Filtro Allergy+: captura partículas finas (PM2.5), vírus e pólen",
-    "Filtro de carvão ativado: atua sobre fumaça, odores e formaldeído"
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "993",
    "nome": "Fritadeira sem óleo Air Fryer Arno Easy Fry Digital 6L AFE6",
    "marca": "Arno",
@@ -291,37 +358,6 @@
     [
      "Altura (cm)",
      "17,5"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "957",
-   "nome": "Kit de Acessórios de Reposição para Limpadora X-CLEAN 7",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/kit-de-acessorios-de-reposicao-para-limpadora-x-clean-7/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fkit-de-acessorios-de-reposicao-para-limpadora-x-clean-7%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183111/3221616163300_01.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183112/3221616163300_02.png",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183113/3221616163300_03.png"
-   ],
-   "resumo": "Mantenha o desempenho do seu X-CLEAN 7 com o Kit de Reposição completo. Inclui 2 rolos e 2 filtros para uma limpeza eficiente e duradoura.",
-   "destaques": [
-    "Otimize o desempenho e a durabilidade do seu X-CLEAN 7 com o kit de reposição completo.",
-    "Melhore a eficiência da limpeza com rolos e filtros projetados para máxima performance.",
-    "Rolos de microfibra laváveis para diferentes tipos de piso.",
-    "Filtros de partículas finas que protegem o motor e garantem filtragem eficiente da poeira."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "12 meses"
-    ],
-    [
-     "Garantia",
-     "12 meses"
     ]
    ],
    "disponivel": true
@@ -495,400 +531,6 @@
     [
      "Número de Velocidades",
      "2 velocidades"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "999",
-   "nome": "Tábua 2 em 1 Arno para Passar e Vaporizar Roupas Compacta e Fácil de Guardar",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/tabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Ftabua-2-em-1-arno-para-passar-e-vaporizar-roupas-compacta-e-facil-de-guardar-1830009840%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184734/3121040098400_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184735/3121040098400_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184736/3121040098400_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184737/3121040098400_4.jpg"
-   ],
-   "resumo": "Praticidade e versatilidade em um único produto. A Tábua 2 em 1 para Vaporizar e Passar Roupas pode ser usada na posição vertical para vaporizar facilmente ou horizontal para passar com eficiência. Leve, compacta e fácil de guardar, é ideal para otimizar espaç",
-   "destaques": [
-    "Solução 2 em 1 para vaporizar e passar roupas com praticidade e eficiência.",
-    "Uso em duas posições: vertical para vaporizar e horizontal para passar.",
-    "Base rígida, lisa e espessa para melhores resultados e proteção contra calor e vapor.",
-    "Design funcional com gancho para porta, suporte para cabides e presilhas para calças."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Cor",
-     "Preto"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "629",
-   "nome": "Ventilador Arno X-treme 9 2 em 1 40cm VE9M",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/ventilador-arno-x-treme-9-2-em-1-40cm-ve9m-2720017493_pai/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-x-treme-9-2-em-1-40cm-ve9m-2720017493_pai%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/166871/7895500762991_0.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/166898/7895500762991_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/166925/7895500762991_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/166952/7895500762991_3.jpg"
-   ],
-   "resumo": "O Ventilador de Coluna 40cm Arno X-TREME 9 2 em 1, pode ser utilizado como mesa ou coluna, possui um longo alcance de ar de até 12m, suas 9 pás e potência de 160W garantem ótima performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, t",
-   "destaques": [],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Polipropileno (PP)"
-    ],
-    [
-     "Cor",
-     "Preto e Azul Escuro"
-    ],
-    [
-     "Potência (Watts)",
-     "160W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "4,07 kW/h*/mês"
-    ],
-    [
-     "Número de Velocidades",
-     "3 Velocidades (1- Sono Tranquilo, 2- Eco e 3- Potência Extrema)"
-    ],
-    [
-     "Velocidade de Rotação Máxima (rpm)",
-     "3 velocidades (1- Sono Tranquilo, 2- Eco e 3- Potência Extrema)"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "596",
-   "nome": "Ventilador Arno X-treme 9 Mesa 40cm VE90",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/ventilador-arno-x-treme-9-mesa-40cm-ve90-2720017485/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-x-treme-9-mesa-40cm-ve90-2720017485%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/175565/7895500762953_0.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/175566/7895500762953_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/175567/7895500762953_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/175568/7895500762953_3.jpg"
-   ],
-   "resumo": "O Ventilador de Mesa 40cm Arno X-TREME 9, possui um longo alcance de ar de até 12m, suas 9 pás e potência de 160W garantem ótima performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de s",
-   "destaques": [
-    "Alcance de até 12 metros, distribuindo o ar para refrescar todo o ambiente.",
-    "Tecnologia XTREME exclusiva, oferecendo potência extrema e mais conforto sonoro.",
-    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
-    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Polipropileno (PP)"
-    ],
-    [
-     "Cor",
-     "Preto e Azul Escuro"
-    ],
-    [
-     "Potência (Watts)",
-     "160W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "4,5 kW/h*/mês"
-    ],
-    [
-     "Número de Velocidades",
-     "3 Velocidades"
-    ],
-    [
-     "Vazão",
-     "1,35 m3/s"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "982",
-   "nome": "Ventilador Torre Arno Eole Essential Preto,  NEO1",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/ventilador-torre-arno-eole-essential-preto---neo1-2720019291/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-torre-arno-eole-essential-preto---neo1-2720019291%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184120/7895500768597_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184121/7895500768597_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184122/7895500768597_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184123/7895500768597_4.jpg"
-   ],
-   "resumo": "O Ventilador de Torre Arno Eole Essential oferece ventilação prática e silenciosa para o dia a dia. Conta com oscilação de 90°, 6 modos de uso e design moderno, se integra perfeitamente à decoração.",
-   "destaques": [
-    "Oscilação de 90°, que proporciona melhor distribuição do ar pelo ambiente, aumentando a eficiência da ventilação no dia a dia.",
-    "Conta com 6 modos de uso, sendo 3 com oscilação e 3 sem oscilação, permitindo ajustar o funcionamento conforme a necessidade.",
-    "Funcionamento silencioso, com 46 dB(A), ideal para ambientes como quartos e salas, garantindo mais conforto.",
-    "Design moderno, que combina com diferentes ambientes e estilos de decoração."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "45W"
-    ],
-    [
-     "Comp. Cabo (cm)",
-     "160cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "984",
-   "nome": "Ventilador de Coluna 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE52",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/ventilador-de-coluna-50cm-arno-xtreme-maxx-6-pas-160w-ve52-2720019547/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-coluna-50cm-arno-xtreme-maxx-6-pas-160w-ve52-2720019547%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184400/7895500769723_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184401/7895500769723_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184402/7895500769723_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184403/7895500769723_4.jpg"
-   ],
-   "resumo": "O Ventilador de Mesa 50cm Arno Xtreme Maxx, possui alta vazão de ar, com 6 pás e potência de 160W garantem alta performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de sono.",
-   "destaques": [
-    "Grande vazão de ar, distribuindo o ar para refrescar todo o ambiente, com 50 cm diâmetro",
-    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
-    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo.",
-    "Design moderno que combina com todos os ambientes, muito robusto e não trepida."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Cor",
-     "Preto e Azul Escuro"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "160W"
-    ],
-    [
-     "Comp. Cabo (cm)",
-     "145cm"
-    ],
-    [
-     "Diâmetro (em cm)",
-     "50cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "986",
-   "nome": "Ventilador de Mesa 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE50",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/ventilador-de-mesa-50cm-arno-xtreme-maxx-6-pas-160w-ve50-2720019538/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-mesa-50cm-arno-xtreme-maxx-6-pas-160w-ve50-2720019538%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184373/7895500769686_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184374/7895500769686_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184375/7895500769686_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184376/7895500769686_4.jpg"
-   ],
-   "resumo": "O Ventilador de Mesa 50cm Arno Xtreme Maxx, possui alta vazão de ar, com 6 pás e potência de 160W garantem alta performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de sono.",
-   "destaques": [
-    "Grande vazão de ar, distribuindo o ar para refrescar todo o ambiente, com 50 cm diâmetro",
-    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
-    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo.",
-    "Design moderno que combina com todos os ambientes, muito robusto e não trepida."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Cor",
-     "Preto e Azul Escuro"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "160W"
-    ],
-    [
-     "Comp. Cabo (cm)",
-     "145cm"
-    ],
-    [
-     "Diâmetro (em cm)",
-     "50cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "985",
-   "nome": "Ventilador de Parede 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE51",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/ventilador-de-parede-50cm-arno-xtreme-maxx-6-pas-160w-ve51-2720019543/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-parede-50cm-arno-xtreme-maxx-6-pas-160w-ve51-2720019543%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184382/7895500769709_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184383/7895500769709_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184384/7895500769709_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184385/7895500769709_4.jpg"
-   ],
-   "resumo": "O Ventilador de Mesa 50cm Arno Xtreme Maxx, possui alta vazão de ar, com 6 pás e potência de 160W garantem alta performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de sono.",
-   "destaques": [
-    "Grande vazão de ar, distribuindo o ar para refrescar todo o ambiente, com 50 cm diâmetro",
-    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
-    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo.",
-    "Design moderno que combina com todos os ambientes, muito robusto e não trepida."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Cor",
-     "Preto e Azul Escuro"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "160W"
-    ],
-    [
-     "Comp. Cabo (cm)",
-     "145cm"
-    ],
-    [
-     "Diâmetro (em cm)",
-     "50cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "991",
-   "nome": "Ventilador de Teto Arno Ultimate LED Bivolt Prata 3 Pás transparentes com Controle VL02",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/ventilador-de-teto-arno-ultimate-led-bivolt-prata-3-pas-transparentes-com-controle-vl02-2720019385/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-teto-arno-ultimate-led-bivolt-prata-3-pas-transparentes-com-controle-vl02-2720019385%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184589/7895500768931_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184590/7895500768931_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184591/7895500768931_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184592/7895500768931_4.jpg"
-   ],
-   "resumo": "O Arno Ultimate LED Bivolt Prata com pás transparentes une conforto, design e eficiência. LED integrado em 3 temperaturas de cor, 2 níveis de ajuste de intensidade e até 2000 lúmens com 20.000 horas de durabilidade. 2x mais silencioso* (29Db(A)), refresca área",
-   "destaques": [
-    "Alcance de vento para áreas de até 25 m²: refresca ambientes grandes de forma eficiente, proporcionando maior conforto térmico.",
-    "Instalação prática e segura, com apenas 2 fios: facilita a montagem, economizando tempo e esforço.",
-    "Ideal para cada momento do seu dia"
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "55W"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "923",
-   "nome": "Ventilador de Torre Arno Eole Ultra NEO3",
-   "marca": "Arno",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/ventilador-de-torre-arno-eole-ultra-neo3-1830009725/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-torre-arno-eole-ultra-neo3-1830009725%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183393/3121040097250_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183394/3121040097250_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183395/3121040097250_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/183396/3121040097250_4.jpg"
-   ],
-   "resumo": "O Ventilador de Torre Arno Eole Ultra combina frescor intenso e silencioso, com até 6 m de alcance de vento. Seu design moderno que integra ao ambiente, também possui painel touch. Controle remoto incluso, oferece 3 níveis de velocidade, conta com 2 modos excl",
-   "destaques": [
-    "Alcance de vento de até 6m* para ventilar todo o ambiente.",
-    "Design elegante que se adapta a qualquer ambiente, com painel touch intuitivo.",
-    "Oscilação de 60 graus para direcionamento preciso do vento.",
-    "3 velocidades para proporcionar o nível ideal de refrescância conforme suas necessidades."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Cor",
-     "Branco"
-    ],
-    [
-     "Garantia",
-     "24 meses para defeitos de fabricação"
-    ],
-    [
-     "Número de Velocidades",
-     "3 velocidades"
-    ],
-    [
-     "Comp. Cabo (cm)",
-     "180 cm"
-    ],
-    [
-     "Largura (cm)",
-     "30"
     ]
    ],
    "disponivel": true
@@ -1158,6 +800,364 @@
     [
      "Consumo (kW/h*/mês)",
      "1,236 kW/h (127V) | 1,19 kW/h (220V)"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "629",
+   "nome": "Ventilador Arno X-treme 9 2 em 1 40cm VE9M",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-arno-x-treme-9-2-em-1-40cm-ve9m-2720017493_pai/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-x-treme-9-2-em-1-40cm-ve9m-2720017493_pai%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/166871/7895500762991_0.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/166898/7895500762991_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/166925/7895500762991_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/166952/7895500762991_3.jpg"
+   ],
+   "resumo": "O Ventilador de Coluna 40cm Arno X-TREME 9 2 em 1, pode ser utilizado como mesa ou coluna, possui um longo alcance de ar de até 12m, suas 9 pás e potência de 160W garantem ótima performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, t",
+   "destaques": [],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Polipropileno (PP)"
+    ],
+    [
+     "Cor",
+     "Preto e Azul Escuro"
+    ],
+    [
+     "Potência (Watts)",
+     "160W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "4,07 kW/h*/mês"
+    ],
+    [
+     "Número de Velocidades",
+     "3 Velocidades (1- Sono Tranquilo, 2- Eco e 3- Potência Extrema)"
+    ],
+    [
+     "Velocidade de Rotação Máxima (rpm)",
+     "3 velocidades (1- Sono Tranquilo, 2- Eco e 3- Potência Extrema)"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "596",
+   "nome": "Ventilador Arno X-treme 9 Mesa 40cm VE90",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-arno-x-treme-9-mesa-40cm-ve90-2720017485/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-x-treme-9-mesa-40cm-ve90-2720017485%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/175565/7895500762953_0.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/175566/7895500762953_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/175567/7895500762953_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/175568/7895500762953_3.jpg"
+   ],
+   "resumo": "O Ventilador de Mesa 40cm Arno X-TREME 9, possui um longo alcance de ar de até 12m, suas 9 pás e potência de 160W garantem ótima performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de s",
+   "destaques": [
+    "Alcance de até 12 metros, distribuindo o ar para refrescar todo o ambiente.",
+    "Tecnologia XTREME exclusiva, oferecendo potência extrema e mais conforto sonoro.",
+    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
+    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Polipropileno (PP)"
+    ],
+    [
+     "Cor",
+     "Preto e Azul Escuro"
+    ],
+    [
+     "Potência (Watts)",
+     "160W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "4,5 kW/h*/mês"
+    ],
+    [
+     "Número de Velocidades",
+     "3 Velocidades"
+    ],
+    [
+     "Vazão",
+     "1,35 m3/s"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "982",
+   "nome": "Ventilador Torre Arno Eole Essential Preto,  NEO1",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-torre-arno-eole-essential-preto---neo1-2720019291/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-torre-arno-eole-essential-preto---neo1-2720019291%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184120/7895500768597_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184121/7895500768597_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184122/7895500768597_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184123/7895500768597_4.jpg"
+   ],
+   "resumo": "O Ventilador de Torre Arno Eole Essential oferece ventilação prática e silenciosa para o dia a dia. Conta com oscilação de 90°, 6 modos de uso e design moderno, se integra perfeitamente à decoração.",
+   "destaques": [
+    "Oscilação de 90°, que proporciona melhor distribuição do ar pelo ambiente, aumentando a eficiência da ventilação no dia a dia.",
+    "Conta com 6 modos de uso, sendo 3 com oscilação e 3 sem oscilação, permitindo ajustar o funcionamento conforme a necessidade.",
+    "Funcionamento silencioso, com 46 dB(A), ideal para ambientes como quartos e salas, garantindo mais conforto.",
+    "Design moderno, que combina com diferentes ambientes e estilos de decoração."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "45W"
+    ],
+    [
+     "Comp. Cabo (cm)",
+     "160cm"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "984",
+   "nome": "Ventilador de Coluna 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE52",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-de-coluna-50cm-arno-xtreme-maxx-6-pas-160w-ve52-2720019547/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-coluna-50cm-arno-xtreme-maxx-6-pas-160w-ve52-2720019547%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184400/7895500769723_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184401/7895500769723_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184402/7895500769723_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184403/7895500769723_4.jpg"
+   ],
+   "resumo": "O Ventilador de Mesa 50cm Arno Xtreme Maxx, possui alta vazão de ar, com 6 pás e potência de 160W garantem alta performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de sono.",
+   "destaques": [
+    "Grande vazão de ar, distribuindo o ar para refrescar todo o ambiente, com 50 cm diâmetro",
+    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
+    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo.",
+    "Design moderno que combina com todos os ambientes, muito robusto e não trepida."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Cor",
+     "Preto e Azul Escuro"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "160W"
+    ],
+    [
+     "Comp. Cabo (cm)",
+     "145cm"
+    ],
+    [
+     "Diâmetro (em cm)",
+     "50cm"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "986",
+   "nome": "Ventilador de Mesa 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE50",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-de-mesa-50cm-arno-xtreme-maxx-6-pas-160w-ve50-2720019538/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-mesa-50cm-arno-xtreme-maxx-6-pas-160w-ve50-2720019538%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184373/7895500769686_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184374/7895500769686_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184375/7895500769686_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184376/7895500769686_4.jpg"
+   ],
+   "resumo": "O Ventilador de Mesa 50cm Arno Xtreme Maxx, possui alta vazão de ar, com 6 pás e potência de 160W garantem alta performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de sono.",
+   "destaques": [
+    "Grande vazão de ar, distribuindo o ar para refrescar todo o ambiente, com 50 cm diâmetro",
+    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
+    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo.",
+    "Design moderno que combina com todos os ambientes, muito robusto e não trepida."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Cor",
+     "Preto e Azul Escuro"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "160W"
+    ],
+    [
+     "Comp. Cabo (cm)",
+     "145cm"
+    ],
+    [
+     "Diâmetro (em cm)",
+     "50cm"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "985",
+   "nome": "Ventilador de Parede 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE51",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-de-parede-50cm-arno-xtreme-maxx-6-pas-160w-ve51-2720019543/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-parede-50cm-arno-xtreme-maxx-6-pas-160w-ve51-2720019543%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184382/7895500769709_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184383/7895500769709_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184384/7895500769709_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184385/7895500769709_4.jpg"
+   ],
+   "resumo": "O Ventilador de Mesa 50cm Arno Xtreme Maxx, possui alta vazão de ar, com 6 pás e potência de 160W garantem alta performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de sono.",
+   "destaques": [
+    "Grande vazão de ar, distribuindo o ar para refrescar todo o ambiente, com 50 cm diâmetro",
+    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
+    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo.",
+    "Design moderno que combina com todos os ambientes, muito robusto e não trepida."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Cor",
+     "Preto e Azul Escuro"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "160W"
+    ],
+    [
+     "Comp. Cabo (cm)",
+     "145cm"
+    ],
+    [
+     "Diâmetro (em cm)",
+     "50cm"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "991",
+   "nome": "Ventilador de Teto Arno Ultimate LED Bivolt Prata 3 Pás transparentes com Controle VL02",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-de-teto-arno-ultimate-led-bivolt-prata-3-pas-transparentes-com-controle-vl02-2720019385/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-teto-arno-ultimate-led-bivolt-prata-3-pas-transparentes-com-controle-vl02-2720019385%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184589/7895500768931_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184590/7895500768931_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184591/7895500768931_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184592/7895500768931_4.jpg"
+   ],
+   "resumo": "O Arno Ultimate LED Bivolt Prata com pás transparentes une conforto, design e eficiência. LED integrado em 3 temperaturas de cor, 2 níveis de ajuste de intensidade e até 2000 lúmens com 20.000 horas de durabilidade. 2x mais silencioso* (29Db(A)), refresca área",
+   "destaques": [
+    "Alcance de vento para áreas de até 25 m²: refresca ambientes grandes de forma eficiente, proporcionando maior conforto térmico.",
+    "Instalação prática e segura, com apenas 2 fios: facilita a montagem, economizando tempo e esforço.",
+    "Ideal para cada momento do seu dia"
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "55W"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "923",
+   "nome": "Ventilador de Torre Arno Eole Ultra NEO3",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-de-torre-arno-eole-ultra-neo3-1830009725/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-torre-arno-eole-ultra-neo3-1830009725%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183393/3121040097250_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183394/3121040097250_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183395/3121040097250_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/183396/3121040097250_4.jpg"
+   ],
+   "resumo": "O Ventilador de Torre Arno Eole Ultra combina frescor intenso e silencioso, com até 6 m de alcance de vento. Seu design moderno que integra ao ambiente, também possui painel touch. Controle remoto incluso, oferece 3 níveis de velocidade, conta com 2 modos excl",
+   "destaques": [
+    "Alcance de vento de até 6m* para ventilar todo o ambiente.",
+    "Design elegante que se adapta a qualquer ambiente, com painel touch intuitivo.",
+    "Oscilação de 60 graus para direcionamento preciso do vento.",
+    "3 velocidades para proporcionar o nível ideal de refrescância conforme suas necessidades."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Cor",
+     "Branco"
+    ],
+    [
+     "Garantia",
+     "24 meses para defeitos de fabricação"
+    ],
+    [
+     "Número de Velocidades",
+     "3 velocidades"
+    ],
+    [
+     "Comp. Cabo (cm)",
+     "180 cm"
+    ],
+    [
+     "Largura (cm)",
+     "30"
     ]
    ],
    "disponivel": true

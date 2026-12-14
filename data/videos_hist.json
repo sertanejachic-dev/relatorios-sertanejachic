@@ -4,265 +4,379 @@
   "data": "07/11",
   "tiktok": 830,
   "instagram": 180,
-  "youtube": null
+  "youtube": null,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Vasos decorativos",
   "data": "08/11",
   "tiktok": 125,
   "instagram": 13,
-  "youtube": null
+  "youtube": null,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Espremedor de alho",
   "data": "09/11",
   "tiktok": null,
   "instagram": 169,
-  "youtube": null
+  "youtube": null,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Cortina",
   "data": "12/11",
   "tiktok": null,
   "instagram": 4,
-  "youtube": null
+  "youtube": null,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Conjunto de panelas",
   "data": "13/11",
   "tiktok": 82,
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Utensílio de cozinha",
   "data": "14/11",
   "tiktok": null,
   "instagram": 24,
-  "youtube": null
+  "youtube": null,
+  "facebook": null,
+  "threads": 2,
+  "pinterest": null
  },
  {
   "nome": "Removedor de ferrugem",
   "data": "16/11",
   "tiktok": 91,
   "instagram": 7,
-  "youtube": 68
+  "youtube": 68,
+  "facebook": null,
+  "threads": 2,
+  "pinterest": null
  },
  {
   "nome": "Rodinho de pia",
   "data": "18/11",
   "tiktok": 80,
   "instagram": 6,
-  "youtube": 577
+  "youtube": 577,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Bolas natalinas",
   "data": "18/11",
   "tiktok": 107,
   "instagram": 124,
-  "youtube": 1141
+  "youtube": 1141,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Protetor de colchão",
   "data": "20/11",
   "tiktok": 108,
   "instagram": 16,
-  "youtube": 1265
+  "youtube": 1265,
+  "facebook": null,
+  "threads": 0,
+  "pinterest": null
  },
  {
   "nome": "Panelas antiaderentes",
   "data": "21/11",
   "tiktok": 67,
   "instagram": 9,
-  "youtube": 315
+  "youtube": 315,
+  "facebook": null,
+  "threads": 0,
+  "pinterest": null
  },
  {
   "nome": "Kit de potes",
   "data": "22/11",
   "tiktok": 74,
   "instagram": 25,
-  "youtube": 443
+  "youtube": 443,
+  "facebook": null,
+  "threads": 0,
+  "pinterest": null
  },
  {
   "nome": "Cortina de LED",
   "data": "23/11",
   "tiktok": 76,
   "instagram": 16,
-  "youtube": 1228
+  "youtube": 1228,
+  "facebook": null,
+  "threads": 0,
+  "pinterest": null
  },
  {
   "nome": "Luz de Natal",
   "data": "25/11",
   "tiktok": 61,
   "instagram": 10,
-  "youtube": null
+  "youtube": null,
+  "facebook": null,
+  "threads": 1,
+  "pinterest": null
  },
  {
   "nome": "Escova multiuso",
   "data": "26/11",
   "tiktok": 78,
   "instagram": 21,
-  "youtube": 1270
+  "youtube": 1270,
+  "facebook": null,
+  "threads": 1,
+  "pinterest": null
  },
  {
   "nome": "Porta-talheres",
   "data": "27/11",
   "tiktok": 112,
   "instagram": 129,
-  "youtube": 1373
+  "youtube": 1373,
+  "facebook": null,
+  "threads": 0,
+  "pinterest": null
  },
  {
   "nome": "Vaso âmbar",
   "data": "28/11",
   "tiktok": 72,
   "instagram": 209,
-  "youtube": 619
+  "youtube": 619,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Air fryer",
   "data": "29/11",
   "tiktok": 698,
   "instagram": 118,
-  "youtube": 287
+  "youtube": 287,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Garrafão",
   "data": "29/11",
   "tiktok": null,
   "instagram": 132,
-  "youtube": 1199
+  "youtube": 1199,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Guirlanda",
   "data": "30/11",
   "tiktok": 165,
   "instagram": 103,
-  "youtube": 1011
+  "youtube": 1011,
+  "facebook": null,
+  "threads": 2,
+  "pinterest": null
  },
  {
   "nome": "Abajur",
   "data": "01/12",
   "tiktok": 108,
   "instagram": 16,
-  "youtube": 85
+  "youtube": 85,
+  "facebook": null,
+  "threads": 2,
+  "pinterest": 18
  },
  {
   "nome": "Liquidificador",
   "data": "02/12",
   "tiktok": 82,
   "instagram": 12,
-  "youtube": 381
+  "youtube": 381,
+  "facebook": null,
+  "threads": 1,
+  "pinterest": 13
  },
  {
   "nome": "Mop giratório",
   "data": "03/12",
   "tiktok": 91,
   "instagram": 63,
-  "youtube": 1388
+  "youtube": 1388,
+  "facebook": null,
+  "threads": 7,
+  "pinterest": 7
  },
  {
   "nome": "Garrafão (2º)",
   "data": "04/12",
   "tiktok": 203,
   "instagram": 169,
-  "youtube": 963
+  "youtube": 963,
+  "facebook": null,
+  "threads": 8,
+  "pinterest": null
  },
  {
   "nome": "Kit organizador",
   "data": "04/12",
   "tiktok": 118,
   "instagram": 289,
-  "youtube": 1177
+  "youtube": 1177,
+  "facebook": null,
+  "threads": 11,
+  "pinterest": null
  },
  {
   "nome": "Kit de facas",
   "data": "05/12",
   "tiktok": 165,
   "instagram": 87,
-  "youtube": 1263
+  "youtube": 1263,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Protetor de colchão (2º)",
   "data": "05/12",
   "tiktok": 88,
   "instagram": 141,
-  "youtube": 980
+  "youtube": 980,
+  "facebook": null,
+  "threads": null,
+  "pinterest": null
  },
  {
   "nome": "Percarbonato",
   "data": "06/12",
   "tiktok": 181,
   "instagram": 169,
-  "youtube": 1325
+  "youtube": 1325,
+  "facebook": null,
+  "threads": 22,
+  "pinterest": null
  },
  {
   "nome": "Pote de geladeira",
   "data": "06/12",
   "tiktok": 86,
   "instagram": 175,
-  "youtube": 1022
+  "youtube": 1022,
+  "facebook": null,
+  "threads": 27,
+  "pinterest": null
  },
  {
   "nome": "Air fryer Elgin",
   "data": "07/12",
   "tiktok": 79,
   "instagram": 46,
-  "youtube": 232
+  "youtube": 232,
+  "facebook": null,
+  "threads": 4,
+  "pinterest": null
  },
  {
   "nome": "Tampa de micro-ondas",
   "data": "07/12",
   "tiktok": 66,
   "instagram": 29,
-  "youtube": 998
+  "youtube": 998,
+  "facebook": null,
+  "threads": 8,
+  "pinterest": null
  },
  {
   "nome": "Máquina de gelo",
   "data": "10/12",
   "tiktok": 108,
   "instagram": 126,
-  "youtube": 623
+  "youtube": 623,
+  "facebook": null,
+  "threads": 15,
+  "pinterest": null
  },
  {
   "nome": "Régua de tomadas",
   "data": "11/12",
   "tiktok": 86,
   "instagram": 142,
-  "youtube": 1265
+  "youtube": 1298,
+  "facebook": null,
+  "threads": 13,
+  "pinterest": null
  },
  {
   "nome": "Máquina de pão",
   "data": "11/12",
-  "tiktok": 105,
-  "instagram": 390,
-  "youtube": 1052
+  "tiktok": 107,
+  "instagram": 391,
+  "youtube": 1062,
+  "facebook": null,
+  "threads": 10,
+  "pinterest": null
  },
  {
   "nome": "Escova de ventilador",
   "data": "12/12",
-  "tiktok": 106,
+  "tiktok": 108,
   "instagram": 155,
-  "youtube": 561
+  "youtube": 600,
+  "facebook": null,
+  "threads": 7,
+  "pinterest": null
  },
  {
   "nome": "Air fryer Elgin",
   "data": "12/12",
-  "tiktok": 72,
-  "instagram": 134,
-  "youtube": 292
+  "tiktok": 73,
+  "instagram": 135,
+  "youtube": 292,
+  "facebook": null,
+  "threads": 2,
+  "pinterest": null
  },
  {
   "nome": "Pastilha de máquina de lavar",
   "data": "13/12",
-  "tiktok": 70,
-  "instagram": 153,
-  "youtube": 9
+  "tiktok": 73,
+  "instagram": 162,
+  "youtube": 20,
+  "facebook": null,
+  "threads": 0,
+  "pinterest": null
  },
  {
   "nome": "Filtro de torneira",
   "data": "13/12",
-  "tiktok": 69,
-  "instagram": 140,
-  "youtube": 1013
+  "tiktok": 72,
+  "instagram": 141,
+  "youtube": 1026,
+  "facebook": null,
+  "threads": 10,
+  "pinterest": null
  }
 ]

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-15T18:25:30.794862-03:00",
+ "gerado_em": "2026-12-15T20:31:32.167370-03:00",
  "data": "15/12/2026",
- "hora": "18:25",
+ "hora": "20:31",
  "kpis": {
-  "seguidores": 2381,
+  "seguidores": 2382,
   "seguidores_semana": 25,
   "views_semana": 6309,
   "videos_semana": 7,
-  "cliques_7d": 127,
-  "cliques_dia": 18.1,
+  "cliques_7d": 133,
+  "cliques_dia": 19.0,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -17,7 +17,7 @@
   {
    "rede": "TikTok",
    "chave": "tiktok",
-   "seguidores": 2085,
+   "seguidores": 2086,
    "semana": 0,
    "views": 616,
    "cliques": 0
@@ -44,7 +44,7 @@
    "seguidores": 15,
    "semana": null,
    "views": 6390,
-   "cliques": 66
+   "cliques": 72
   },
   {
    "rede": "Threads",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-15T18:25-03:00",
+   "atualizado": "2026-12-15T20:31-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 9,
@@ -144,7 +144,5 @@
   "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; envie planilha TikTok Shop nova.",
   "acao": "Agende 16/12 em diante (Metricool vazio) e refaça a capa de colchão: cama pronta no 1º segundo, pergunta A, B ou C."
  },
- "proximos": [
-  "15/12 18:30 escumadeira inox (IG, Facebook)"
- ]
+ "proximos": []
 }

@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-15T01:56:33Z",
+ "gerado_em": "2026-12-15T02:12:47Z",
  "seguidores": {
   "now": 13,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 1521,
-  "views_30d": 2307,
-  "curtidas_7d": 44,
-  "curtidas_30d": 44,
-  "respostas_7d": 6,
-  "respostas_30d": 6
+  "views_7d": 1565,
+  "views_30d": 2351,
+  "curtidas_7d": 50,
+  "curtidas_30d": 50,
+  "respostas_7d": 7,
+  "respostas_30d": 7
  },
  "serie": [
-  {
-   "data": "30/11",
-   "views": 40
-  },
   {
    "data": "01/12",
    "views": 6
@@ -69,48 +65,92 @@
   {
    "data": "13/12",
    "views": 130
+  },
+  {
+   "data": "14/12",
+   "views": 44
   }
  ],
  "ult7": {
-  "posts": 30,
-  "views": 1461,
-  "curtidas": 54,
-  "respostas": 6,
-  "reposts": 0,
-  "engajamento": 4.2
- },
- "ult30": {
-  "posts": 60,
-  "views": 1660,
-  "curtidas": 68,
+  "posts": 34,
+  "views": 1485,
+  "curtidas": 57,
   "respostas": 7,
-  "reposts": 0,
-  "engajamento": 4.6
- },
- "texto30": {
-  "posts": 23,
-  "views": 1095,
-  "curtidas": 44,
-  "respostas": 7,
-  "reposts": 0,
-  "engajamento": 4.7
- },
- "video30": {
-  "posts": 37,
-  "views": 565,
-  "curtidas": 24,
-  "respostas": 0,
   "reposts": 0,
   "engajamento": 4.4
  },
+ "ult30": {
+  "posts": 63,
+  "views": 1682,
+  "curtidas": 71,
+  "respostas": 8,
+  "reposts": 0,
+  "engajamento": 4.8
+ },
+ "texto30": {
+  "posts": 26,
+  "views": 1111,
+  "curtidas": 46,
+  "respostas": 8,
+  "reposts": 0,
+  "engajamento": 4.9
+ },
+ "video30": {
+  "posts": 37,
+  "views": 571,
+  "curtidas": 25,
+  "respostas": 0,
+  "reposts": 0,
+  "engajamento": 4.6
+ },
  "posts": [
+  {
+   "ts": "2026-12-14T19:03:04-03:00",
+   "data": "14/12",
+   "hora": "19:03",
+   "tipo": "Texto",
+   "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
+   "views": 1,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-14T13:38:54-03:00",
+   "data": "14/12",
+   "hora": "13:38",
+   "tipo": "Texto",
+   "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
+   "views": 10,
+   "curtidas": 1,
+   "respostas": 1
+  },
+  {
+   "ts": "2026-12-14T11:03:23-03:00",
+   "data": "14/12",
+   "hora": "11:03",
+   "tipo": "Vídeo",
+   "texto": "Protetor de colchão impermeável: tem elástico em toda a…",
+   "views": 3,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-14T09:42:56-03:00",
+   "data": "14/12",
+   "hora": "09:42",
+   "tipo": "Texto",
+   "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-13T19:04:34-03:00",
    "data": "13/12",
    "hora": "19:04",
    "tipo": "Texto",
    "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "respostas": 0
   },
@@ -120,7 +160,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Olha o que cabe na torneira da sua pia! Filtro para…",
-   "views": 10,
+   "views": 13,
    "curtidas": 1,
    "respostas": 0
   },
@@ -140,7 +180,7 @@
    "hora": "11:02",
    "tipo": "Vídeo",
    "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
-   "views": 0,
+   "views": 1,
    "curtidas": 1,
    "respostas": 0
   },
@@ -150,7 +190,7 @@
    "hora": "09:05",
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 90,
+   "views": 91,
    "curtidas": 1,
    "respostas": 0
   },
@@ -160,7 +200,7 @@
    "hora": "19:11",
    "tipo": "Texto",
    "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de…",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "respostas": 0
   },
@@ -170,7 +210,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Escova para limpar ventilador sem desmontar. A escova dobra…",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0
   },
@@ -250,7 +290,7 @@
    "hora": "09:27",
    "tipo": "Texto",
    "texto": "Sexta! Tem coisa que você deixa para arrumar no fim de…",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0
   },
@@ -693,16 +733,6 @@
    "views": 2,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-14T15:29:12-03:00",
-   "data": "14/11",
-   "hora": "15:29",
-   "tipo": "Vídeo",
-   "texto": "Design moderno, charme e praticidade para deixar suas…",
-   "views": 2,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -738,7 +768,7 @@
    "hora": "09:05",
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 90,
+   "views": 91,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -764,7 +794,7 @@
    "hora": "19:04",
    "tipo": "Texto",
    "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -774,12 +804,64 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-14T19:03:04-03:00",
+   "data": "14/12",
+   "hora": "19:03",
+   "tipo": "Texto",
+   "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
+   "views": 1,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg8ezoODLJR"
+  },
+  {
+   "ts": "2026-12-14T13:38:54-03:00",
+   "data": "14/12",
+   "hora": "13:38",
+   "tipo": "Texto",
+   "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
+   "views": 10,
+   "curtidas": 1,
+   "respostas": 1,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg75uEzDUxp"
+  },
+  {
+   "ts": "2026-12-14T11:03:23-03:00",
+   "data": "14/12",
+   "hora": "11:03",
+   "tipo": "Vídeo",
+   "texto": "Protetor de colchão impermeável: tem elástico em toda a…",
+   "views": 3,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg7n3_FBIqR"
+  },
+  {
+   "ts": "2026-12-14T09:42:56-03:00",
+   "data": "14/12",
+   "hora": "09:42",
+   "tipo": "Texto",
+   "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg7etu4jt2E"
+  },
+  {
    "ts": "2026-12-13T19:04:34-03:00",
    "data": "13/12",
    "hora": "19:04",
    "tipo": "Texto",
    "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -792,7 +874,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Olha o que cabe na torneira da sua pia! Filtro para…",
-   "views": 10,
+   "views": 13,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -818,7 +900,7 @@
    "hora": "11:02",
    "tipo": "Vídeo",
    "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
-   "views": 0,
+   "views": 1,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -831,7 +913,7 @@
    "hora": "09:05",
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 90,
+   "views": 91,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -844,7 +926,7 @@
    "hora": "19:11",
    "tipo": "Texto",
    "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de…",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -857,7 +939,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Escova para limpar ventilador sem desmontar. A escova dobra…",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -876,58 +958,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg2sNwVjr4c"
-  },
-  {
-   "ts": "2026-12-12T11:05:14-03:00",
-   "data": "12/12",
-   "hora": "11:05",
-   "tipo": "Vídeo",
-   "texto": "Air fryer Elgin Facilita Fry preta de 3,5 litros e 1.400 W,…",
-   "views": 2,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg2efrph_L0"
-  },
-  {
-   "ts": "2026-12-12T09:07:17-03:00",
-   "data": "12/12",
-   "hora": "09:07",
-   "tipo": "Texto",
-   "texto": "Sábado de faxina leve: coloca uma música, escolhe um cômodo…",
-   "views": 19,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg2RCojCM-K"
-  },
-  {
-   "ts": "2026-12-11T19:07:39-03:00",
-   "data": "11/12",
-   "hora": "19:07",
-   "tipo": "Texto",
-   "texto": "O Natal está chegando e a casa pede um toque de decoração.…",
-   "views": 4,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg0w8owjAj8"
-  },
-  {
-   "ts": "2026-12-11T17:04:28-03:00",
-   "data": "11/12",
-   "hora": "17:04",
-   "tipo": "Vídeo",
-   "texto": "Régua de tomadas com 5 tomadas, 4 entradas USB, 1 entrada…",
-   "views": 13,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg0iz2OS8AS"
   }
  ]
 }

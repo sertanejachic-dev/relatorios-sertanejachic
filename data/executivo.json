@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-14T22:56:51.811168-03:00",
+ "gerado_em": "2026-12-14T23:13:07.341855-03:00",
  "data": "14/12/2026",
- "hora": "22:56",
+ "hora": "23:13",
  "kpis": {
   "seguidores": 2379,
   "seguidores_semana": 22,
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 13,
    "semana": 1,
-   "views": 1521,
+   "views": 1565,
    "cliques": 40
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-14T22:56-03:00",
+   "atualizado": "2026-12-14T23:12-03:00",
    "arno": {
     "cliques_hoje": 8,
     "cliques_7d": 9,
@@ -134,9 +134,9 @@
    "instagram": 141,
    "youtube": 1026,
    "facebook": null,
-   "threads": 10,
+   "threads": 13,
    "pinterest": null,
-   "total": 1253
+   "total": 1256
   }
  ],
  "resumo": {

@@ -1,0 +1,35 @@
+name: Cliques para o app
+on:
+  schedule:
+    - cron: "5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: cliques-dados
+jobs:
+  salvar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler cliques do Worker
+        env:
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WORKER_SYNC_KEY: ${{ secrets.WORKER_SYNC_KEY }}
+        run: |
+          c7=$(curl -s -o c7.json -w "%{http_code}" -H "Authorization: Bearer $WORKER_SYNC_KEY" "$WORKER_URL/cliques?dias=7")
+          c30=$(curl -s -o c30.json -w "%{http_code}" -H "Authorization: Bearer $WORKER_SYNC_KEY" "$WORKER_URL/cliques?dias=30")
+          echo "HTTP $c7 / $c30"
+          if [ "$c7" != "200" ] || [ "$c30" != "200" ]; then echo "Falha ao ler cliques"; exit 1; fi
+          python3 - <<'PY'
+          import json
+          a=json.load(open('c7.json')); b=json.load(open('c30.json'))
+          out={"gerado_em":a["gerado_em"],"d7":{k:a[k] for k in ("total_cliques","por_origem","por_destino","por_dia")},
+               "d30":{k:b[k] for k in ("total_cliques","por_origem","por_destino","por_dia")}}
+          json.dump(out,open('data/cliques.json','w'),ensure_ascii=False,indent=1)
+          PY
+      - name: Salvar no repositório
+        run: |
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add data/cliques.json
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          git commit -m "cliques atualizados" && git pull --rebase -q && git push -q

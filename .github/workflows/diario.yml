@@ -1,0 +1,45 @@
+name: Relatório diário (automático)
+
+on:
+  schedule:
+    - cron: "30 11 * * *"   # 08:30 em Fortaleza: só roda se a tarefa das 06:40 não gerou o relatório
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  diario:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Já existe o relatório de hoje?
+        id: chk
+        run: |
+          hoje=$(TZ=America/Fortaleza date +%F)
+          if [ -f "relatorios/$hoje.json" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Relatório de hoje já existe, nada a fazer."; fi
+
+      - name: Instalar gráficos
+        if: steps.chk.outputs.skip != 'true'
+        run: pip install matplotlib
+
+      - name: Gerar o relatório do dia
+        if: steps.chk.outputs.skip != 'true'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+        run: |
+          python3 threads_dados.py || echo "Threads não atualizou"
+          python3 gerar.py
+          python3 hist_videos.py "$(ls -1 relatorios/*.json | sort | tail -n 1)" || echo 'Histórico: falhou'
+          f=$(ls -1 relatorios/*.json | sort | tail -n 1)
+
+      - name: Salvar no repositório
+        if: steps.chk.outputs.skip != 'true'
+        run: |
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add relatorios
+          [ -d data ] && git add data || true
+          git commit -m "Relatório diário automático" || echo "nada novo"
+          git push

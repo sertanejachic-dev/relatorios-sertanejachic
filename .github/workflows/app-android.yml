@@ -1,0 +1,65 @@
+name: App Android (APK)
+on:
+  workflow_dispatch:
+  push:
+    paths: ["docs/**", "android-app/**", ".github/workflows/app-android.yml"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: android-app } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - run: npm install
+      - run: npx cap add android
+      - name: Ícone da logo e formato retrato 9:16
+        run: |
+          pip install pillow >/dev/null 2>&1 || true
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw
+          import os
+          src=Image.open('../docs/icon-512.png').convert('RGBA')
+          cor=src.getpixel((6,6))[:3]
+          hexcor='#%02X%02X%02X'%cor
+          res='android/app/src/main/res'
+          dens={'mdpi':1,'hdpi':1.5,'xhdpi':2,'xxhdpi':3,'xxxhdpi':4}
+          for d,f in dens.items():
+              pasta=f'{res}/mipmap-{d}'; os.makedirs(pasta,exist_ok=True)
+              s=int(48*f)
+              src.resize((s,s),Image.LANCZOS).save(f'{pasta}/ic_launcher.png')
+              r=src.resize((s*4,s*4),Image.LANCZOS)
+              m=Image.new('L',(s*4,s*4),0); ImageDraw.Draw(m).ellipse((0,0,s*4-1,s*4-1),fill=255)
+              r.putalpha(m); r.resize((s,s),Image.LANCZOS).save(f'{pasta}/ic_launcher_round.png')
+              c=int(108*f); lado=int(c*0.72)
+              fg=Image.new('RGBA',(c,c),(0,0,0,0)); fg.paste(src.resize((lado,lado),Image.LANCZOS),((c-lado)//2,(c-lado)//2)); fg.save(f'{pasta}/ic_launcher_foreground.png')
+          os.makedirs(f'{res}/mipmap-anydpi-v26',exist_ok=True)
+          xml='<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n<background android:drawable="@color/ic_launcher_background"/>\n<foreground android:drawable="@mipmap/ic_launcher_foreground"/>\n</adaptive-icon>\n'
+          for n in ('ic_launcher.xml','ic_launcher_round.xml'): open(f'{res}/mipmap-anydpi-v26/{n}','w').write(xml)
+          os.makedirs(f'{res}/values',exist_ok=True)
+          open(f'{res}/values/ic_launcher_background.xml','w').write(f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n<color name="ic_launcher_background">{hexcor}</color>\n</resources>\n')
+          print('icone ok',hexcor)
+          PY
+          # tela sempre em pé (formato 9:16)
+          sed -i '0,/<activity /s//<activity android:screenOrientation="portrait" /' android/app/src/main/AndroidManifest.xml
+          grep -n "screenOrientation\|icon" android/app/src/main/AndroidManifest.xml
+      - name: Assinatura fixa e versão
+        run: |
+          mkdir -p ~/.android && cp debug.keystore ~/.android/debug.keystore
+          sed -i "s/versionCode 1/versionCode ${{ github.run_number }}/; s/versionName \"1.0\"/versionName \"1.${{ github.run_number }}\"/" android/app/build.gradle
+          grep -n "versionCode\|versionName" android/app/build.gradle
+      - run: npx cap sync android
+      - name: Gerar APK
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with: { name: apk-android, path: android-app/android/app/build/outputs/apk/debug/app-debug.apk }
+      - name: Publicar na Release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk Sertaneja-Chic-Painel.apk
+          gh release delete painel-android -y --cleanup-tag || true
+          gh release create painel-android Sertaneja-Chic-Painel.apk --title "Painel Sertaneja Chic (Android)" --notes "APK para Android"

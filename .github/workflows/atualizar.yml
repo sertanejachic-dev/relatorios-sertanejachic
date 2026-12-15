@@ -1,0 +1,113 @@
+name: Atualizar painel (botão Atualizar do app)
+
+# Acionado pelo botão "Atualizar" dos apps (Android e Windows), pelo Worker do Cloudflare (rota /atualizar),
+# e sozinho a cada 2 horas das 7h às 23h de Fortaleza, para os apps sempre terem números recentes.
+# Relê todas as fontes (Windsor, YouTube, Meta, Shopee, Worker) e grava só em data/*.json.
+# NÃO grava em relatorios/*.json, então NADA é enviado ao Telegram.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 0,2,10,12,14,16,18,20,22 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-painel
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ler TikTok, Instagram e YouTube agora
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 ao_vivo.py
+
+      - name: Vendas da Shopee
+        continue-on-error: true
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python3 shopee_dados.py || echo "Shopee falhou"
+
+      - name: Threads, retenção e carrosséis
+        continue-on-error: true
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+        run: |
+          python3 threads_dados.py || echo "Threads: falhou"
+          python3 abandono.py || echo "Retenção: falhou"
+          python3 carrossel_dados.py || echo "Carrosséis: falhou"
+
+      - name: Facebook
+        continue-on-error: true
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: |
+          python3 facebook_dados.py || echo "Facebook falhou"
+
+      - name: Cliques
+        continue-on-error: true
+        env:
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WORKER_SYNC_KEY: ${{ secrets.WORKER_SYNC_KEY }}
+        run: |
+          c7=$(curl -s -o c7.json -w "%{http_code}" -H "Authorization: Bearer $WORKER_SYNC_KEY" "$WORKER_URL/cliques?dias=7")
+          c30=$(curl -s -o c30.json -w "%{http_code}" -H "Authorization: Bearer $WORKER_SYNC_KEY" "$WORKER_URL/cliques?dias=30")
+          echo "HTTP $c7 / $c30"
+          if [ "$c7" = "200" ] && [ "$c30" = "200" ]; then
+          python3 - <<'PY'
+          import json
+          a=json.load(open('c7.json')); b=json.load(open('c30.json'))
+          out={"gerado_em":a["gerado_em"],"d7":{k:a[k] for k in ("total_cliques","por_origem","por_destino","por_dia")},
+               "d30":{k:b[k] for k in ("total_cliques","por_origem","por_destino","por_dia")}}
+          json.dump(out,open('data/cliques.json','w'),ensure_ascii=False,indent=1)
+          PY
+          fi
+          rm -f c7.json c30.json
+
+      - name: Awin (cliques e vendas das lojas parceiras, como a Arno)
+        continue-on-error: true
+        env:
+          AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
+        run: python3 awin_dados.py || echo "Awin falhou"
+
+      - name: Resumo executivo para os apps (mesma imagem do Telegram)
+        continue-on-error: true
+        run: |
+          pip install -q matplotlib pillow
+          ult=$(ls -1 relatorios/*.json | sort | tail -1)
+          # vídeos com as 6 redes (barras da aba Views)
+          python3 hist_videos.py "$ult" || echo "Histórico de vídeos: falhou"
+          python3 render_executivo.py "$ult" executivo_full.png --json data/executivo.json
+          python3 paginar.py executivo_full.png
+          # a aba Executivo dos apps lê esta imagem do branch "imagens" (sempre 1 só versão, sem histórico)
+          cp executivo_full_p1.png executivo.png
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          blob=$(git hash-object -w executivo.png)
+          tree=$(printf "100644 blob %s\texecutivo.png\n" "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m "imagem do executivo")
+          git push -f -q origin "$commit:refs/heads/imagens" || echo "Imagem do executivo: falhou"
+          rm -f executivo_full*.png executivo.png
+
+      - name: Marcar a hora da atualização
+        run: |
+          python3 - <<'PY'
+          import json, datetime
+          json.dump({"gerado_em": datetime.datetime.now(datetime.timezone.utc).isoformat()}, open('data/atualizado.json','w'))
+          PY
+
+      - name: Salvar no repositório (sem acionar o Telegram)
+        run: |
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add data/*.json
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          if [ "${{ github.event_name }}" = "schedule" ]; then m="painel atualizado (automático)"; else m="painel atualizado pelo app"; fi
+          git commit -q -m "$m"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

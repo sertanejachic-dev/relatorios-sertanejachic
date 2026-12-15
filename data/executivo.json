@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-14T20:36:11.112052-03:00",
+ "gerado_em": "2026-12-14T22:44:26.291212-03:00",
  "data": "14/12/2026",
- "hora": "20:36",
+ "hora": "22:44",
  "kpis": {
   "seguidores": 2379,
   "seguidores_semana": 22,
-  "views_semana": 6799,
+  "views_semana": 6813,
   "videos_semana": 7,
   "cliques_7d": 144,
   "cliques_dia": 20.6,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2085,
    "semana": -1,
-   "views": 627,
+   "views": 641,
    "cliques": 0
   },
   {
@@ -67,7 +67,7 @@
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 8
+   "cliques": 9
   }
  ],
  "cliques_outros": 11,
@@ -88,17 +88,17 @@
    "periodo": "09/11 a 14/12/2026"
   },
   "awin": {
-   "cliques_hoje": 7,
-   "cliques_7d": 15,
-   "cliques_30d": 86,
+   "cliques_hoje": 8,
+   "cliques_7d": 16,
+   "cliques_30d": 87,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-14T20:36-03:00",
+   "atualizado": "2026-12-14T22:44-03:00",
    "arno": {
-    "cliques_hoje": 7,
-    "cliques_7d": 8,
-    "cliques_30d": 8,
+    "cliques_hoje": 8,
+    "cliques_7d": 9,
+    "cliques_30d": 9,
     "vendas_30d": 0,
     "comissao_30d": 0
    }
@@ -108,13 +108,13 @@
   {
    "nome": "Máquina de pão",
    "data": "11/12",
-   "tiktok": 107,
+   "tiktok": 109,
    "instagram": 391,
    "youtube": 1062,
    "facebook": null,
    "threads": 10,
    "pinterest": null,
-   "total": 1570
+   "total": 1572
   },
   {
    "nome": "Régua de tomadas",
@@ -130,13 +130,13 @@
   {
    "nome": "Filtro de torneira",
    "data": "13/12",
-   "tiktok": 72,
+   "tiktok": 76,
    "instagram": 141,
    "youtube": 1026,
    "facebook": null,
    "threads": 10,
    "pinterest": null,
-   "total": 1249
+   "total": 1253
   }
  ],
  "resumo": {

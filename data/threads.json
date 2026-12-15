@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-15T07:32:18Z",
+ "gerado_em": "2026-12-15T09:48:25Z",
  "seguidores": {
   "now": 13,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 1233,
-  "views_30d": 2351,
-  "curtidas_7d": 50,
-  "curtidas_30d": 50,
-  "respostas_7d": 7,
-  "respostas_30d": 7
+  "views_7d": 1235,
+  "views_30d": 2353,
+  "curtidas_7d": 34,
+  "curtidas_30d": 34,
+  "respostas_7d": 1,
+  "respostas_30d": 1
  },
  "serie": [
   {
@@ -68,12 +68,12 @@
   },
   {
    "data": "14/12",
-   "views": 44
+   "views": 46
   }
  ],
  "ult7": {
   "posts": 29,
-  "views": 1141,
+  "views": 1145,
   "curtidas": 49,
   "respostas": 7,
   "reposts": 0,
@@ -81,27 +81,27 @@
  },
  "ult30": {
   "posts": 63,
-  "views": 1682,
+  "views": 1686,
   "curtidas": 71,
+  "respostas": 8,
+  "reposts": 0,
+  "engajamento": 4.7
+ },
+ "texto30": {
+  "posts": 26,
+  "views": 1114,
+  "curtidas": 46,
   "respostas": 8,
   "reposts": 0,
   "engajamento": 4.8
  },
- "texto30": {
-  "posts": 26,
-  "views": 1111,
-  "curtidas": 46,
-  "respostas": 8,
-  "reposts": 0,
-  "engajamento": 4.9
- },
  "video30": {
   "posts": 37,
-  "views": 571,
+  "views": 572,
   "curtidas": 25,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 4.6
+  "engajamento": 4.5
  },
  "posts": [
   {
@@ -110,7 +110,7 @@
    "hora": "19:03",
    "tipo": "Texto",
    "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
-   "views": 1,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0
   },
@@ -180,7 +180,7 @@
    "hora": "11:02",
    "tipo": "Vídeo",
    "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "respostas": 0
   },
@@ -809,7 +809,7 @@
    "hora": "19:03",
    "tipo": "Texto",
    "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
-   "views": 1,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -900,7 +900,7 @@
    "hora": "11:02",
    "tipo": "Vídeo",
    "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,

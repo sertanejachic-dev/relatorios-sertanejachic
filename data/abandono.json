@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-15T03:52:48.108602+00:00",
+ "gerado_em": "2026-12-15T05:21:55.826776+00:00",
  "instagram": [
-  {
-   "data": "09/11",
-   "iso": "2026-11-09",
-   "nome": "Praticidade na cozinha! Esprema alho com",
-   "views": 169,
-   "abandono": 67.5,
-   "tempo": 3.4
-  },
   {
    "data": "12/11",
    "iso": "2026-11-12",
@@ -310,7 +302,7 @@
    "iso": "2026-12-12",
    "nome": "Air fryer Elgin Facilita Fry preta de 3,5",
    "views": 135,
-   "abandono": 72.3,
+   "abandono": 73.1,
    "tempo": 3.4
   },
   {
@@ -328,6 +320,14 @@
    "views": 162,
    "abandono": 76.7,
    "tempo": 3.5
+  },
+  {
+   "data": "14/12",
+   "iso": "2026-12-14",
+   "nome": "Protetor de colchão impermeável: tem",
+   "views": 15,
+   "abandono": 92.3,
+   "tempo": 3.1
   }
  ],
  "tiktok": [
@@ -351,7 +351,7 @@
    "data": "18/11",
    "iso": "2026-11-18",
    "nome": "Deixe sua árvore ainda mais linda e",
-   "views": 116,
+   "views": 117,
    "tempo": 3.6,
    "completo": 0.0
   },
@@ -471,7 +471,7 @@
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Mais organização e praticidade para o seu",
-   "views": 172,
+   "views": 174,
    "tempo": 5.2,
    "completo": 0.1
   },
@@ -503,23 +503,23 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Mais organização e praticidade para sua",
-   "views": 86,
-   "tempo": 2.4,
+   "views": 87,
+   "tempo": 4.2,
    "completo": 0.0
   },
   {
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 647,
-   "tempo": 4.0,
+   "views": 648,
+   "tempo": 5.1,
    "completo": 0.1
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "️ Mais praticidade e limpeza na sua",
-   "views": 182,
+   "views": 184,
    "tempo": 5.7,
    "completo": 0.1
   },
@@ -543,8 +543,8 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco Baú: beleza, praticidade e",
-   "views": 129,
-   "tempo": 3.4,
+   "views": 132,
+   "tempo": 3.5,
    "completo": 0.1
   },
   {
@@ -567,7 +567,7 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Deixe sua mesa ainda mais linda e",
-   "views": 68,
+   "views": 69,
    "tempo": 2.9,
    "completo": 0.0
   },
@@ -591,7 +591,7 @@
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Pão quentinho feito em casa, a qualquer",
-   "views": 108,
+   "views": 109,
    "tempo": 4.8,
    "completo": 0.1
   },
@@ -599,15 +599,15 @@
    "data": "12/12",
    "iso": "2026-12-12",
    "nome": "️ Limpeza fácil e sem complicação! Com a",
-   "views": 112,
-   "tempo": 4.8,
+   "views": 114,
+   "tempo": 4.7,
    "completo": 0.0
   },
   {
    "data": "12/12",
    "iso": "2026-12-12",
    "nome": "Mais praticidade e sabor para sua cozinha!",
-   "views": 74,
+   "views": 75,
    "tempo": 3.9,
    "completo": 0.1
   },
@@ -615,7 +615,7 @@
    "data": "13/12",
    "iso": "2026-12-13",
    "nome": "Mais praticidade para sua cozinha! O filtro",
-   "views": 76,
+   "views": 80,
    "tempo": 1.6,
    "completo": 0.0
   },
@@ -626,11 +626,19 @@
    "views": 73,
    "tempo": 3.3,
    "completo": 0.1
+  },
+  {
+   "data": "14/12",
+   "iso": "2026-12-14",
+   "nome": "Mais proteção e cuidado para o seu colchão!",
+   "views": 71,
+   "tempo": 2.8,
+   "completo": 0.0
   }
  ],
  "resumo": {
-  "ig_7d": 58.2,
-  "ig_30d": 62.3,
-  "tt_tempo_30d": 3.9
+  "ig_7d": 58.4,
+  "ig_30d": 62.2,
+  "tt_tempo_30d": 4.1
  }
 }

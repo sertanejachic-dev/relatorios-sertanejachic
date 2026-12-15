@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T03:52:40.507304+00:00",
+ "gerado_em": "2026-12-15T11:51:37.515700+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -12,68 +12,68 @@
   "tiktok": {
    "now": 2085,
    "d1": 0,
-   "d7": -1
+   "d7": 0
   },
   "instagram": {
    "now": 228,
    "d1": 1,
-   "d7": 4
+   "d7": 5
   },
   "youtube": {
-   "now": 36,
-   "d1": 4,
-   "d7": 18
+   "now": 35,
+   "d1": 1,
+   "d7": 19
   }
  },
  "videos": [
   {
-   "nome": "Máquina de gelo",
-   "data": "10/12",
-   "tiktok": 108,
-   "instagram": 126,
-   "youtube": 622
+   "nome": "Máquina de pão",
+   "data": "11/12",
+   "tiktok": 110,
+   "instagram": 391,
+   "youtube": 1083
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
    "tiktok": 86,
    "instagram": 142,
-   "youtube": 1298
-  },
-  {
-   "nome": "Máquina de pão",
-   "data": "11/12",
-   "tiktok": 109,
-   "instagram": 391,
-   "youtube": 1062
+   "youtube": 1325
   },
   {
    "nome": "Escova de ventilador",
    "data": "12/12",
    "tiktok": 114,
    "instagram": 155,
-   "youtube": 600
+   "youtube": 604
   },
   {
    "nome": "Air fryer Elgin",
    "data": "12/12",
-   "tiktok": 75,
+   "tiktok": 78,
    "instagram": 135,
-   "youtube": 292
+   "youtube": 294
+  },
+  {
+   "nome": "Filtro de torneira",
+   "data": "13/12",
+   "tiktok": 80,
+   "instagram": 141,
+   "youtube": 1031
   },
   {
    "nome": "Pastilha de máquina de lavar",
    "data": "13/12",
    "tiktok": 73,
    "instagram": 162,
-   "youtube": 20
+   "youtube": 22
   },
   {
-   "nome": "Filtro de torneira",
-   "data": "13/12",
-   "tiktok": 76,
-   "instagram": 141,
-   "youtube": 1026
+   "nome": "Capa de colchão",
+   "data": "14/12",
+   "tiktok": 72,
+   "instagram": 15,
+   "youtube": 179
   }
  ]
 }

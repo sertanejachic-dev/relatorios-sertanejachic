@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-15T20:31:32.167370-03:00",
+ "gerado_em": "2026-12-15T22:26:41.105368-03:00",
  "data": "15/12/2026",
- "hora": "20:31",
+ "hora": "22:26",
  "kpis": {
   "seguidores": 2382,
   "seguidores_semana": 25,
-  "views_semana": 6309,
+  "views_semana": 6416,
   "videos_semana": 7,
   "cliques_7d": 133,
   "cliques_dia": 19.0,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 0,
-   "views": 616,
+   "views": 653,
    "cliques": 0
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 37,
    "semana": 19,
-   "views": 4552,
+   "views": 4622,
    "cliques": 0
   },
   {
@@ -67,7 +67,7 @@
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 9
+   "cliques": 10
   }
  ],
  "cliques_outros": 9,
@@ -88,17 +88,17 @@
    "periodo": "10/11 a 15/12/2026"
   },
   "awin": {
-   "cliques_hoje": 0,
-   "cliques_7d": 12,
-   "cliques_30d": 87,
+   "cliques_hoje": 1,
+   "cliques_7d": 13,
+   "cliques_30d": 88,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-15T20:31-03:00",
+   "atualizado": "2026-12-15T22:26-03:00",
    "arno": {
-    "cliques_hoje": 0,
-    "cliques_7d": 9,
-    "cliques_30d": 9,
+    "cliques_hoje": 1,
+    "cliques_7d": 10,
+    "cliques_30d": 10,
     "vendas_30d": 0,
     "comissao_30d": 0
    }
@@ -108,35 +108,35 @@
   {
    "nome": "Máquina de pão",
    "data": "11/12",
-   "tiktok": 110,
+   "tiktok": 119,
    "instagram": 391,
-   "youtube": 1087,
+   "youtube": 1134,
    "facebook": null,
    "threads": 10,
    "pinterest": null,
-   "total": 1598
+   "total": 1654
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
-   "tiktok": 86,
+   "tiktok": 88,
    "instagram": 142,
-   "youtube": 1329,
+   "youtube": 1339,
    "facebook": null,
    "threads": 13,
    "pinterest": null,
-   "total": 1570
+   "total": 1582
   },
   {
    "nome": "Filtro de torneira",
    "data": "13/12",
-   "tiktok": 82,
+   "tiktok": 85,
    "instagram": 141,
-   "youtube": 1032,
+   "youtube": 1034,
    "facebook": null,
    "threads": 13,
    "pinterest": null,
-   "total": 1268
+   "total": 1273
   }
  ],
  "resumo": {

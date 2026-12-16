@@ -106,6 +106,7 @@ SPAM = re.compile(r"http|www\.|sub4sub|inscreva|se inscreve|siga meu|ganhe dinhe
 NEG = re.compile(r"golpe|enganacao|enganação|mentira|péssim|pessim|horrivel|horrível|lixo|nunca chegou|não recomendo|nao recomendo|fraude|processo", re.I)
 POS = re.compile(r"amei|ador|lind|top\b|ótim|otim|show|maravilh|perfeit|gostei|parabéns|parabens|fofo|linda|❤|😍|👏", re.I)
 PEDIDO = re.compile(r"^\W*(eu\s+|e\s+)?(quero\s+|queria\s+|vou\s+querer\s+)?(o\s+|a\s+|n[º°o]?\s*|numero\s+|número\s+)?[1-5](\s*(e|,|ou)\s*[1-5])*\W*(por\s+favor|pf|pfv|obrigad[ao])?\W*$|\bquero\b|\bmanda\b|\bme\s+envia|\bpasse?\s+o\s+link", re.I)
+MARCA = re.compile(r"@[\w.]{3,}|me marcar|vou me marcar|trabalho com|\bfa[cç]o\b|meu insta|minha loja|meu neg[oó]cio|empreend", re.I)
 ASK = re.compile(r"\?|onde|link|comprar|compra|tem em|qual|como |quanto|valor|pre[cç]o|frete", re.I)
 
 
@@ -124,6 +125,8 @@ def classify(text, seed=""):
         return "spam", None
     if NEG.search(t):
         return "negativo", None
+    if MARCA.search(t) and not re.search(r"\?", t):
+        return "marcacao", _variacao("marcacao", seed)
     if PEDIDO.search(t):
         return "pedido", _variacao("pedido", seed)
     if ASK.search(t):

@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T04:06-03:00",
+ "atualizado": "2026-12-16T10:04-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 48,
- "fora_por_esgotado": 2,
+ "no_ar": 43,
+ "fora_por_esgotado": 6,
  "produtos": [
   {
    "id": "926",
@@ -1177,43 +1177,6 @@
    "disponivel": true
   },
   {
-   "id": "947",
-   "nome": "Papa Bolinhas e Fiapos Recarregável Arno Azul PBRA",
-   "marca": "Arno",
-   "categoria": "Lavanderia",
-   "url": "https://www.arno.com.br/papa-bolinhas-e-fiapos-recarregavel-arno-azul-pbra-1830009912/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fpapa-bolinhas-e-fiapos-recarregavel-arno-azul-pbra-1830009912%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182939/3121040099124_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182940/3121040099124_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182941/3121040099124_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/182942/3121040099124_4.jpg"
-   ],
-   "resumo": "O Papa Bolinhas Recarregável Arno remove bolinhas, fiapos e pelos das roupas de forma rápida e eficiente, renovando tecidos e prolongando a vida útil das peças. Com bateria recarregável e design ergonômico, é ideal para manter roupas, casacos e estofados sempr",
-   "destaques": [
-    "Suas roupas com aparência de novas outra vez"
-   ],
-   "caracteristicas": [
-    [
-     "Voltagem",
-     "Bivolt"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico e Metal"
-    ],
-    [
-     "Cor",
-     "Azul"
-    ],
-    [
-     "Garantia",
-     "12 meses"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "959",
    "nome": "Vaporizador Arno Pure Force, Higieniza, Azul Marinho, HS82",
    "marca": "Arno",
@@ -1305,98 +1268,6 @@
     [
      "Consumo (kW/h*/mês)",
      "1,236 kW/h (127V) | 1,19 kW/h (220V)"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "995",
-   "nome": "Ventilador Arno Turbo Silence Evolution 8 Velocidades, 40cm Bivolt, VET6",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-arno-turbo-silence-evolution-8-velocidades--40cm-bivolt--vet6-/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-turbo-silence-evolution-8-velocidades--40cm-bivolt--vet6-%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184694/3121040099100_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184695/3121040099100_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184696/3121040099100_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184697/3121040099100_4.jpg"
-   ],
-   "resumo": "O Ventilador de Coluna Arno Turbo Silence Evolution oferece alta performance com funcionamento silencioso, ideal para o conforto no dia a dia. Conta com 8 velocidades, oscilação de 80°, controle remoto e timer de até 8 horas, além de painel digital e altura aj",
-   "destaques": [
-    "Oscilação de 80°, que contribui para melhor distribuição do ar pelo ambiente, aumentando a eficiência da ventilação.",
-    "Altura ajustável até 1,37 m, adaptando-se facilmente a diferentes espaços e necessidades de uso.",
-    "Equipado com motor com tecnologia Effitech, que garante bom desempenho aliado à eficiência energética para o uso contínuo.",
-    "A evolução do silêncio com baixíssimo consumo de energia."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "32W"
-    ],
-    [
-     "Comp. Cabo (cm)",
-     "150cm"
-    ],
-    [
-     "Diâmetro (em cm)",
-     "40cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "987",
-   "nome": "Ventilador Arno Turbo Silence Multiflow 3 em 1, Bivolt, 34cm VEMF",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-arno-turbo-silence-multiflow-3-em-1-bivolt-34cm-vemf-1830009911/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-turbo-silence-multiflow-3-em-1-bivolt-34cm-vemf-1830009911%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184752/3121040099117_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184753/3121040099117_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184754/3121040099117_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184755/3121040099117_4.jpg"
-   ],
-   "resumo": "O Ventilador de Coluna Arno Turbo Silence Compact Multiflow 3 em 1 oferece ventilação potente e extremamente silenciosa, com apenas 18 dB(A). Conta com 18 velocidades, 3 modos de uso (noturno, silencioso e natural), oscilação automática multidirecional e contr",
-   "destaques": [
-    "Funcionamento ultra silencioso, com apenas 18 dB(A), ideal para ambientes que exigem tranquilidade, como quartos e escritórios.",
-    "Equipado com motor com tecnologia Effitech, que oferece alto desempenho com economia de até 50% de energia, ideal para uso contínuo.",
-    "Possui controle remoto e timer de até 12 horas, proporcionando mais praticidade para programar e ajustar o funcionamento à distância.",
-    "Frescor e conforto por toda parte."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Cor",
-     "Azul Marinho"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Número de Velocidades",
-     "18"
-    ],
-    [
-     "Comp. Cabo (cm)",
-     "180cm"
-    ],
-    [
-     "Diâmetro (em cm)",
-     "34cm"
     ]
    ],
    "disponivel": true
@@ -1577,50 +1448,6 @@
    "disponivel": true
   },
   {
-   "id": "1004",
-   "nome": "Ventilador Torre Arno Silence Force Preto 8 Velocidades Bivolt Preto TF01",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-torre-arno-silence-force-preto-8-velocidades-bivolt-preto-tf01-1830009916/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-torre-arno-silence-force-preto-8-velocidades-bivolt-preto-tf01-1830009916%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184897/3121040099162_01.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184898/3121040099162_02.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184899/3121040099162_03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184900/3121040099162_04.jpg"
-   ],
-   "resumo": "O Ventilador de Torre Arno Silence Force oferece ventilação potente com funcionamento silencioso de apenas 22 dB(A). Conta com oscilação de 90°, 8 velocidades, 4 modos de uso, controle remoto e timer, garantindo mais conforto e praticidade no dia a dia.",
-   "destaques": [
-    "Funcionamento silencioso com apenas 22 dB(A), ideal para ambientes que exigem mais tranquilidade, como quartos e salas.",
-    "Oscilação de 90°, que distribui melhor o ar pelo ambiente, garantindo ventilação mais eficiente.",
-    "Conta com 8 velocidades e 3 modos de uso (noturno, silencioso e natural), oferecendo mais controle e conforto no dia a dia.",
-    "Possui controle remoto e timer de até 8 horas, permitindo programar e ajustar o funcionamento com praticidade."
-   ],
-   "caracteristicas": [
-    [
-     "Voltagem",
-     "Bivolt"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "48W"
-    ],
-    [
-     "Número de Velocidades",
-     "8"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "984",
    "nome": "Ventilador de Coluna 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE52",
    "marca": "Arno",
@@ -1760,41 +1587,6 @@
     [
      "Diâmetro (em cm)",
      "50cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "990",
-   "nome": "Ventilador de Teto Arno Ultimate LED Bivolt Branco 3 Pás transparentes com Controle VL01",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-de-teto-arno-ultimate-led-bivolt-branco-3-pas-transparentes-com-controle-vl01-2720019384/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-teto-arno-ultimate-led-bivolt-branco-3-pas-transparentes-com-controle-vl01-2720019384%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184578/7895500768924_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184579/7895500768924_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184580/7895500768924_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184581/7895500768924_4.jpg"
-   ],
-   "resumo": "O Arno Ultimate LED Bivolt Branco com pás transparentes une conforto, design e eficiência. LED integrado em 3 temperaturas de cor, 2 níveis de ajuste de intensidade e até 2000 lúmens com 20.000 horas de durabilidade. 2x mais silencioso* (29Db(A)), refresca áre",
-   "destaques": [
-    "Alcance de vento para áreas de até 25 m²: refresca ambientes grandes de forma eficiente, proporcionando maior conforto térmico.",
-    "Instalação prática e segura, com apenas 2 fios: facilita a montagem, economizando tempo e esforço.",
-    "Máximas possibilidades de conforto"
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "55W"
     ]
    ],
    "disponivel": true

@@ -1,13 +1,13 @@
 {
- "fonte": "API de afiliados da Shopee, lida em 16/12/2026 11:59",
+ "fonte": "API de afiliados da Shopee, lida em 16/12/2026 13:53",
  "periodo": "11/11 a 16/12/2026",
  "pedidos": 6,
  "gmv": 205.41,
  "comissao": 9.97,
- "comissao_concluida": 2.06,
- "comissao_pendente": 7.91,
- "concluidos": 4,
- "pendentes": 2,
+ "comissao_concluida": 9.07,
+ "comissao_pendente": 0.9,
+ "concluidos": 5,
+ "pendentes": 1,
  "reembolsos": 0,
  "canais": {
   "----": 6

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-16T17:53:41.819244-03:00",
+ "gerado_em": "2026-12-16T19:46:55.366328-03:00",
  "data": "16/12/2026",
- "hora": "17:53",
+ "hora": "19:46",
  "kpis": {
   "seguidores": 2389,
   "seguidores_semana": 12,
-  "views_semana": 4724,
+  "views_semana": 4742,
   "videos_semana": 7,
-  "cliques_7d": 145,
-  "cliques_dia": 20.7,
+  "cliques_7d": 158,
+  "cliques_dia": 22.6,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,8 +19,8 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 1,
-   "views": 595,
-   "cliques": 10
+   "views": 610,
+   "cliques": 14
   },
   {
    "rede": "Instagram",
@@ -28,15 +28,15 @@
    "seguidores": 228,
    "semana": 5,
    "views": 724,
-   "cliques": 11
+   "cliques": 15
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 38,
    "semana": 0,
-   "views": 3405,
-   "cliques": 0
+   "views": 3408,
+   "cliques": 2
   },
   {
    "rede": "Facebook",
@@ -60,7 +60,7 @@
    "seguidores": 3,
    "semana": 0,
    "views": 446,
-   "cliques": 0
+   "cliques": 1
   },
   {
    "rede": "Loja Arno (Awin)",
@@ -70,7 +70,7 @@
    "cliques": 15
   }
  ],
- "cliques_outros": 9,
+ "cliques_outros": 11,
  "vendas": {
   "pedidos": 23,
   "gmv": 877.5899999999999,
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-16T17:53-03:00",
+   "atualizado": "2026-12-16T19:46-03:00",
    "arno": {
     "cliques_hoje": 5,
     "cliques_7d": 15,
@@ -110,33 +110,33 @@
    "data": "13/12",
    "tiktok": 85,
    "instagram": 141,
-   "youtube": 1060,
+   "youtube": 1063,
    "facebook": null,
    "threads": 15,
    "pinterest": null,
-   "total": 1301
+   "total": 1304
   },
   {
    "nome": "Escumadeira inox",
    "data": "15/12",
-   "tiktok": 66,
+   "tiktok": 72,
    "instagram": 97,
    "youtube": 1001,
    "facebook": null,
    "threads": 16,
    "pinterest": null,
-   "total": 1180
+   "total": 1186
   },
   {
    "nome": "Escova de ventilador",
    "data": "12/12",
-   "tiktok": 124,
+   "tiktok": 127,
    "instagram": 155,
    "youtube": 614,
    "facebook": null,
    "threads": 8,
    "pinterest": null,
-   "total": 901
+   "total": 904
   }
  ],
  "resumo": {
@@ -145,7 +145,6 @@
   "acao": "Refaça a capa de colchão: cama pronta no 1º segundo, pergunta A, B ou C; agende 17/12 à tarde e os carrosséis."
  },
  "proximos": [
-  "16/12 18:30 liquidificador Mondial (IG, Facebook)",
   "17/12 10:00 fatiador de legumes (YT)",
   "17/12 11:00 fatiador de legumes (IG, Facebook, Pinterest, Threads)",
   "18/12 16:00 kit de facas Tefal (YT)",

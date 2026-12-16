@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-15T23:53:47.448400-03:00",
- "data": "15/12/2026",
- "hora": "23:53",
+ "gerado_em": "2026-12-16T06:48:52.098229-03:00",
+ "data": "16/12/2026",
+ "hora": "06:48",
  "kpis": {
-  "seguidores": 2383,
-  "seguidores_semana": 26,
-  "views_semana": 6441,
+  "seguidores": 2384,
+  "seguidores_semana": 8,
+  "views_semana": 4500,
   "videos_semana": 7,
-  "cliques_7d": 133,
-  "cliques_dia": 19.0,
+  "cliques_7d": 130,
+  "cliques_dia": 18.6,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -18,24 +18,24 @@
    "rede": "TikTok",
    "chave": "tiktok",
    "seguidores": 2086,
-   "semana": 0,
-   "views": 653,
-   "cliques": 0
+   "semana": 1,
+   "views": 579,
+   "cliques": 1
   },
   {
    "rede": "Instagram",
    "chave": "instagram",
    "seguidores": 228,
    "semana": 5,
-   "views": 1141,
-   "cliques": 8
+   "views": 716,
+   "cliques": 11
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
-   "seguidores": 37,
-   "semana": 19,
-   "views": 4647,
+   "seguidores": 38,
+   "semana": 0,
+   "views": 3205,
    "cliques": 0
   },
   {
@@ -43,23 +43,23 @@
    "chave": "facebook",
    "seguidores": 15,
    "semana": null,
-   "views": 6390,
-   "cliques": 72
+   "views": null,
+   "cliques": 60
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 14,
    "semana": 2,
-   "views": 2149,
-   "cliques": 44
+   "views": 2551,
+   "cliques": 49
   },
   {
    "rede": "Pinterest",
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 403,
+   "views": 446,
    "cliques": 0
   },
   {
@@ -67,7 +67,7 @@
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 10
+   "cliques": 14
   }
  ],
  "cliques_outros": 9,
@@ -88,17 +88,17 @@
    "periodo": "10/11 a 15/12/2026"
   },
   "awin": {
-   "cliques_hoje": 1,
-   "cliques_7d": 13,
-   "cliques_30d": 88,
+   "cliques_hoje": 4,
+   "cliques_7d": 15,
+   "cliques_30d": 91,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-15T23:53-03:00",
+   "atualizado": "2026-12-16T06:32-03:00",
    "arno": {
-    "cliques_hoje": 1,
-    "cliques_7d": 10,
-    "cliques_30d": 10,
+    "cliques_hoje": 4,
+    "cliques_7d": 14,
+    "cliques_30d": 14,
     "vendas_30d": 0,
     "comissao_30d": 0
    }
@@ -106,43 +106,49 @@
  },
  "top": [
   {
-   "nome": "Máquina de pão",
-   "data": "11/12",
-   "tiktok": 119,
-   "instagram": 391,
-   "youtube": 1157,
-   "facebook": null,
-   "threads": 10,
-   "pinterest": null,
-   "total": 1677
-  },
-  {
-   "nome": "Régua de tomadas",
-   "data": "11/12",
-   "tiktok": 88,
-   "instagram": 142,
-   "youtube": 1341,
-   "facebook": null,
-   "threads": 13,
-   "pinterest": null,
-   "total": 1584
-  },
-  {
    "nome": "Filtro de torneira",
    "data": "13/12",
    "tiktok": 85,
    "instagram": 141,
    "youtube": 1034,
    "facebook": null,
-   "threads": 13,
+   "threads": 15,
    "pinterest": null,
-   "total": 1273
+   "total": 1275
+  },
+  {
+   "nome": "Escumadeira inox",
+   "data": "15/12",
+   "tiktok": 62,
+   "instagram": 89,
+   "youtube": 872,
+   "facebook": null,
+   "threads": 8,
+   "pinterest": null,
+   "total": 1031
+  },
+  {
+   "nome": "Escova de ventilador",
+   "data": "12/12",
+   "tiktok": 119,
+   "instagram": 155,
+   "youtube": 612,
+   "facebook": null,
+   "threads": 8,
+   "pinterest": null,
+   "total": 894
   }
  ],
  "resumo": {
-  "destaque": "Máquina de pão lidera: 391 views no IG e 1.082 no YouTube; pastilha de lavar foi a pior no YouTube, 22.",
-  "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; envie planilha TikTok Shop nova.",
-  "acao": "Agende 16/12 em diante (Metricool vazio) e refaça a capa de colchão: cama pronta no 1º segundo, pergunta A, B ou C."
+  "destaque": "Escumadeira lidera: 872 views no YouTube e 89 no IG; capa de colchão e percarbonato fracos no IG (15 e 19).",
+  "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; TikTok Shop sem planilha desde 01/12.",
+  "acao": "Refaça a capa de colchão: cama pronta no 1º segundo, pergunta A, B ou C; agende 17/12 à tarde e os carrosséis."
  },
- "proximos": []
+ "proximos": [
+  "16/12 10:00 air fryer Arno (YT)",
+  "16/12 11:00 air fryer Arno (IG, Facebook, Pinterest, Threads)",
+  "16/12 16:00 liquidificador Mondial (YT)",
+  "16/12 17:00 liquidificador Mondial (Pinterest, Threads)",
+  "16/12 18:30 liquidificador Mondial (IG, Facebook)"
+ ]
 }

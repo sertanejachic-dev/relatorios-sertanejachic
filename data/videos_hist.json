@@ -342,7 +342,7 @@
  {
   "nome": "Escova de ventilador",
   "data": "12/12",
-  "tiktok": 117,
+  "tiktok": 119,
   "instagram": 155,
   "youtube": 612,
   "facebook": null,
@@ -352,7 +352,7 @@
  {
   "nome": "Air fryer Elgin",
   "data": "12/12",
-  "tiktok": 95,
+  "tiktok": 98,
   "instagram": 135,
   "youtube": 295,
   "facebook": null,
@@ -364,9 +364,9 @@
   "data": "13/12",
   "tiktok": 75,
   "instagram": 162,
-  "youtube": 28,
+  "youtube": 29,
   "facebook": null,
-  "threads": 2,
+  "threads": 4,
   "pinterest": null
  },
  {
@@ -376,7 +376,7 @@
   "instagram": 141,
   "youtube": 1034,
   "facebook": null,
-  "threads": 13,
+  "threads": 15,
   "pinterest": null
  },
  {
@@ -384,9 +384,29 @@
   "data": "14/12",
   "tiktok": 74,
   "instagram": 15,
-  "youtube": 180,
+  "youtube": 181,
   "facebook": null,
-  "threads": 3,
+  "threads": 5,
+  "pinterest": null
+ },
+ {
+  "nome": "Percarbonato de sódio",
+  "data": "15/12",
+  "tiktok": 66,
+  "instagram": 19,
+  "youtube": 182,
+  "facebook": null,
+  "threads": 12,
+  "pinterest": null
+ },
+ {
+  "nome": "Escumadeira inox",
+  "data": "15/12",
+  "tiktok": 62,
+  "instagram": 89,
+  "youtube": 872,
+  "facebook": null,
+  "threads": 8,
   "pinterest": null
  }
 ]

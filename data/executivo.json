@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-15T22:41:07.828147-03:00",
+ "gerado_em": "2026-12-15T22:41:50.550362-03:00",
  "data": "15/12/2026",
  "hora": "22:41",
  "kpis": {
-  "seguidores": 2383,
-  "seguidores_semana": 25,
+  "seguidores": 2384,
+  "seguidores_semana": 26,
   "views_semana": 6416,
   "videos_semana": 7,
   "cliques_7d": 133,
@@ -43,15 +43,15 @@
    "chave": "facebook",
    "seguidores": 15,
    "semana": null,
-   "views": 6390,
+   "views": null,
    "cliques": 72
   },
   {
    "rede": "Threads",
    "chave": "threads",
-   "seguidores": 13,
-   "semana": 1,
-   "views": 1235,
+   "seguidores": 14,
+   "semana": 2,
+   "views": 2149,
    "cliques": 44
   },
   {

@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-16T01:40:44Z",
+ "gerado_em": "2026-12-16T01:56:16Z",
  "seguidores": {
-  "now": 13,
-  "d1": 0,
-  "d7": 1
+  "now": 14,
+  "d1": 1,
+  "d7": 2
  },
  "perfil": {
-  "views_7d": 1235,
-  "views_30d": 2353,
-  "curtidas_7d": 34,
-  "curtidas_30d": 34,
-  "respostas_7d": 1,
-  "respostas_30d": 1
+  "views_7d": 2149,
+  "views_30d": 3267,
+  "curtidas_7d": 50,
+  "curtidas_30d": 50,
+  "respostas_7d": 10,
+  "respostas_30d": 10
  },
  "serie": [
-  {
-   "data": "01/12",
-   "views": 6
-  },
   {
    "data": "02/12",
    "views": 0
@@ -69,48 +65,102 @@
   {
    "data": "14/12",
    "views": 46
+  },
+  {
+   "data": "15/12",
+   "views": 914
   }
  ],
  "ult7": {
-  "posts": 29,
-  "views": 1148,
-  "curtidas": 49,
-  "respostas": 7,
+  "posts": 34,
+  "views": 2057,
+  "curtidas": 62,
+  "respostas": 17,
   "reposts": 0,
-  "engajamento": 4.9
+  "engajamento": 3.8
  },
  "ult30": {
-  "posts": 63,
-  "views": 1689,
-  "curtidas": 71,
-  "respostas": 8,
+  "posts": 68,
+  "views": 2598,
+  "curtidas": 84,
+  "respostas": 18,
+  "reposts": 0,
+  "engajamento": 4.0
+ },
+ "texto30": {
+  "posts": 29,
+  "views": 2020,
+  "curtidas": 58,
+  "respostas": 18,
+  "reposts": 0,
+  "engajamento": 3.8
+ },
+ "video30": {
+  "posts": 39,
+  "views": 578,
+  "curtidas": 26,
+  "respostas": 0,
   "reposts": 0,
   "engajamento": 4.7
  },
- "texto30": {
-  "posts": 26,
-  "views": 1117,
-  "curtidas": 46,
-  "respostas": 8,
-  "reposts": 0,
-  "engajamento": 4.8
- },
- "video30": {
-  "posts": 37,
-  "views": 572,
-  "curtidas": 25,
-  "respostas": 0,
-  "reposts": 0,
-  "engajamento": 4.5
- },
  "posts": [
+  {
+   "ts": "2026-12-15T19:14:49-03:00",
+   "data": "15/12",
+   "hora": "19:14",
+   "tipo": "Texto",
+   "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-15T17:06:15-03:00",
+   "data": "15/12",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-15T13:37:44-03:00",
+   "data": "15/12",
+   "hora": "13:37",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
+   "views": 859,
+   "curtidas": 11,
+   "respostas": 10
+  },
+  {
+   "ts": "2026-12-15T11:04:05-03:00",
+   "data": "15/12",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
+   "views": 5,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-15T09:31:06-03:00",
+   "data": "15/12",
+   "hora": "09:31",
+   "tipo": "Texto",
+   "texto": "Mulher que empreende também cuida da casa, da família, das…",
+   "views": 39,
+   "curtidas": 1,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-14T19:03:04-03:00",
    "data": "14/12",
    "hora": "19:03",
    "tipo": "Texto",
    "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0
   },
@@ -120,7 +170,7 @@
    "hora": "13:38",
    "tipo": "Texto",
    "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
-   "views": 10,
+   "views": 11,
    "curtidas": 1,
    "respostas": 1
   },
@@ -737,6 +787,19 @@
  ],
  "melhores": [
   {
+   "ts": "2026-12-15T13:37:44-03:00",
+   "data": "15/12",
+   "hora": "13:37",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
+   "views": 859,
+   "curtidas": 11,
+   "respostas": 10,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
+  },
+  {
    "ts": "2026-12-11T13:34:08-03:00",
    "data": "11/12",
    "hora": "13:34",
@@ -787,29 +850,81 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg2sNwVjr4c"
+  }
+ ],
+ "recentes": [
+  {
+   "ts": "2026-12-15T19:14:49-03:00",
+   "data": "15/12",
+   "hora": "19:14",
+   "tipo": "Texto",
+   "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg_E9K6DNXY"
   },
   {
-   "ts": "2026-12-13T19:04:34-03:00",
-   "data": "13/12",
-   "hora": "19:04",
+   "ts": "2026-12-15T17:06:15-03:00",
+   "data": "15/12",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg-2Me-uDzq"
+  },
+  {
+   "ts": "2026-12-15T13:37:44-03:00",
+   "data": "15/12",
+   "hora": "13:37",
    "tipo": "Texto",
-   "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 30,
+   "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
+   "views": 859,
+   "curtidas": 11,
+   "respostas": 10,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
+  },
+  {
+   "ts": "2026-12-15T11:04:05-03:00",
+   "data": "15/12",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
+   "views": 5,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg56MZCEZ0_"
-  }
- ],
- "recentes": [
+   "link": "https://www.threads.com/@sertanejachic/post/Dg-MwCaSgY5"
+  },
+  {
+   "ts": "2026-12-15T09:31:06-03:00",
+   "data": "15/12",
+   "hora": "09:31",
+   "tipo": "Texto",
+   "texto": "Mulher que empreende também cuida da casa, da família, das…",
+   "views": 39,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dg-CJ9fjtzM"
+  },
   {
    "ts": "2026-12-14T19:03:04-03:00",
    "data": "14/12",
    "hora": "19:03",
    "tipo": "Texto",
    "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -822,7 +937,7 @@
    "hora": "13:38",
    "tipo": "Texto",
    "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
-   "views": 10,
+   "views": 11,
    "curtidas": 1,
    "respostas": 1,
    "reposts": 0,
@@ -893,71 +1008,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg5RB5ojODp"
-  },
-  {
-   "ts": "2026-12-13T11:02:58-03:00",
-   "data": "13/12",
-   "hora": "11:02",
-   "tipo": "Vídeo",
-   "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
-   "views": 2,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg5DB_rBm-q"
-  },
-  {
-   "ts": "2026-12-13T09:05:39-03:00",
-   "data": "13/12",
-   "hora": "09:05",
-   "tipo": "Texto",
-   "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 91,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg41pv9jibO"
-  },
-  {
-   "ts": "2026-12-12T19:11:30-03:00",
-   "data": "12/12",
-   "hora": "19:11",
-   "tipo": "Texto",
-   "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de…",
-   "views": 6,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg3WLmkDEbI"
-  },
-  {
-   "ts": "2026-12-12T17:02:21-03:00",
-   "data": "12/12",
-   "hora": "17:02",
-   "tipo": "Vídeo",
-   "texto": "Escova para limpar ventilador sem desmontar. A escova dobra…",
-   "views": 8,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg3HXYFhOKt"
-  },
-  {
-   "ts": "2026-12-12T13:04:47-03:00",
-   "data": "12/12",
-   "hora": "13:04",
-   "tipo": "Texto",
-   "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que…",
-   "views": 65,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg2sNwVjr4c"
   }
  ]
 }

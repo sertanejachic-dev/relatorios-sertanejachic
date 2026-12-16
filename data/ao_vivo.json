@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T17:06:39.750535+00:00",
+ "gerado_em": "2026-12-16T18:56:38.477382+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -10,7 +10,7 @@
  "erros": [],
  "followers": {
   "tiktok": {
-   "now": 2085,
+   "now": 2086,
    "d1": 1,
    "d7": 1
   },
@@ -45,7 +45,7 @@
    "data": "13/12",
    "tiktok": 85,
    "instagram": 141,
-   "youtube": 1056
+   "youtube": 1060
   },
   {
    "nome": "Pastilha de máquina de lavar",
@@ -66,14 +66,14 @@
    "data": "15/12",
    "tiktok": 67,
    "instagram": 19,
-   "youtube": 209
+   "youtube": 215
   },
   {
    "nome": "Escumadeira inox",
    "data": "15/12",
    "tiktok": 66,
    "instagram": 97,
-   "youtube": 977
+   "youtube": 988
   }
  ]
 }

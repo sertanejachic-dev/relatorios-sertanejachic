@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-16T15:57:01.726878-03:00",
+ "gerado_em": "2026-12-16T17:53:41.819244-03:00",
  "data": "16/12/2026",
- "hora": "15:57",
+ "hora": "17:53",
  "kpis": {
-  "seguidores": 2386,
-  "seguidores_semana": 10,
-  "views_semana": 4702,
+  "seguidores": 2389,
+  "seguidores_semana": 12,
+  "views_semana": 4724,
   "videos_semana": 7,
-  "cliques_7d": 136,
-  "cliques_dia": 19.4,
+  "cliques_7d": 145,
+  "cliques_dia": 20.7,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -20,7 +20,7 @@
    "seguidores": 2086,
    "semana": 1,
    "views": 595,
-   "cliques": 1
+   "cliques": 10
   },
   {
    "rede": "Instagram",
@@ -35,13 +35,13 @@
    "chave": "youtube",
    "seguidores": 38,
    "semana": 0,
-   "views": 3383,
+   "views": 3405,
    "cliques": 0
   },
   {
    "rede": "Facebook",
    "chave": "facebook",
-   "seguidores": 15,
+   "seguidores": 16,
    "semana": null,
    "views": 3570,
    "cliques": 60
@@ -49,8 +49,8 @@
   {
    "rede": "Threads",
    "chave": "threads",
-   "seguidores": 16,
-   "semana": 4,
+   "seguidores": 18,
+   "semana": 6,
    "views": 2584,
    "cliques": 55
   },
@@ -67,7 +67,7 @@
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 14
+   "cliques": 15
   }
  ],
  "cliques_outros": 9,
@@ -88,17 +88,17 @@
    "periodo": "11/11 a 16/12/2026"
   },
   "awin": {
-   "cliques_hoje": 4,
-   "cliques_7d": 15,
-   "cliques_30d": 91,
+   "cliques_hoje": 5,
+   "cliques_7d": 16,
+   "cliques_30d": 92,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-16T15:56-03:00",
+   "atualizado": "2026-12-16T17:53-03:00",
    "arno": {
-    "cliques_hoje": 4,
-    "cliques_7d": 14,
-    "cliques_30d": 14,
+    "cliques_hoje": 5,
+    "cliques_7d": 15,
+    "cliques_30d": 15,
     "vendas_30d": 0,
     "comissao_30d": 0
    }
@@ -121,22 +121,22 @@
    "data": "15/12",
    "tiktok": 66,
    "instagram": 97,
-   "youtube": 988,
+   "youtube": 1001,
    "facebook": null,
-   "threads": 14,
+   "threads": 16,
    "pinterest": null,
-   "total": 1165
+   "total": 1180
   },
   {
    "nome": "Escova de ventilador",
    "data": "12/12",
    "tiktok": 124,
    "instagram": 155,
-   "youtube": 613,
+   "youtube": 614,
    "facebook": null,
    "threads": 8,
    "pinterest": null,
-   "total": 900
+   "total": 901
   }
  ],
  "resumo": {
@@ -145,10 +145,10 @@
   "acao": "Refaça a capa de colchão: cama pronta no 1º segundo, pergunta A, B ou C; agende 17/12 à tarde e os carrosséis."
  },
  "proximos": [
-  "16/12 16:00 liquidificador Mondial (YT)",
-  "16/12 17:00 liquidificador Mondial (Pinterest, Threads)",
   "16/12 18:30 liquidificador Mondial (IG, Facebook)",
   "17/12 10:00 fatiador de legumes (YT)",
-  "17/12 11:00 fatiador de legumes (IG, Facebook, Pinterest, Threads)"
+  "17/12 11:00 fatiador de legumes (IG, Facebook, Pinterest, Threads)",
+  "18/12 16:00 kit de facas Tefal (YT)",
+  "18/12 18:30 kit de facas Tefal (IG, Facebook)"
  ]
 }

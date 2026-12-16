@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-16T20:25:29Z",
+ "gerado_em": "2026-12-16T20:53:21Z",
  "seguidores": {
-  "now": 16,
-  "d1": 2,
-  "d7": 4
+  "now": 18,
+  "d1": 4,
+  "d7": 6
  },
  "perfil": {
   "views_7d": 2584,
@@ -73,31 +73,31 @@
  ],
  "ult7": {
   "posts": 29,
-  "views": 4090,
+  "views": 5413,
   "curtidas": 57,
-  "respostas": 87,
+  "respostas": 106,
   "reposts": 0,
-  "engajamento": 3.5
+  "engajamento": 3.0
  },
  "ult30": {
   "posts": 68,
-  "views": 4683,
+  "views": 6006,
   "curtidas": 84,
-  "respostas": 88,
+  "respostas": 107,
   "reposts": 0,
-  "engajamento": 3.7
+  "engajamento": 3.2
  },
  "texto30": {
   "posts": 29,
-  "views": 4075,
+  "views": 5393,
   "curtidas": 58,
-  "respostas": 88,
+  "respostas": 107,
   "reposts": 0,
-  "engajamento": 3.6
+  "engajamento": 3.1
  },
  "video30": {
   "posts": 39,
-  "views": 608,
+  "views": 613,
   "curtidas": 26,
   "respostas": 0,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "19:14",
    "tipo": "Texto",
    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +120,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,9 +130,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 2882,
+   "views": 4199,
    "curtidas": 11,
-   "respostas": 80
+   "respostas": 99
   },
   {
    "ts": "2026-12-15T11:04:05-03:00",
@@ -140,7 +140,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
-   "views": 16,
+   "views": 19,
    "curtidas": 1,
    "respostas": 0
   },
@@ -792,9 +792,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 2882,
+   "views": 4199,
    "curtidas": 11,
-   "respostas": 80,
+   "respostas": 99,
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
@@ -859,7 +859,7 @@
    "hora": "19:14",
    "tipo": "Texto",
    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -872,7 +872,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -885,9 +885,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 2882,
+   "views": 4199,
    "curtidas": 11,
-   "respostas": 80,
+   "respostas": 99,
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
@@ -898,7 +898,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
-   "views": 16,
+   "views": 19,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,

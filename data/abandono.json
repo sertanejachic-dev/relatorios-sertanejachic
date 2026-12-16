@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T20:53:25.371906+00:00",
+ "gerado_em": "2026-12-16T21:22:27.597747+00:00",
  "instagram": [
   {
    "data": "12/11",
@@ -310,7 +310,7 @@
    "iso": "2026-12-13",
    "nome": "Olha o que cabe na torneira da sua pia!",
    "views": 143,
-   "abandono": 74.4,
+   "abandono": 75.2,
    "tempo": 2.9
   },
   {
@@ -318,7 +318,7 @@
    "iso": "2026-12-13",
    "nome": "Sua máquina de lavar está limpa por dentro?",
    "views": 164,
-   "abandono": 76.2,
+   "abandono": 76.9,
    "tempo": 3.5
   },
   {
@@ -326,23 +326,23 @@
    "iso": "2026-12-14",
    "nome": "Protetor de colchão impermeável: tem",
    "views": 17,
-   "abandono": 85.7,
+   "abandono": 92.9,
    "tempo": 3.1
   },
   {
    "data": "15/12",
    "iso": "2026-12-15",
    "nome": "Escumadeira pegador inox Pega a fritura e",
-   "views": 106,
-   "abandono": 82.2,
-   "tempo": 3.0
+   "views": 120,
+   "abandono": 82.6,
+   "tempo": 2.9
   },
   {
    "data": "15/12",
    "iso": "2026-12-15",
    "nome": "Percarbonato de Sódio Tira mancha de suor,",
    "views": 21,
-   "abandono": 80.0,
+   "abandono": 85.0,
    "tempo": 3.3
   }
  ],
@@ -669,8 +669,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 72.4,
-  "ig_30d": 62.7,
+  "ig_7d": 72.8,
+  "ig_30d": 62.8,
   "tt_tempo_30d": 4.0
  }
 }

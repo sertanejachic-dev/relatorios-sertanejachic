@@ -1,0 +1,273 @@
+{
+ "date": "16/12/2026",
+ "resumo": [
+  "Escumadeira lidera: 872 views no YouTube e 89 no IG; capa de colchão e percarbonato fracos no IG (15 e 19).",
+  "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; TikTok Shop sem planilha desde 01/12.",
+  "Refaça a capa de colchão: cama pronta no 1º segundo, pergunta A, B ou C; agende 17/12 à tarde e os carrosséis."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2086,
+   "d1": 1,
+   "d7": 1
+  },
+  "instagram": {
+   "now": 228,
+   "d1": 0,
+   "d7": 5
+  },
+  "youtube": {
+   "now": 38,
+   "d1": 0,
+   "d7": 0
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Escova de ventilador",
+   "data": "12/12",
+   "tiktok": 119,
+   "instagram": 155,
+   "youtube": 612
+  },
+  {
+   "nome": "Air fryer Elgin",
+   "data": "12/12",
+   "tiktok": 98,
+   "instagram": 135,
+   "youtube": 295
+  },
+  {
+   "nome": "Filtro de torneira",
+   "data": "13/12",
+   "tiktok": 85,
+   "instagram": 141,
+   "youtube": 1034
+  },
+  {
+   "nome": "Pastilha de máquina de lavar",
+   "data": "13/12",
+   "tiktok": 75,
+   "instagram": 162,
+   "youtube": 29
+  },
+  {
+   "nome": "Capa de colchão",
+   "data": "14/12",
+   "tiktok": 74,
+   "instagram": 15,
+   "youtube": 181
+  },
+  {
+   "nome": "Percarbonato de sódio",
+   "data": "15/12",
+   "tiktok": 66,
+   "instagram": 19,
+   "youtube": 182
+  },
+  {
+   "nome": "Escumadeira inox",
+   "data": "15/12",
+   "tiktok": 62,
+   "instagram": 89,
+   "youtube": 872
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "07/12",
+   "views": 1503
+  },
+  {
+   "d": "08/12",
+   "views": 2823
+  },
+  {
+   "d": "09/12",
+   "views": 1638
+  },
+  {
+   "d": "10/12",
+   "views": 1182
+  },
+  {
+   "d": "11/12",
+   "views": 1901
+  },
+  {
+   "d": "12/12",
+   "views": 1753
+  },
+  {
+   "d": "13/12",
+   "views": 1724
+  }
+ ],
+ "youtube_nota": "Leitura 16/12 ~06h45 (Fortaleza), sem cache. Windsor: TikTok até 16/12, vídeos YouTube até 15/12, YouTube diário e inscritos só até 13/12 (atraso ~2 dias; ontem o relatório trazia 36 inscritos). Metricool: IG, Pinterest (até 13/12), Facebook (até 15/12) e agenda; sem erros de publicação.",
+ "pinterest": {
+  "periodo": "09/12 a 15/12 (14 e 15/12 sem dado)",
+  "pins": 13,
+  "impressoes": 446,
+  "saves": 0,
+  "cliques": 9,
+  "saida": 0,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 18,
+    "saves": 0,
+    "cliques": 3
+   },
+   {
+    "nome": "Liquidificador",
+    "data": "02/12",
+    "impressoes": 13,
+    "saves": 0,
+    "cliques": 4
+   },
+   {
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 7,
+    "saves": 0,
+    "cliques": 1
+   }
+  ],
+  "nota": "Metricool 16/12: 3 seguidores, 0 novos. Lista dos pins igual à de 15/12 (Metricool não traz dado por pin)."
+ },
+ "facebook": {
+  "periodo": "7 dias (09/12 a 15/12)",
+  "seguidores": {
+   "now": 15,
+   "d1": 0
+  },
+  "posts": 38,
+  "alcance": 3570,
+  "reacoes": 24,
+  "comentarios": 0,
+  "nota": "Metricool: 09 a 15/12 (página nova, atraso de 1 a 3 dias; 16/12 ainda sem dado); alcance = visualizações da página."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "TikTok Shop + Shopee: 23 pedidos, R$ 877,59, comissão R$ 57,69; capa de colchão lidera, Shopee vende outros itens.",
+ "destaque": "Escumadeira lidera: 872 views no YouTube e 89 no IG; capa de colchão e percarbonato fracos no IG (15 e 19).",
+ "alerta": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; TikTok Shop sem planilha desde 01/12.",
+ "acao": "Refaça a capa de colchão: cama pronta no 1º segundo, pergunta A, B ou C; agende 17/12 à tarde e os carrosséis.",
+ "agenda": [
+  "16/12 10:00 air fryer Arno (YT)",
+  "16/12 11:00 air fryer Arno (IG, Facebook, Pinterest, Threads)",
+  "16/12 16:00 liquidificador Mondial (YT)",
+  "16/12 17:00 liquidificador Mondial (Pinterest, Threads)",
+  "16/12 18:30 liquidificador Mondial (IG, Facebook)",
+  "17/12 10:00 fatiador de legumes (YT)",
+  "17/12 11:00 fatiador de legumes (IG, Facebook, Pinterest, Threads)",
+  "18/12 16:00 kit de facas Tefal (YT)",
+  "18/12 18:30 kit de facas Tefal (IG, Facebook)"
+ ],
+ "influencers": [
+  {
+   "tema": "Achadinhos de cozinha",
+   "criador": "@coisaslegaisshop",
+   "views": "2,3 mi",
+   "gancho": "Hipótese (só pela descrição): utensílio de cozinha em uso logo no início, legenda só com hashtags de cozinha e achadinhos.",
+   "aplicar": "Nosso 15 s: utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+  },
+  {
+   "tema": "Máquina de lavar caseira no quintal",
+   "criador": "@servicobruto",
+   "views": "294,7 mil",
+   "gancho": "Hipótese (só pela descrição): a engenhoca já aparece pronta e funcionando, resultado antes da explicação.",
+   "aplicar": "15 s: mostrar a roupa limpa saindo da máquina no 1º segundo, texto de 4 a 6 palavras, pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "Copiada do relatório de 15/12 (ShortsIntel recusou leitura em 16/12 e a busca não trouxe números; sem nova verificação).",
+  "hashtags": [
+   {
+    "tag": "#gambiarra",
+    "views": "20,1 mi",
+    "cresc": "+10%"
+   },
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
+   },
+   {
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+   },
+   {
+    "tema": "Máquina de lavar caseira",
+    "criador": "@servicobruto",
+    "views": "294,7 mil",
+    "porque": "Hipótese: resultado visível logo no início; tema de limpeza de roupa.",
+    "ideia": "Nosso: 15 s, roupa limpa primeiro, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+   }
+  ],
+  "sugeridas": "#publi #natal #achadinhos #organizacaodecozinha #utilidadesdomesticas"
+ }
+}

@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-15T22:41:50.550362-03:00",
+ "gerado_em": "2026-12-15T23:53:47.448400-03:00",
  "data": "15/12/2026",
- "hora": "22:41",
+ "hora": "23:53",
  "kpis": {
-  "seguidores": 2384,
+  "seguidores": 2383,
   "seguidores_semana": 26,
-  "views_semana": 6416,
+  "views_semana": 6441,
   "videos_semana": 7,
   "cliques_7d": 133,
   "cliques_dia": 19.0,
@@ -33,9 +33,9 @@
   {
    "rede": "YouTube",
    "chave": "youtube",
-   "seguidores": 38,
+   "seguidores": 37,
    "semana": 19,
-   "views": 4622,
+   "views": 4647,
    "cliques": 0
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 15,
    "semana": null,
-   "views": null,
+   "views": 6390,
    "cliques": 72
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-15T22:40-03:00",
+   "atualizado": "2026-12-15T23:53-03:00",
    "arno": {
     "cliques_hoje": 1,
     "cliques_7d": 10,
@@ -110,22 +110,22 @@
    "data": "11/12",
    "tiktok": 119,
    "instagram": 391,
-   "youtube": 1134,
+   "youtube": 1157,
    "facebook": null,
    "threads": 10,
    "pinterest": null,
-   "total": 1654
+   "total": 1677
   },
   {
    "nome": "Régua de tomadas",
    "data": "11/12",
    "tiktok": 88,
    "instagram": 142,
-   "youtube": 1339,
+   "youtube": 1341,
    "facebook": null,
    "threads": 13,
    "pinterest": null,
-   "total": 1582
+   "total": 1584
   },
   {
    "nome": "Filtro de torneira",

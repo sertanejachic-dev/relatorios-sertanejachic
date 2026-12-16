@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T02:53:22.055347+00:00",
+ "gerado_em": "2026-12-16T10:59:25.285246+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -10,47 +10,33 @@
  "erros": [],
  "followers": {
   "tiktok": {
-   "now": 2086,
-   "d1": 0,
-   "d7": 0
+   "now": 2085,
+   "d1": 1,
+   "d7": 1
   },
   "instagram": {
    "now": 228,
-   "d1": 1,
+   "d1": 0,
    "d7": 5
   },
   "youtube": {
-   "now": 37,
-   "d1": 1,
-   "d7": 19
+   "now": 38,
+   "d1": 0,
+   "d7": 0
   }
  },
  "videos": [
   {
-   "nome": "Máquina de pão",
-   "data": "11/12",
-   "tiktok": 119,
-   "instagram": 391,
-   "youtube": 1157
-  },
-  {
-   "nome": "Régua de tomadas",
-   "data": "11/12",
-   "tiktok": 88,
-   "instagram": 142,
-   "youtube": 1341
-  },
-  {
    "nome": "Escova de ventilador",
    "data": "12/12",
-   "tiktok": 117,
+   "tiktok": 120,
    "instagram": 155,
    "youtube": 612
   },
   {
    "nome": "Air fryer Elgin",
    "data": "12/12",
-   "tiktok": 95,
+   "tiktok": 99,
    "instagram": 135,
    "youtube": 295
   },
@@ -59,21 +45,35 @@
    "data": "13/12",
    "tiktok": 85,
    "instagram": 141,
-   "youtube": 1034
+   "youtube": 1037
   },
   {
    "nome": "Pastilha de máquina de lavar",
    "data": "13/12",
    "tiktok": 75,
    "instagram": 162,
-   "youtube": 28
+   "youtube": 29
   },
   {
    "nome": "Capa de colchão",
    "data": "14/12",
    "tiktok": 74,
    "instagram": 15,
-   "youtube": 180
+   "youtube": 181
+  },
+  {
+   "nome": "Percarbonato de sódio",
+   "data": "15/12",
+   "tiktok": 66,
+   "instagram": 19,
+   "youtube": 186
+  },
+  {
+   "nome": "Escumadeira inox",
+   "data": "15/12",
+   "tiktok": 62,
+   "instagram": 97,
+   "youtube": 912
   }
  ]
 }

@@ -15,7 +15,8 @@ def main():
     q = urllib.parse.urlencode({"api_key": KEY, "date_preset": "last_30d", "fields": ",".join(FIELDS)})
     todas, vistos_id, falhas = [], set(), 0
     try:  # caminho principal: MCP do Windsor (dados mais novos)
-        todas += windsor_ler(KEY, "threads", FIELDS, 30, CONTA)
+        todas += windsor_ler(KEY, "threads", FIELDS, 30, CONTA,
+                             ["reply_has_replies", "reply_hide_status", "reply_media_type", "source", "datasource"])
     except Exception as e:
         falhas += 1; print("::warning::MCP do Windsor falhou, usando so a API REST:", str(e)[:200])
     try:  # caminho extra: API REST (antigo)

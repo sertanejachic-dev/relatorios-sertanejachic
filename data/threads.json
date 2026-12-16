@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-16T06:35:00Z",
+ "gerado_em": "2026-12-16T07:47:34Z",
  "seguidores": {
   "now": 14,
   "d1": 0,
   "d7": 2
  },
  "perfil": {
-  "views_7d": 2071,
-  "views_30d": 3267,
+  "views_7d": 2551,
+  "views_30d": 3747,
   "curtidas_7d": 50,
   "curtidas_30d": 50,
-  "respostas_7d": 10,
-  "respostas_30d": 10
+  "respostas_7d": 35,
+  "respostas_30d": 35
  },
  "serie": [
   {
@@ -68,40 +68,40 @@
   },
   {
    "data": "15/12",
-   "views": 914
+   "views": 1394
   }
  ],
  "ult7": {
   "posts": 29,
-  "views": 2005,
+  "views": 2394,
   "curtidas": 57,
-  "respostas": 17,
+  "respostas": 39,
   "reposts": 0,
-  "engajamento": 3.7
+  "engajamento": 4.1
  },
  "ult30": {
   "posts": 68,
-  "views": 2598,
+  "views": 2987,
   "curtidas": 84,
-  "respostas": 18,
+  "respostas": 40,
   "reposts": 0,
-  "engajamento": 4.0
+  "engajamento": 4.2
  },
  "texto30": {
   "posts": 29,
-  "views": 2020,
+  "views": 2389,
   "curtidas": 58,
-  "respostas": 18,
+  "respostas": 40,
   "reposts": 0,
-  "engajamento": 3.8
+  "engajamento": 4.1
  },
  "video30": {
   "posts": 39,
-  "views": 578,
+  "views": 598,
   "curtidas": 26,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 4.7
+  "engajamento": 4.5
  },
  "posts": [
   {
@@ -110,7 +110,7 @@
    "hora": "19:14",
    "tipo": "Texto",
    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
-   "views": 3,
+   "views": 10,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +120,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
-   "views": 1,
+   "views": 8,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,9 +130,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 859,
+   "views": 1203,
    "curtidas": 11,
-   "respostas": 10
+   "respostas": 32
   },
   {
    "ts": "2026-12-15T11:04:05-03:00",
@@ -140,7 +140,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
-   "views": 5,
+   "views": 12,
    "curtidas": 1,
    "respostas": 0
   },
@@ -150,7 +150,7 @@
    "hora": "09:31",
    "tipo": "Texto",
    "texto": "Mulher que empreende também cuida da casa, da família, das…",
-   "views": 39,
+   "views": 43,
    "curtidas": 1,
    "respostas": 0
   },
@@ -160,7 +160,7 @@
    "hora": "19:03",
    "tipo": "Texto",
    "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
-   "views": 8,
+   "views": 11,
    "curtidas": 1,
    "respostas": 0
   },
@@ -170,7 +170,7 @@
    "hora": "13:38",
    "tipo": "Texto",
    "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
-   "views": 11,
+   "views": 14,
    "curtidas": 1,
    "respostas": 1
   },
@@ -180,7 +180,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Protetor de colchão impermeável: tem elástico em toda a…",
-   "views": 3,
+   "views": 5,
    "curtidas": 1,
    "respostas": 0
   },
@@ -190,7 +190,7 @@
    "hora": "09:42",
    "tipo": "Texto",
    "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de…",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0
   },
@@ -200,7 +200,7 @@
    "hora": "19:04",
    "tipo": "Texto",
    "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 30,
+   "views": 32,
    "curtidas": 1,
    "respostas": 0
   },
@@ -210,7 +210,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Olha o que cabe na torneira da sua pia! Filtro para…",
-   "views": 13,
+   "views": 15,
    "curtidas": 1,
    "respostas": 0
   },
@@ -220,7 +220,7 @@
    "hora": "13:04",
    "tipo": "Texto",
    "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo…",
-   "views": 2,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0
   },
@@ -230,7 +230,7 @@
    "hora": "11:02",
    "tipo": "Vídeo",
    "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
-   "views": 2,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0
   },
@@ -240,7 +240,7 @@
    "hora": "09:05",
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 91,
+   "views": 93,
    "curtidas": 1,
    "respostas": 0
   },
@@ -792,11 +792,11 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 859,
+   "views": 1203,
    "curtidas": 11,
-   "respostas": 10,
+   "respostas": 32,
    "reposts": 0,
-   "compart": 0,
+   "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
   },
   {
@@ -831,7 +831,7 @@
    "hora": "09:05",
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 91,
+   "views": 93,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -859,7 +859,7 @@
    "hora": "19:14",
    "tipo": "Texto",
    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
-   "views": 3,
+   "views": 10,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -872,7 +872,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
-   "views": 1,
+   "views": 8,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -885,11 +885,11 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 859,
+   "views": 1203,
    "curtidas": 11,
-   "respostas": 10,
+   "respostas": 32,
    "reposts": 0,
-   "compart": 0,
+   "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
   },
   {
@@ -898,7 +898,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
-   "views": 5,
+   "views": 12,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -911,7 +911,7 @@
    "hora": "09:31",
    "tipo": "Texto",
    "texto": "Mulher que empreende também cuida da casa, da família, das…",
-   "views": 39,
+   "views": 43,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -924,7 +924,7 @@
    "hora": "19:03",
    "tipo": "Texto",
    "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
-   "views": 8,
+   "views": 11,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -937,7 +937,7 @@
    "hora": "13:38",
    "tipo": "Texto",
    "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
-   "views": 11,
+   "views": 14,
    "curtidas": 1,
    "respostas": 1,
    "reposts": 0,
@@ -950,7 +950,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Protetor de colchão impermeável: tem elástico em toda a…",
-   "views": 3,
+   "views": 5,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -963,7 +963,7 @@
    "hora": "09:42",
    "tipo": "Texto",
    "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de…",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -976,7 +976,7 @@
    "hora": "19:04",
    "tipo": "Texto",
    "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 30,
+   "views": 32,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -989,7 +989,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Olha o que cabe na torneira da sua pia! Filtro para…",
-   "views": 13,
+   "views": 15,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -1002,7 +1002,7 @@
    "hora": "13:04",
    "tipo": "Texto",
    "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo…",
-   "views": 2,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,

@@ -42,3 +42,10 @@ Com domínio próprio apontado para o Worker (ex.: SEUDOMINIO.com.br), ou direto
 
 Domínio próprio: Cloudflare, Workers, sertaneja-tiktok, Settings, Domains & Routes, Add, Custom domain.
 O domínio precisa estar na Cloudflare (DNS). Os links longos (?o=) continuam funcionando.
+
+## Links por produto (desde 16/12/2026)
+Formato: `/p/PRODUTO/REDE` (ex.: `/p/fatiador/ig`). Leva direto ao link de afiliado do produto.
+A lista de produtos fica num repositório **privado** à parte; aqui não há nenhum link de produto.
+No relatório, o clique soma na origem da rede (yt → YouTube comentários, ig → Instagram comentários,
+fb → Facebook posts, th → Threads, pin → Pinterest, tt → TikTok comentários, zap → WhatsApp, sv → Shopee Vídeo),
+sem separar por produto. Produto sem cadastro cai na vitrine do TikTok Shop.

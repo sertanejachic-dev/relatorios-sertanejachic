@@ -2,6 +2,7 @@
 // Cloudflare Worker. Segredos (Settings > Variables and secrets): APP_KEY, APP_SECRET, SYNC_KEY
 // Cofre KV (binding): TOKENS
 // Rotas: /auth?k=SYNC_KEY  /callback  /status  /vendas?dias=30  /atualizar (botão Atualizar dos apps)
+//        /p/<produto>/<rede> (link por produto)  /produtos (só o GitHub privado)
 // Nunca registra tokens, chaves nem URLs com segredos.
 
 const API = "https://open-api.tiktokglobalshop.com";
@@ -299,6 +300,104 @@ async function rotaAtualizar(request, env) {
   return jsonCors(run.status === "completed" ? { estado: "concluido", ok: run.conclusion === "success", conclusao: run.conclusion } : { estado: "andando" });
 }
 
+// ---------- links por produto (banco privado no GitHub links-sertanejachic) ----------
+// /p/<produto>/<rede>  ex.: /p/fatiador/ig  -> link de afiliado do produto.
+// O clique soma na origem da rede (mesmo relatório de hoje, sem separar por produto)
+// e fica guardado também por produto (pc:...), visto só pelo GitHub privado.
+// A lista de produtos fica no KV ("produtos"), gravada pelo GitHub privado via POST /produtos.
+// Quem pode gravar/ler a lista: só o GitHub Actions do repositório privado, provado pelo token OIDC do GitHub
+// (assinado pelo GitHub, sem senha guardada em lugar nenhum).
+const OIDC_ISS = "https://token.actions.githubusercontent.com";
+const OIDC_AUD = "sertaneja-worker";
+const REPO_LINKS = "sertanejachic-dev/links-sertanejachic";
+const b64url = (t) => Uint8Array.from(atob(t.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((t.length + 3) % 4)), (c) => c.charCodeAt(0));
+async function chaveLinks(request) {
+  try {
+    const h = request.headers.get("Authorization") || "";
+    const jwt = h.startsWith("Bearer ") ? h.slice(7) : "";
+    const [cab, corpo, ass] = jwt.split(".");
+    if (!cab || !corpo || !ass) return false;
+    const head = JSON.parse(new TextDecoder().decode(b64url(cab)));
+    const c = JSON.parse(new TextDecoder().decode(b64url(corpo)));
+    const agora = Math.floor(Date.now() / 1000);
+    if (head.alg !== "RS256" || c.iss !== OIDC_ISS || c.aud !== OIDC_AUD || c.repository !== REPO_LINKS) return false;
+    if (!(c.exp > agora) || (c.nbf && c.nbf > agora + 60)) return false;
+    const jwks = await (await fetch(OIDC_ISS + "/.well-known/jwks", { cf: { cacheTtl: 3600 } })).json();
+    const jwk = (jwks.keys || []).find((k) => k.kid === head.kid);
+    if (!jwk) return false;
+    const chave = await crypto.subtle.importKey("jwk", { kty: jwk.kty, n: jwk.n, e: jwk.e, alg: "RS256", ext: true }, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
+    return await crypto.subtle.verify("RSASSA-PKCS1-v1_5", chave, b64url(ass), new TextEncoder().encode(cab + "." + corpo));
+  } catch (e) { return false; }
+}
+const REDE_ORIGEM = {
+  yt: "yt-comentario", ig: "ig-comentario", fb: "fb-post", th: "threads",
+  pin: "pin", tt: "tt-comentario", zap: "whatsapp", sv: "shopee-video",
+};
+const HOSTS_OK = /(^|\.)(tiktok\.com|shopee\.com\.br|shope\.ee|collshp\.com)$/i;
+function destinoOk(u) {
+  try { const x = new URL(u); return x.protocol === "https:" && HOSTS_OK.test(x.hostname); } catch (e) { return false; }
+}
+async function rotaProduto(request, env, p) {
+  const [, , codRaw, redeRaw] = p.split("/");
+  const cod = (codRaw || "").toLowerCase();
+  const rede = (redeRaw || "").toLowerCase();
+  const origem = REDE_ORIGEM[rede] || "vitrine";
+  let item = null;
+  if (/^[a-z0-9-]{1,40}$/.test(cod) && env.TOKENS) {
+    try { item = (JSON.parse((await env.TOKENS.get("produtos", { cacheTtl: 60 })) || "{}"))[cod] || null; } catch (e) { item = null; }
+  }
+  const ok = item && item.ativo !== false && destinoOk(item.u);
+  const loja = ok && item.loja === "shopee" ? "shopee" : "tiktok";
+  const url = ok ? item.u : DESTINOS.tiktok; // produto sem cadastro cai na vitrine do TikTok Shop
+  const ua = request.headers.get("user-agent") || "";
+  if (request.method === "GET" && !BOT.test(ua) && env.TOKENS) {
+    try {
+      const dia = dataBR();
+      const k = `c:${dia}:${origem}:${loja}`;
+      const n = parseInt((await env.TOKENS.get(k)) || "0", 10) || 0;
+      await env.TOKENS.put(k, String(n + 1), { expirationTtl: 400 * 86400 });
+      const kp = `pc:${dia}:${ok ? cod : "sem-cadastro"}:${origem}`;
+      const m = parseInt((await env.TOKENS.get(kp)) || "0", 10) || 0;
+      await env.TOKENS.put(kp, String(m + 1), { expirationTtl: 400 * 86400 });
+    } catch (e) { /* contagem é opcional: nunca bloqueia o redirecionamento */ }
+  }
+  return new Response(null, { status: 302, headers: { location: url, "cache-control": "no-store" } });
+}
+async function rotaProdutos(request, env) {
+  if (!(await chaveLinks(request))) return json({ erro: "nao_autorizado" }, 401);
+  if (request.method === "POST") {
+    let lista;
+    try { lista = await request.json(); } catch (e) { return json({ erro: "json_invalido" }, 400); }
+    const out = {}, recusados = [];
+    for (const [cod, it] of Object.entries(lista || {})) {
+      if (/^[a-z0-9-]{1,40}$/.test(cod) && it && destinoOk(it.u)) out[cod] = { u: it.u, loja: it.loja === "shopee" ? "shopee" : "tiktok", ativo: it.ativo !== false };
+      else recusados.push(cod);
+    }
+    await env.TOKENS.put("produtos", JSON.stringify(out));
+    return json({ ok: true, gravados: Object.keys(out).length, recusados });
+  }
+  // GET: cliques por produto e por origem nos últimos N dias (só para o GitHub privado)
+  const dias = Math.min(Math.max(parseInt(new URL(request.url).searchParams.get("dias") || "30", 10) || 30, 1), 400);
+  const desde = dataBR(new Date(Date.now() - (dias - 1) * 86400000));
+  const porProduto = {};
+  let cursor;
+  do {
+    const r = await env.TOKENS.list({ prefix: "pc:", cursor });
+    for (const { name } of r.keys) {
+      const [, dia, cod, origem] = name.split(":");
+      if (dia < desde) continue;
+      const n = parseInt((await env.TOKENS.get(name)) || "0", 10) || 0;
+      porProduto[cod] = porProduto[cod] || { total: 0, por_origem: {}, por_dia: {} };
+      porProduto[cod].total += n;
+      porProduto[cod].por_origem[origem] = (porProduto[cod].por_origem[origem] || 0) + n;
+      porProduto[cod].por_dia[dia] = (porProduto[cod].por_dia[dia] || 0) + n;
+    }
+    cursor = r.list_complete ? undefined : r.cursor;
+  } while (cursor);
+  const cadastrados = Object.keys(JSON.parse((await env.TOKENS.get("produtos")) || "{}")).length;
+  return json({ gerado_em: new Date().toISOString(), dias, desde, cadastrados, por_produto: porProduto });
+}
+
 const CURTOS = {
   ig: ["ig-bio", "tiktok"], igc: ["ig-comentario", "tiktok"],
   yt: ["yt-descricao", "tiktok"], ytc: ["yt-comentario", "tiktok"],
@@ -318,6 +417,8 @@ export default {
     if (p === "/cliques") return rotaCliques(request, env);
     if (p === "/atualizar") return rotaAtualizar(request, env);
     if (p.startsWith("/go/")) return rotaGo(request, env, p);
+    if (p.startsWith("/p/")) return rotaProduto(request, env, p);
+    if (p === "/produtos") return rotaProdutos(request, env);
     if (p === "/") return rotaVitrine(request, env);
     return html("Página não encontrada.", 404);
   },

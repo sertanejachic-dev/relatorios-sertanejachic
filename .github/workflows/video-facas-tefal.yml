@@ -1,0 +1,32 @@
+name: video-facas-tefal
+on:
+  push:
+    branches: [video-facas-tefal]
+permissions:
+  contents: write
+jobs:
+  materiais:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Ferramentas
+        run: pip install -q -U yt-dlp
+      - name: Baixar videos oficiais Tefal
+        run: |
+          mkdir -p saida
+          i=0
+          while read -r u; do
+            [ -z "$u" ] && continue
+            i=$((i+1))
+            yt-dlp -q --no-warnings -f 'bv*[height<=1080]+ba/b' --merge-output-format mp4 -o "saida/tefal$i-%(id)s.%(ext)s" "$u" || echo "falhou $u"
+          done < clipes.txt
+          ls -la saida
+      - name: Subir para release rascunho
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view video-facas-tefal -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create video-facas-tefal -R "$GITHUB_REPOSITORY" --draft --title "Video facas Tefal" --notes "Materiais de trabalho (rascunho, nao publico)." --target video-facas-tefal
+          if ls saida/* >/dev/null 2>&1; then gh release upload video-facas-tefal saida/* -R "$GITHUB_REPOSITORY" --clobber; fi

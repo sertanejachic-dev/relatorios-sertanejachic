@@ -73,6 +73,41 @@ def windsor_acao(key, connector, action, account, params):
     return txt
 
 
+def windsor_ler(key, connector, fields, dias=30, account=None):
+    """Le dados pelo MCP do Windsor (get_data), que traz dados mais novos que a API REST
+    (a REST chegou a devolver copia de dias atras). Repete enquanto o Windsor disser 'pending'."""
+    sid, _ = _post({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {
+        "protocolVersion": "2025-03-26", "capabilities": {}, "clientInfo": {"name": "sertaneja-comentarios", "version": "1"}}}, key)
+    try:
+        _post({"jsonrpc": "2.0", "method": "notifications/initialized"}, key, sid)
+    except Exception:
+        pass
+    hoje = _agora().date()
+    args = {"connector": connector, "fields": fields,
+            "date_from": (hoje - datetime.timedelta(days=dias)).isoformat(), "date_to": hoje.isoformat()}
+    if account:
+        args["accounts"] = [account]
+    for _ in range(8):
+        _, r = _post({"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {"name": "get_data", "arguments": args}}, key, sid)
+        if r.get("error"):
+            raise RuntimeError("MCP get_data: " + str(r["error"])[:300])
+        res = r.get("result", {})
+        dados = res.get("structuredContent")
+        if not isinstance(dados, dict):
+            txt = " ".join(c.get("text", "") for c in res.get("content", []) if isinstance(c, dict))
+            try:
+                dados = json.loads(txt)
+            except Exception:
+                raise RuntimeError("MCP get_data sem JSON: " + txt[:300])
+        if isinstance(dados.get("result"), dict):
+            dados = dados["result"]
+        if dados.get("status") == "pending":
+            time.sleep(min(int(dados.get("poll_after_seconds") or 20), 30))
+            continue
+        return dados.get("data") or []
+    raise RuntimeError("MCP get_data: dados ainda sendo gerados (pending)")
+
+
 def escolher(tipo, seed, link, recentes):
     """Escolhe uma variacao que nao repita as ultimas respostas."""
     try:

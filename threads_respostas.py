@@ -2,7 +2,7 @@
 """Respostas automaticas do Threads: responde quem comenta nos NOSSOS posts (o Threads nao permite responder a posts de outras contas)."""
 import os, urllib.parse
 from comentarios import tg, http, executar
-from auto_comentarios import rodar, windsor_acao
+from auto_comentarios import rodar, windsor_acao, windsor_ler
 
 KEY = os.environ.get("WINDSOR_API_KEY", "")
 CONTA = "29448576544796069"
@@ -13,8 +13,22 @@ def main():
     if not KEY:
         tg("⚠️ Respostas do Threads: falta o segredo WINDSOR_API_KEY no GitHub."); return
     q = urllib.parse.urlencode({"api_key": KEY, "date_preset": "last_30d", "fields": ",".join(FIELDS)})
-    todas = http("https://connectors.windsor.ai/threads?" + q).get("data", [])
-    rows = [r for r in todas if r.get("reply_id")]
+    todas, vistos_id, falhas = [], set(), 0
+    try:  # caminho principal: MCP do Windsor (dados mais novos)
+        todas += windsor_ler(KEY, "threads", FIELDS, 30, CONTA)
+    except Exception as e:
+        falhas += 1; print("::warning::MCP do Windsor falhou, usando so a API REST:", str(e)[:200])
+    try:  # caminho extra: API REST (antigo)
+        todas += http("https://connectors.windsor.ai/threads?" + q).get("data", [])
+    except Exception as e:
+        falhas += 1; print("::warning::API REST do Windsor falhou:", str(e)[:200])
+    rows = []
+    for r in todas:
+        rid = str(r.get("reply_id") or "")
+        if rid and rid not in vistos_id:
+            vistos_id.add(rid); rows.append(r)
+    if falhas == 2:
+        raise RuntimeError("nao consegui ler as respostas do Threads (MCP e REST falharam ou vieram vazios)")
     print("linhas lidas:", len(todas), "| respostas:", len(rows), "| mais nova:",
           max([str(r.get("reply_timestamp") or "") for r in rows] or ["-"]))
     linhas = [{"id": r.get("reply_id"), "autor": r.get("reply_username"), "texto": r.get("reply_text"),

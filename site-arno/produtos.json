@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-16T10:04-03:00",
+ "atualizado": "2026-12-16T15:53-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 43,
+ "no_ar": 45,
  "fora_por_esgotado": 6,
  "produtos": [
   {
@@ -953,6 +953,54 @@
    "disponivel": true
   },
   {
+   "id": "1007",
+   "nome": "Wok Rochedo Zen Lovers Off White 24cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/wok-rochedo-zen-lovers-off-white-24cm-5861037816/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fwok-rochedo-zen-lovers-off-white-24cm-5861037816%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184864/7702073029973_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184865/7702073029973_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184866/7702073029973_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184867/7702073029973_4.jpg"
+   ],
+   "resumo": "Prepare receitas variadas com mais espaço e praticidade usando a Wok Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e ",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "2,7L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
    "id": "967",
    "nome": "Aspirador de Pó Sem Fio Arno X-FORCE FLEX 10.80 XF10 Bivolt",
    "marca": "Arno",
@@ -1172,6 +1220,43 @@
     [
      "Consumo (kW/h*/mês)",
      "1,00 kW/h"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "947",
+   "nome": "Papa Bolinhas e Fiapos Recarregável Arno Azul PBRA",
+   "marca": "Arno",
+   "categoria": "Lavanderia",
+   "url": "https://www.arno.com.br/papa-bolinhas-e-fiapos-recarregavel-arno-azul-pbra-1830009912/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fpapa-bolinhas-e-fiapos-recarregavel-arno-azul-pbra-1830009912%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182939/3121040099124_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182940/3121040099124_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182941/3121040099124_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/182942/3121040099124_4.jpg"
+   ],
+   "resumo": "O Papa Bolinhas Recarregável Arno remove bolinhas, fiapos e pelos das roupas de forma rápida e eficiente, renovando tecidos e prolongando a vida útil das peças. Com bateria recarregável e design ergonômico, é ideal para manter roupas, casacos e estofados sempr",
+   "destaques": [
+    "Suas roupas com aparência de novas outra vez"
+   ],
+   "caracteristicas": [
+    [
+     "Voltagem",
+     "Bivolt"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico e Metal"
+    ],
+    [
+     "Cor",
+     "Azul"
+    ],
+    [
+     "Garantia",
+     "12 meses"
     ]
    ],
    "disponivel": true
@@ -1404,50 +1489,6 @@
    "disponivel": true
   },
   {
-   "id": "1002",
-   "nome": "Ventilador Torre Arno Silence Force Plus Silencioso Bivolt Verde Petróleo TF03",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-torre-arno-silence-force-plus-silencioso-bivolt-verde-petroleo-tf031-830009917/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-torre-arno-silence-force-plus-silencioso-bivolt-verde-petroleo-tf031-830009917%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184875/3121040099179_01.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184876/3121040099179_02.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184877/3121040099179_03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184878/3121040099179_04.jpg"
-   ],
-   "resumo": "O Ventilador de Torre Arno Silence Force Plus oferece ventilação potente com funcionamento silencioso de apenas 22 dB(A). Conta com difusor de aroma integrado para perfumar o ambiente, indicador de temperatura com modo automático, que ajusta a velocidade da ve",
-   "destaques": [
-    "Funcionamento silencioso com apenas 22 dB(A), ideal para ambientes que exigem mais tranquilidade, como quartos e salas.",
-    "Oscilação de 60° e 90°, que distribui melhor o ar pelo ambiente, garantindo ventilação mais eficiente.",
-    "Possui controle remoto, timer de até 12 horas e display digital, trazendo mais praticidade no dia a dia.",
-    "Acompanha capa protetora, ideal para armazenar o produto com mais cuidado e proteção."
-   ],
-   "caracteristicas": [
-    [
-     "Voltagem",
-     "Bivolt"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "48W"
-    ],
-    [
-     "Número de Velocidades",
-     "12"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "984",
    "nome": "Ventilador de Coluna 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE52",
    "marca": "Arno",
@@ -1587,6 +1628,41 @@
     [
      "Diâmetro (em cm)",
      "50cm"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "990",
+   "nome": "Ventilador de Teto Arno Ultimate LED Bivolt Branco 3 Pás transparentes com Controle VL01",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-de-teto-arno-ultimate-led-bivolt-branco-3-pas-transparentes-com-controle-vl01-2720019384/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-teto-arno-ultimate-led-bivolt-branco-3-pas-transparentes-com-controle-vl01-2720019384%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184578/7895500768924_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184579/7895500768924_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184580/7895500768924_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184581/7895500768924_4.jpg"
+   ],
+   "resumo": "O Arno Ultimate LED Bivolt Branco com pás transparentes une conforto, design e eficiência. LED integrado em 3 temperaturas de cor, 2 níveis de ajuste de intensidade e até 2000 lúmens com 20.000 horas de durabilidade. 2x mais silencioso* (29Db(A)), refresca áre",
+   "destaques": [
+    "Alcance de vento para áreas de até 25 m²: refresca ambientes grandes de forma eficiente, proporcionando maior conforto térmico.",
+    "Instalação prática e segura, com apenas 2 fios: facilita a montagem, economizando tempo e esforço.",
+    "Máximas possibilidades de conforto"
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "55W"
     ]
    ],
    "disponivel": true

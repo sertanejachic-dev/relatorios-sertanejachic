@@ -73,7 +73,7 @@ def windsor_acao(key, connector, action, account, params):
     return txt
 
 
-def windsor_ler(key, connector, fields, dias=30, account=None, extras_rodizio=None):
+def windsor_ler(key, connector, fields, dias=30, account=None, extras_rodizio=None, periodo_fixo=False):
     """Le dados pelo MCP do Windsor (get_data), que traz dados mais novos que a API REST
     (a REST chegou a devolver copia de dias atras). Repete enquanto o Windsor disser 'pending'."""
     sid, _ = _post({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {
@@ -88,6 +88,8 @@ def windsor_ler(key, connector, fields, dias=30, account=None, extras_rodizio=No
     # O plano do Windsor so le os ultimos 30 dias, por isso o maximo e 30.
     meia_hora = int(time.time() // 1800)
     volta = 3 + meia_hora % 28
+    if periodo_fixo:  # TikTok: o periodo escolhe os VIDEOS pela data de postagem, entao sempre 30 dias
+        volta = dias
     # A copia do Windsor e guardada pela lista de campos: trocar alguns campos extras a cada meia hora
     # (32 combinacoes, repete so depois de 16 h) faz o Windsor buscar os dados de novo.
     extras = [c for i, c in enumerate(extras_rodizio or []) if (meia_hora >> i) & 1]

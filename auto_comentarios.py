@@ -84,12 +84,11 @@ def windsor_ler(key, connector, fields, dias=30, account=None):
         pass
     hoje = _agora().date()
     # O Windsor guarda copia por periodo pedido: um periodo um pouco diferente a cada meia hora
-    # (repete so depois de 48 h) obriga a buscar dados novos em vez de devolver copia velha.
-    passo = int(time.time() // 1800) % 96
-    extra, fim = passo % 48, passo // 48
+    # (de 3 a 30 dias, repete so depois de 14 h) obriga a buscar dados novos em vez de copia velha.
+    # O plano do Windsor so le os ultimos 30 dias, por isso o maximo e 30.
+    volta = 3 + int(time.time() // 1800) % 28
     args = {"connector": connector, "fields": fields,
-            "date_from": (hoje - datetime.timedelta(days=dias + extra)).isoformat(),
-            "date_to": (hoje + datetime.timedelta(days=fim)).isoformat()}
+            "date_from": (hoje - datetime.timedelta(days=min(volta, dias))).isoformat(), "date_to": hoje.isoformat()}
     if account:
         args["accounts"] = [account]
     for _ in range(8):
@@ -100,12 +99,16 @@ def windsor_ler(key, connector, fields, dias=30, account=None):
         dados = res.get("structuredContent")
         if not isinstance(dados, dict):
             txt = " ".join(c.get("text", "") for c in res.get("content", []) if isinstance(c, dict))
+            if res.get("isError"):
+                raise RuntimeError("MCP get_data: " + txt[:300])
             try:
                 dados = json.loads(txt)
             except Exception:
                 raise RuntimeError("MCP get_data sem JSON: " + txt[:300])
         if isinstance(dados.get("result"), dict):
             dados = dados["result"]
+        if dados.get("error"):
+            raise RuntimeError("MCP get_data: " + str(dados["error"])[:300])
         if dados.get("status") == "pending":
             time.sleep(min(int(dados.get("poll_after_seconds") or 20), 30))
             continue

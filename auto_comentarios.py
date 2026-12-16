@@ -83,8 +83,13 @@ def windsor_ler(key, connector, fields, dias=30, account=None):
     except Exception:
         pass
     hoje = _agora().date()
+    # O Windsor guarda copia por periodo pedido: um periodo um pouco diferente a cada meia hora
+    # (repete so depois de 48 h) obriga a buscar dados novos em vez de devolver copia velha.
+    passo = int(time.time() // 1800) % 96
+    extra, fim = passo % 48, passo // 48
     args = {"connector": connector, "fields": fields,
-            "date_from": (hoje - datetime.timedelta(days=dias)).isoformat(), "date_to": hoje.isoformat()}
+            "date_from": (hoje - datetime.timedelta(days=dias + extra)).isoformat(),
+            "date_to": (hoje + datetime.timedelta(days=fim)).isoformat()}
     if account:
         args["accounts"] = [account]
     for _ in range(8):
@@ -104,6 +109,7 @@ def windsor_ler(key, connector, fields, dias=30, account=None):
         if dados.get("status") == "pending":
             time.sleep(min(int(dados.get("poll_after_seconds") or 20), 30))
             continue
+        print("Windsor (MCP): periodo", args["date_from"], "a", args["date_to"], "| copia de", dados.get("cache_age") or "agora")
         return dados.get("data") or []
     raise RuntimeError("MCP get_data: dados ainda sendo gerados (pending)")
 

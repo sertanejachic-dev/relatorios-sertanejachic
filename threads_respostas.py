@@ -13,7 +13,10 @@ def main():
     if not KEY:
         tg("⚠️ Respostas do Threads: falta o segredo WINDSOR_API_KEY no GitHub."); return
     q = urllib.parse.urlencode({"api_key": KEY, "date_preset": "last_30d", "fields": ",".join(FIELDS)})
-    rows = [r for r in http("https://connectors.windsor.ai/threads?" + q).get("data", []) if r.get("reply_id")]
+    todas = http("https://connectors.windsor.ai/threads?" + q).get("data", [])
+    rows = [r for r in todas if r.get("reply_id")]
+    print("linhas lidas:", len(todas), "| respostas:", len(rows), "| mais nova:",
+          max([str(r.get("reply_timestamp") or "") for r in rows] or ["-"]))
     linhas = [{"id": r.get("reply_id"), "autor": r.get("reply_username"), "texto": r.get("reply_text"),
                "pai": None if r.get("reply_to_id") == r.get("reply_root_post_id") else r.get("reply_to_id"),
                "video": "", "ts": r.get("reply_timestamp") or ""} for r in rows]

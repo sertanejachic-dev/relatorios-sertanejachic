@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T15:29:45Z",
+ "gerado_em": "2026-12-17T16:29:07Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
@@ -73,35 +73,35 @@
  ],
  "ult7": {
   "posts": 29,
-  "views": 5884,
+  "views": 6144,
   "curtidas": 52,
   "respostas": 121,
   "reposts": 0,
-  "engajamento": 3.0
+  "engajamento": 2.8
  },
  "ult30": {
   "posts": 72,
-  "views": 6507,
+  "views": 6767,
   "curtidas": 84,
-  "respostas": 122,
-  "reposts": 0,
-  "engajamento": 3.2
- },
- "texto30": {
-  "posts": 32,
-  "views": 5860,
-  "curtidas": 58,
   "respostas": 122,
   "reposts": 0,
   "engajamento": 3.1
  },
+ "texto30": {
+  "posts": 32,
+  "views": 6116,
+  "curtidas": 58,
+  "respostas": 122,
+  "reposts": 0,
+  "engajamento": 3.0
+ },
  "video30": {
   "posts": 40,
-  "views": 647,
+  "views": 651,
   "curtidas": 26,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 4.2
+  "engajamento": 4.1
  },
  "posts": [
   {
@@ -110,7 +110,7 @@
    "hora": "18:38",
    "tipo": "Texto",
    "texto": "Os produtos que aparecem nos vídeos da Sertaneja Chic ficam…",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +120,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Liquidificador Mondial Turbo Power Cansou de liquidificador…",
-   "views": 13,
+   "views": 16,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +130,7 @@
    "hora": "12:40",
    "tipo": "Texto",
    "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "respostas": 0
   },
@@ -140,7 +140,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Air fryer Arno 6 litros Frita sem óleo e faz comida pra…",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "respostas": 0
   },
@@ -180,7 +180,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4634,
+   "views": 4886,
    "curtidas": 11,
    "respostas": 114
   },
@@ -832,7 +832,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4634,
+   "views": 4886,
    "curtidas": 11,
    "respostas": 114,
    "reposts": 0,
@@ -899,7 +899,7 @@
    "hora": "18:38",
    "tipo": "Texto",
    "texto": "Os produtos que aparecem nos vídeos da Sertaneja Chic ficam…",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -912,7 +912,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Liquidificador Mondial Turbo Power Cansou de liquidificador…",
-   "views": 13,
+   "views": 16,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -925,7 +925,7 @@
    "hora": "12:40",
    "tipo": "Texto",
    "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -938,7 +938,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Air fryer Arno 6 litros Frita sem óleo e faz comida pra…",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -990,7 +990,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4634,
+   "views": 4886,
    "curtidas": 11,
    "respostas": 114,
    "reposts": 0,

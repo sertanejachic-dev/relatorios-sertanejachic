@@ -1,0 +1,272 @@
+{
+ "date": "17/12/2026",
+ "resumo": [
+  "Filtro de torneira lidera: 1.065 views no YouTube e 143 no IG; liquidificador fraco (42 no TikTok, 11 no IG).",
+  "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; TikTok Shop sem planilha desde 01/12.",
+  "Refaça liquidificador e capa de colchão: resultado no 1º segundo e pergunta A, B ou C; carrosséis já agendados."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2086,
+   "d1": 0,
+   "d7": 1
+  },
+  "instagram": {
+   "now": 228,
+   "d1": 0,
+   "d7": 4
+  },
+  "youtube": {
+   "now": 39,
+   "d1": 0,
+   "d7": 1
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Filtro de torneira",
+   "data": "13/12",
+   "tiktok": 85,
+   "instagram": 143,
+   "youtube": 1065
+  },
+  {
+   "nome": "Pastilha de máquina de lavar",
+   "data": "13/12",
+   "tiktok": 75,
+   "instagram": 164,
+   "youtube": 30
+  },
+  {
+   "nome": "Capa de colchão",
+   "data": "14/12",
+   "tiktok": 75,
+   "instagram": 17,
+   "youtube": 185
+  },
+  {
+   "nome": "Percarbonato de sódio",
+   "data": "15/12",
+   "tiktok": 77,
+   "instagram": 21,
+   "youtube": 266
+  },
+  {
+   "nome": "Escumadeira inox",
+   "data": "15/12",
+   "tiktok": 82,
+   "instagram": 120,
+   "youtube": 1028
+  },
+  {
+   "nome": "Liquidificador Mondial",
+   "data": "16/12",
+   "tiktok": 42,
+   "instagram": 11,
+   "youtube": 173
+  },
+  {
+   "nome": "Air fryer Arno",
+   "data": "16/12",
+   "tiktok": 0,
+   "instagram": 36,
+   "youtube": 110
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "08/12",
+   "views": 2823
+  },
+  {
+   "d": "09/12",
+   "views": 1638
+  },
+  {
+   "d": "10/12",
+   "views": 1182
+  },
+  {
+   "d": "11/12",
+   "views": 1901
+  },
+  {
+   "d": "12/12",
+   "views": 1753
+  },
+  {
+   "d": "13/12",
+   "views": 1724
+  },
+  {
+   "d": "14/12",
+   "views": 524
+  }
+ ],
+ "youtube_nota": "Leitura 17/12 ~07h (Fortaleza), sem cache. Windsor: TikTok e vídeos YouTube até 16/12; YouTube diário e inscritos só até 14/12 (atraso ~2 dias; 14/12 parcial). Air fryer Arno sem vídeo no TikTok. Metricool: IG, Pinterest (até 14/12), Facebook (até 16/12) e agenda; sem erros de publicação.",
+ "pinterest": {
+  "periodo": "08/12 a 14/12 (15 e 16/12 sem dado)",
+  "pins": 13,
+  "impressoes": 566,
+  "saves": 1,
+  "cliques": 18,
+  "saida": 0,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 18,
+    "saves": 0,
+    "cliques": 3
+   },
+   {
+    "nome": "Liquidificador",
+    "data": "02/12",
+    "impressoes": 13,
+    "saves": 0,
+    "cliques": 4
+   },
+   {
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 7,
+    "saves": 0,
+    "cliques": 1
+   }
+  ],
+  "nota": "Metricool 17/12: 3 seguidores, 0 novos. Lista dos pins igual à de 16/12 (Metricool não traz dado por pin)."
+ },
+ "facebook": {
+  "periodo": "7 dias (10/12 a 16/12)",
+  "seguidores": {
+   "now": 16,
+   "d1": 1
+  },
+  "posts": 36,
+  "alcance": 2963,
+  "reacoes": 11,
+  "comentarios": 0,
+  "nota": "Metricool: 10 a 16/12 (página nova, atraso de 1 a 3 dias; 17/12 ainda sem dado); alcance = visualizações da página."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "TikTok Shop + Shopee: 23 pedidos, R$ 877,59, comissão R$ 57,69; capa de colchão lidera, Shopee vende outros itens.",
+ "destaque": "Filtro de torneira lidera: 1.065 views no YouTube e 143 no IG; liquidificador fraco (42 no TikTok, 11 no IG).",
+ "alerta": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; TikTok Shop sem planilha desde 01/12.",
+ "acao": "Refaça liquidificador e capa de colchão: resultado no 1º segundo e pergunta A, B ou C; carrosséis já agendados.",
+ "agenda": [
+  "17/12 10:00 fatiador de legumes (YT)",
+  "17/12 11:00 fatiador de legumes (IG, Facebook, Pinterest, Threads)",
+  "17/12 16:00 jogo de lençol (YT)",
+  "17/12 17:00 jogo de lençol (Pinterest, Threads)",
+  "17/12 18:30 jogo de lençol (IG, Facebook)",
+  "18/12 16:00 kit de facas Tefal (YT)",
+  "18/12 17:00 kit de facas Tefal (Pinterest, Threads)",
+  "18/12 18:30 kit de facas Tefal (IG, Facebook)"
+ ],
+ "influencers": [
+  {
+   "tema": "Achadinhos de cozinha",
+   "criador": "@coisaslegaisshop",
+   "views": "2,3 mi",
+   "gancho": "Hipótese (só pela descrição): utensílio de cozinha em uso logo no início, legenda só com hashtags de cozinha e achadinhos.",
+   "aplicar": "Nosso 15 s: utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+  },
+  {
+   "tema": "Máquina de lavar caseira no quintal",
+   "criador": "@servicobruto",
+   "views": "294,7 mil",
+   "gancho": "Hipótese (só pela descrição): a engenhoca já aparece pronta e funcionando, resultado antes da explicação.",
+   "aplicar": "15 s: mostrar a roupa limpa saindo da máquina no 1º segundo, texto de 4 a 6 palavras, pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "Copiada do relatório de 16/12 (sem nova verificação em 17/12: sem conector de tendências nesta rodada).",
+  "hashtags": [
+   {
+    "tag": "#gambiarra",
+    "views": "20,1 mi",
+    "cresc": "+10%"
+   },
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
+   },
+   {
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+   },
+   {
+    "tema": "Máquina de lavar caseira",
+    "criador": "@servicobruto",
+    "views": "294,7 mil",
+    "porque": "Hipótese: resultado visível logo no início; tema de limpeza de roupa.",
+    "ideia": "Nosso: 15 s, roupa limpa primeiro, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+   }
+  ],
+  "sugeridas": "#publi #natal #achadinhos #organizacaodecozinha #utilidadesdomesticas"
+ }
+}

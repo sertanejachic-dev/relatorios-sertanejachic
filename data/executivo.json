@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-17T13:55:57.850603-03:00",
+ "gerado_em": "2026-12-17T14:05:37.430522-03:00",
  "data": "17/12/2026",
- "hora": "13:55",
+ "hora": "14:05",
  "kpis": {
   "seguidores": 2391,
   "seguidores_semana": 12,
-  "views_semana": 3983,
+  "views_semana": 3980,
   "videos_semana": 7,
   "cliques_7d": 151,
   "cliques_dia": 21.6,
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 39,
    "semana": 1,
-   "views": 2961,
+   "views": 2958,
    "cliques": 5
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-17T13:55-03:00",
+   "atualizado": "2026-12-17T14:05-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -121,11 +121,11 @@
    "data": "15/12",
    "tiktok": 83,
    "instagram": 120,
-   "youtube": 1036,
+   "youtube": 1033,
    "facebook": null,
    "threads": 18,
    "pinterest": null,
-   "total": 1257
+   "total": 1254
   },
   {
    "nome": "Percarbonato de sódio",

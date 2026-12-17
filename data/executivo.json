@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-17T15:57:45.111328-03:00",
+ "gerado_em": "2026-12-17T17:51:39.207949-03:00",
  "data": "17/12/2026",
- "hora": "15:57",
+ "hora": "17:51",
  "kpis": {
-  "seguidores": 2391,
+  "seguidores": 2392,
   "seguidores_semana": 12,
   "views_semana": 3980,
   "videos_semana": 7,
-  "cliques_7d": 151,
-  "cliques_dia": 21.6,
+  "cliques_7d": 155,
+  "cliques_dia": 22.1,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -28,15 +28,15 @@
    "seguidores": 228,
    "semana": 4,
    "views": 515,
-   "cliques": 18
+   "cliques": 19
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
-   "seguidores": 39,
+   "seguidores": 40,
    "semana": 1,
    "views": 2958,
-   "cliques": 5
+   "cliques": 7
   },
   {
    "rede": "Facebook",
@@ -52,7 +52,7 @@
    "seguidores": 18,
    "semana": 6,
    "views": 6606,
-   "cliques": 53
+   "cliques": 54
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-17T15:57-03:00",
+   "atualizado": "2026-12-17T17:51-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -145,10 +145,9 @@
   "acao": "Refaça liquidificador e capa de colchão: resultado no 1º segundo e pergunta A, B ou C; carrosséis já agendados."
  },
  "proximos": [
-  "17/12 16:00 jogo de lençol (YT)",
-  "17/12 17:00 jogo de lençol (Pinterest, Threads)",
   "17/12 18:30 jogo de lençol (IG, Facebook)",
   "18/12 16:00 kit de facas Tefal (YT)",
-  "18/12 17:00 kit de facas Tefal (Pinterest, Threads)"
+  "18/12 17:00 kit de facas Tefal (Pinterest, Threads)",
+  "18/12 18:30 kit de facas Tefal (IG, Facebook)"
  ]
 }

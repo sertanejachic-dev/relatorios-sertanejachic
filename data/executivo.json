@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-16T19:46:55.366328-03:00",
+ "gerado_em": "2026-12-16T22:13:57.440944-03:00",
  "data": "16/12/2026",
- "hora": "19:46",
+ "hora": "22:13",
  "kpis": {
   "seguidores": 2389,
   "seguidores_semana": 12,
-  "views_semana": 4742,
+  "views_semana": 4810,
   "videos_semana": 7,
-  "cliques_7d": 158,
-  "cliques_dia": 22.6,
+  "cliques_7d": 161,
+  "cliques_dia": 23.0,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -27,16 +27,16 @@
    "chave": "instagram",
    "seguidores": 228,
    "semana": 5,
-   "views": 724,
-   "cliques": 15
+   "views": 755,
+   "cliques": 16
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 38,
    "semana": 0,
-   "views": 3408,
-   "cliques": 2
+   "views": 3445,
+   "cliques": 3
   },
   {
    "rede": "Facebook",
@@ -60,7 +60,7 @@
    "seguidores": 3,
    "semana": 0,
    "views": 446,
-   "cliques": 1
+   "cliques": 2
   },
   {
    "rede": "Loja Arno (Awin)",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-16T19:46-03:00",
+   "atualizado": "2026-12-16T22:13-03:00",
    "arno": {
     "cliques_hoje": 5,
     "cliques_7d": 15,
@@ -109,23 +109,23 @@
    "nome": "Filtro de torneira",
    "data": "13/12",
    "tiktok": 85,
-   "instagram": 141,
+   "instagram": 143,
    "youtube": 1063,
    "facebook": null,
    "threads": 15,
    "pinterest": null,
-   "total": 1304
+   "total": 1306
   },
   {
    "nome": "Escumadeira inox",
    "data": "15/12",
    "tiktok": 72,
-   "instagram": 97,
-   "youtube": 1001,
+   "instagram": 120,
+   "youtube": 1012,
    "facebook": null,
    "threads": 16,
    "pinterest": null,
-   "total": 1186
+   "total": 1220
   },
   {
    "nome": "Escova de ventilador",

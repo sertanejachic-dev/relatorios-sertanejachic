@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T15:25:06.790881+00:00",
+ "gerado_em": "2026-12-17T16:22:28.687124+00:00",
  "instagram": [
   {
    "data": "12/11",
@@ -149,9 +149,9 @@
    "data": "03/12",
    "iso": "2026-12-03",
    "nome": "Mop giratório com balde de 14 litros, cesto",
-   "views": 66,
-   "abandono": 67.9,
-   "tempo": 6.3
+   "views": 67,
+   "abandono": 68.5,
+   "tempo": 6.2
   },
   {
    "data": "04/12",
@@ -173,16 +173,16 @@
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Kit com 6 peças: 4 facas, tesoura e",
-   "views": 89,
-   "abandono": 87.1,
+   "views": 90,
+   "abandono": 87.2,
    "tempo": 2.6
   },
   {
    "data": "05/12",
    "iso": "2026-12-05",
    "nome": "Protetor de colchão impermeável na cor",
-   "views": 143,
-   "abandono": 77.1,
+   "views": 144,
+   "abandono": 77.3,
    "tempo": 3.3
   },
   {
@@ -205,16 +205,16 @@
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Tampa transparente para micro-ondas, com",
-   "views": 36,
-   "abandono": 78.1,
-   "tempo": 3.5
+   "views": 37,
+   "abandono": 78.8,
+   "tempo": 3.4
   },
   {
    "data": "07/12",
    "iso": "2026-12-07",
    "nome": "Air fryer Elgin Facilita Fry de 3,5 litros",
-   "views": 76,
-   "abandono": 76.1,
+   "views": 77,
+   "abandono": 76.5,
    "tempo": 2.7
   },
   {
@@ -349,17 +349,17 @@
    "data": "16/12",
    "iso": "2026-12-16",
    "nome": "Liquidificador Mondial Turbo Power Cansou",
-   "views": 11,
-   "abandono": 77.8,
-   "tempo": 3.4
+   "views": 13,
+   "abandono": 81.8,
+   "tempo": 3.0
   },
   {
    "data": "16/12",
    "iso": "2026-12-16",
    "nome": "Air fryer Arno 6 litros Frita sem óleo e",
-   "views": 36,
-   "abandono": 74.1,
-   "tempo": 4.3
+   "views": 37,
+   "abandono": 75.0,
+   "tempo": 4.2
   }
  ],
  "tiktok": [
@@ -693,7 +693,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 73.1,
+  "ig_7d": 73.2,
   "ig_30d": 63.1,
   "tt_tempo_30d": 4.0
  }

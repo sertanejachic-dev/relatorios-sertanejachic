@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-17T02:34:48Z",
+ "gerado_em": "2026-12-17T02:55:57Z",
  "seguidores": {
   "now": 18,
   "d1": 4,
   "d7": 6
  },
  "perfil": {
-  "views_7d": 2584,
-  "views_30d": 3780,
-  "curtidas_7d": 50,
-  "curtidas_30d": 50,
-  "respostas_7d": 35,
-  "respostas_30d": 35
+  "views_7d": 6523,
+  "views_30d": 7719,
+  "curtidas_7d": 102,
+  "curtidas_30d": 102,
+  "respostas_7d": 118,
+  "respostas_30d": 118
  },
  "serie": [
-  {
-   "data": "02/12",
-   "views": 0
-  },
   {
    "data": "03/12",
    "views": 1
@@ -69,48 +65,102 @@
   {
    "data": "15/12",
    "views": 1427
+  },
+  {
+   "data": "16/12",
+   "views": 3939
   }
  ],
  "ult7": {
-  "posts": 29,
-  "views": 5413,
+  "posts": 34,
+  "views": 5790,
   "curtidas": 57,
-  "respostas": 106,
+  "respostas": 117,
   "reposts": 0,
   "engajamento": 3.0
  },
  "ult30": {
-  "posts": 68,
-  "views": 6006,
+  "posts": 72,
+  "views": 6381,
   "curtidas": 84,
-  "respostas": 107,
+  "respostas": 118,
   "reposts": 0,
   "engajamento": 3.2
  },
  "texto30": {
-  "posts": 29,
-  "views": 5393,
+  "posts": 32,
+  "views": 5734,
   "curtidas": 58,
-  "respostas": 107,
+  "respostas": 118,
   "reposts": 0,
   "engajamento": 3.1
  },
  "video30": {
-  "posts": 39,
-  "views": 613,
+  "posts": 40,
+  "views": 647,
   "curtidas": 26,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 4.4
+  "engajamento": 4.2
  },
  "posts": [
+  {
+   "ts": "2026-12-16T18:38:21-03:00",
+   "data": "16/12",
+   "hora": "18:38",
+   "tipo": "Texto",
+   "texto": "Os produtos que aparecem nos vídeos da Sertaneja Chic ficam…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-16T17:03:54-03:00",
+   "data": "16/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Liquidificador Mondial Turbo Power Cansou de liquidificador…",
+   "views": 13,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-16T12:40:31-03:00",
+   "data": "16/12",
+   "hora": "12:40",
+   "tipo": "Texto",
+   "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
+   "views": 18,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-16T11:04:55-03:00",
+   "data": "16/12",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Air fryer Arno 6 litros Frita sem óleo e faz comida pra…",
+   "views": 21,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-16T08:45:14-03:00",
+   "data": "16/12",
+   "hora": "08:45",
+   "tipo": "Texto",
+   "texto": "Quem somos: uma página de achadinhos para casa, cozinha e…",
+   "views": 10,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-15T19:14:49-03:00",
    "data": "15/12",
    "hora": "19:14",
    "tipo": "Texto",
    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
-   "views": 17,
+   "views": 20,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +170,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
-   "views": 16,
+   "views": 18,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,9 +180,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4199,
+   "views": 4509,
    "curtidas": 11,
-   "respostas": 99
+   "respostas": 110
   },
   {
    "ts": "2026-12-15T11:04:05-03:00",
@@ -773,16 +823,6 @@
    "views": 0,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-16T16:32:49-03:00",
-   "data": "16/11",
-   "hora": "16:32",
-   "tipo": "Vídeo",
-   "texto": "Diga adeus à ferrugem! O removedor de ferrugem ajuda a…",
-   "views": 2,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -792,9 +832,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4199,
+   "views": 4509,
    "curtidas": 11,
-   "respostas": 99,
+   "respostas": 110,
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
@@ -854,12 +894,77 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-16T18:38:21-03:00",
+   "data": "16/12",
+   "hora": "18:38",
+   "tipo": "Texto",
+   "texto": "Os produtos que aparecem nos vídeos da Sertaneja Chic ficam…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhBlkXXjFZI"
+  },
+  {
+   "ts": "2026-12-16T17:03:54-03:00",
+   "data": "16/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Liquidificador Mondial Turbo Power Cansou de liquidificador…",
+   "views": 13,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhBat6phANB"
+  },
+  {
+   "ts": "2026-12-16T12:40:31-03:00",
+   "data": "16/12",
+   "hora": "12:40",
+   "tipo": "Texto",
+   "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
+   "views": 18,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhA8oLzjhF-"
+  },
+  {
+   "ts": "2026-12-16T11:04:55-03:00",
+   "data": "16/12",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Air fryer Arno 6 litros Frita sem óleo e faz comida pra…",
+   "views": 21,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhAxo9Zi13-"
+  },
+  {
+   "ts": "2026-12-16T08:45:14-03:00",
+   "data": "16/12",
+   "hora": "08:45",
+   "tipo": "Texto",
+   "texto": "Quem somos: uma página de achadinhos para casa, cozinha e…",
+   "views": 10,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhAhsqIiOPg"
+  },
+  {
    "ts": "2026-12-15T19:14:49-03:00",
    "data": "15/12",
    "hora": "19:14",
    "tipo": "Texto",
    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
-   "views": 17,
+   "views": 20,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -872,7 +977,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
-   "views": 16,
+   "views": 18,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -885,9 +990,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4199,
+   "views": 4509,
    "curtidas": 11,
-   "respostas": 99,
+   "respostas": 110,
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
@@ -943,71 +1048,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg75uEzDUxp"
-  },
-  {
-   "ts": "2026-12-14T11:03:23-03:00",
-   "data": "14/12",
-   "hora": "11:03",
-   "tipo": "Vídeo",
-   "texto": "Protetor de colchão impermeável: tem elástico em toda a…",
-   "views": 5,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg7n3_FBIqR"
-  },
-  {
-   "ts": "2026-12-14T09:42:56-03:00",
-   "data": "14/12",
-   "hora": "09:42",
-   "tipo": "Texto",
-   "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de…",
-   "views": 3,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg7etu4jt2E"
-  },
-  {
-   "ts": "2026-12-13T19:04:34-03:00",
-   "data": "13/12",
-   "hora": "19:04",
-   "tipo": "Texto",
-   "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 32,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg56MZCEZ0_"
-  },
-  {
-   "ts": "2026-12-13T17:02:19-03:00",
-   "data": "13/12",
-   "hora": "17:02",
-   "tipo": "Vídeo",
-   "texto": "Olha o que cabe na torneira da sua pia! Filtro para…",
-   "views": 15,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg5sJ_CKExd"
-  },
-  {
-   "ts": "2026-12-13T13:04:57-03:00",
-   "data": "13/12",
-   "hora": "13:04",
-   "tipo": "Texto",
-   "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo…",
-   "views": 4,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg5RB5ojODp"
   }
  ]
 }

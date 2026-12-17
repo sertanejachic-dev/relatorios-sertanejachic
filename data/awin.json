@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-16T22:38-03:00",
+ "atualizado": "2026-12-16T23:56-03:00",
  "status": "ok",
  "hoje": [
   {
    "anunciante": "Arno BR",
    "id": 108626,
-   "cliques": 5,
+   "cliques": 7,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,
@@ -39,7 +39,7 @@
   {
    "anunciante": "Arno BR",
    "id": 108626,
-   "cliques": 15,
+   "cliques": 17,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,
@@ -71,7 +71,7 @@
   {
    "anunciante": "Arno BR",
    "id": 108626,
-   "cliques": 15,
+   "cliques": 17,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,

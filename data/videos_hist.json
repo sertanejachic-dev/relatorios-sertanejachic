@@ -364,7 +364,7 @@
   "data": "13/12",
   "tiktok": 75,
   "instagram": 164,
-  "youtube": 29,
+  "youtube": 30,
   "facebook": null,
   "threads": 4,
   "pinterest": null
@@ -374,7 +374,7 @@
   "data": "13/12",
   "tiktok": 85,
   "instagram": 143,
-  "youtube": 1063,
+  "youtube": 1065,
   "facebook": null,
   "threads": 15,
   "pinterest": null
@@ -384,7 +384,7 @@
   "data": "14/12",
   "tiktok": 75,
   "instagram": 17,
-  "youtube": 183,
+  "youtube": 185,
   "facebook": null,
   "threads": 5,
   "pinterest": null
@@ -392,9 +392,9 @@
  {
   "nome": "Percarbonato de sódio",
   "data": "15/12",
-  "tiktok": 72,
+  "tiktok": 77,
   "instagram": 21,
-  "youtube": 247,
+  "youtube": 266,
   "facebook": null,
   "threads": 19,
   "pinterest": null
@@ -402,11 +402,31 @@
  {
   "nome": "Escumadeira inox",
   "data": "15/12",
-  "tiktok": 72,
+  "tiktok": 82,
   "instagram": 120,
-  "youtube": 1012,
+  "youtube": 1028,
   "facebook": null,
   "threads": 18,
+  "pinterest": null
+ },
+ {
+  "nome": "Liquidificador Mondial",
+  "data": "16/12",
+  "tiktok": 42,
+  "instagram": 11,
+  "youtube": 173,
+  "facebook": null,
+  "threads": 13,
+  "pinterest": null
+ },
+ {
+  "nome": "Air fryer Arno",
+  "data": "16/12",
+  "tiktok": 0,
+  "instagram": 36,
+  "youtube": 110,
+  "facebook": null,
+  "threads": 21,
   "pinterest": null
  }
 ]

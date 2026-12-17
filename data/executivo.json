@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-16T23:56:21.520298-03:00",
- "data": "16/12/2026",
- "hora": "23:56",
+ "gerado_em": "2026-12-17T06:41:54.602399-03:00",
+ "data": "17/12/2026",
+ "hora": "06:41",
  "kpis": {
-  "seguidores": 2389,
+  "seguidores": 2390,
   "seguidores_semana": 12,
-  "views_semana": 4797,
+  "views_semana": 3805,
   "videos_semana": 7,
-  "cliques_7d": 162,
-  "cliques_dia": 23.1,
+  "cliques_7d": 141,
+  "cliques_dia": 20.1,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,23 +19,23 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 1,
-   "views": 610,
+   "views": 436,
    "cliques": 14
   },
   {
    "rede": "Instagram",
    "chave": "instagram",
    "seguidores": 228,
-   "semana": 5,
-   "views": 755,
-   "cliques": 16
+   "semana": 4,
+   "views": 512,
+   "cliques": 13
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
-   "seguidores": 38,
-   "semana": 0,
-   "views": 3432,
+   "seguidores": 39,
+   "semana": 1,
+   "views": 2857,
    "cliques": 3
   },
   {
@@ -43,23 +43,23 @@
    "chave": "facebook",
    "seguidores": 16,
    "semana": null,
-   "views": 3570,
-   "cliques": 60
+   "views": null,
+   "cliques": 47
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": 6,
-   "views": 6523,
-   "cliques": 56
+   "views": 6604,
+   "cliques": 51
   },
   {
    "rede": "Pinterest",
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 446,
+   "views": 566,
    "cliques": 2
   },
   {
@@ -88,15 +88,15 @@
    "periodo": "11/11 a 16/12/2026"
   },
   "awin": {
-   "cliques_hoje": 7,
+   "cliques_hoje": 0,
    "cliques_7d": 18,
-   "cliques_30d": 94,
+   "cliques_30d": 90,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-16T23:56-03:00",
+   "atualizado": "2026-12-17T06:28-03:00",
    "arno": {
-    "cliques_hoje": 7,
+    "cliques_hoje": 0,
     "cliques_7d": 17,
     "cliques_30d": 17,
     "vendas_30d": 0,
@@ -110,44 +110,45 @@
    "data": "13/12",
    "tiktok": 85,
    "instagram": 143,
-   "youtube": 1063,
+   "youtube": 1065,
    "facebook": null,
    "threads": 15,
    "pinterest": null,
-   "total": 1306
+   "total": 1308
   },
   {
    "nome": "Escumadeira inox",
    "data": "15/12",
-   "tiktok": 72,
+   "tiktok": 82,
    "instagram": 120,
-   "youtube": 1001,
+   "youtube": 1028,
    "facebook": null,
    "threads": 18,
    "pinterest": null,
-   "total": 1211
+   "total": 1248
   },
   {
-   "nome": "Escova de ventilador",
-   "data": "12/12",
-   "tiktok": 127,
-   "instagram": 155,
-   "youtube": 614,
+   "nome": "Percarbonato de sódio",
+   "data": "15/12",
+   "tiktok": 77,
+   "instagram": 21,
+   "youtube": 266,
    "facebook": null,
-   "threads": 8,
+   "threads": 19,
    "pinterest": null,
-   "total": 904
+   "total": 383
   }
  ],
  "resumo": {
-  "destaque": "Escumadeira lidera: 872 views no YouTube e 89 no IG; capa de colchão e percarbonato fracos no IG (15 e 19).",
+  "destaque": "Filtro de torneira lidera: 1.065 views no YouTube e 143 no IG; liquidificador fraco (42 no TikTok, 11 no IG).",
   "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; TikTok Shop sem planilha desde 01/12.",
-  "acao": "Refaça a capa de colchão: cama pronta no 1º segundo, pergunta A, B ou C; agende 17/12 à tarde e os carrosséis."
+  "acao": "Refaça liquidificador e capa de colchão: resultado no 1º segundo e pergunta A, B ou C; carrosséis já agendados."
  },
  "proximos": [
   "17/12 10:00 fatiador de legumes (YT)",
   "17/12 11:00 fatiador de legumes (IG, Facebook, Pinterest, Threads)",
-  "18/12 16:00 kit de facas Tefal (YT)",
-  "18/12 18:30 kit de facas Tefal (IG, Facebook)"
+  "17/12 16:00 jogo de lençol (YT)",
+  "17/12 17:00 jogo de lençol (Pinterest, Threads)",
+  "17/12 18:30 jogo de lençol (IG, Facebook)"
  ]
 }

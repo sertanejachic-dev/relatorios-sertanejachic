@@ -26,7 +26,7 @@ def main():
         print("Ja publicado:", chave); return
     p = next((x for x in ag["posts"] if x["dia"] == dia and x["hora"] == slot), None)
     if not p:
-        tg("ℹ️ Threads: acabaram os textos aprovados. Peça os próximos 7 dias.") if dia == len(ag["posts"]) // 3 + 1 and slot == 8 else None
+        tg("ℹ️ Threads: acabaram os textos aprovados. Peça os próximos 7 dias.") if dia == max(x["dia"] for x in ag["posts"]) + 1 and slot == 8 else None
         return
     reg.append(chave); salvar(REG, reg)  # registra ANTES: nunca publica duas vezes
     try:

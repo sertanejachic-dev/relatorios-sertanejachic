@@ -1,23 +1,22 @@
 {
- "gerado_em": "2026-12-17T02:56:05.647Z",
+ "gerado_em": "2026-12-17T03:42:32.337Z",
  "d7": {
-  "total_cliques": 162,
+  "total_cliques": 140,
   "por_origem": {
-   "fb-post": 60,
-   "ig-comentario": 8,
-   "threads": 56,
+   "fb-post": 47,
+   "threads": 50,
    "vitrine": 11,
    "ig-bio": 8,
+   "ig-comentario": 5,
    "pin": 2,
    "tt-bio": 14,
    "yt-comentario": 3
   },
   "por_destino": {
-   "tiktok": 160,
+   "tiktok": 138,
    "shopee": 2
   },
   "por_dia": {
-   "2026-12-10": 22,
    "2026-12-11": 17,
    "2026-12-12": 15,
    "2026-12-13": 32,

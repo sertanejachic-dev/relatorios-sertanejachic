@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T02:55:59.319329+00:00",
+ "gerado_em": "2026-12-17T03:23:52.435134+00:00",
  "instagram": [
   {
    "data": "12/11",
@@ -334,7 +334,7 @@
    "iso": "2026-12-15",
    "nome": "Escumadeira pegador inox Pega a fritura e",
    "views": 120,
-   "abandono": 82.6,
+   "abandono": 83.5,
    "tempo": 2.9
   },
   {
@@ -344,6 +344,22 @@
    "views": 21,
    "abandono": 85.0,
    "tempo": 3.3
+  },
+  {
+   "data": "16/12",
+   "iso": "2026-12-16",
+   "nome": "Liquidificador Mondial Turbo Power Cansou",
+   "views": 10,
+   "abandono": 75.0,
+   "tempo": 3.7
+  },
+  {
+   "data": "16/12",
+   "iso": "2026-12-16",
+   "nome": "Air fryer Arno 6 litros Frita sem óleo e",
+   "views": 34,
+   "abandono": 76.0,
+   "tempo": 4.3
   }
  ],
  "tiktok": [
@@ -677,8 +693,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 73.0,
-  "ig_30d": 62.8,
+  "ig_7d": 73.2,
+  "ig_30d": 62.9,
   "tt_tempo_30d": 4.0
  }
 }

@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T15:53-03:00",
+ "atualizado": "2026-12-16T22:07-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 45,
- "fora_por_esgotado": 6,
+ "no_ar": 51,
+ "fora_por_esgotado": 0,
  "produtos": [
   {
    "id": "926",
@@ -541,6 +541,44 @@
     [
      "Revestimento Externo",
      "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "988",
+   "nome": "Descalcificante para a cafeteira Krups Coffee Crush",
+   "marca": "Krups",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/descalcificante-para-a-cafeteira-krups-coffee-crush-8000033616/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fdescalcificante-para-a-cafeteira-krups-coffee-crush-8000033616%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184418/10942206781_01.jpg"
+   ],
+   "resumo": "O Descalcificante Krups remove o acúmulo de calcário e resíduos minerais do circuito interno da Coffee Crush, ajudando a manter o desempenho, a qualidade do café e a vida útil da máquina. Modo de uso: 1- Dissolva o descalcificante em 1 litro de água fresca. 2-",
+   "destaques": [
+    "Descalcificante original Krups."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Largura (cm)",
+     "4,40"
+    ],
+    [
+     "Altura (cm)",
+     "13,30"
+    ],
+    [
+     "Profundidade (cm)",
+     "7,60"
+    ],
+    [
+     "Peso (kg)",
+     "0,11"
     ]
    ],
    "disponivel": true
@@ -1089,6 +1127,46 @@
    "disponivel": true
   },
   {
+   "id": "980",
+   "nome": "Purificador de Ar Arno HEPA Allergy+ PMA1",
+   "marca": "Arno",
+   "categoria": "Casa",
+   "url": "https://www.arno.com.br/purificador-de-ar-arno-hepa-allergy--pma1-1830009938/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fpurificador-de-ar-arno-hepa-allergy--pma1-1830009938%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184099/3121040099384_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184100/3121040099384_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184101/3121040099384_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184102/3121040099384_4.jpg"
+   ],
+   "resumo": "O Purificador de Ar Arno ajuda a melhorar a qualidade do ar e proporcionar um ambiente mais saudável e confortável em espaços de até 22m², com filtro HEPA Allergy+ e carvão ativado que auxiliam na captura de partículas finas e redução de odores. Silencioso e c",
+   "destaques": [
+    "Indicado para ambientes de até 22m², proporcionando uma purificação eficiente para o dia a dia em diferentes espaços da casa.",
+    "Funcionamento extremamente silencioso com apenas 21,5 dB(A) e modo noturno sem emissão de luz, garantindo mais conforto e um sono tranquilo.",
+    "Conta com modo Allergen Boost com programa dedicado de 8 horas, ideal para intensificar a captura de alérgenos em períodos críticos.",
+    "Design moderno e ultracompacto, fácil de integrar a qualquer ambiente, como quartos, salas, cozinhas ou escritórios."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "3W"
+    ],
+    [
+     "Consumo (kW/h*/mês)",
+     "0,0098 kWh"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
    "id": "966",
    "nome": "Ferro a Vapor Arno Steamgliss, Base Antiaderente, Ed. Limitada, FSGE",
    "marca": "Arno",
@@ -1358,6 +1436,98 @@
    "disponivel": true
   },
   {
+   "id": "995",
+   "nome": "Ventilador Arno Turbo Silence Evolution 8 Velocidades, 40cm Bivolt, VET6",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-arno-turbo-silence-evolution-8-velocidades--40cm-bivolt--vet6-/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-turbo-silence-evolution-8-velocidades--40cm-bivolt--vet6-%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184694/3121040099100_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184695/3121040099100_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184696/3121040099100_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184697/3121040099100_4.jpg"
+   ],
+   "resumo": "O Ventilador de Coluna Arno Turbo Silence Evolution oferece alta performance com funcionamento silencioso, ideal para o conforto no dia a dia. Conta com 8 velocidades, oscilação de 80°, controle remoto e timer de até 8 horas, além de painel digital e altura aj",
+   "destaques": [
+    "Oscilação de 80°, que contribui para melhor distribuição do ar pelo ambiente, aumentando a eficiência da ventilação.",
+    "Altura ajustável até 1,37 m, adaptando-se facilmente a diferentes espaços e necessidades de uso.",
+    "Equipado com motor com tecnologia Effitech, que garante bom desempenho aliado à eficiência energética para o uso contínuo.",
+    "A evolução do silêncio com baixíssimo consumo de energia."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "32W"
+    ],
+    [
+     "Comp. Cabo (cm)",
+     "150cm"
+    ],
+    [
+     "Diâmetro (em cm)",
+     "40cm"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "987",
+   "nome": "Ventilador Arno Turbo Silence Multiflow 3 em 1, Bivolt, 34cm VEMF",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-arno-turbo-silence-multiflow-3-em-1-bivolt-34cm-vemf-1830009911/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-turbo-silence-multiflow-3-em-1-bivolt-34cm-vemf-1830009911%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184752/3121040099117_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184753/3121040099117_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184754/3121040099117_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184755/3121040099117_4.jpg"
+   ],
+   "resumo": "O Ventilador de Coluna Arno Turbo Silence Compact Multiflow 3 em 1 oferece ventilação potente e extremamente silenciosa, com apenas 18 dB(A). Conta com 18 velocidades, 3 modos de uso (noturno, silencioso e natural), oscilação automática multidirecional e contr",
+   "destaques": [
+    "Funcionamento ultra silencioso, com apenas 18 dB(A), ideal para ambientes que exigem tranquilidade, como quartos e escritórios.",
+    "Equipado com motor com tecnologia Effitech, que oferece alto desempenho com economia de até 50% de energia, ideal para uso contínuo.",
+    "Possui controle remoto e timer de até 12 horas, proporcionando mais praticidade para programar e ajustar o funcionamento à distância.",
+    "Frescor e conforto por toda parte."
+   ],
+   "caracteristicas": [
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Cor",
+     "Azul Marinho"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Número de Velocidades",
+     "18"
+    ],
+    [
+     "Comp. Cabo (cm)",
+     "180cm"
+    ],
+    [
+     "Diâmetro (em cm)",
+     "34cm"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
    "id": "629",
    "nome": "Ventilador Arno X-treme 9 2 em 1 40cm VE9M",
    "marca": "Arno",
@@ -1484,6 +1654,94 @@
     [
      "Comp. Cabo (cm)",
      "160cm"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1002",
+   "nome": "Ventilador Torre Arno Silence Force Plus Silencioso Bivolt Verde Petróleo TF03",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-torre-arno-silence-force-plus-silencioso-bivolt-verde-petroleo-tf031-830009917/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-torre-arno-silence-force-plus-silencioso-bivolt-verde-petroleo-tf031-830009917%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184875/3121040099179_01.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184876/3121040099179_02.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184877/3121040099179_03.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184878/3121040099179_04.jpg"
+   ],
+   "resumo": "O Ventilador de Torre Arno Silence Force Plus oferece ventilação potente com funcionamento silencioso de apenas 22 dB(A). Conta com difusor de aroma integrado para perfumar o ambiente, indicador de temperatura com modo automático, que ajusta a velocidade da ve",
+   "destaques": [
+    "Funcionamento silencioso com apenas 22 dB(A), ideal para ambientes que exigem mais tranquilidade, como quartos e salas.",
+    "Oscilação de 60° e 90°, que distribui melhor o ar pelo ambiente, garantindo ventilação mais eficiente.",
+    "Possui controle remoto, timer de até 12 horas e display digital, trazendo mais praticidade no dia a dia.",
+    "Acompanha capa protetora, ideal para armazenar o produto com mais cuidado e proteção."
+   ],
+   "caracteristicas": [
+    [
+     "Voltagem",
+     "Bivolt"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "48W"
+    ],
+    [
+     "Número de Velocidades",
+     "12"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1004",
+   "nome": "Ventilador Torre Arno Silence Force Preto 8 Velocidades Bivolt Preto TF01",
+   "marca": "Arno",
+   "categoria": "Ventilação",
+   "url": "https://www.arno.com.br/ventilador-torre-arno-silence-force-preto-8-velocidades-bivolt-preto-tf01-1830009916/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-torre-arno-silence-force-preto-8-velocidades-bivolt-preto-tf01-1830009916%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184897/3121040099162_01.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184898/3121040099162_02.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184899/3121040099162_03.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184900/3121040099162_04.jpg"
+   ],
+   "resumo": "O Ventilador de Torre Arno Silence Force oferece ventilação potente com funcionamento silencioso de apenas 22 dB(A). Conta com oscilação de 90°, 8 velocidades, 4 modos de uso, controle remoto e timer, garantindo mais conforto e praticidade no dia a dia.",
+   "destaques": [
+    "Funcionamento silencioso com apenas 22 dB(A), ideal para ambientes que exigem mais tranquilidade, como quartos e salas.",
+    "Oscilação de 90°, que distribui melhor o ar pelo ambiente, garantindo ventilação mais eficiente.",
+    "Conta com 8 velocidades e 3 modos de uso (noturno, silencioso e natural), oferecendo mais controle e conforto no dia a dia.",
+    "Possui controle remoto e timer de até 8 horas, permitindo programar e ajustar o funcionamento com praticidade."
+   ],
+   "caracteristicas": [
+    [
+     "Voltagem",
+     "Bivolt"
+    ],
+    [
+     "Tipo de Material",
+     "Plástico"
+    ],
+    [
+     "Garantia",
+     "24 meses"
+    ],
+    [
+     "Potência (Watts)",
+     "48W"
+    ],
+    [
+     "Número de Velocidades",
+     "8"
     ]
    ],
    "disponivel": true

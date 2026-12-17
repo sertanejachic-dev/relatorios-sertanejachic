@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-17T08:39:20Z",
+ "gerado_em": "2026-12-17T09:36:02Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": 6
  },
  "perfil": {
-  "views_7d": 6488,
-  "views_30d": 7718,
-  "curtidas_7d": 102,
-  "curtidas_30d": 102,
-  "respostas_7d": 118,
-  "respostas_30d": 118
+  "views_7d": 6604,
+  "views_30d": 7834,
+  "curtidas_7d": 99,
+  "curtidas_30d": 99,
+  "respostas_7d": 121,
+  "respostas_30d": 121
  },
  "serie": [
   {
@@ -68,30 +68,30 @@
   },
   {
    "data": "16/12",
-   "views": 3939
+   "views": 4055
   }
  ],
  "ult7": {
   "posts": 29,
-  "views": 5758,
+  "views": 5884,
   "curtidas": 52,
-  "respostas": 117,
+  "respostas": 121,
   "reposts": 0,
   "engajamento": 3.0
  },
  "ult30": {
   "posts": 72,
-  "views": 6381,
+  "views": 6507,
   "curtidas": 84,
-  "respostas": 118,
+  "respostas": 122,
   "reposts": 0,
   "engajamento": 3.2
  },
  "texto30": {
   "posts": 32,
-  "views": 5734,
+  "views": 5860,
   "curtidas": 58,
-  "respostas": 118,
+  "respostas": 122,
   "reposts": 0,
   "engajamento": 3.1
  },
@@ -130,7 +130,7 @@
    "hora": "12:40",
    "tipo": "Texto",
    "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "respostas": 0
   },
@@ -180,9 +180,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4509,
+   "views": 4634,
    "curtidas": 11,
-   "respostas": 110
+   "respostas": 114
   },
   {
    "ts": "2026-12-15T11:04:05-03:00",
@@ -832,9 +832,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4509,
+   "views": 4634,
    "curtidas": 11,
-   "respostas": 110,
+   "respostas": 114,
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
@@ -925,7 +925,7 @@
    "hora": "12:40",
    "tipo": "Texto",
    "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -990,9 +990,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4509,
+   "views": 4634,
    "curtidas": 11,
-   "respostas": 110,
+   "respostas": 114,
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"

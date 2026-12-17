@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-16T22:13:57.440944-03:00",
+ "gerado_em": "2026-12-16T22:31:25.348970-03:00",
  "data": "16/12/2026",
- "hora": "22:13",
+ "hora": "22:31",
  "kpis": {
   "seguidores": 2389,
   "seguidores_semana": 12,
-  "views_semana": 4810,
+  "views_semana": 4797,
   "videos_semana": 7,
   "cliques_7d": 161,
   "cliques_dia": 23.0,
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 38,
    "semana": 0,
-   "views": 3445,
+   "views": 3432,
    "cliques": 3
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-16T22:13-03:00",
+   "atualizado": "2026-12-16T22:31-03:00",
    "arno": {
     "cliques_hoje": 5,
     "cliques_7d": 15,
@@ -121,11 +121,11 @@
    "data": "15/12",
    "tiktok": 72,
    "instagram": 120,
-   "youtube": 1012,
+   "youtube": 1001,
    "facebook": null,
    "threads": 16,
    "pinterest": null,
-   "total": 1220
+   "total": 1209
   },
   {
    "nome": "Escova de ventilador",

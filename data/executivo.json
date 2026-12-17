@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-17T11:58:28.665323-03:00",
+ "gerado_em": "2026-12-17T13:55:57.850603-03:00",
  "data": "17/12/2026",
- "hora": "11:58",
+ "hora": "13:55",
  "kpis": {
-  "seguidores": 2390,
+  "seguidores": 2391,
   "seguidores_semana": 12,
-  "views_semana": 3961,
+  "views_semana": 3983,
   "videos_semana": 7,
   "cliques_7d": 151,
   "cliques_dia": 21.6,
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 228,
    "semana": 4,
-   "views": 512,
+   "views": 515,
    "cliques": 18
   },
   {
@@ -35,13 +35,13 @@
    "chave": "youtube",
    "seguidores": 39,
    "semana": 1,
-   "views": 2942,
+   "views": 2961,
    "cliques": 5
   },
   {
    "rede": "Facebook",
    "chave": "facebook",
-   "seguidores": 16,
+   "seguidores": 17,
    "semana": null,
    "views": 2963,
    "cliques": 48
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-17T11:58-03:00",
+   "atualizado": "2026-12-17T13:55-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -121,11 +121,11 @@
    "data": "15/12",
    "tiktok": 83,
    "instagram": 120,
-   "youtube": 1033,
+   "youtube": 1036,
    "facebook": null,
    "threads": 18,
    "pinterest": null,
-   "total": 1254
+   "total": 1257
   },
   {
    "nome": "Percarbonato de sódio",

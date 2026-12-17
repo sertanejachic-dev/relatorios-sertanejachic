@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T02:55:43.728072+00:00",
+ "gerado_em": "2026-12-17T10:54:43.803510+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -11,69 +11,69 @@
  "followers": {
   "tiktok": {
    "now": 2086,
-   "d1": 1,
+   "d1": 0,
    "d7": 1
   },
   "instagram": {
    "now": 228,
    "d1": 0,
-   "d7": 5
+   "d7": 4
   },
   "youtube": {
-   "now": 38,
+   "now": 39,
    "d1": 0,
-   "d7": 0
+   "d7": 1
   }
  },
  "videos": [
-  {
-   "nome": "Escova de ventilador",
-   "data": "12/12",
-   "tiktok": 127,
-   "instagram": 155,
-   "youtube": 614
-  },
-  {
-   "nome": "Air fryer Elgin",
-   "data": "12/12",
-   "tiktok": 104,
-   "instagram": 135,
-   "youtube": 297
-  },
   {
    "nome": "Filtro de torneira",
    "data": "13/12",
    "tiktok": 85,
    "instagram": 143,
-   "youtube": 1063
+   "youtube": 1065
   },
   {
    "nome": "Pastilha de máquina de lavar",
    "data": "13/12",
    "tiktok": 75,
    "instagram": 164,
-   "youtube": 29
+   "youtube": 30
   },
   {
    "nome": "Capa de colchão",
    "data": "14/12",
    "tiktok": 75,
    "instagram": 17,
-   "youtube": 183
+   "youtube": 185
   },
   {
    "nome": "Percarbonato de sódio",
    "data": "15/12",
-   "tiktok": 72,
+   "tiktok": 77,
    "instagram": 21,
-   "youtube": 245
+   "youtube": 266
   },
   {
    "nome": "Escumadeira inox",
    "data": "15/12",
-   "tiktok": 72,
+   "tiktok": 83,
    "instagram": 120,
-   "youtube": 1001
+   "youtube": 1029
+  },
+  {
+   "nome": "Liquidificador Mondial",
+   "data": "16/12",
+   "tiktok": 46,
+   "instagram": 11,
+   "youtube": 194
+  },
+  {
+   "nome": "Air fryer Arno",
+   "data": "16/12",
+   "tiktok": 46,
+   "instagram": 36,
+   "youtube": 110
   }
  ]
 }

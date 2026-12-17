@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-17T14:06:16.969998-03:00",
+ "gerado_em": "2026-12-17T15:57:45.111328-03:00",
  "data": "17/12/2026",
- "hora": "14:06",
+ "hora": "15:57",
  "kpis": {
   "seguidores": 2391,
   "seguidores_semana": 12,
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 17,
    "semana": null,
-   "views": null,
+   "views": 2963,
    "cliques": 48
   },
   {
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 18,
    "semana": 6,
-   "views": 6604,
+   "views": 6606,
    "cliques": 53
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-17T14:05-03:00",
+   "atualizado": "2026-12-17T15:57-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,

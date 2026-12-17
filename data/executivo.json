@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-17T10:06:10.631119-03:00",
+ "gerado_em": "2026-12-17T11:58:28.665323-03:00",
  "data": "17/12/2026",
- "hora": "10:06",
+ "hora": "11:58",
  "kpis": {
   "seguidores": 2390,
   "seguidores_semana": 12,
-  "views_semana": 3892,
+  "views_semana": 3961,
   "videos_semana": 7,
-  "cliques_7d": 143,
-  "cliques_dia": 20.4,
+  "cliques_7d": 151,
+  "cliques_dia": 21.6,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 1,
-   "views": 487,
+   "views": 507,
    "cliques": 14
   },
   {
@@ -28,14 +28,14 @@
    "seguidores": 228,
    "semana": 4,
    "views": 512,
-   "cliques": 13
+   "cliques": 18
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 39,
    "semana": 1,
-   "views": 2893,
+   "views": 2942,
    "cliques": 5
   },
   {
@@ -44,7 +44,7 @@
    "seguidores": 16,
    "semana": null,
    "views": 2963,
-   "cliques": 47
+   "cliques": 48
   },
   {
    "rede": "Threads",
@@ -52,7 +52,7 @@
    "seguidores": 18,
    "semana": 6,
    "views": 6604,
-   "cliques": 51
+   "cliques": 53
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-17T10:06-03:00",
+   "atualizado": "2026-12-17T11:58-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -121,22 +121,22 @@
    "data": "15/12",
    "tiktok": 83,
    "instagram": 120,
-   "youtube": 1030,
+   "youtube": 1033,
    "facebook": null,
    "threads": 18,
    "pinterest": null,
-   "total": 1251
+   "total": 1254
   },
   {
    "nome": "Percarbonato de sódio",
    "data": "15/12",
    "tiktok": 77,
    "instagram": 21,
-   "youtube": 267,
+   "youtube": 270,
    "facebook": null,
    "threads": 19,
    "pinterest": null,
-   "total": 384
+   "total": 387
   }
  ],
  "resumo": {
@@ -145,10 +145,10 @@
   "acao": "Refaça liquidificador e capa de colchão: resultado no 1º segundo e pergunta A, B ou C; carrosséis já agendados."
  },
  "proximos": [
-  "17/12 10:00 fatiador de legumes (YT)",
-  "17/12 11:00 fatiador de legumes (IG, Facebook, Pinterest, Threads)",
   "17/12 16:00 jogo de lençol (YT)",
   "17/12 17:00 jogo de lençol (Pinterest, Threads)",
-  "17/12 18:30 jogo de lençol (IG, Facebook)"
+  "17/12 18:30 jogo de lençol (IG, Facebook)",
+  "18/12 16:00 kit de facas Tefal (YT)",
+  "18/12 17:00 kit de facas Tefal (Pinterest, Threads)"
  ]
 }

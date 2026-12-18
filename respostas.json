@@ -1,98 +1,118 @@
 {
- "pergunta": [
-  "Oi! 💛 O link do produto está na vitrine, no link do nosso perfil: {VITRINE}",
-  "Olá! 😊 Você encontra esse produto na nossa vitrine, é só abrir o link do perfil: {VITRINE}",
-  "Oi, tudo bem? 💛 Deixamos o link na vitrine do nosso perfil: {VITRINE} Qualquer dúvida, pode perguntar por aqui!",
-  "Que bom o seu interesse! 🛒 O produto está na vitrine, no link do nosso perfil: {VITRINE}",
-  "Oi! Está tudo na nossa vitrine 😊 É só tocar no link do perfil: {VITRINE}",
-  "Boa pergunta! 💛 Dá uma olhadinha na vitrine, o produto está por lá: {VITRINE}",
-  "Olá! 🛒 Os produtos dos vídeos ficam na vitrine do nosso perfil: {VITRINE}",
-  "Oi, que bom que gostou! 😊 Procura na vitrine, o link está aqui: {VITRINE}",
-  "Pode olhar na nossa vitrine 💛 Deixei o link aqui: {VITRINE} Se não achar, me chama!",
-  "Oi! Você acha pela vitrine do perfil 🛒 {VITRINE}",
-  "Olá, tudo bem? 😊 A vitrine tem o item do vídeo, é só abrir: {VITRINE}",
-  "Que bom te ver por aqui! 💛 O produto está na vitrine: {VITRINE}"
- ],
- "elogio": [
-  "Que bom que você gostou! 💛 Obrigada pelo carinho, volte sempre!",
-  "Ficamos muito felizes com o seu comentário! 🥰 Obrigada!",
-  "Obrigada pelo carinho! 💛 Tem mais ideias para a casa e a cozinha por aqui.",
-  "Que alegria ler isso! 😊 Obrigada por acompanhar a Sertaneja Chic!",
-  "Aaah, obrigada! 🥰 Comentário assim anima a gente a fazer mais.",
-  "Que lindo ler isso! 💛 Obrigada por estar com a gente.",
-  "Fico feliz que tenha curtido! 😊 Tem novidade da casa toda semana.",
-  "Muito obrigada! 💛 Seu carinho faz o nosso dia.",
-  "Que bom! 🥰 Obrigada por passar aqui e deixar seu recado.",
-  "Obrigada, de coração! 💛 Pode contar com a gente para mais dicas de casa.",
-  "Ebaa, que bom que gostou! 😊 Obrigada pelo apoio.",
-  "Você é um amor! 🥰 Obrigada por acompanhar o canal."
- ],
- "outro": [
-  "Obrigada pelo comentário! 💛 Se quiser conhecer nossos achadinhos, está tudo aqui: {VITRINE}",
-  "Oi! 😊 Obrigada por passar por aqui. Nossos achadinhos para a casa estão nesta vitrine: {VITRINE}",
-  "Obrigada por comentar! 🥰 Quer ver os produtos que mostramos? É só abrir: {VITRINE}",
-  "Valeu pela visita! 💛 Os produtos dos nossos vídeos ficam aqui: {VITRINE}",
-  "Oi! Obrigada pelo recado 😊 Deixamos a nossa vitrine aqui para você: {VITRINE}",
-  "Que bom ter você por aqui! 💛 Confira os achadinhos na nossa vitrine: {VITRINE}",
-  "Obrigada pela visita! 🥰 Todos os produtos estão na nossa vitrine: {VITRINE}",
-  "Oi, tudo bem? 😊 Obrigada por comentar! Nossa vitrine está aqui: {VITRINE}",
-  "Passou por aqui, adoramos! 💛 Se quiser ver os produtos, é só abrir: {VITRINE}",
-  "Obrigada pelo carinho! 🥰 Os achadinhos de casa estão aqui: {VITRINE}",
-  "Oi! 💛 A gente lê tudo com carinho. Nossa vitrine de achadinhos: {VITRINE}",
-  "Valeu! 😊 Se quiser ver mais produtos para a casa, é por aqui: {VITRINE}"
- ],
- "pedido": [
-  "Oi! 💛 Aqui está o link da nossa vitrine, é só procurar o produto que você escolheu: {VITRINE}",
-  "Combinado! 😊 Todos os produtos estão na nossa vitrine: {VITRINE}",
-  "Oi, tudo bem? 💛 Deixamos o link da vitrine aqui pra você: {VITRINE}",
-  "Pronto! 🥰 Você encontra o produto na nossa vitrine: {VITRINE}",
-  "Boa escolha! 💛 O link da vitrine está aqui: {VITRINE} Qualquer dúvida, pode chamar!",
-  "Oi! 😊 Segue o link da vitrine com os produtos do post: {VITRINE}",
-  "Aqui está! 💛 É só abrir a vitrine e achar o seu: {VITRINE}",
-  "Oi! 🥰 Mandamos o link da vitrine pra você olhar com calma: {VITRINE}"
- ],
- "marcacao": [
-  "Obrigada por marcar! 💛 Adoro ver mulher que empreende sendo lembrada.",
-  "Que bonito marcar quem trabalha com carinho! Sucesso pra vocês 💛",
-  "Isso aqui é rede de apoio de verdade 🥰 Obrigada por participar!",
-  "Amei a marcação! Muito sucesso nesse trabalho 💛",
-  "Fica aqui nossa torcida pra esse negócio crescer muito 🙌",
-  "Que trabalho lindo! Obrigada por compartilhar com a gente 💛",
-  "Uma ajuda a outra e todo mundo cresce junto 🥰 Sucesso!",
-  "Que bom ver gente talentosa por aqui! Boas vendas 💛",
-  "Obrigada por passar por aqui e marcar! Muito sucesso ✨",
-  "Adorei conhecer! Que venham muitas encomendas 💛",
-  "Valeu por indicar! Mulher que empreende merece ser vista 💪",
-  "Que delícia ver essa troca por aqui 🥰 Sucesso pra você!"
- ],
- "direto": [
-  "Oi! 💛 Aqui está o link do produto que você pediu: {LINK}",
-  "Oi, que bom que você gostou 😊 O link é este: {LINK}",
-  "Olá! Separei o link pra você: {LINK} Qualquer dúvida, é só me chamar aqui 💛",
-  "Oi, tudo bem? 💛 Segue o link do produto do vídeo: {LINK}",
-  "Aqui está! 🛒 {LINK} Se tiver dúvida sobre o produto, me responde por aqui.",
-  "Oi! Mandei o link certinho: {LINK} Espero que você goste 💛"
- ],
- "pedido_produto": [
-  "Oi! 💛 O link do produto está aqui: {LINK}",
-  "Aqui está o link do produto 😊 {LINK}",
-  "Combinado! 🛒 É só tocar aqui: {LINK}",
-  "Oi, tudo bem? 💛 Separei o link pra você: {LINK}",
-  "Que bom que gostou! O produto está neste link: {LINK}",
-  "Oi! Segue o link certinho do vídeo: {LINK} 💛"
- ],
- "direto_vitrine": [
-  "Oi! 💛 Os produtos dos nossos vídeos estão todos aqui na vitrine: {LINK}",
-  "Oi, tudo bem? 💛 Separei o link da nossa vitrine com os achadinhos dos vídeos: {LINK}",
-  "Olá! 💛 Você encontra os produtos dos vídeos neste link: {LINK}",
-  "Oi! 💛 Aqui está a vitrine com os achadinhos que mostramos: {LINK}"
- ],
- "pedido_produto_copiar": [
-  "Oi! 💛 O link do produto é este, é só copiar e colar no navegador: {LINK}",
-  "Aqui está o link do produto 😊 Copia e cola no navegador: {LINK}",
-  "Oi, tudo bem? 💛 Separei o link pra você, é só copiar: {LINK}",
-  "Que bom que gostou! 🛒 O produto está neste link (copia e cola no navegador): {LINK}",
-  "Oi! Segue o link certinho do vídeo, é só copiar: {LINK} 💛",
-  "Combinado! 😊 Copia este link e abre no navegador: {LINK}"
- ]
+  "pergunta": [
+    "Oi! 💛 O link do produto está na vitrine, no link do nosso perfil: {VITRINE}",
+    "Olá! 😊 Você encontra esse produto na nossa vitrine, é só abrir o link do perfil: {VITRINE}",
+    "Oi, tudo bem? 💛 Deixamos o link na vitrine do nosso perfil: {VITRINE} Qualquer dúvida, pode perguntar por aqui!",
+    "Que bom o seu interesse! 🛒 O produto está na vitrine, no link do nosso perfil: {VITRINE}",
+    "Oi! Está tudo na nossa vitrine 😊 É só tocar no link do perfil: {VITRINE}",
+    "Boa pergunta! 💛 Dá uma olhadinha na vitrine, o produto está por lá: {VITRINE}",
+    "Olá! 🛒 Os produtos dos vídeos ficam na vitrine do nosso perfil: {VITRINE}",
+    "Oi, que bom que gostou! 😊 Procura na vitrine, o link está aqui: {VITRINE}",
+    "Pode olhar na nossa vitrine 💛 Deixei o link aqui: {VITRINE} Se não achar, me chama!",
+    "Oi! Você acha pela vitrine do perfil 🛒 {VITRINE}",
+    "Olá, tudo bem? 😊 A vitrine tem o item do vídeo, é só abrir: {VITRINE}",
+    "Que bom te ver por aqui! 💛 O produto está na vitrine: {VITRINE}"
+  ],
+  "elogio": [
+    "Que bom que você gostou! 💛 Obrigada pelo carinho, volte sempre!",
+    "Ficamos muito felizes com o seu comentário! 🥰 Obrigada!",
+    "Obrigada pelo carinho! 💛 Tem mais ideias para a casa e a cozinha por aqui.",
+    "Que alegria ler isso! 😊 Obrigada por acompanhar a Sertaneja Chic!",
+    "Aaah, obrigada! 🥰 Comentário assim anima a gente a fazer mais.",
+    "Que lindo ler isso! 💛 Obrigada por estar com a gente.",
+    "Fico feliz que tenha curtido! 😊 Tem novidade da casa toda semana.",
+    "Muito obrigada! 💛 Seu carinho faz o nosso dia.",
+    "Que bom! 🥰 Obrigada por passar aqui e deixar seu recado.",
+    "Obrigada, de coração! 💛 Pode contar com a gente para mais dicas de casa.",
+    "Ebaa, que bom que gostou! 😊 Obrigada pelo apoio.",
+    "Você é um amor! 🥰 Obrigada por acompanhar o canal."
+  ],
+  "outro": [
+    "Obrigada pelo comentário! 💛 Se quiser conhecer nossos achadinhos, está tudo aqui: {VITRINE}",
+    "Oi! 😊 Obrigada por passar por aqui. Nossos achadinhos para a casa estão nesta vitrine: {VITRINE}",
+    "Obrigada por comentar! 🥰 Quer ver os produtos que mostramos? É só abrir: {VITRINE}",
+    "Valeu pela visita! 💛 Os produtos dos nossos vídeos ficam aqui: {VITRINE}",
+    "Oi! Obrigada pelo recado 😊 Deixamos a nossa vitrine aqui para você: {VITRINE}",
+    "Que bom ter você por aqui! 💛 Confira os achadinhos na nossa vitrine: {VITRINE}",
+    "Obrigada pela visita! 🥰 Todos os produtos estão na nossa vitrine: {VITRINE}",
+    "Oi, tudo bem? 😊 Obrigada por comentar! Nossa vitrine está aqui: {VITRINE}",
+    "Passou por aqui, adoramos! 💛 Se quiser ver os produtos, é só abrir: {VITRINE}",
+    "Obrigada pelo carinho! 🥰 Os achadinhos de casa estão aqui: {VITRINE}",
+    "Oi! 💛 A gente lê tudo com carinho. Nossa vitrine de achadinhos: {VITRINE}",
+    "Valeu! 😊 Se quiser ver mais produtos para a casa, é por aqui: {VITRINE}"
+  ],
+  "pedido": [
+    "Oi! 💛 Aqui está o link da nossa vitrine, é só procurar o produto que você escolheu: {VITRINE}",
+    "Combinado! 😊 Todos os produtos estão na nossa vitrine: {VITRINE}",
+    "Oi, tudo bem? 💛 Deixamos o link da vitrine aqui pra você: {VITRINE}",
+    "Pronto! 🥰 Você encontra o produto na nossa vitrine: {VITRINE}",
+    "Boa escolha! 💛 O link da vitrine está aqui: {VITRINE} Qualquer dúvida, pode chamar!",
+    "Oi! 😊 Segue o link da vitrine com os produtos do post: {VITRINE}",
+    "Aqui está! 💛 É só abrir a vitrine e achar o seu: {VITRINE}",
+    "Oi! 🥰 Mandamos o link da vitrine pra você olhar com calma: {VITRINE}"
+  ],
+  "marcacao": [
+    "Obrigada por marcar! 💛 Adoro ver mulher que empreende sendo lembrada.",
+    "Que bonito marcar quem trabalha com carinho! Sucesso pra vocês 💛",
+    "Isso aqui é rede de apoio de verdade 🥰 Obrigada por participar!",
+    "Amei a marcação! Muito sucesso nesse trabalho 💛",
+    "Fica aqui nossa torcida pra esse negócio crescer muito 🙌",
+    "Que trabalho lindo! Obrigada por compartilhar com a gente 💛",
+    "Uma ajuda a outra e todo mundo cresce junto 🥰 Sucesso!",
+    "Que bom ver gente talentosa por aqui! Boas vendas 💛",
+    "Obrigada por passar por aqui e marcar! Muito sucesso ✨",
+    "Adorei conhecer! Que venham muitas encomendas 💛",
+    "Valeu por indicar! Mulher que empreende merece ser vista 💪",
+    "Que delícia ver essa troca por aqui 🥰 Sucesso pra você!"
+  ],
+  "direto": [
+    "Oi! 💛 Aqui está o link do produto que você pediu: {LINK}",
+    "Oi, que bom que você gostou 😊 O link é este: {LINK}",
+    "Olá! Separei o link pra você: {LINK} Qualquer dúvida, é só me chamar aqui 💛",
+    "Oi, tudo bem? 💛 Segue o link do produto do vídeo: {LINK}",
+    "Aqui está! 🛒 {LINK} Se tiver dúvida sobre o produto, me responde por aqui.",
+    "Oi! Mandei o link certinho: {LINK} Espero que você goste 💛"
+  ],
+  "pedido_produto": [
+    "Oi! 💛 O link do produto está aqui: {LINK}",
+    "Aqui está o link do produto 😊 {LINK}",
+    "Combinado! 🛒 É só tocar aqui: {LINK}",
+    "Oi, tudo bem? 💛 Separei o link pra você: {LINK}",
+    "Que bom que gostou! O produto está neste link: {LINK}",
+    "Oi! Segue o link certinho do vídeo: {LINK} 💛"
+  ],
+  "direto_vitrine": [
+    "Oi! 💛 Os produtos dos nossos vídeos estão todos aqui na vitrine: {LINK}",
+    "Oi, tudo bem? 💛 Separei o link da nossa vitrine com os achadinhos dos vídeos: {LINK}",
+    "Olá! 💛 Você encontra os produtos dos vídeos neste link: {LINK}",
+    "Oi! 💛 Aqui está a vitrine com os achadinhos que mostramos: {LINK}"
+  ],
+  "pedido_produto_copiar": [
+    "Oi! 💛 O link do produto é este, é só copiar e colar no navegador: {LINK}",
+    "Aqui está o link do produto 😊 Copia e cola no navegador: {LINK}",
+    "Oi, tudo bem? 💛 Separei o link pra você, é só copiar: {LINK}",
+    "Que bom que gostou! 🛒 O produto está neste link (copia e cola no navegador): {LINK}",
+    "Oi! Segue o link certinho do vídeo, é só copiar: {LINK} 💛",
+    "Combinado! 😊 Copia este link e abre no navegador: {LINK}"
+  ],
+  "seguir": [
+    "Segue a gente aqui pra mais achadinhos assim!",
+    "Fica com a gente no perfil, tem dica de casa todo dia.",
+    "Segue o perfil que tem achadinho novo sempre.",
+    "Se ainda não segue, vem pra cá que tem novidade toda semana.",
+    "Segue a Sertaneja Chic pra não perder as próximas dicas.",
+    "Aproveita e segue o perfil, sempre tem coisa boa pra casa.",
+    "Segue a gente pra ver os próximos achadinhos primeiro.",
+    "Vem seguir o perfil, tem truque de casa toda semana.",
+    "Já segue a gente? Todo dia tem dica nova por aqui.",
+    "Segue o perfil e acompanha as novidades pra casa.",
+    "Fica de olho no perfil, segue a gente pra mais ideias assim.",
+    "Segue aqui que amanhã tem mais achadinho."
+  ],
+  "seguir_curto": [
+    "Segue a gente!",
+    "Segue o perfil!",
+    "Vem seguir a gente!",
+    "Segue pra mais dicas!"
+  ]
 }

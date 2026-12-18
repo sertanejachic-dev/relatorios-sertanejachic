@@ -47,7 +47,7 @@ def main():
     rodar({"nome": "tiktok", "rede": "TikTok", "eu": "sertanejachic", "link": "https://tinyurl.com/sertanejachic-ttc",
            "linhas": linhas, "seen": "data/tiktok_comentarios_vistos.json", "resp": "data/tiktok_respondidos.json",
            "url_post": "https://www.tiktok.com/@sertanejachic/video/{video}",
-           "link_produto_desde": LINK_PRODUTO_DESDE, "rede_codigo": "tt", "texto_do_post": textos,
+           "link_produto_desde": LINK_PRODUTO_DESDE, "rede_codigo": "tt", "limite": 150, "texto_do_post": textos,
            "chave_produto": "pedido_produto_copiar",
            "enviar": lambda l, t: windsor_acao(KEY, "tiktok_organic", "reply_to_comment", CONTA,
                                                {"video_id": l["video"], "comment_id": l["id"], "message": t})})

@@ -124,16 +124,35 @@ def windsor_ler(key, connector, fields, dias=30, account=None, extras_rodizio=No
     raise RuntimeError("MCP get_data: dados ainda sendo gerados (pending)")
 
 
-def escolher(tipo, seed, link, recentes):
-    """Escolhe uma variacao que nao repita as ultimas respostas."""
+def com_convite(texto, seed, limite=None, recentes=()):
+    """Pedido dela (18/12/2026): toda resposta tambem convida a seguir o perfil. Frase variada;
+    se a rede limita o tamanho (TikTok: 150), usa a versao curta ou nenhuma."""
+    if not texto or re.search(r"\bsegu\w*\s+(a gente|o (nosso )?perfil|a sertaneja)|\bseguir\b", texto, re.I):
+        return texto
+    try:
+        d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "respostas.json")))
+    except Exception:
+        return texto
+    rnd = random.Random("seguir:" + str(seed))
+    for chave in ("seguir", "seguir_curto"):
+        lista = d.get(chave) or []
+        cabem = [c for c in lista if not limite or len(texto) + 1 + len(c) <= limite]
+        livres = [c for c in cabem if not any(c in r for r in recentes)] or cabem
+        if livres:
+            return texto + " " + rnd.choice(livres)
+    return texto
+
+
+def escolher(tipo, seed, link, recentes, limite=None):
+    """Escolhe uma variacao que nao repita as ultimas respostas (e junta o convite para seguir)."""
     try:
         lista = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "respostas.json")))[tipo]
     except Exception:
         return None
-    rec = set(recentes)
+    rec = list(recentes)
     cand = [t.replace("{VITRINE}", link).replace("{LINK}", link) for t in lista]
-    livres = [t for t in cand if t not in rec] or cand
-    return random.Random(str(seed)).choice(livres)
+    livres = [t for t in cand if not any(r.startswith(t) for r in rec)] or cand
+    return com_convite(random.Random(str(seed)).choice(livres), seed, limite, rec[-12:])
 
 
 URL = re.compile(r"https?://[^\s<>\"')]+", re.I)
@@ -203,9 +222,9 @@ def rodar(cfg):
             if novo_modo and tipo in ("pedido", "pergunta") and (prod or cfg.get("enviar_direto")):
                 canal = "direct" if cfg.get("enviar_direto") else "comentario"
                 chave = ("direto" if prod else "direto_vitrine") if canal == "direct" else cfg.get("chave_produto", "pedido_produto")
-                texto = escolher(chave, l["id"], prod or cfg.get("link_direto") or cfg["link"], recentes_txt)
+                texto = escolher(chave, l["id"], prod or cfg.get("link_direto") or cfg["link"], recentes_txt, cfg.get("limite"))
             else:
-                texto = escolher(tipo, l["id"], cfg["link"], recentes_txt)
+                texto = escolher(tipo, l["id"], cfg["link"], recentes_txt, cfg.get("limite"))
             if not texto:
                 linhas.append("Sem resposta segura: veja você.")
         if texto:

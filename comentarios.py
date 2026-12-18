@@ -186,7 +186,7 @@ def main():
            f"Modo: {'RESPONDE SOZINHO' if AUTO else 'só avisa (sem publicar)'}.")
         return
     token = None
-    from auto_comentarios import carregar, salvar, escolher, _quando, _agora
+    from auto_comentarios import carregar, salvar, escolher, com_convite, _quando, _agora
     import datetime
     RESP = "data/youtube_respondidos.json"
     reg = carregar(RESP, [])
@@ -221,6 +221,7 @@ def main():
                 resp = escolher("pedido_produto_copiar", cid, prod, [x.get("resposta", "") for x in reg[-12:]]) or resp
             else:
                 resp = escolher(tipo, cid, VITRINE, [x.get("resposta", "") for x in reg[-12:]]) or resp
+            resp = com_convite(resp, cid, None, [x.get("resposta", "") for x in reg[-12:]])
         link = f"https://www.youtube.com/watch?v={vid}&lc={cid}"
         linhas = [f"💬 Novo comentário ({tipo})", f"{nome}: {texto[:500]}", link]
         if resp and AUTO and CID and CSEC and RTOK:

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T11:20:21.778360+00:00",
+ "gerado_em": "2026-12-18T12:20:49.427177+00:00",
  "instagram": [
   {
    "data": "14/11",
@@ -149,16 +149,16 @@
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Kit organizador de armário aramado para",
-   "views": 293,
-   "abandono": 60.4,
+   "views": 294,
+   "abandono": 60.6,
    "tempo": 5.5
   },
   {
    "data": "04/12",
    "iso": "2026-12-04",
    "nome": "Por que ninguém está falando disso?",
-   "views": 172,
-   "abandono": 54.4,
+   "views": 173,
+   "abandono": 54.7,
    "tempo": 5.1
   },
   {
@@ -181,16 +181,16 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Pote organizador de geladeira com",
-   "views": 178,
-   "abandono": 75.3,
+   "views": 179,
+   "abandono": 75.4,
    "tempo": 2.9
   },
   {
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Se minha avó não tivesse me contado, eu",
-   "views": 171,
-   "abandono": 72.5,
+   "views": 172,
+   "abandono": 72.7,
    "tempo": 4.1
   },
   {
@@ -213,24 +213,24 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Gancho verde para pendurar guirlanda de",
-   "views": 1883,
-   "abandono": 47.4,
+   "views": 1884,
+   "abandono": 47.5,
    "tempo": 7.4
   },
   {
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "(sem legenda)",
-   "views": 10,
-   "abandono": 42.9,
-   "tempo": 4.4
+   "views": 11,
+   "abandono": 50.0,
+   "tempo": 4.1
   },
   {
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco baú estofado terracota: a tampa abre",
-   "views": 129,
-   "abandono": 70.5,
+   "views": 130,
+   "abandono": 70.8,
    "tempo": 4.5
   },
   {
@@ -341,8 +341,8 @@
    "data": "16/12",
    "iso": "2026-12-16",
    "nome": "Liquidificador Mondial Turbo Power Cansou",
-   "views": 15,
-   "abandono": 84.6,
+   "views": 16,
+   "abandono": 85.7,
    "tempo": 2.8
   },
   {
@@ -365,9 +365,9 @@
    "data": "17/12",
    "iso": "2026-12-17",
    "nome": "Fatiador de legumes multifuncional Chorando",
-   "views": 65,
-   "abandono": 85.2,
-   "tempo": 3.5
+   "views": 115,
+   "abandono": 76.2,
+   "tempo": 3.9
   }
  ],
  "tiktok": [
@@ -717,8 +717,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 73.4,
-  "ig_30d": 63.4,
+  "ig_7d": 73.1,
+  "ig_30d": 63.5,
   "tt_tempo_30d": 4.0
  }
 }

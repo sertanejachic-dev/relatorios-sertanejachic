@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-18T04:28:53.540392+00:00",
+ "gerado_em": "2026-12-18T05:25:08.315111+00:00",
  "instagram": [
-  {
-   "data": "12/11",
-   "iso": "2026-11-12",
-   "nome": "Transforme seu ambiente com elegância e",
-   "views": 5,
-   "abandono": 80.0,
-   "tempo": 8.1
-  },
   {
    "data": "14/11",
    "iso": "2026-11-14",
@@ -261,16 +253,16 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Caminho de mesa de Natal com a estampa",
-   "views": 53,
-   "abandono": 63.8,
-   "tempo": 4.0
+   "views": 54,
+   "abandono": 64.6,
+   "tempo": 3.9
   },
   {
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Escuta esse barulho: é gelo sendo feito!",
-   "views": 126,
-   "abandono": 79.5,
+   "views": 129,
+   "abandono": 79.8,
    "tempo": 2.8
   },
   {
@@ -293,16 +285,16 @@
    "data": "12/12",
    "iso": "2026-12-12",
    "nome": "Escova para limpar ventilador sem",
-   "views": 155,
-   "abandono": 74.1,
+   "views": 157,
+   "abandono": 73.6,
    "tempo": 3.7
   },
   {
    "data": "12/12",
    "iso": "2026-12-12",
    "nome": "Air fryer Elgin Facilita Fry preta de 3,5",
-   "views": 135,
-   "abandono": 73.1,
+   "views": 137,
+   "abandono": 73.3,
    "tempo": 3.4
   },
   {
@@ -360,6 +352,22 @@
    "views": 37,
    "abandono": 75.0,
    "tempo": 4.2
+  },
+  {
+   "data": "17/12",
+   "iso": "2026-12-17",
+   "nome": "Jogo de lençol 3 peças com elástico e",
+   "views": 9,
+   "abandono": 60.0,
+   "tempo": 6.0
+  },
+  {
+   "data": "17/12",
+   "iso": "2026-12-17",
+   "nome": "Fatiador de legumes multifuncional Chorando",
+   "views": 65,
+   "abandono": 85.2,
+   "tempo": 3.5
   }
  ],
  "tiktok": [
@@ -709,8 +717,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 73.0,
-  "ig_30d": 63.1,
+  "ig_7d": 73.4,
+  "ig_30d": 63.4,
   "tt_tempo_30d": 4.0
  }
 }

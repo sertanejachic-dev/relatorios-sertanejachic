@@ -193,13 +193,34 @@ def main():
     ja = {x["comment_id"] for x in reg}
     lim = _agora() - datetime.timedelta(hours=24)
     autores = {(x.get("autor") or "").lower() for x in reg if (_quando(x.get("em")) or lim) > lim}
+    # Pedido dela (18/12/2026): quem pede o link recebe o link do PRODUTO do video (banco de links) e
+    # cada pessoa recebe resposta uma vez so. No YouTube o link no comentario nao e clicavel: o texto pede para copiar.
+    novo_modo = _agora() >= datetime.datetime(2026, 12, 18, 3, 0, tzinfo=datetime.timezone.utc)
+    if novo_modo:
+        autores |= {(x.get("autor") or "").lower() for x in reg}
+    from produtos import achar_link
+    textos_video = {}
+
+    def texto_do_video(vid):
+        if vid not in textos_video:
+            try:
+                sn = api("videos", part="snippet", id=vid)["items"][0]["snippet"]
+                textos_video[vid] = (sn.get("title") or "") + "\n" + (sn.get("description") or "")
+            except Exception as e:
+                print("aviso: nao li o titulo do video", vid, descrever(e)); textos_video[vid] = ""
+        return textos_video[vid]
+
     feitas = 0
     for vid, cid, nome, texto in novos:
         tipo, resp = classify(texto, cid)
         if resp and (cid in ja or nome.lower() in autores or feitas >= 3):
-            resp = None  # regra: 1 resposta por comentario, 1 por autor em 24 h, ate 3 por rodada
+            resp = None  # regra: 1 resposta por comentario, 1 por pessoa (desde 18/12, uma vez so), ate 3 por rodada
         elif resp:
-            resp = escolher(tipo, cid, VITRINE, [x.get("resposta", "") for x in reg[-12:]]) or resp
+            prod = achar_link("yt", texto_do_video(vid), texto) if novo_modo and tipo in ("pedido", "pergunta") else None
+            if prod:
+                resp = escolher("pedido_produto_copiar", cid, prod, [x.get("resposta", "") for x in reg[-12:]]) or resp
+            else:
+                resp = escolher(tipo, cid, VITRINE, [x.get("resposta", "") for x in reg[-12:]]) or resp
         link = f"https://www.youtube.com/watch?v={vid}&lc={cid}"
         linhas = [f"💬 Novo comentário ({tipo})", f"{nome}: {texto[:500]}", link]
         if resp and AUTO and CID and CSEC and RTOK:

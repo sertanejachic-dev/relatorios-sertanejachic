@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Respostas automaticas do Threads: responde quem comenta nos NOSSOS posts (o Threads nao permite responder a posts de outras contas)."""
-import os, urllib.parse
+import os, urllib.parse, datetime
 from comentarios import tg, http, executar
 from auto_comentarios import rodar, windsor_acao, windsor_ler
 
 KEY = os.environ.get("WINDSOR_API_KEY", "")
 CONTA = "29448576544796069"
+# Pedido dela (18/12/2026): quem pede o link recebe o link do PRODUTO do post (banco de links), uma vez por pessoa.
+LINK_PRODUTO_DESDE = datetime.datetime(2026, 12, 18, 3, 0, tzinfo=datetime.timezone.utc)  # 18/12 00h em Sao Paulo
 FIELDS = ["reply_id", "reply_username", "reply_text", "reply_to_id", "reply_root_post_id", "reply_timestamp"]
 
 
@@ -32,12 +34,19 @@ def main():
         raise RuntimeError("nao consegui ler as respostas do Threads (MCP e REST falharam ou vieram vazios)")
     print("linhas lidas:", len(todas), "| respostas:", len(rows), "| mais nova:",
           max([str(r.get("reply_timestamp") or "") for r in rows] or ["-"]))
+    textos = {}
+    try:  # texto de cada post, para achar o produto no banco de links (data/produtos_links.json)
+        textos = {str(x.get("post_id")): x.get("post_text") or "" for x in windsor_ler(KEY, "threads", ["post_id", "post_text"], 30, CONTA)}
+    except Exception as e:
+        print("::warning::nao li os textos dos posts (fica o link da vitrine):", str(e)[:200])
+    print("textos de posts:", len(textos))
     linhas = [{"id": r.get("reply_id"), "autor": r.get("reply_username"), "texto": r.get("reply_text"),
                "pai": None if r.get("reply_to_id") == r.get("reply_root_post_id") else r.get("reply_to_id"),
-               "video": "", "ts": r.get("reply_timestamp") or ""} for r in rows]
+               "video": str(r.get("reply_root_post_id") or ""), "ts": r.get("reply_timestamp") or ""} for r in rows]
     rodar({"nome": "threads", "rede": "Threads", "eu": "sertanejachic", "link": "https://tinyurl.com/sertanejachic-th",
            "linhas": linhas, "seen": "data/threads_comentarios_vistos.json", "resp": "data/threads_respondidos.json",
            "url_post": "https://www.threads.com/@sertanejachic",
+           "link_produto_desde": LINK_PRODUTO_DESDE, "rede_codigo": "th", "texto_do_post": textos,
            "enviar": lambda l, t: windsor_acao(KEY, "threads", "create_reply", CONTA, {"reply_to_id": l["id"], "text": t})})
 
 

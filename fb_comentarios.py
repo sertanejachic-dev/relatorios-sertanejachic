@@ -58,7 +58,8 @@ def main():
     rodar({"nome": "facebook", "rede": "Facebook", "eu": "sertanejachic", "link": LINK, "linhas": linhas,
            "seen": "data/facebook_comentarios_vistos.json", "resp": "data/facebook_respondidos.json",
            "url_post": "https://www.facebook.com/SertanejaChic", "enviar": enviar,
-           "link_produto_desde": LINK_PRODUTO_DESDE, "link_do_post": link_do_post})
+           "link_produto_desde": LINK_PRODUTO_DESDE, "link_do_post": link_do_post,
+           "rede_codigo": "fb", "texto_do_post": {po["id"]: po.get("message") or "" for po in posts}})
 
 
 if __name__ == "__main__":

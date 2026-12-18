@@ -16,6 +16,7 @@ PAGINA = "117982394610140"  # Pagina do Facebook ligada ao Instagram (manda as m
 # Pedido dela (18/12/2026): a partir de 18/12 muda onde o link aparece e as respostas com link.
 LINK_PRODUTO_DESDE = datetime.datetime(2026, 12, 18, 3, 0, tzinfo=datetime.timezone.utc)  # 18/12 00h em Sao Paulo
 LINK_DO_POST = {}  # id do post -> link do produto (primeiro link do texto do post)
+TEXTO_DO_POST = {}  # id do post -> legenda (para achar o produto no banco de links)
 
 
 def ler_direto():
@@ -29,6 +30,7 @@ def ler_direto():
     try:
         posts = get(CONTA + "/media", fields="id,timestamp,caption", limit=25).get("data", [])
         for po in posts:
+            TEXTO_DO_POST[po["id"]] = po.get("caption") or ""
             lk = link_do_texto(po.get("caption"))
             if lk:
                 LINK_DO_POST[po["id"]] = lk
@@ -104,6 +106,7 @@ def main():
            "linhas": linhas, "seen": "data/instagram_comentarios_vistos.json", "resp": "data/instagram_respondidos.json",
            "url_post": "https://www.instagram.com/sertanejachic/",
            "link_produto_desde": LINK_PRODUTO_DESDE, "link_do_post": LINK_DO_POST,
+           "rede_codigo": "ig", "texto_do_post": TEXTO_DO_POST,
            "enviar_direto": mandar_direto if TOKEN else None,
            "enviar": lambda l, t: windsor_acao(KEY, "instagram", "reply_to_comment", CONTA,
                                                {"comment_id": l["id"], "message": t})})

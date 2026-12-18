@@ -86,5 +86,13 @@
   "Oi, tudo bem? 💛 Separei o link da nossa vitrine com os achadinhos dos vídeos: {LINK}",
   "Olá! 💛 Você encontra os produtos dos vídeos neste link: {LINK}",
   "Oi! 💛 Aqui está a vitrine com os achadinhos que mostramos: {LINK}"
+ ],
+ "pedido_produto_copiar": [
+  "Oi! 💛 O link do produto é este, é só copiar e colar no navegador: {LINK}",
+  "Aqui está o link do produto 😊 Copia e cola no navegador: {LINK}",
+  "Oi, tudo bem? 💛 Separei o link pra você, é só copiar: {LINK}",
+  "Que bom que gostou! 🛒 O produto está neste link (copia e cola no navegador): {LINK}",
+  "Oi! Segue o link certinho do vídeo, é só copiar: {LINK} 💛",
+  "Combinado! 😊 Copia este link e abre no navegador: {LINK}"
  ]
 }

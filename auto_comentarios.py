@@ -5,6 +5,7 @@ Regras: 1 resposta por comentario na vida; 1 por autor por rodada e nunca 2 em 2
 registra ANTES de responder (nunca repete, mesmo se der erro)."""
 import datetime, json, os, random, re, time, urllib.error, urllib.request
 from comentarios import classify, tg, http
+from produtos import achar_link
 
 MAX_POR_RODADA = 3
 MCP = "https://mcp.windsor.ai/"
@@ -193,10 +194,15 @@ def rodar(cfg):
         elif novo_modo and a in ja_na_vida:
             linhas.append("Não respondi: esta pessoa já recebeu resposta antes (regra: uma vez por pessoa).")
         else:
-            prod = (cfg.get("link_do_post") or {}).get(l.get("video")) if novo_modo else None
+            prod = None
+            if novo_modo:  # banco de links (data/produtos_links.json): produto do post na rede certa
+                if cfg.get("rede_codigo"):
+                    tp = (cfg.get("texto_do_post") or {}).get(l.get("video")) or ""
+                    prod = achar_link(cfg["rede_codigo"], tp, l["texto"] or "")
+                prod = prod or (cfg.get("link_do_post") or {}).get(l.get("video"))
             if novo_modo and tipo in ("pedido", "pergunta") and (prod or cfg.get("enviar_direto")):
                 canal = "direct" if cfg.get("enviar_direto") else "comentario"
-                chave = ("direto" if prod else "direto_vitrine") if canal == "direct" else "pedido_produto"
+                chave = ("direto" if prod else "direto_vitrine") if canal == "direct" else cfg.get("chave_produto", "pedido_produto")
                 texto = escolher(chave, l["id"], prod or cfg.get("link_direto") or cfg["link"], recentes_txt)
             else:
                 texto = escolher(tipo, l["id"], cfg["link"], recentes_txt)

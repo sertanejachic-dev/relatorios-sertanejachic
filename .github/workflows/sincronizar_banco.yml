@@ -1,0 +1,42 @@
+name: Sincronizar banco de links com os robôs
+# Lê (só leitura) o banco PRIVADO links-sertanejachic e atualiza data/produtos_links.json,
+# a lista que os robôs de comentários usam. Só links curtos (tinyurl ou Worker) entram aqui.
+# Precisa do segredo LINKS_TOKEN: token fine-grained com "Contents: Read-only" só no links-sertanejachic.
+on:
+  schedule:
+    - cron: "15 */2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sincronizar-banco
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    env:
+      LINKS_TOKEN: ${{ secrets.LINKS_TOKEN }}
+    steps:
+      - name: Conferir o segredo
+        run: |
+          if [ -z "$LINKS_TOKEN" ]; then echo "::warning::Falta o segredo LINKS_TOKEN; nada foi feito."; fi
+      - uses: actions/checkout@v4
+        if: env.LINKS_TOKEN != ''
+      - name: Ler o banco privado (só leitura)
+        if: env.LINKS_TOKEN != ''
+        uses: actions/checkout@v4
+        with:
+          repository: sertanejachic-dev/links-sertanejachic
+          token: ${{ secrets.LINKS_TOKEN }}
+          path: _banco
+          persist-credentials: false
+      - name: Gerar a lista dos robôs
+        if: env.LINKS_TOKEN != ''
+        run: python3 sincronizar_banco.py _banco
+      - name: Salvar só a lista dos robôs
+        if: env.LINKS_TOKEN != ''
+        run: |
+          rm -rf _banco
+          git config user.email noreply@anthropic.com && git config user.name sertanejachic-dev
+          git add data/produtos_links.json
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          git commit -m "Sincroniza lista de produtos dos robôs com o banco de links"
+          git pull --rebase -q && git push -q

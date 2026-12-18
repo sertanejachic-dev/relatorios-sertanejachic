@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T02:56:30.907913+00:00",
+ "gerado_em": "2026-12-18T10:54:30.564479+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -21,25 +21,11 @@
   },
   "youtube": {
    "now": 39,
-   "d1": 0,
-   "d7": 1
+   "d1": 4,
+   "d7": 14
   }
  },
  "videos": [
-  {
-   "nome": "Filtro de torneira",
-   "data": "13/12",
-   "tiktok": 85,
-   "instagram": 143,
-   "youtube": 1068
-  },
-  {
-   "nome": "Pastilha de máquina de lavar",
-   "data": "13/12",
-   "tiktok": 75,
-   "instagram": 164,
-   "youtube": 32
-  },
   {
    "nome": "Capa de colchão",
    "data": "14/12",
@@ -59,21 +45,35 @@
    "data": "15/12",
    "tiktok": 83,
    "instagram": 120,
-   "youtube": 1057
+   "youtube": 1064
   },
   {
    "nome": "Liquidificador Mondial",
    "data": "16/12",
    "tiktok": 71,
-   "instagram": 15,
-   "youtube": 289
+   "instagram": 16,
+   "youtube": 304
   },
   {
    "nome": "Air fryer Arno",
    "data": "16/12",
    "tiktok": 71,
    "instagram": 37,
-   "youtube": 180
+   "youtube": 204
+  },
+  {
+   "nome": "Fatiador de legumes",
+   "data": "17/12",
+   "tiktok": 90,
+   "instagram": 104,
+   "youtube": 401
+  },
+  {
+   "nome": "Jogo de lençol",
+   "data": "17/12",
+   "tiktok": 69,
+   "instagram": 9,
+   "youtube": 298
   }
  ]
 }

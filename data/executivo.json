@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-17T19:45:57.830208-03:00",
+ "gerado_em": "2026-12-17T22:12:11.463535-03:00",
  "data": "17/12/2026",
- "hora": "19:45",
+ "hora": "22:12",
  "kpis": {
-  "seguidores": 2392,
+  "seguidores": 2391,
   "seguidores_semana": 12,
-  "views_semana": 3980,
+  "views_semana": 4142,
   "videos_semana": 7,
-  "cliques_7d": 161,
-  "cliques_dia": 23.0,
+  "cliques_7d": 166,
+  "cliques_dia": 23.7,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 1,
-   "views": 507,
+   "views": 544,
    "cliques": 14
   },
   {
@@ -27,16 +27,16 @@
    "chave": "instagram",
    "seguidores": 228,
    "semana": 4,
-   "views": 515,
-   "cliques": 21
+   "views": 517,
+   "cliques": 22
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
-   "seguidores": 40,
+   "seguidores": 39,
    "semana": 1,
-   "views": 2958,
-   "cliques": 7
+   "views": 3081,
+   "cliques": 8
   },
   {
    "rede": "Facebook",
@@ -51,8 +51,8 @@
    "chave": "threads",
    "seguidores": 18,
    "semana": 6,
-   "views": 6606,
-   "cliques": 54
+   "views": 7130,
+   "cliques": 56
   },
   {
    "rede": "Pinterest",
@@ -60,7 +60,7 @@
    "seguidores": 3,
    "semana": 0,
    "views": 566,
-   "cliques": 2
+   "cliques": 3
   },
   {
    "rede": "Loja Arno (Awin)",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-17T19:45-03:00",
+   "atualizado": "2026-12-17T22:12-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -110,33 +110,33 @@
    "data": "13/12",
    "tiktok": 85,
    "instagram": 143,
-   "youtube": 1069,
+   "youtube": 1068,
    "facebook": null,
    "threads": 15,
    "pinterest": null,
-   "total": 1312
+   "total": 1311
   },
   {
    "nome": "Escumadeira inox",
    "data": "15/12",
    "tiktok": 83,
    "instagram": 120,
-   "youtube": 1033,
+   "youtube": 1057,
    "facebook": null,
    "threads": 19,
    "pinterest": null,
-   "total": 1255
+   "total": 1279
   },
   {
-   "nome": "Percarbonato de sódio",
-   "data": "15/12",
-   "tiktok": 77,
-   "instagram": 21,
-   "youtube": 270,
+   "nome": "Liquidificador Mondial",
+   "data": "16/12",
+   "tiktok": 71,
+   "instagram": 15,
+   "youtube": 289,
    "facebook": null,
-   "threads": 20,
+   "threads": 23,
    "pinterest": null,
-   "total": 388
+   "total": 398
   }
  ],
  "resumo": {

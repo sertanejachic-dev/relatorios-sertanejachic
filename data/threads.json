@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T04:35:18Z",
+ "gerado_em": "2026-12-18T05:29:42Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
@@ -72,38 +72,88 @@
   }
  ],
  "ult7": {
-  "posts": 24,
-  "views": 5375,
+  "posts": 29,
+  "views": 5473,
   "curtidas": 26,
-  "respostas": 116,
+  "respostas": 118,
   "reposts": 0,
-  "engajamento": 2.7
+  "engajamento": 2.6
  },
  "ult30": {
-  "posts": 72,
-  "views": 6803,
+  "posts": 76,
+  "views": 6901,
   "curtidas": 84,
-  "respostas": 123,
+  "respostas": 125,
   "reposts": 0,
   "engajamento": 3.1
  },
  "texto30": {
-  "posts": 32,
-  "views": 6141,
+  "posts": 35,
+  "views": 6232,
   "curtidas": 58,
-  "respostas": 123,
+  "respostas": 125,
   "reposts": 0,
   "engajamento": 3.0
  },
  "video30": {
-  "posts": 40,
-  "views": 662,
+  "posts": 41,
+  "views": 669,
   "curtidas": 26,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 4.1
+  "engajamento": 4.0
  },
  "posts": [
+  {
+   "ts": "2026-12-17T18:38:05-03:00",
+   "data": "17/12",
+   "hora": "18:38",
+   "tipo": "Texto",
+   "texto": "Um item de organização, um enfeite ou um utensílio de…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-17T17:03:37-03:00",
+   "data": "17/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Jogo de lençol 3 peças com elástico e fronhas ponto palito.…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-17T12:40:00-03:00",
+   "data": "17/12",
+   "hora": "12:40",
+   "tipo": "Texto",
+   "texto": "Pergunta de limpeza: qual é o canto da casa que mais junta…",
+   "views": 68,
+   "curtidas": 0,
+   "respostas": 2
+  },
+  {
+   "ts": "2026-12-17T11:06:13-03:00",
+   "data": "17/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Fatiador de legumes multifuncional Chorando pra picar…",
+   "views": 5,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-17T08:38:03-03:00",
+   "data": "17/12",
+   "hora": "08:38",
+   "tipo": "Texto",
+   "texto": "Bom dia! Cada mulher que começa um negócio em casa abre…",
+   "views": 13,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-16T18:38:21-03:00",
    "data": "16/12",
@@ -180,7 +230,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4907,
+   "views": 4915,
    "curtidas": 11,
    "respostas": 115
   },
@@ -813,16 +863,6 @@
    "views": 0,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-17T16:55:36-03:00",
-   "data": "17/11",
-   "hora": "16:55",
-   "tipo": "Vídeo",
-   "texto": "✨ Pia sempre limpinha e seca! O rodinho de pia é prático,…",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -832,7 +872,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4907,
+   "views": 4915,
    "curtidas": 11,
    "respostas": 115,
    "reposts": 0,
@@ -879,20 +919,85 @@
    "link": "https://www.threads.com/@sertanejachic/post/Dg41pv9jibO"
   },
   {
-   "ts": "2026-12-12T13:04:47-03:00",
-   "data": "12/12",
-   "hora": "13:04",
+   "ts": "2026-12-17T12:40:00-03:00",
+   "data": "17/12",
+   "hora": "12:40",
    "tipo": "Texto",
-   "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que…",
-   "views": 65,
-   "curtidas": 1,
-   "respostas": 0,
+   "texto": "Pergunta de limpeza: qual é o canto da casa que mais junta…",
+   "views": 68,
+   "curtidas": 0,
+   "respostas": 2,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg2sNwVjr4c"
+   "link": "https://www.threads.com/@sertanejachic/post/DhDhXP_jqBe"
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-17T18:38:05-03:00",
+   "data": "17/12",
+   "hora": "18:38",
+   "tipo": "Texto",
+   "texto": "Um item de organização, um enfeite ou um utensílio de…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhEKVSQjZnr"
+  },
+  {
+   "ts": "2026-12-17T17:03:37-03:00",
+   "data": "17/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Jogo de lençol 3 peças com elástico e fronhas ponto palito.…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhD_e3ENJV3"
+  },
+  {
+   "ts": "2026-12-17T12:40:00-03:00",
+   "data": "17/12",
+   "hora": "12:40",
+   "tipo": "Texto",
+   "texto": "Pergunta de limpeza: qual é o canto da casa que mais junta…",
+   "views": 68,
+   "curtidas": 0,
+   "respostas": 2,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhDhXP_jqBe"
+  },
+  {
+   "ts": "2026-12-17T11:06:13-03:00",
+   "data": "17/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Fatiador de legumes multifuncional Chorando pra picar…",
+   "views": 5,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhDWlMIBFO8"
+  },
+  {
+   "ts": "2026-12-17T08:38:03-03:00",
+   "data": "17/12",
+   "hora": "08:38",
+   "tipo": "Texto",
+   "texto": "Bom dia! Cada mulher que começa um negócio em casa abre…",
+   "views": 13,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhDFqjQjNtt"
+  },
   {
    "ts": "2026-12-16T18:38:21-03:00",
    "data": "16/12",
@@ -983,71 +1088,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-2Me-uDzq"
-  },
-  {
-   "ts": "2026-12-15T13:37:44-03:00",
-   "data": "15/12",
-   "hora": "13:37",
-   "tipo": "Texto",
-   "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4907,
-   "curtidas": 11,
-   "respostas": 115,
-   "reposts": 0,
-   "compart": 1,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
-  },
-  {
-   "ts": "2026-12-15T11:04:05-03:00",
-   "data": "15/12",
-   "hora": "11:04",
-   "tipo": "Vídeo",
-   "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
-   "views": 20,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg-MwCaSgY5"
-  },
-  {
-   "ts": "2026-12-15T09:31:06-03:00",
-   "data": "15/12",
-   "hora": "09:31",
-   "tipo": "Texto",
-   "texto": "Mulher que empreende também cuida da casa, da família, das…",
-   "views": 44,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg-CJ9fjtzM"
-  },
-  {
-   "ts": "2026-12-14T19:03:04-03:00",
-   "data": "14/12",
-   "hora": "19:03",
-   "tipo": "Texto",
-   "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
-   "views": 11,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg8ezoODLJR"
-  },
-  {
-   "ts": "2026-12-14T13:38:54-03:00",
-   "data": "14/12",
-   "hora": "13:38",
-   "tipo": "Texto",
-   "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
-   "views": 14,
-   "curtidas": 1,
-   "respostas": 1,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg75uEzDUxp"
   }
  ]
 }

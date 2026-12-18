@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-18T06:32:31Z",
+ "gerado_em": "2026-12-18T07:51:06Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": 6
  },
  "perfil": {
-  "views_7d": 6578,
-  "views_30d": 8360,
-  "curtidas_7d": 111,
-  "curtidas_30d": 111,
-  "respostas_7d": 126,
-  "respostas_30d": 126
+  "views_7d": 6588,
+  "views_30d": 8370,
+  "curtidas_7d": 105,
+  "curtidas_30d": 105,
+  "respostas_7d": 125,
+  "respostas_30d": 125
  },
  "serie": [
   {
@@ -68,7 +68,7 @@
   },
   {
    "data": "17/12",
-   "views": 523
+   "views": 533
   }
  ],
  "ult7": {

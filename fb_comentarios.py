@@ -5,12 +5,15 @@ max. 3 por rodada, textos variados (respostas.json), registra ANTES de responder
 Nunca mostra o token. Com SOMENTE_LER=1 so le e conta (nao responde nem registra)."""
 import os, json, urllib.request, urllib.parse, urllib.error
 from comentarios import executar, tg
-from auto_comentarios import rodar
+import datetime
+from auto_comentarios import rodar, link_do_texto
 
 TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
 PAGINA = "117982394610140"
 G = "https://graph.facebook.com/v21.0/"
 LINK = "https://tinyurl.com/sertanejachic-fbc"
+# Pedido dela (18/12/2026): a partir de 18/12, quem pede o link recebe o link do PRODUTO do post.
+LINK_PRODUTO_DESDE = datetime.datetime(2026, 12, 18, 3, 0, tzinfo=datetime.timezone.utc)  # 18/12 00h em Sao Paulo
 
 
 def chamar(path, dados=None, **p):
@@ -33,8 +36,9 @@ def main():
         print("Falta o segredo INSTAGRAM_TOKEN"); return
     try:
         tk = chamar(PAGINA, fields="access_token").get("access_token") or TOKEN
-        posts = chamar(PAGINA + "/posts", tk=tk, fields="id,created_time,permalink_url", limit=15).get("data", [])
+        posts = chamar(PAGINA + "/posts", tk=tk, fields="id,created_time,permalink_url,message", limit=15).get("data", [])
         linhas = []
+        link_do_post = {po["id"]: link_do_texto(po.get("message")) for po in posts if link_do_texto(po.get("message"))}
         for po in posts:
             for c in chamar(po["id"] + "/comments", tk=tk, filter="toplevel", limit=50,
                             fields="id,message,created_time,from").get("data", []):
@@ -53,7 +57,8 @@ def main():
 
     rodar({"nome": "facebook", "rede": "Facebook", "eu": "sertanejachic", "link": LINK, "linhas": linhas,
            "seen": "data/facebook_comentarios_vistos.json", "resp": "data/facebook_respondidos.json",
-           "url_post": "https://www.facebook.com/SertanejaChic", "enviar": enviar})
+           "url_post": "https://www.facebook.com/SertanejaChic", "enviar": enviar,
+           "link_produto_desde": LINK_PRODUTO_DESDE, "link_do_post": link_do_post})
 
 
 if __name__ == "__main__":

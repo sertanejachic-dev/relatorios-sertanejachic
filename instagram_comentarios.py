@@ -2,7 +2,8 @@
 """Respostas automaticas do Instagram (Sertaneja Chic), via Windsor.ai (leitura REST, resposta MCP)."""
 import os, urllib.parse
 from comentarios import tg, http, executar
-from auto_comentarios import rodar, windsor_acao
+import datetime, json
+from auto_comentarios import rodar, windsor_acao, link_do_texto
 
 KEY = os.environ.get("WINDSOR_API_KEY", "")
 CONTA = "17841475618083089"
@@ -11,6 +12,10 @@ FIELDS = ["date", "comment_id", "comment_text", "comment_username", "comment_par
 
 TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
 G = "https://graph.facebook.com/v21.0/"
+PAGINA = "117982394610140"  # Pagina do Facebook ligada ao Instagram (manda as mensagens diretas)
+# Pedido dela (18/12/2026): a partir de 18/12 muda onde o link aparece e as respostas com link.
+LINK_PRODUTO_DESDE = datetime.datetime(2026, 12, 18, 3, 0, tzinfo=datetime.timezone.utc)  # 18/12 00h em Sao Paulo
+LINK_DO_POST = {}  # id do post -> link do produto (primeiro link do texto do post)
 
 
 def ler_direto():
@@ -22,8 +27,11 @@ def ler_direto():
         return http(G + path + "?" + urllib.parse.urlencode(p))
     linhas = []
     try:
-        posts = get(CONTA + "/media", fields="id,timestamp", limit=25).get("data", [])
+        posts = get(CONTA + "/media", fields="id,timestamp,caption", limit=25).get("data", [])
         for po in posts:
+            lk = link_do_texto(po.get("caption"))
+            if lk:
+                LINK_DO_POST[po["id"]] = lk
             cs = get(po["id"] + "/comments", limit=50,
                      fields="id,text,username,timestamp,replies{id,username}").get("data", [])
             for c in cs:
@@ -39,6 +47,29 @@ def ler_direto():
     return linhas
 
 
+def mandar_direto(l, texto):
+    """Mensagem direta em resposta ao comentario (resposta privada da Meta: 1 por comentario, ate 7 dias)."""
+    import urllib.request, urllib.error
+    def get(path, **p):
+        p["access_token"] = TOKEN
+        return http(G + path + "?" + urllib.parse.urlencode(p))
+    tk = get(PAGINA, fields="access_token").get("access_token")
+    if not tk:
+        raise RuntimeError("sem token da Pagina")
+    corpo = json.dumps({"recipient": {"comment_id": l["id"]}, "message": {"text": texto}}).encode()
+    req = urllib.request.Request(G + PAGINA + "/messages?access_token=" + urllib.parse.quote(tk), data=corpo,
+                                 headers={"Content-Type": "application/json"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            m = json.load(e).get("error", {}).get("message", "")
+        except Exception:
+            m = ""
+        raise RuntimeError(f"Meta {e.code}: {m[:200]}")
+
+
 def ler_windsor():
     q = urllib.parse.urlencode({"api_key": KEY, "date_preset": "last_7d", "fields": ",".join(FIELDS)})
     rows = http("https://connectors.windsor.ai/instagram?" + q).get("data", [])
@@ -52,7 +83,6 @@ def main():
         return
     linhas = ler_direto() or ler_windsor()
     # Comentário com mais de 36 h não recebe resposta automática (evita responder velharia na 1ª leitura direta).
-    import datetime, json
     lim = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=36)
     vistos = set(json.load(open("data/instagram_comentarios_vistos.json"))) if os.path.exists("data/instagram_comentarios_vistos.json") else None
     velhos = []
@@ -73,6 +103,8 @@ def main():
     rodar({"nome": "instagram", "rede": "Instagram", "eu": "sertanejachic", "link": "https://tinyurl.com/sertanejachic-igc",
            "linhas": linhas, "seen": "data/instagram_comentarios_vistos.json", "resp": "data/instagram_respondidos.json",
            "url_post": "https://www.instagram.com/sertanejachic/",
+           "link_produto_desde": LINK_PRODUTO_DESDE, "link_do_post": LINK_DO_POST,
+           "enviar_direto": mandar_direto if TOKEN else None,
            "enviar": lambda l, t: windsor_acao(KEY, "instagram", "reply_to_comment", CONTA,
                                                {"comment_id": l["id"], "message": t})})
 

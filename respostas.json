@@ -64,5 +64,27 @@
   "Adorei conhecer! Que venham muitas encomendas 💛",
   "Valeu por indicar! Mulher que empreende merece ser vista 💪",
   "Que delícia ver essa troca por aqui 🥰 Sucesso pra você!"
+ ],
+ "direto": [
+  "Oi! 💛 Aqui está o link do produto que você pediu: {LINK}",
+  "Oi, que bom que você gostou 😊 O link é este: {LINK}",
+  "Olá! Separei o link pra você: {LINK} Qualquer dúvida, é só me chamar aqui 💛",
+  "Oi, tudo bem? 💛 Segue o link do produto do vídeo: {LINK}",
+  "Aqui está! 🛒 {LINK} Se tiver dúvida sobre o produto, me responde por aqui.",
+  "Oi! Mandei o link certinho: {LINK} Espero que você goste 💛"
+ ],
+ "pedido_produto": [
+  "Oi! 💛 O link do produto está aqui: {LINK}",
+  "Aqui está o link do produto 😊 {LINK}",
+  "Combinado! 🛒 É só tocar aqui: {LINK}",
+  "Oi, tudo bem? 💛 Separei o link pra você: {LINK}",
+  "Que bom que gostou! O produto está neste link: {LINK}",
+  "Oi! Segue o link certinho do vídeo: {LINK} 💛"
+ ],
+ "direto_vitrine": [
+  "Oi! 💛 Os produtos dos nossos vídeos estão todos aqui na vitrine: {LINK}",
+  "Oi, tudo bem? 💛 Separei o link da nossa vitrine com os achadinhos dos vídeos: {LINK}",
+  "Olá! 💛 Você encontra os produtos dos vídeos neste link: {LINK}",
+  "Oi! 💛 Aqui está a vitrine com os achadinhos que mostramos: {LINK}"
  ]
 }

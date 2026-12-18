@@ -36,7 +36,7 @@ def main():
           max([str(r.get("reply_timestamp") or "") for r in rows] or ["-"]))
     textos = {}
     try:  # texto de cada post, para achar o produto no banco de links (data/produtos_links.json)
-        textos = {str(x.get("post_id")): x.get("post_text") or "" for x in windsor_ler(KEY, "threads", ["post_id", "post_text"], 30, CONTA)}
+        textos = {str(x.get("post_id")): x.get("post_text") or "" for x in windsor_ler(KEY, "threads", ["post_id", "post_text"], 30, CONTA, periodo_fixo=True)}
     except Exception as e:
         print("::warning::nao li os textos dos posts (fica o link da vitrine):", str(e)[:200])
     print("textos de posts:", len(textos))

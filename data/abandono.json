@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T06:17:05.875633+00:00",
+ "gerado_em": "2026-12-19T07:33:14.368310+00:00",
  "instagram": [
   {
    "data": "14/11",
@@ -301,9 +301,9 @@
    "data": "13/12",
    "iso": "2026-12-13",
    "nome": "Olha o que cabe na torneira da sua pia!",
-   "views": 143,
-   "abandono": 75.2,
-   "tempo": 2.9
+   "views": 145,
+   "abandono": 74.6,
+   "tempo": 3.0
   },
   {
    "data": "13/12",
@@ -373,17 +373,17 @@
    "data": "18/12",
    "iso": "2026-12-18",
    "nome": "Kit de facas Tefal com bloco de madeira",
-   "views": 6,
-   "abandono": 66.7,
-   "tempo": 2.1
+   "views": 16,
+   "abandono": 58.3,
+   "tempo": 3.0
   },
   {
    "data": "18/12",
    "iso": "2026-12-18",
    "nome": "Copo térmico 1200ml com alça e canudo Copo",
-   "views": 11,
+   "views": 14,
    "abandono": 50.0,
-   "tempo": 4.7
+   "tempo": 5.4
   }
  ],
  "tiktok": [
@@ -733,7 +733,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 76.6,
+  "ig_7d": 76.1,
   "ig_30d": 63.5,
   "tt_tempo_30d": 3.9
  }

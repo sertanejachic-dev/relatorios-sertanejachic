@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-19T17:46:40.444539-03:00",
+ "gerado_em": "2026-12-19T19:08:59.096503-03:00",
  "data": "19/12/2026",
- "hora": "17:46",
+ "hora": "19:08",
  "kpis": {
   "seguidores": 2393,
   "seguidores_semana": 20,
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-19T17:46-03:00",
+   "atualizado": "2026-12-19T19:08-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -144,7 +144,5 @@
   "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; envie planilha nova do TikTok Shop (última 01/12).",
   "acao": "Hoje às 10h e 16h saem os vídeos de 6 achadinhos no YouTube; o próximo vídeo deve mostrar o resultado no 1º segundo e pedir A, B ou C."
  },
- "proximos": [
-  "19/12 18:30 achadinhos de casa (IG, Facebook)"
- ]
+ "proximos": []
 }

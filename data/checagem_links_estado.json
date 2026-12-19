@@ -1,0 +1,232 @@
+{
+ "conferido_em": "2026-12-19T14:52:16+00:00",
+ "total": 75,
+ "quebrados": 0,
+ "links": {
+  "bio:fb": {
+   "situacao": "ok"
+  },
+  "bio:fbc": {
+   "situacao": "ok"
+  },
+  "bio:ig": {
+   "situacao": "ok"
+  },
+  "bio:igc": {
+   "situacao": "ok"
+  },
+  "bio:pin": {
+   "situacao": "ok"
+  },
+  "bio:pin-shopee": {
+   "situacao": "ok"
+  },
+  "bio:raiz": {
+   "situacao": "ok"
+  },
+  "bio:shopee": {
+   "situacao": "ok"
+  },
+  "bio:th": {
+   "situacao": "ok"
+  },
+  "bio:tt": {
+   "situacao": "ok"
+  },
+  "bio:ttc": {
+   "situacao": "ok"
+  },
+  "bio:yt": {
+   "situacao": "ok"
+  },
+  "bio:ytc": {
+   "situacao": "ok"
+  },
+  "bio:zap": {
+   "situacao": "ok"
+  },
+  "p:colchao-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:colchao:fb": {
+   "situacao": "ok"
+  },
+  "p:colchao:ig": {
+   "situacao": "ok"
+  },
+  "p:colchao:th": {
+   "situacao": "ok"
+  },
+  "p:colchao:tt": {
+   "situacao": "ok"
+  },
+  "p:colchao:yt": {
+   "situacao": "ok"
+  },
+  "p:copo-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:copo:fb": {
+   "situacao": "ok"
+  },
+  "p:copo:fba": {
+   "situacao": "ok"
+  },
+  "p:copo:ig": {
+   "situacao": "ok"
+  },
+  "p:copo:th": {
+   "situacao": "ok"
+  },
+  "p:copo:tt": {
+   "situacao": "ok"
+  },
+  "p:copo:yt": {
+   "situacao": "ok"
+  },
+  "p:escova-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:escova:fb": {
+   "situacao": "ok"
+  },
+  "p:escova:ig": {
+   "situacao": "ok"
+  },
+  "p:escova:th": {
+   "situacao": "ok"
+  },
+  "p:escova:tt": {
+   "situacao": "ok"
+  },
+  "p:escova:yt": {
+   "situacao": "ok"
+  },
+  "p:escumadeira-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:escumadeira:fb": {
+   "situacao": "ok"
+  },
+  "p:escumadeira:ig": {
+   "situacao": "ok"
+  },
+  "p:escumadeira:th": {
+   "situacao": "ok"
+  },
+  "p:escumadeira:tt": {
+   "situacao": "ok"
+  },
+  "p:escumadeira:yt": {
+   "situacao": "ok"
+  },
+  "p:fatiador-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:fatiador:fb": {
+   "situacao": "ok"
+  },
+  "p:fatiador:ig": {
+   "situacao": "ok"
+  },
+  "p:fatiador:th": {
+   "situacao": "ok"
+  },
+  "p:fatiador:tt": {
+   "situacao": "ok"
+  },
+  "p:fatiador:yt": {
+   "situacao": "ok"
+  },
+  "p:filtro-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:filtro:fb": {
+   "situacao": "ok"
+  },
+  "p:filtro:ig": {
+   "situacao": "ok"
+  },
+  "p:filtro:th": {
+   "situacao": "ok"
+  },
+  "p:filtro:tt": {
+   "situacao": "ok"
+  },
+  "p:filtro:yt": {
+   "situacao": "ok"
+  },
+  "p:lencol-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:lencol:fb": {
+   "situacao": "ok"
+  },
+  "p:lencol:ig": {
+   "situacao": "ok"
+  },
+  "p:lencol:th": {
+   "situacao": "ok"
+  },
+  "p:lencol:tt": {
+   "situacao": "ok"
+  },
+  "p:lencol:yt": {
+   "situacao": "ok"
+  },
+  "p:liquidificador-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:liquidificador:fb": {
+   "situacao": "ok"
+  },
+  "p:liquidificador:ig": {
+   "situacao": "ok"
+  },
+  "p:liquidificador:th": {
+   "situacao": "ok"
+  },
+  "p:liquidificador:tt": {
+   "situacao": "ok"
+  },
+  "p:liquidificador:yt": {
+   "situacao": "ok"
+  },
+  "p:pastilha-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:pastilha:fb": {
+   "situacao": "ok"
+  },
+  "p:pastilha:ig": {
+   "situacao": "ok"
+  },
+  "p:pastilha:th": {
+   "situacao": "ok"
+  },
+  "p:pastilha:tt": {
+   "situacao": "ok"
+  },
+  "p:pastilha:yt": {
+   "situacao": "ok"
+  },
+  "p:percarbonato-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:percarbonato:fb": {
+   "situacao": "ok"
+  },
+  "p:percarbonato:ig": {
+   "situacao": "ok"
+  },
+  "p:percarbonato:th": {
+   "situacao": "ok"
+  },
+  "p:percarbonato:tt": {
+   "situacao": "ok"
+  },
+  "p:percarbonato:yt": {
+   "situacao": "ok"
+  }
+ }
+}

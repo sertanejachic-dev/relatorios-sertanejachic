@@ -1,0 +1,25 @@
+name: video-teste-nuvem
+on:
+  push:
+    branches: [video-teste-nuvem]
+permissions:
+  contents: write
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar voz Thalita com tempo de cada palavra
+        run: |
+          pip install -q "edge-tts>=7"
+          python tts/voz.py falas.txt saida
+          ls -la saida
+      - name: Guardar na release de trabalho (rascunho)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view video-teste-nuvem -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create video-teste-nuvem -R "$GITHUB_REPOSITORY" --draft --target video-teste-nuvem --title "Teste de video so na nuvem" --notes "Arquivos de trabalho (rascunho, nao publico)."
+          gh release upload video-teste-nuvem saida/* -R "$GITHUB_REPOSITORY" --clobber

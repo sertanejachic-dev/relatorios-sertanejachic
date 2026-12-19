@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T00:13:39.285565+00:00",
+ "gerado_em": "2026-12-19T01:14:21.616133+00:00",
  "instagram": [
   {
    "data": "14/11",
@@ -368,6 +368,22 @@
    "views": 117,
    "abandono": 77.7,
    "tempo": 3.8
+  },
+  {
+   "data": "18/12",
+   "iso": "2026-12-18",
+   "nome": "Kit de facas Tefal com bloco de madeira",
+   "views": 6,
+   "abandono": 66.7,
+   "tempo": 2.1
+  },
+  {
+   "data": "18/12",
+   "iso": "2026-12-18",
+   "nome": "Copo térmico 1200ml com alça e canudo Copo",
+   "views": 11,
+   "abandono": 50.0,
+   "tempo": 4.7
   }
  ],
  "tiktok": [
@@ -717,7 +733,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 76.9,
+  "ig_7d": 76.6,
   "ig_30d": 63.5,
   "tt_tempo_30d": 3.9
  }

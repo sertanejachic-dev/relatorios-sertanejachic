@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T00:29:39Z",
+ "gerado_em": "2026-12-19T01:14:14Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
@@ -72,38 +72,88 @@
   }
  ],
  "ult7": {
-  "posts": 29,
-  "views": 5490,
-  "curtidas": 26,
-  "respostas": 118,
+  "posts": 34,
+  "views": 5857,
+  "curtidas": 27,
+  "respostas": 131,
   "reposts": 0,
-  "engajamento": 2.6
+  "engajamento": 2.7
  },
  "ult30": {
-  "posts": 76,
-  "views": 6918,
-  "curtidas": 84,
-  "respostas": 125,
+  "posts": 80,
+  "views": 7285,
+  "curtidas": 85,
+  "respostas": 138,
   "reposts": 0,
   "engajamento": 3.1
  },
  "texto30": {
-  "posts": 35,
-  "views": 6247,
-  "curtidas": 58,
-  "respostas": 125,
+  "posts": 38,
+  "views": 6605,
+  "curtidas": 59,
+  "respostas": 138,
   "reposts": 0,
-  "engajamento": 2.9
+  "engajamento": 3.0
  },
  "video30": {
-  "posts": 41,
-  "views": 671,
+  "posts": 42,
+  "views": 680,
   "curtidas": 26,
   "respostas": 0,
   "reposts": 0,
   "engajamento": 4.0
  },
  "posts": [
+  {
+   "ts": "2026-12-18T18:35:54-03:00",
+   "data": "18/12",
+   "hora": "18:35",
+   "tipo": "Texto",
+   "texto": "Fim de semana é bom para olhar produtos de casa com calma.…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-18T17:06:15-03:00",
+   "data": "18/12",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Link do kit de facas: Kit de facas Tefal com bloco de…",
+   "views": 5,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-18T12:38:15-03:00",
+   "data": "18/12",
+   "hora": "12:38",
+   "tipo": "Texto",
+   "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
+   "views": 348,
+   "curtidas": 1,
+   "respostas": 2
+  },
+  {
+   "ts": "2026-12-18T11:02:53-03:00",
+   "data": "18/12",
+   "hora": "11:02",
+   "tipo": "Vídeo",
+   "texto": "Link do copo: Copo térmico 1200ml com alça e canudo: gelado…",
+   "views": 4,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-18T08:38:34-03:00",
+   "data": "18/12",
+   "hora": "08:38",
+   "tipo": "Texto",
+   "texto": "Sexta! A Sertaneja Chic começou pequena e segue assim, um…",
+   "views": 6,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-17T18:38:05-03:00",
    "data": "17/12",
@@ -230,9 +280,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4917,
+   "views": 4919,
    "curtidas": 11,
-   "respostas": 115
+   "respostas": 126
   },
   {
    "ts": "2026-12-15T11:04:05-03:00",
@@ -853,16 +903,6 @@
    "views": 0,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-18T16:14:41-03:00",
-   "data": "18/11",
-   "hora": "16:14",
-   "tipo": "Vídeo",
-   "texto": "🎄✨ Deixe sua árvore de Natal ainda mais linda e encantadora…",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -872,9 +912,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4917,
+   "views": 4919,
    "curtidas": 11,
-   "respostas": 115,
+   "respostas": 126,
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
@@ -891,6 +931,19 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg0KyHPCHlG"
+  },
+  {
+   "ts": "2026-12-18T12:38:15-03:00",
+   "data": "18/12",
+   "hora": "12:38",
+   "tipo": "Texto",
+   "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
+   "views": 348,
+   "curtidas": 1,
+   "respostas": 2,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"
   },
   {
    "ts": "2026-12-08T17:04:19-03:00",
@@ -917,22 +970,74 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dg41pv9jibO"
-  },
-  {
-   "ts": "2026-12-17T12:40:00-03:00",
-   "data": "17/12",
-   "hora": "12:40",
-   "tipo": "Texto",
-   "texto": "Pergunta de limpeza: qual é o canto da casa que mais junta…",
-   "views": 80,
-   "curtidas": 0,
-   "respostas": 2,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhDhXP_jqBe"
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-18T18:35:54-03:00",
+   "data": "18/12",
+   "hora": "18:35",
+   "tipo": "Texto",
+   "texto": "Fim de semana é bom para olhar produtos de casa com calma.…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhGu4PXDamG"
+  },
+  {
+   "ts": "2026-12-18T17:06:15-03:00",
+   "data": "18/12",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Link do kit de facas: Kit de facas Tefal com bloco de…",
+   "views": 5,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhGklGih0xn"
+  },
+  {
+   "ts": "2026-12-18T12:38:15-03:00",
+   "data": "18/12",
+   "hora": "12:38",
+   "tipo": "Texto",
+   "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
+   "views": 348,
+   "curtidas": 1,
+   "respostas": 2,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"
+  },
+  {
+   "ts": "2026-12-18T11:02:53-03:00",
+   "data": "18/12",
+   "hora": "11:02",
+   "tipo": "Vídeo",
+   "texto": "Link do copo: Copo térmico 1200ml com alça e canudo: gelado…",
+   "views": 4,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhF6_mguE01"
+  },
+  {
+   "ts": "2026-12-18T08:38:34-03:00",
+   "data": "18/12",
+   "hora": "08:38",
+   "tipo": "Texto",
+   "texto": "Sexta! A Sertaneja Chic começou pequena e segue assim, um…",
+   "views": 6,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhFqg_4CCVh"
+  },
   {
    "ts": "2026-12-17T18:38:05-03:00",
    "data": "17/12",
@@ -1023,71 +1128,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhBat6phANB"
-  },
-  {
-   "ts": "2026-12-16T12:40:31-03:00",
-   "data": "16/12",
-   "hora": "12:40",
-   "tipo": "Texto",
-   "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
-   "views": 21,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhA8oLzjhF-"
-  },
-  {
-   "ts": "2026-12-16T11:04:55-03:00",
-   "data": "16/12",
-   "hora": "11:04",
-   "tipo": "Vídeo",
-   "texto": "Air fryer Arno 6 litros Frita sem óleo e faz comida pra…",
-   "views": 23,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhAxo9Zi13-"
-  },
-  {
-   "ts": "2026-12-16T08:45:14-03:00",
-   "data": "16/12",
-   "hora": "08:45",
-   "tipo": "Texto",
-   "texto": "Quem somos: uma página de achadinhos para casa, cozinha e…",
-   "views": 11,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhAhsqIiOPg"
-  },
-  {
-   "ts": "2026-12-15T19:14:49-03:00",
-   "data": "15/12",
-   "hora": "19:14",
-   "tipo": "Texto",
-   "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
-   "views": 21,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg_E9K6DNXY"
-  },
-  {
-   "ts": "2026-12-15T17:06:15-03:00",
-   "data": "15/12",
-   "hora": "17:06",
-   "tipo": "Vídeo",
-   "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
-   "views": 19,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg-2Me-uDzq"
   }
  ]
 }

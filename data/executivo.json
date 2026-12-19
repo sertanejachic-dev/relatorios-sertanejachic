@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-18T19:46:11.235128-03:00",
+ "gerado_em": "2026-12-18T22:14:42.354942-03:00",
  "data": "18/12/2026",
- "hora": "19:46",
+ "hora": "22:14",
  "kpis": {
   "seguidores": 2391,
   "seguidores_semana": 25,
-  "views_semana": 3791,
+  "views_semana": 3861,
   "videos_semana": 7,
   "cliques_7d": 165,
   "cliques_dia": 23.6,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 1,
-   "views": 573,
+   "views": 602,
    "cliques": 14
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 39,
    "semana": 14,
-   "views": 2879,
+   "views": 2920,
    "cliques": 12
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-18T19:46-03:00",
+   "atualizado": "2026-12-18T22:14-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -108,35 +108,35 @@
   {
    "nome": "Escumadeira inox",
    "data": "15/12",
-   "tiktok": 83,
+   "tiktok": 84,
    "instagram": 120,
-   "youtube": 1078,
+   "youtube": 1084,
    "facebook": null,
    "threads": 19,
    "pinterest": null,
-   "total": 1300
+   "total": 1307
   },
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 118,
+   "tiktok": 145,
    "instagram": 117,
    "youtube": 400,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 641
+   "total": 668
   },
   {
    "nome": "Jogo de lençol",
    "data": "17/12",
-   "tiktok": 70,
+   "tiktok": 71,
    "instagram": 11,
-   "youtube": 403,
+   "youtube": 435,
    "facebook": null,
    "threads": 3,
    "pinterest": null,
-   "total": 487
+   "total": 520
   }
  ],
  "resumo": {

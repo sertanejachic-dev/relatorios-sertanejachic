@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-19T15:53:25.915592-03:00",
+ "gerado_em": "2026-12-19T16:41:25.490205-03:00",
  "data": "19/12/2026",
- "hora": "15:53",
+ "hora": "16:41",
  "kpis": {
-  "seguidores": 2392,
+  "seguidores": 2393,
   "seguidores_semana": 20,
   "views_semana": 4190,
   "videos_semana": 7,
-  "cliques_7d": 234,
-  "cliques_dia": 33.4,
+  "cliques_7d": 237,
+  "cliques_dia": 33.9,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -25,10 +25,10 @@
   {
    "rede": "Instagram",
    "chave": "instagram",
-   "seguidores": 228,
+   "seguidores": 229,
    "semana": 2,
    "views": 342,
-   "cliques": 57
+   "cliques": 60
   },
   {
    "rede": "YouTube",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-19T15:53-03:00",
+   "atualizado": "2026-12-19T16:41-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -145,7 +145,6 @@
   "acao": "Hoje às 10h e 16h saem os vídeos de 6 achadinhos no YouTube; o próximo vídeo deve mostrar o resultado no 1º segundo e pedir A, B ou C."
  },
  "proximos": [
-  "19/12 16:00 achadinhos de casa (YT)",
   "19/12 17:00 achadinhos de casa (Pinterest, Threads)",
   "19/12 18:30 achadinhos de casa (IG, Facebook)"
  ]

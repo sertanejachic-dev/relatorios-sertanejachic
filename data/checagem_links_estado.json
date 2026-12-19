@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-19T15:41:59+00:00",
- "total": 81,
+ "conferido_em": "2026-12-19T23:11:02+00:00",
+ "total": 87,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -43,6 +43,24 @@
    "situacao": "ok"
   },
   "bio:zap": {
+   "situacao": "ok"
+  },
+  "p:capa-sofa-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:capa-sofa:fb": {
+   "situacao": "ok"
+  },
+  "p:capa-sofa:ig": {
+   "situacao": "ok"
+  },
+  "p:capa-sofa:th": {
+   "situacao": "ok"
+  },
+  "p:capa-sofa:tt": {
+   "situacao": "ok"
+  },
+  "p:capa-sofa:yt": {
    "situacao": "ok"
   },
   "p:colchao-shopee:pin": {

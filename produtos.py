@@ -31,6 +31,9 @@ def _achar(produtos, texto):
     return [p for p in produtos if _bate(p, n)]
 
 
+_COMUNS = set("quero queria link links onde comprar compra manda mandar favor esse essa este esta tambem obrigada obrigado gostei amei preco valor numero achadinho achadinhos produto".split())
+
+
 def achar_produto(texto_post, comentario="", produtos=None):
     """Produto do post. Post com varios produtos (video de dicas): usa o numero ou o nome citado no comentario."""
     produtos = carregar() if produtos is None else produtos
@@ -50,6 +53,15 @@ def achar_produto(texto_post, comentario="", produtos=None):
     no_coment = _achar(no_post or produtos, comentario)
     if len(no_coment) == 1:
         return no_coment[0]
+    # comentario com parte do nome ("quero o filtro", "o copo") num post de lista numerada
+    palavras = [w for w in _norm(comentario).split() if len(w) >= 4 and w not in _COMUNS]
+    if palavras and texto_post:
+        linhas = [x for x in texto_post.splitlines() if re.match(r"\s*\W*[1-9]\s*[\.\)\-:ºo]", x)]
+        batem = [x for x in linhas if any(" " + w + " " in _norm(x) for w in palavras)]
+        if len(batem) == 1:
+            achou = _achar(produtos, batem[0])
+            if len(achou) == 1:
+                return achou[0]
     # varios produtos citados: vale o que esta na 1a linha (o nome do produto vem primeiro)
     primeira = next((x for x in (texto_post or "").splitlines() if x.strip()), "")
     na_1a = _achar(no_post, primeira)

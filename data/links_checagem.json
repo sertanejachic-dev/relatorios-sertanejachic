@@ -451,6 +451,46 @@
    "espera": "produto_shopee"
   },
   {
+   "codigo": "capa-sofa",
+   "nome": "Capa de sofá spandex elástica com fixadores 2 3 ou 4 lugares (4 cores)",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "capa-sofa",
+   "nome": "Capa de sofá spandex elástica com fixadores 2 3 ou 4 lugares (4 cores)",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "capa-sofa",
+   "nome": "Capa de sofá spandex elástica com fixadores 2 3 ou 4 lugares (4 cores)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "capa-sofa",
+   "nome": "Capa de sofá spandex elástica com fixadores 2 3 ou 4 lugares (4 cores)",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "capa-sofa-shopee",
+   "nome": "Capa de sofá spandex elástica com fixadores 2 3 ou 4 lugares (4 cores)",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
    "codigo": "fatiador",
    "nome": "Fatiador de legumes multifuncional",
    "rede": "tt",
@@ -536,6 +576,14 @@
    "rede": "tt",
    "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/tt",
    "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "capa-sofa",
+   "nome": "Capa de sofá spandex elástica com fixadores 2 3 ou 4 lugares (4 cores)",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/tt",
    "espera": "produto_tiktok"
   }
  ]

@@ -24,6 +24,7 @@ TERMOS_FIXOS = {
     "filtro": ["filtro de torneira", "filtro para torneira", "filtro purificador", "filtro giratorio"],
     "colchao": ["protetor de colchao"],
     "cortina": ["cortina blackout", "cortina de tecido", "cortina"],
+    "capa-sofa": ["capa de sofa", "capa para sofa", "capa sofa", "capa"],
     "escova": ["limpa ventilador", "limpar ventilador", "escova de ventilador", "escova para ventilador"],
 }
 EXTRAS = [{"codigo": "arno", "nome": "Achadinhos Arno e Tefal (pagina da Awin)", "termos": ["arno", "tefal"],

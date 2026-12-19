@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-19T14:52:16+00:00",
- "total": 75,
+ "conferido_em": "2026-12-19T15:41:59+00:00",
+ "total": 81,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -82,6 +82,24 @@
    "situacao": "ok"
   },
   "p:copo:yt": {
+   "situacao": "ok"
+  },
+  "p:cortina-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:cortina:fb": {
+   "situacao": "ok"
+  },
+  "p:cortina:ig": {
+   "situacao": "ok"
+  },
+  "p:cortina:th": {
+   "situacao": "ok"
+  },
+  "p:cortina:tt": {
+   "situacao": "ok"
+  },
+  "p:cortina:yt": {
    "situacao": "ok"
   },
   "p:escova-shopee:pin": {

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18",
+ "atualizado_em": "2026-12-19",
  "fonte": "banco privado links-sertanejachic (so links curtos, sem links de afiliado)",
  "produtos": [
   {
@@ -151,6 +151,22 @@
     "th": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/th",
     "yt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/yt",
     "tt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/tt"
+   }
+  },
+  {
+   "codigo": "cortina",
+   "nome": "Cortina blackout 100% corta luz tecido premium com ilhós cromado (6 cores)",
+   "termos": [
+    "cortina blackout",
+    "cortina de tecido",
+    "cortina"
+   ],
+   "links": {
+    "ig": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/ig",
+    "fb": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/fb",
+    "th": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/th",
+    "yt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/yt",
+    "tt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/tt"
    }
   },
   {

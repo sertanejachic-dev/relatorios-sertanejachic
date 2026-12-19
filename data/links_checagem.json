@@ -411,6 +411,46 @@
    "espera": "produto_tiktok"
   },
   {
+   "codigo": "cortina",
+   "nome": "Cortina blackout 100% corta luz tecido premium com ilhós cromado (6 cores)",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "cortina",
+   "nome": "Cortina blackout 100% corta luz tecido premium com ilhós cromado (6 cores)",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "cortina",
+   "nome": "Cortina blackout 100% corta luz tecido premium com ilhós cromado (6 cores)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "cortina",
+   "nome": "Cortina blackout 100% corta luz tecido premium com ilhós cromado (6 cores)",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "cortina-shopee",
+   "nome": "Cortina blackout 100% corta luz tecido premium com ilhós cromado (6 cores)",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
    "codigo": "fatiador",
    "nome": "Fatiador de legumes multifuncional",
    "rede": "tt",
@@ -488,6 +528,14 @@
    "rede": "tt",
    "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/tt",
    "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "cortina",
+   "nome": "Cortina blackout 100% corta luz tecido premium com ilhós cromado (6 cores)",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina/tt",
    "espera": "produto_tiktok"
   }
  ]

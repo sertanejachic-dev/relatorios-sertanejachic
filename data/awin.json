@@ -1,19 +1,9 @@
 {
- "atualizado": "2026-12-18T23:54-03:00",
+ "atualizado": "2026-12-19T00:17-03:00",
  "status": "ok",
  "hoje": [],
  "ontem": [],
  "ultimos_7_dias": [
-  {
-   "anunciante": "Stanley BR",
-   "id": 30599,
-   "cliques": 1,
-   "vendas": 0,
-   "valor_vendido": 0.0,
-   "comissao": 0.0,
-   "comissao_pendente": 0.0,
-   "comissao_confirmada": 0.0
-  },
   {
    "anunciante": "Arno BR",
    "id": 108626,
@@ -29,7 +19,7 @@
   {
    "anunciante": "Kabum BR",
    "id": 17729,
-   "cliques": 59,
+   "cliques": 57,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,

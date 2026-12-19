@@ -207,10 +207,24 @@ async function rotaVendas(request, env) {
 }
 
 // ---------- links rastreados ----------
+// Destino padrão da vitrine. O link de compartilhamento antigo da vitrine (vt.tiktok.com/ZS9fEq8Whwf8d-FSqml)
+// parou de funcionar em 12/2026 e passou a abrir só a página inicial do TikTok. Agora o padrão é o perfil,
+// que não expira, e o link da vitrine vem do banco privado (código "vitrine" e "vitrine-shopee" no produtos.csv),
+// trocado sem mexer neste código.
 const DESTINOS = {
-  tiktok: "https://vt.tiktok.com/ZS9fEq8Whwf8d-FSqml/",
+  tiktok: "https://www.tiktok.com/@sertanejachic",
   shopee: "https://collshp.com/sertanejachic?view=storefront",
 };
+async function destinoVitrine(env, destino) {
+  const padrao = DESTINOS[destino];
+  if (!padrao || !env.TOKENS) return padrao;
+  try {
+    const lista = JSON.parse((await env.TOKENS.get("produtos", { cacheTtl: 60 })) || "{}");
+    const it = lista[destino === "shopee" ? "vitrine-shopee" : "vitrine"];
+    if (it && it.ativo !== false && destinoOk(it.u)) return it.u;
+  } catch (e) { /* sem lista: usa o padrão */ }
+  return padrao;
+}
 const ROTULOS = { tiktok: "TikTok Shop", shopee: "Shopee" };
 const BOT = /bot|crawl|spider|preview|facebookexternalhit|slurp|headless/i;
 const dataBR = (d = new Date()) => new Date(d.getTime() - 3 * 3600 * 1000).toISOString().slice(0, 10);
@@ -219,8 +233,8 @@ async function rotaGo(request, env, p) {
   const [, , origemRaw, destinoRaw] = p.split("/");
   const origem = (origemRaw || "").toLowerCase();
   const destino = destinoRaw || "tiktok"; // sem destino, vai sempre para a vitrine do TikTok Shop
-  const url = DESTINOS[destino];
-  if (!url || !/^[a-z0-9_-]{1,40}$/.test(origem)) return html("Link inválido.", 404);
+  if (!DESTINOS[destino] || !/^[a-z0-9_-]{1,40}$/.test(origem)) return html("Link inválido.", 404);
+  const url = await destinoVitrine(env, destino);
   const ua = request.headers.get("user-agent") || "";
   if (request.method === "GET" && !BOT.test(ua) && env.TOKENS) {
     try {
@@ -352,7 +366,7 @@ async function rotaProduto(request, env, p) {
   }
   const ok = item && item.ativo !== false && destinoOk(item.u);
   const loja = ok && item.loja === "shopee" ? "shopee" : "tiktok";
-  const url = ok ? item.u : DESTINOS.tiktok; // produto sem cadastro cai na vitrine do TikTok Shop
+  const url = ok ? item.u : await destinoVitrine(env, "tiktok"); // produto sem cadastro cai na vitrine do TikTok Shop
   const ua = request.headers.get("user-agent") || "";
   if (request.method === "GET" && !BOT.test(ua) && env.TOKENS) {
     try {

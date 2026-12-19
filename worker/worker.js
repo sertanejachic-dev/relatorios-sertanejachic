@@ -2,7 +2,7 @@
 // Cloudflare Worker. Segredos (Settings > Variables and secrets): APP_KEY, APP_SECRET, SYNC_KEY
 // Cofre KV (binding): TOKENS
 // Rotas: /auth?k=SYNC_KEY  /callback  /status  /vendas?dias=30  /atualizar (botão Atualizar dos apps)
-//        /p/<produto>/<rede> (link por produto)  /produtos (só o GitHub privado)
+//        /p/<produto>/<rede> (link por produto; rede fba/iga = anúncio pago, fora do relatório)  /produtos (só o GitHub privado)
 // Nunca registra tokens, chaves nem URLs com segredos.
 
 const API = "https://open-api.tiktokglobalshop.com";
@@ -333,6 +333,9 @@ const REDE_ORIGEM = {
   yt: "yt-comentario", ig: "ig-comentario", fb: "fb-post", th: "threads",
   pin: "pin", tt: "tt-comentario", zap: "whatsapp", sv: "shopee-video",
 };
+// Anúncios pagos: o clique fica só por produto (pc:...), fora da soma por origem do relatório diário,
+// para não misturar cliques pagos com a taxa de cliques orgânica.  ex.: /p/copo/fba
+const REDE_ANUNCIO = { fba: "anuncio-fb", iga: "anuncio-ig" };
 const HOSTS_OK = /(^|\.)(tiktok\.com|shopee\.com\.br|shope\.ee|collshp\.com)$/i;
 function destinoOk(u) {
   try { const x = new URL(u); return x.protocol === "https:" && HOSTS_OK.test(x.hostname); } catch (e) { return false; }
@@ -341,7 +344,8 @@ async function rotaProduto(request, env, p) {
   const [, , codRaw, redeRaw] = p.split("/");
   const cod = (codRaw || "").toLowerCase();
   const rede = (redeRaw || "").toLowerCase();
-  const origem = REDE_ORIGEM[rede] || "vitrine";
+  const anuncio = REDE_ANUNCIO[rede];
+  const origem = anuncio || REDE_ORIGEM[rede] || "vitrine";
   let item = null;
   if (/^[a-z0-9-]{1,40}$/.test(cod) && env.TOKENS) {
     try { item = (JSON.parse((await env.TOKENS.get("produtos", { cacheTtl: 60 })) || "{}"))[cod] || null; } catch (e) { item = null; }
@@ -353,9 +357,11 @@ async function rotaProduto(request, env, p) {
   if (request.method === "GET" && !BOT.test(ua) && env.TOKENS) {
     try {
       const dia = dataBR();
-      const k = `c:${dia}:${origem}:${loja}`;
-      const n = parseInt((await env.TOKENS.get(k)) || "0", 10) || 0;
-      await env.TOKENS.put(k, String(n + 1), { expirationTtl: 400 * 86400 });
+      if (!anuncio) {
+        const k = `c:${dia}:${origem}:${loja}`;
+        const n = parseInt((await env.TOKENS.get(k)) || "0", 10) || 0;
+        await env.TOKENS.put(k, String(n + 1), { expirationTtl: 400 * 86400 });
+      }
       const kp = `pc:${dia}:${ok ? cod : "sem-cadastro"}:${origem}`;
       const m = parseInt((await env.TOKENS.get(kp)) || "0", 10) || 0;
       await env.TOKENS.put(kp, String(m + 1), { expirationTtl: 400 * 86400 });

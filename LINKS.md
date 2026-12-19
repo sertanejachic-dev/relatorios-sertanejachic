@@ -49,3 +49,9 @@ A lista de produtos fica num repositório **privado** à parte; aqui não há ne
 No relatório, o clique soma na origem da rede (yt → YouTube comentários, ig → Instagram comentários,
 fb → Facebook posts, th → Threads, pin → Pinterest, tt → TikTok comentários, zap → WhatsApp, sv → Shopee Vídeo),
 sem separar por produto. Produto sem cadastro cai na vitrine do TikTok Shop.
+
+## Anúncios pagos (desde 19/12/2026)
+Final `fba` (anúncio no Facebook) ou `iga` (anúncio no Instagram), ex.: `/p/copo/fba`.
+O clique leva ao produto como os outros, mas fica **fora** da soma por origem do relatório diário,
+para não misturar cliques pagos com a taxa de cliques orgânica. Ele aparece só no banco privado
+(cliques por produto, origem `anuncio-fb` ou `anuncio-ig`).

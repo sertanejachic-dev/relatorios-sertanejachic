@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-19T06:48:25.641790-03:00",
+ "gerado_em": "2026-12-19T07:44:24.483207-03:00",
  "data": "19/12/2026",
- "hora": "06:48",
+ "hora": "07:44",
  "kpis": {
   "seguidores": 2392,
   "seguidores_semana": 20,
-  "views_semana": 3983,
+  "views_semana": 4117,
   "videos_semana": 7,
   "cliques_7d": 150,
   "cliques_dia": 25.0,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 1,
-   "views": 443,
+   "views": 577,
    "cliques": 14
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 17,
    "semana": null,
-   "views": null,
+   "views": 3480,
    "cliques": 44
   },
   {
@@ -85,7 +85,7 @@
    "pedidos": 6,
    "gmv": 205.41,
    "comissao": 9.97,
-   "periodo": "13/11 a 18/12/2026"
+   "periodo": "14/11 a 19/12/2026"
   },
   "awin": {
    "cliques_hoje": 0,
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-19T06:14-03:00",
+   "atualizado": "2026-12-19T07:44-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 17,
@@ -119,13 +119,13 @@
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 155,
+   "tiktok": 156,
    "instagram": 117,
    "youtube": 400,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 678
+   "total": 679
   },
   {
    "nome": "Copo térmico",

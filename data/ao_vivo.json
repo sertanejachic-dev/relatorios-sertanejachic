@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T02:54:03.860598+00:00",
+ "gerado_em": "2026-12-19T10:43:56.399917+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -17,35 +17,21 @@
   "instagram": {
    "now": 228,
    "d1": 0,
-   "d7": 4
+   "d7": 2
   },
   "youtube": {
-   "now": 39,
-   "d1": 4,
-   "d7": 14
+   "now": 40,
+   "d1": 1,
+   "d7": 12
   }
  },
  "videos": [
-  {
-   "nome": "Capa de colchão",
-   "data": "14/12",
-   "tiktok": 75,
-   "instagram": 17,
-   "youtube": 191
-  },
-  {
-   "nome": "Percarbonato de sódio",
-   "data": "15/12",
-   "tiktok": 85,
-   "instagram": 21,
-   "youtube": 270
-  },
   {
    "nome": "Escumadeira inox",
    "data": "15/12",
    "tiktok": 84,
    "instagram": 120,
-   "youtube": 1084
+   "youtube": 1089
   },
   {
    "nome": "Liquidificador Mondial",
@@ -59,12 +45,12 @@
    "data": "16/12",
    "tiktok": 71,
    "instagram": 37,
-   "youtube": 222
+   "youtube": 225
   },
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 145,
+   "tiktok": 156,
    "instagram": 117,
    "youtube": 400
   },
@@ -73,7 +59,21 @@
    "data": "17/12",
    "tiktok": 71,
    "instagram": 11,
-   "youtube": 435
+   "youtube": 460
+  },
+  {
+   "nome": "Copo térmico",
+   "data": "18/12",
+   "tiktok": 62,
+   "instagram": 14,
+   "youtube": 550
+  },
+  {
+   "nome": "Kit de facas Tefal",
+   "data": "18/12",
+   "tiktok": 62,
+   "instagram": 18,
+   "youtube": 165
   }
  ]
 }

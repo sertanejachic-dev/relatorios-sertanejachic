@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T13:25:31.225408+00:00",
+ "gerado_em": "2026-12-19T14:13:56.379941+00:00",
  "instagram": [
   {
    "data": "14/11",
@@ -237,17 +237,17 @@
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Porta-temperos giratório com potes de vidro",
-   "views": 126,
-   "abandono": 69.6,
+   "views": 127,
+   "abandono": 69.0,
    "tempo": 3.1
   },
   {
    "data": "09/12",
    "iso": "2026-12-09",
    "nome": "Por que ninguém está falando disso? Panela",
-   "views": 18,
-   "abandono": 76.5,
-   "tempo": 3.2
+   "views": 23,
+   "abandono": 77.8,
+   "tempo": 3.3
   },
   {
    "data": "10/12",
@@ -269,16 +269,16 @@
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Régua de tomadas com 5 tomadas, 4 entradas",
-   "views": 144,
-   "abandono": 69.9,
+   "views": 145,
+   "abandono": 70.1,
    "tempo": 3.9
   },
   {
    "data": "11/12",
    "iso": "2026-12-11",
    "nome": "Esse pão fresquinho saiu de dentro dessa",
-   "views": 393,
-   "abandono": 65.8,
+   "views": 394,
+   "abandono": 65.9,
    "tempo": 6.3
   },
   {
@@ -341,49 +341,49 @@
    "data": "16/12",
    "iso": "2026-12-16",
    "nome": "Liquidificador Mondial Turbo Power Cansou",
-   "views": 16,
-   "abandono": 85.7,
-   "tempo": 2.8
+   "views": 17,
+   "abandono": 80.0,
+   "tempo": 3.0
   },
   {
    "data": "16/12",
    "iso": "2026-12-16",
    "nome": "Air fryer Arno 6 litros Frita sem óleo e",
-   "views": 37,
-   "abandono": 75.0,
-   "tempo": 4.2
+   "views": 38,
+   "abandono": 72.4,
+   "tempo": 4.5
   },
   {
    "data": "17/12",
    "iso": "2026-12-17",
    "nome": "Jogo de lençol 3 peças com elástico e",
-   "views": 11,
-   "abandono": 66.7,
-   "tempo": 4.9
+   "views": 12,
+   "abandono": 57.1,
+   "tempo": 4.7
   },
   {
    "data": "17/12",
    "iso": "2026-12-17",
    "nome": "Fatiador de legumes multifuncional Chorando",
-   "views": 117,
-   "abandono": 77.7,
-   "tempo": 3.8
+   "views": 118,
+   "abandono": 76.9,
+   "tempo": 3.9
   },
   {
    "data": "18/12",
    "iso": "2026-12-18",
    "nome": "Kit de facas Tefal com bloco de madeira",
-   "views": 16,
-   "abandono": 58.3,
-   "tempo": 3.0
+   "views": 20,
+   "abandono": 62.5,
+   "tempo": 3.4
   },
   {
    "data": "18/12",
    "iso": "2026-12-18",
    "nome": "Copo térmico 1200ml com alça e canudo Copo",
-   "views": 14,
-   "abandono": 50.0,
-   "tempo": 5.4
+   "views": 16,
+   "abandono": 41.7,
+   "tempo": 5.7
   }
  ],
  "tiktok": [
@@ -733,8 +733,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 76.1,
-  "ig_30d": 63.5,
+  "ig_7d": 75.6,
+  "ig_30d": 63.4,
   "tt_tempo_30d": 3.9
  }
 }

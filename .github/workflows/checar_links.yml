@@ -1,0 +1,31 @@
+name: Vigia dos links (bio e produtos)
+# Confere a cada 2 horas se os links da bio e de produto levam ao lugar certo e avisa no Telegram se algum quebrar.
+# Não soma cliques: o contador (Worker) só é consultado com HEAD e User-Agent de robô, que ele ignora.
+on:
+  schedule:
+    - cron: "40 */2 * * *"
+  push:
+    branches: [main]
+    paths: ["checar_links.py", "data/links_checagem.json", ".github/workflows/checar_links.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: vigia-links
+jobs:
+  checar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir os links
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 checar_links.py
+      - name: Guardar a situação dos links
+        run: |
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add data/checagem_links_estado.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
+          git commit -q -m "Vigia dos links: situação atualizada"
+          for i in 1 2 3 4; do git pull --rebase --autostash -q && git push -q && break; sleep $((i*3)); done

@@ -1,0 +1,494 @@
+{
+ "atualizado_em": "2026-12-19",
+ "fonte": "banco privado links-sertanejachic (so links curtos, sem links de afiliado)",
+ "produtos": [
+  {
+   "codigo": "fatiador",
+   "nome": "Fatiador de legumes multifuncional",
+   "rede": "yt",
+   "link": "https://tinyurl.com/sertanejachic-fatiador-yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "fatiador",
+   "nome": "Fatiador de legumes multifuncional",
+   "rede": "ig",
+   "link": "https://tinyurl.com/sertanejachic-fatiador-ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "fatiador",
+   "nome": "Fatiador de legumes multifuncional",
+   "rede": "fb",
+   "link": "https://tinyurl.com/sertanejachic-fatiador-fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "fatiador",
+   "nome": "Fatiador de legumes multifuncional",
+   "rede": "th",
+   "link": "https://tinyurl.com/sertanejachic-fatiador-th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "fatiador-shopee",
+   "nome": "Fatiador de legumes multifuncional",
+   "rede": "pin",
+   "link": "https://tinyurl.com/sertanejachic-fatiador-pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "lencol",
+   "nome": "Jogo de lençol 3 peças ponto palito",
+   "rede": "yt",
+   "link": "https://tinyurl.com/sertanejachic-lencol-yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "lencol",
+   "nome": "Jogo de lençol 3 peças ponto palito",
+   "rede": "ig",
+   "link": "https://tinyurl.com/sertanejachic-lencol-ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "lencol",
+   "nome": "Jogo de lençol 3 peças ponto palito",
+   "rede": "fb",
+   "link": "https://tinyurl.com/sertanejachic-lencol-fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "lencol",
+   "nome": "Jogo de lençol 3 peças ponto palito",
+   "rede": "th",
+   "link": "https://tinyurl.com/sertanejachic-lencol-th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "lencol-shopee",
+   "nome": "Jogo de lençol 3 peças ponto palito",
+   "rede": "pin",
+   "link": "https://tinyurl.com/sertanejachic-lencol-pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "copo",
+   "nome": "Copo térmico inox 1200ml Romantic Crown com alça e canudo",
+   "rede": "yt",
+   "link": "https://tinyurl.com/sertanejachic-copo-yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "copo",
+   "nome": "Copo térmico inox 1200ml Romantic Crown com alça e canudo",
+   "rede": "ig",
+   "link": "https://tinyurl.com/sertanejachic-copo-ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "copo",
+   "nome": "Copo térmico inox 1200ml Romantic Crown com alça e canudo",
+   "rede": "fb",
+   "link": "https://tinyurl.com/sertanejachic-copo-fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "copo",
+   "nome": "Copo térmico inox 1200ml Romantic Crown com alça e canudo",
+   "rede": "th",
+   "link": "https://tinyurl.com/sertanejachic-copo-th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "copo-shopee",
+   "nome": "Copo térmico inox 1200ml Romantic Crown com alça e canudo",
+   "rede": "pin",
+   "link": "https://tinyurl.com/sertanejachic-copo-pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "liquidificador",
+   "nome": "Liquidificador Mondial L-99FB 3 velocidades Turbo Power preto",
+   "rede": "yt",
+   "link": "https://tinyurl.com/sertanejachic-liquidif-yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "liquidificador",
+   "nome": "Liquidificador Mondial L-99FB 3 velocidades Turbo Power preto",
+   "rede": "ig",
+   "link": "https://tinyurl.com/sertanejachic-liquidif-ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "liquidificador",
+   "nome": "Liquidificador Mondial L-99FB 3 velocidades Turbo Power preto",
+   "rede": "fb",
+   "link": "https://tinyurl.com/sertanejachic-liquidif-fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "liquidificador",
+   "nome": "Liquidificador Mondial L-99FB 3 velocidades Turbo Power preto",
+   "rede": "th",
+   "link": "https://tinyurl.com/sertanejachic-liquidif-th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "liquidificador-shopee",
+   "nome": "Liquidificador Mondial L-99FB 3 velocidades Turbo Power preto",
+   "rede": "pin",
+   "link": "https://tinyurl.com/sertanejachic-liquidif-pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "percarbonato",
+   "nome": "Percarbonato de sódio",
+   "rede": "yt",
+   "link": "https://tinyurl.com/sertanejachic-percarbonato-yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "percarbonato",
+   "nome": "Percarbonato de sódio",
+   "rede": "ig",
+   "link": "https://tinyurl.com/sertanejachic-percarbonato-ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "percarbonato",
+   "nome": "Percarbonato de sódio",
+   "rede": "fb",
+   "link": "https://tinyurl.com/sertanejachic-percarbonato-fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "percarbonato",
+   "nome": "Percarbonato de sódio",
+   "rede": "th",
+   "link": "https://tinyurl.com/sertanejachic-percarbonato-th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "percarbonato-shopee",
+   "nome": "Percarbonato de sódio",
+   "rede": "pin",
+   "link": "https://tinyurl.com/sertanejachic-percarbonato-pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "pastilha",
+   "nome": "Pastilha efervescente limpa máquina de lavar",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "pastilha",
+   "nome": "Pastilha efervescente limpa máquina de lavar",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "pastilha",
+   "nome": "Pastilha efervescente limpa máquina de lavar",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "pastilha",
+   "nome": "Pastilha efervescente limpa máquina de lavar",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "pastilha-shopee",
+   "nome": "Pastilha efervescente limpa máquina de lavar",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "escumadeira",
+   "nome": "Escumadeira pescadora com pegador inox 2 em 1",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escumadeira",
+   "nome": "Escumadeira pescadora com pegador inox 2 em 1",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escumadeira",
+   "nome": "Escumadeira pescadora com pegador inox 2 em 1",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escumadeira",
+   "nome": "Escumadeira pescadora com pegador inox 2 em 1",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escumadeira-shopee",
+   "nome": "Escumadeira pescadora com pegador inox 2 em 1",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "filtro",
+   "nome": "Filtro purificador de água giratório 360 para torneira",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "filtro",
+   "nome": "Filtro purificador de água giratório 360 para torneira",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "filtro",
+   "nome": "Filtro purificador de água giratório 360 para torneira",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "filtro",
+   "nome": "Filtro purificador de água giratório 360 para torneira",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "filtro-shopee",
+   "nome": "Filtro purificador de água giratório 360 para torneira",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "colchao",
+   "nome": "Protetor de colchão impermeável matelado com elástico Queen",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "colchao",
+   "nome": "Protetor de colchão impermeável matelado com elástico Queen",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "colchao",
+   "nome": "Protetor de colchão impermeável matelado com elástico Queen",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "colchao",
+   "nome": "Protetor de colchão impermeável matelado com elástico Queen",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "colchao-shopee",
+   "nome": "Protetor de colchão impermeável matelado com elástico Queen",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "escova",
+   "nome": "Escova limpa ventilador flexível de microfibra",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escova",
+   "nome": "Escova limpa ventilador flexível de microfibra",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escova",
+   "nome": "Escova limpa ventilador flexível de microfibra",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escova",
+   "nome": "Escova limpa ventilador flexível de microfibra",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escova-shopee",
+   "nome": "Escova limpa ventilador flexível de microfibra",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "copo",
+   "nome": "Copo térmico inox 1200ml Romantic Crown com alça e canudo",
+   "rede": "fba",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo/fba",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo/fba",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "fatiador",
+   "nome": "Fatiador de legumes multifuncional",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "lencol",
+   "nome": "Jogo de lençol 3 peças ponto palito",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "copo",
+   "nome": "Copo térmico inox 1200ml Romantic Crown com alça e canudo",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "liquidificador",
+   "nome": "Liquidificador Mondial L-99FB 3 velocidades Turbo Power preto",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "percarbonato",
+   "nome": "Percarbonato de sódio",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "pastilha",
+   "nome": "Pastilha efervescente limpa máquina de lavar",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escumadeira",
+   "nome": "Escumadeira pescadora com pegador inox 2 em 1",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "filtro",
+   "nome": "Filtro purificador de água giratório 360 para torneira",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "colchao",
+   "nome": "Protetor de colchão impermeável matelado com elástico Queen",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "escova",
+   "nome": "Escova limpa ventilador flexível de microfibra",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova/tt",
+   "espera": "produto_tiktok"
+  }
+ ]
+}

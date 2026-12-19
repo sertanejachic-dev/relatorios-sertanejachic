@@ -36,7 +36,7 @@ jobs:
         run: |
           rm -rf _banco
           git config user.email noreply@anthropic.com && git config user.name sertanejachic-dev
-          git add data/produtos_links.json
+          git add data/produtos_links.json data/links_checagem.json
           git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
           git commit -m "Sincroniza lista de produtos dos robôs com o banco de links"
           git pull --rebase -q && git push -q

@@ -10,6 +10,8 @@ import csv, json, os, re, sys, unicodedata, urllib.parse
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, "data", "produtos_links.json")
+# Lista para a vigia dos links (checar_links.py): todos os links curtos de cada produto e rede, sem link de afiliado.
+SAIDA_CHECAGEM = os.path.join(AQUI, "data", "links_checagem.json")
 WORKER = "https://sertaneja-tiktok.sertanejachic.workers.dev/p/{c}/{r}"
 REDES = ("ig", "fb", "th", "yt", "tt")
 HOSTS_OK = ("tinyurl.com", "sertaneja-tiktok.sertanejachic.workers.dev")
@@ -72,7 +74,7 @@ def montar(banco):
     with open(os.path.join(banco, "produtos.csv"), encoding="utf-8") as f:
         for r in csv.DictReader(f):
             c = (r.get("codigo") or "").strip().lower()
-            if not c or c.endswith("-shopee") or not re.fullmatch(r"[a-z0-9-]+", c):
+            if not c or c.endswith("-shopee") or c.startswith("vitrine") or not re.fullmatch(r"[a-z0-9-]+", c):  # vitrine = link da bio, não é produto
                 continue
             if (r.get("ativo") or "sim").strip().lower() in ("nao", "não", "n", "0"):
                 continue
@@ -89,10 +91,53 @@ def montar(banco):
     return out
 
 
+def montar_checagem(banco, robos):
+    """Todos os links curtos que circulam (links_curtos.csv + os que os robôs usam), com o destino esperado.
+    Nunca grava o link de afiliado: só o link curto, o endereço do contador e se deve abrir produto do TikTok ou da Shopee."""
+    prods = {}
+    with open(os.path.join(banco, "produtos.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            c = (r.get("codigo") or "").strip().lower()
+            if c and re.fullmatch(r"[a-z0-9-]+", c) and (r.get("ativo") or "sim").strip().lower() not in ("nao", "não", "n", "0"):
+                prods[c] = {"nome": (r.get("nome") or c).strip(), "loja": (r.get("loja") or "tiktok").strip().lower()}
+    itens, vistos = [], set()
+
+    def por(c, rede, link):
+        if c not in prods or not link_ok(link) or link in vistos or c.startswith("vitrine"):
+            return
+        vistos.add(link)
+        itens.append({"codigo": c, "nome": prods[c]["nome"], "rede": rede, "link": link,
+                      "contador": WORKER.format(c=c, r=rede),
+                      "espera": "produto_shopee" if prods[c]["loja"] == "shopee" else "produto_tiktok"})
+    with open(os.path.join(banco, "links_curtos.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            por((r.get("codigo") or "").strip().lower(), (r.get("rede") or "").strip().lower(), (r.get("link_curto") or "").strip())
+    for p in robos:
+        for rd, u in p.get("links", {}).items():
+            por(p["codigo"], rd, u)
+    return itens
+
+
+def gravar_checagem(itens):
+    import datetime
+    try:
+        velho = json.load(open(SAIDA_CHECAGEM, encoding="utf-8"))
+    except Exception:
+        velho = {}
+    if velho.get("produtos") == itens:
+        print("Vigia dos links: sem mudanca,", len(itens), "links."); return
+    json.dump({"atualizado_em": datetime.date.today().isoformat(),
+               "fonte": "banco privado links-sertanejachic (so links curtos, sem links de afiliado)", "produtos": itens},
+              open(SAIDA_CHECAGEM, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(SAIDA_CHECAGEM, "a", encoding="utf-8").write("\n")
+    print("Vigia dos links: lista atualizada,", len(itens), "links.")
+
+
 def main():
     if len(sys.argv) != 2:
         raise SystemExit(__doc__)
     novos = montar(sys.argv[1])
+    gravar_checagem(montar_checagem(sys.argv[1], novos))
     try:
         velho = json.load(open(SAIDA, encoding="utf-8"))
     except Exception:

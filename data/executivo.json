@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-20T12:01:51.267117-03:00",
+ "gerado_em": "2026-12-20T14:04:38.520099-03:00",
  "data": "20/12/2026",
- "hora": "12:01",
+ "hora": "14:04",
  "kpis": {
-  "seguidores": 2393,
+  "seguidores": 2394,
   "seguidores_semana": 22,
-  "views_semana": 3074,
+  "views_semana": 3101,
   "videos_semana": 7,
   "cliques_7d": 278,
   "cliques_dia": 39.7,
@@ -17,7 +17,7 @@
   {
    "rede": "TikTok",
    "chave": "tiktok",
-   "seguidores": 2086,
+   "seguidores": 2087,
    "semana": 2,
    "views": 630,
    "cliques": 28
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 229,
    "semana": 3,
-   "views": 312,
+   "views": 339,
    "cliques": 79
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-20T12:01-03:00",
+   "atualizado": "2026-12-20T14:04-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 16,
@@ -123,9 +123,9 @@
    "instagram": 16,
    "youtube": 621,
    "facebook": null,
-   "threads": 6,
+   "threads": 7,
    "pinterest": null,
-   "total": 708
+   "total": 709
   },
   {
    "nome": "Jogo de lençol",

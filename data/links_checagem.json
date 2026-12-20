@@ -523,6 +523,46 @@
    "espera": "produto_tiktok"
   },
   {
+   "codigo": "planta-grande",
+   "nome": "Costela de adão artificial grande com vaso polietileno completo (cores)",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "planta-grande",
+   "nome": "Costela de adão artificial grande com vaso polietileno completo (cores)",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "planta-grande",
+   "nome": "Costela de adão artificial grande com vaso polietileno completo (cores)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "planta-grande",
+   "nome": "Costela de adão artificial grande com vaso polietileno completo (cores)",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "planta-grande-shopee",
+   "nome": "Costela de adão artificial grande com vaso polietileno completo (cores)",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
    "codigo": "fatiador",
    "nome": "Fatiador de legumes multifuncional",
    "rede": "tt",
@@ -624,6 +664,14 @@
    "rede": "tt",
    "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/tt",
    "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "planta-grande",
+   "nome": "Costela de adão artificial grande com vaso polietileno completo (cores)",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/tt",
    "espera": "produto_tiktok"
   }
  ]

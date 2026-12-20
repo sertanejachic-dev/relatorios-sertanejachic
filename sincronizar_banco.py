@@ -26,6 +26,7 @@ TERMOS_FIXOS = {
     "cortina": ["cortina blackout", "cortina de tecido", "cortina"],
     "capa-sofa": ["capa de sofa", "capa para sofa", "capa sofa", "capa"],
     "painel-ripado": ["painel ripado", "placa ripada", "placas ripadas", "ripado"],
+    "planta-grande": ["costela de adao", "costela-de-adao", "planta artificial", "monstera"],
     "escova": ["limpa ventilador", "limpar ventilador", "escova de ventilador", "escova para ventilador"],
 }
 EXTRAS = [{"codigo": "arno", "nome": "Achadinhos Arno e Tefal (pagina da Awin)", "termos": ["arno", "tefal"],

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-20T15:58:19.386195-03:00",
+ "gerado_em": "2026-12-20T18:03:19.605231-03:00",
  "data": "20/12/2026",
- "hora": "15:58",
+ "hora": "18:03",
  "kpis": {
   "seguidores": 2394,
   "seguidores_semana": 22,
-  "views_semana": 3100,
+  "views_semana": 3112,
   "videos_semana": 7,
-  "cliques_7d": 278,
-  "cliques_dia": 39.7,
+  "cliques_7d": 296,
+  "cliques_dia": 42.3,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 2,
-   "views": 630,
+   "views": 635,
    "cliques": 28
   },
   {
@@ -28,15 +28,15 @@
    "seguidores": 229,
    "semana": 3,
    "views": 339,
-   "cliques": 79
+   "cliques": 90
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 40,
    "semana": 12,
-   "views": 2131,
-   "cliques": 29
+   "views": 2138,
+   "cliques": 31
   },
   {
    "rede": "Facebook",
@@ -52,7 +52,7 @@
    "seguidores": 18,
    "semana": 5,
    "views": 6940,
-   "cliques": 70
+   "cliques": 75
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-20T15:58-03:00",
+   "atualizado": "2026-12-20T18:03-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 16,
@@ -108,24 +108,24 @@
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 193,
+   "tiktok": 195,
    "instagram": 118,
-   "youtube": 402,
+   "youtube": 404,
    "facebook": null,
    "threads": 8,
    "pinterest": null,
-   "total": 721
+   "total": 725
   },
   {
    "nome": "Copo térmico",
    "data": "18/12",
    "tiktok": 65,
    "instagram": 16,
-   "youtube": 621,
+   "youtube": 622,
    "facebook": null,
    "threads": 7,
    "pinterest": null,
-   "total": 709
+   "total": 710
   },
   {
    "nome": "Jogo de lençol",
@@ -145,10 +145,9 @@
   "acao": "Hoje saem cortina blackout (10h e 11h) e capa de sofá (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "20/12 16:00 capa de sofá (YT)",
-  "20/12 17:00 capa de sofá (Pinterest, Threads)",
   "20/12 18:30 capa de sofá (IG, Facebook)",
   "21/12 08:00 achadinhos de casa (Threads)",
-  "21/12 10:00 painel ripado (YT)"
+  "21/12 10:00 painel ripado (YT)",
+  "21/12 11:00 painel ripado (IG, Facebook, Threads)"
  ]
 }

@@ -1,0 +1,272 @@
+{
+ "date": "20/12/2026",
+ "resumo": [
+  "Fatiador de legumes lidera a semana: 710 views somadas (402 no YouTube); kit de facas Tefal é o pior, 187 e sem TikTok.",
+  "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; envie planilha nova do TikTok Shop (última 01/12).",
+  "Hoje saem cortina blackout (10h e 11h) e capa de sofá (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2087,
+   "d1": 1,
+   "d7": 2
+  },
+  "instagram": {
+   "now": 229,
+   "d1": 1,
+   "d7": 3
+  },
+  "youtube": {
+   "now": 40,
+   "d1": 1,
+   "d7": 12
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Air fryer Arno",
+   "data": "16/12",
+   "tiktok": 0,
+   "instagram": 40,
+   "youtube": 237
+  },
+  {
+   "nome": "Fatiador de legumes",
+   "data": "17/12",
+   "tiktok": 190,
+   "instagram": 118,
+   "youtube": 402
+  },
+  {
+   "nome": "Jogo de lençol",
+   "data": "17/12",
+   "tiktok": 75,
+   "instagram": 12,
+   "youtube": 494
+  },
+  {
+   "nome": "Copo térmico",
+   "data": "18/12",
+   "tiktok": 65,
+   "instagram": 16,
+   "youtube": 621
+  },
+  {
+   "nome": "Kit de facas Tefal",
+   "data": "18/12",
+   "tiktok": 0,
+   "instagram": 23,
+   "youtube": 164
+  },
+  {
+   "nome": "Achadinhos de casa (6)",
+   "data": "19/12",
+   "tiktok": 77,
+   "instagram": 58,
+   "youtube": 3
+  },
+  {
+   "nome": "Achadinhos de cozinha (6)",
+   "data": "19/12",
+   "tiktok": 80,
+   "instagram": 42,
+   "youtube": 210
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "11/12",
+   "views": 1913
+  },
+  {
+   "d": "12/12",
+   "views": 1732
+  },
+  {
+   "d": "13/12",
+   "views": 1719
+  },
+  {
+   "d": "14/12",
+   "views": 524
+  },
+  {
+   "d": "15/12",
+   "views": 1292
+  },
+  {
+   "d": "16/12",
+   "views": 670
+  },
+  {
+   "d": "17/12",
+   "views": 1040
+  }
+ ],
+ "youtube_nota": "Leitura 20/12 ~06h50 (Fortaleza), sem cache. Windsor: TikTok até 20/12 e vídeos YouTube até 19/12; YouTube diário e inscritos só até 17/12 (atraso ~2 dias; d1/d7 = ganhos − perdas). Metricool: IG, Pinterest (até 17/12 em impressões), Facebook (até 19/12) e agenda, sem erros de publicação. Público não relido hoje; inspiração do nicho copiada de 19/12 (shortsintel não abriu).",
+ "pinterest": {
+  "periodo": "13/12 a 19/12 (18 e 19/12 sem dado de impressões)",
+  "pins": 13,
+  "impressoes": 661,
+  "saves": 1,
+  "cliques": 28,
+  "saida": 0,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 18,
+    "saves": 0,
+    "cliques": 3
+   },
+   {
+    "nome": "Liquidificador",
+    "data": "02/12",
+    "impressoes": 13,
+    "saves": 0,
+    "cliques": 4
+   },
+   {
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 7,
+    "saves": 0,
+    "cliques": 1
+   }
+  ],
+  "nota": "Metricool 20/12: 3 seguidores, 0 novos. Lista dos pins igual à de 19/12 (Metricool não traz dado por pin)."
+ },
+ "facebook": {
+  "periodo": "7 dias (13/12 a 19/12)",
+  "seguidores": {
+   "now": 17,
+   "d1": 0
+  },
+  "posts": 33,
+  "alcance": 4022,
+  "reacoes": 9,
+  "comentarios": 0,
+  "nota": "Metricool: 13 a 19/12 (página nova, pode atrasar 1 a 3 dias); alcance = visualizações da página; comentários sem dado."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "TikTok Shop + Shopee: 23 pedidos, R$ 877,59, comissão R$ 57,69; capa de colchão lidera, Shopee vende outros itens.",
+ "destaque": "Fatiador de legumes lidera a semana: 710 views somadas (402 no YouTube); kit de facas Tefal é o pior, 187 e sem TikTok.",
+ "alerta": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; envie planilha nova do TikTok Shop (última 01/12).",
+ "acao": "Hoje saem cortina blackout (10h e 11h) e capa de sofá (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C.",
+ "agenda": [
+  "20/12 10:00 cortina blackout (YT)",
+  "20/12 11:00 cortina blackout (IG, Facebook, Threads, Pinterest)",
+  "20/12 16:00 capa de sofá (YT)",
+  "20/12 17:00 capa de sofá (Pinterest, Threads)",
+  "20/12 18:30 capa de sofá (IG, Facebook)",
+  "21/12 08:00 achadinhos de casa (Threads)",
+  "21/12 10:00 painel ripado (YT)",
+  "21/12 11:00 painel ripado (IG, Facebook, Threads)"
+ ],
+ "influencers": [
+  {
+   "tema": "Achadinhos de cozinha",
+   "criador": "@coisaslegaisshop",
+   "views": "2,3 mi",
+   "gancho": "Hipótese (só pela descrição): utensílio de cozinha em uso logo no início, legenda só com hashtags de cozinha e achadinhos.",
+   "aplicar": "Nosso 15 s: utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+  },
+  {
+   "tema": "Máquina de lavar caseira no quintal",
+   "criador": "@servicobruto",
+   "views": "294,7 mil",
+   "gancho": "Hipótese (só pela descrição): a engenhoca já aparece pronta e funcionando, resultado antes da explicação.",
+   "aplicar": "15 s: mostrar a roupa limpa saindo da máquina no 1º segundo, texto de 4 a 6 palavras, pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "Copiada do relatório de 19/12 (sem nova verificação em 20/12: shortsintel não abriu e não há conector de tendências).",
+  "hashtags": [
+   {
+    "tag": "#gambiarra",
+    "views": "20,1 mi",
+    "cresc": "+10%"
+   },
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
+   },
+   {
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+   },
+   {
+    "tema": "Máquina de lavar caseira",
+    "criador": "@servicobruto",
+    "views": "294,7 mil",
+    "porque": "Hipótese: resultado visível logo no início; tema de limpeza de roupa.",
+    "ideia": "Nosso: 15 s, roupa limpa primeiro, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+   }
+  ],
+  "sugeridas": "#publi #natal #achadinhos #organizacaodecozinha #utilidadesdomesticas"
+ }
+}

@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-19T23:11:02+00:00",
- "total": 87,
+ "conferido_em": "2026-12-20T02:01:36+00:00",
+ "total": 92,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -226,6 +226,21 @@
    "situacao": "ok"
   },
   "p:liquidificador:yt": {
+   "situacao": "ok"
+  },
+  "p:painel-ripado:fb": {
+   "situacao": "ok"
+  },
+  "p:painel-ripado:ig": {
+   "situacao": "ok"
+  },
+  "p:painel-ripado:th": {
+   "situacao": "ok"
+  },
+  "p:painel-ripado:tt": {
+   "situacao": "ok"
+  },
+  "p:painel-ripado:yt": {
    "situacao": "ok"
   },
   "p:pastilha-shopee:pin": {

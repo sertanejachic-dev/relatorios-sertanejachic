@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-20T04:03:42.551998-03:00",
- "data": "19/12/2026",
- "hora": "04:03",
+ "gerado_em": "2026-12-20T06:47:45.952334-03:00",
+ "data": "20/12/2026",
+ "hora": "06:47",
  "kpis": {
   "seguidores": 2393,
   "seguidores_semana": 20,
-  "views_semana": 4295,
+  "views_semana": 3057,
   "videos_semana": 7,
   "cliques_7d": 243,
   "cliques_dia": 34.7,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 1,
-   "views": 622,
+   "views": 619,
    "cliques": 28
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 229,
    "semana": 2,
-   "views": 346,
+   "views": 309,
    "cliques": 71
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 40,
    "semana": 12,
-   "views": 3327,
+   "views": 2129,
    "cliques": 27
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 17,
    "semana": null,
-   "views": 3480,
+   "views": null,
    "cliques": 36
   },
   {
@@ -59,7 +59,7 @@
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 573,
+   "views": 661,
    "cliques": 14
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-20T04:03-03:00",
+   "atualizado": "2026-12-20T06:14-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 16,
@@ -105,17 +105,6 @@
   }
  },
  "top": [
-  {
-   "nome": "Escumadeira inox",
-   "data": "15/12",
-   "tiktok": 87,
-   "instagram": 120,
-   "youtube": 1092,
-   "facebook": null,
-   "threads": 19,
-   "pinterest": null,
-   "total": 1318
-  },
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
@@ -137,12 +126,29 @@
    "threads": 6,
    "pinterest": null,
    "total": 707
+  },
+  {
+   "nome": "Jogo de lençol",
+   "data": "17/12",
+   "tiktok": 74,
+   "instagram": 12,
+   "youtube": 494,
+   "facebook": null,
+   "threads": 5,
+   "pinterest": null,
+   "total": 585
   }
  ],
  "resumo": {
-  "destaque": "Escumadeira lidera: 1.293 views somadas (1.089 no YouTube); air fryer Arno é a pior, 262 e sem TikTok.",
+  "destaque": "Fatiador de legumes lidera a semana: 710 views somadas (402 no YouTube); kit de facas Tefal é o pior, 187 e sem TikTok.",
   "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; envie planilha nova do TikTok Shop (última 01/12).",
-  "acao": "Hoje às 10h e 16h saem os vídeos de 6 achadinhos no YouTube; o próximo vídeo deve mostrar o resultado no 1º segundo e pedir A, B ou C."
+  "acao": "Hoje saem cortina blackout (10h e 11h) e capa de sofá (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
  },
- "proximos": []
+ "proximos": [
+  "20/12 10:00 cortina blackout (YT)",
+  "20/12 11:00 cortina blackout (IG, Facebook, Threads, Pinterest)",
+  "20/12 16:00 capa de sofá (YT)",
+  "20/12 17:00 capa de sofá (Pinterest, Threads)",
+  "20/12 18:30 capa de sofá (IG, Facebook)"
+ ]
 }

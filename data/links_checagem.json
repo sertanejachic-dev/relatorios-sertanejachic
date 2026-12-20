@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19",
+ "atualizado_em": "2026-12-20",
  "fonte": "banco privado links-sertanejachic (so links curtos, sem links de afiliado)",
  "produtos": [
   {
@@ -491,6 +491,38 @@
    "espera": "produto_shopee"
   },
   {
+   "codigo": "painel-ripado",
+   "nome": "Painel ripado autocolante placas de MDF 40x10 cm (freijó castanho preto)",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "painel-ripado",
+   "nome": "Painel ripado autocolante placas de MDF 40x10 cm (freijó castanho preto)",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "painel-ripado",
+   "nome": "Painel ripado autocolante placas de MDF 40x10 cm (freijó castanho preto)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "painel-ripado",
+   "nome": "Painel ripado autocolante placas de MDF 40x10 cm (freijó castanho preto)",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/th",
+   "espera": "produto_tiktok"
+  },
+  {
    "codigo": "fatiador",
    "nome": "Fatiador de legumes multifuncional",
    "rede": "tt",
@@ -584,6 +616,14 @@
    "rede": "tt",
    "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/tt",
    "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "painel-ripado",
+   "nome": "Painel ripado autocolante placas de MDF 40x10 cm (freijó castanho preto)",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/painel-ripado/tt",
    "espera": "produto_tiktok"
   }
  ]

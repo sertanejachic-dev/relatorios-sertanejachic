@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T07:03:13.346528+00:00",
+ "gerado_em": "2026-12-20T10:44:47.451652+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -11,13 +11,13 @@
  "followers": {
   "tiktok": {
    "now": 2086,
-   "d1": 0,
-   "d7": 1
+   "d1": 1,
+   "d7": 2
   },
   "instagram": {
    "now": 229,
-   "d1": 0,
-   "d7": 2
+   "d1": 1,
+   "d7": 3
   },
   "youtube": {
    "now": 40,
@@ -27,37 +27,23 @@
  },
  "videos": [
   {
-   "nome": "Escumadeira inox",
-   "data": "15/12",
-   "tiktok": 87,
-   "instagram": 120,
-   "youtube": 1092
-  },
-  {
-   "nome": "Liquidificador Mondial",
-   "data": "16/12",
-   "tiktok": 73,
-   "instagram": 17,
-   "youtube": 319
-  },
-  {
    "nome": "Air fryer Arno",
    "data": "16/12",
    "tiktok": 73,
    "instagram": 40,
-   "youtube": 236
+   "youtube": 237
   },
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 185,
+   "tiktok": 190,
    "instagram": 118,
    "youtube": 402
   },
   {
    "nome": "Jogo de lençol",
    "data": "17/12",
-   "tiktok": 74,
+   "tiktok": 75,
    "instagram": 12,
    "youtube": 494
   },
@@ -66,7 +52,7 @@
    "data": "18/12",
    "tiktok": 65,
    "instagram": 16,
-   "youtube": 620
+   "youtube": 621
   },
   {
    "nome": "Kit de facas Tefal",
@@ -74,6 +60,20 @@
    "tiktok": 65,
    "instagram": 23,
    "youtube": 164
+  },
+  {
+   "nome": "Achadinhos de casa (6)",
+   "data": "19/12",
+   "tiktok": 78,
+   "instagram": 61,
+   "youtube": 4
+  },
+  {
+   "nome": "Achadinhos de cozinha (6)",
+   "data": "19/12",
+   "tiktok": 80,
+   "instagram": 42,
+   "youtube": 210
   }
  ]
 }

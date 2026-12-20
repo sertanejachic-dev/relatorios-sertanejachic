@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T15:01:31.473960+00:00",
+ "gerado_em": "2026-12-20T15:23:04.027806+00:00",
  "instagram": [
   {
    "data": "16/11",
@@ -213,9 +213,9 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "(sem legenda)",
-   "views": 11,
-   "abandono": 50.0,
-   "tempo": 4.1
+   "views": 12,
+   "abandono": 55.6,
+   "tempo": 3.8
   },
   {
    "data": "08/12",
@@ -381,17 +381,17 @@
    "data": "19/12",
    "iso": "2026-12-19",
    "nome": "Achadinhos para casa: 6 soluções para",
-   "views": 56,
-   "abandono": 55.1,
-   "tempo": 6.3
+   "views": 76,
+   "abandono": 63.2,
+   "tempo": 5.2
   },
   {
    "data": "19/12",
    "iso": "2026-12-19",
    "nome": "Achadinhos para cozinha: 6 dicas e soluções",
-   "views": 42,
-   "abandono": 67.7,
-   "tempo": 4.2
+   "views": 45,
+   "abandono": 67.6,
+   "tempo": 4.1
   }
  ],
  "tiktok": [
@@ -757,8 +757,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 74.3,
-  "ig_30d": 63.3,
+  "ig_7d": 74.6,
+  "ig_30d": 63.4,
   "tt_tempo_30d": 3.9
  }
 }

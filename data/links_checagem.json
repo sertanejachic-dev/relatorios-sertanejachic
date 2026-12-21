@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20",
+ "atualizado_em": "2026-12-21",
  "fonte": "banco privado links-sertanejachic (so links curtos, sem links de afiliado)",
  "produtos": [
   {
@@ -563,6 +563,46 @@
    "espera": "produto_shopee"
   },
   {
+   "codigo": "peseira",
+   "nome": "Kit peseira manta de tricô com almofadas para cama casal queen king (cores)",
+   "rede": "yt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/yt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/yt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "peseira",
+   "nome": "Kit peseira manta de tricô com almofadas para cama casal queen king (cores)",
+   "rede": "ig",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/ig",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/ig",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "peseira",
+   "nome": "Kit peseira manta de tricô com almofadas para cama casal queen king (cores)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/fb",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "peseira",
+   "nome": "Kit peseira manta de tricô com almofadas para cama casal queen king (cores)",
+   "rede": "th",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/th",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/th",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "peseira-shopee",
+   "nome": "Kit peseira manta de tricô com almofadas para cama casal queen king (cores)",
+   "rede": "pin",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira-shopee/pin",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira-shopee/pin",
+   "espera": "produto_shopee"
+  },
+  {
    "codigo": "fatiador",
    "nome": "Fatiador de legumes multifuncional",
    "rede": "tt",
@@ -672,6 +712,14 @@
    "rede": "tt",
    "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/tt",
    "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/tt",
+   "espera": "produto_tiktok"
+  },
+  {
+   "codigo": "peseira",
+   "nome": "Kit peseira manta de tricô com almofadas para cama casal queen king (cores)",
+   "rede": "tt",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/tt",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/tt",
    "espera": "produto_tiktok"
   }
  ]

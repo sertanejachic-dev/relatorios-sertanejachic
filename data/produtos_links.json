@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20",
+ "atualizado_em": "2026-12-21",
  "fonte": "banco privado links-sertanejachic (so links curtos, sem links de afiliado)",
  "produtos": [
   {
@@ -218,6 +218,23 @@
     "th": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/th",
     "yt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/yt",
     "tt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande/tt"
+   }
+  },
+  {
+   "codigo": "peseira",
+   "nome": "Kit peseira manta de tricô com almofadas para cama casal queen king (cores)",
+   "termos": [
+    "peseira",
+    "manta de trico",
+    "manta tricot",
+    "kit peseira"
+   ],
+   "links": {
+    "ig": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/ig",
+    "fb": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/fb",
+    "th": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/th",
+    "yt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/yt",
+    "tt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira/tt"
    }
   },
   {

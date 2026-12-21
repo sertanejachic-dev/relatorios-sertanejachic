@@ -50,6 +50,11 @@ No relatório, o clique soma na origem da rede (yt → YouTube comentários, ig 
 fb → Facebook posts, th → Threads, pin → Pinterest, tt → TikTok comentários, zap → WhatsApp, sv → Shopee Vídeo),
 sem separar por produto. Produto sem cadastro cai na vitrine do TikTok Shop.
 
+## Facebook usa a Shopee (desde 21/12/2026, pedido dela)
+Todo post e agendamento do Facebook leva o link da Shopee do produto: `/p/PRODUTO-shopee/fb` (conta como Facebook posts).
+`/p/PRODUTO/fb` leva ao TikTok Shop e não deve mais ir em posts do Facebook. Produto sem versão Shopee: pedir o link a ela antes.
+Os links da bio não mudam.
+
 ## Anúncios pagos (desde 19/12/2026)
 Final `fba` (anúncio no Facebook) ou `iga` (anúncio no Instagram), ex.: `/p/copo/fba`.
 O clique leva ao produto como os outros, mas fica **fora** da soma por origem do relatório diário,

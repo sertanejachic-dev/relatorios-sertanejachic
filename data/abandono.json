@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T12:28:58.354437+00:00",
+ "gerado_em": "2026-12-21T13:18:05.635479+00:00",
  "instagram": [
   {
    "data": "16/11",
@@ -397,16 +397,16 @@
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Capa de sofá elástica de spandex com",
-   "views": 198,
+   "views": 206,
    "abandono": 73.7,
-   "tempo": 4.5
+   "tempo": 4.6
   },
   {
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Cortina blackout de tecido com ilhós",
-   "views": 60,
-   "abandono": 85.7,
+   "views": 61,
+   "abandono": 84.2,
    "tempo": 2.2
   }
  ],
@@ -789,7 +789,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 74.9,
+  "ig_7d": 74.8,
   "ig_30d": 64.0,
   "tt_tempo_30d": 3.8
  }

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-21T08:02:10.463728-03:00",
- "data": "20/12/2026",
- "hora": "08:02",
+ "gerado_em": "2026-12-21T10:18:32.200206-03:00",
+ "data": "21/12/2026",
+ "hora": "10:18",
  "kpis": {
   "seguidores": 2396,
-  "seguidores_semana": 22,
-  "views_semana": 3150,
+  "seguidores_semana": 10,
+  "views_semana": 3152,
   "videos_semana": 7,
-  "cliques_7d": 294,
-  "cliques_dia": 42.0,
+  "cliques_7d": 302,
+  "cliques_dia": 43.1,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 2,
-   "views": 641,
+   "views": 642,
    "cliques": 29
   },
   {
@@ -34,9 +34,9 @@
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 40,
-   "semana": 12,
-   "views": 2151,
-   "cliques": 32
+   "semana": 0,
+   "views": 2152,
+   "cliques": 33
   },
   {
    "rede": "Facebook",
@@ -52,7 +52,7 @@
    "seguidores": 18,
    "semana": 5,
    "views": 7188,
-   "cliques": 70
+   "cliques": 73
   },
   {
    "rede": "Pinterest",
@@ -70,7 +70,7 @@
    "cliques": 8
   }
  ],
- "cliques_outros": 16,
+ "cliques_outros": 20,
  "vendas": {
   "pedidos": 23,
   "gmv": 877.5899999999999,
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-21T08:02-03:00",
+   "atualizado": "2026-12-21T10:18-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 8,
@@ -108,13 +108,13 @@
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 201,
+   "tiktok": 202,
    "instagram": 118,
    "youtube": 404,
    "facebook": null,
    "threads": 8,
    "pinterest": null,
-   "total": 731
+   "total": 732
   },
   {
    "nome": "Copo térmico",
@@ -140,12 +140,11 @@
   }
  ],
  "resumo": {
-  "destaque": "Fatiador de legumes lidera a semana: 710 views somadas (402 no YouTube); kit de facas Tefal é o pior, 187 e sem TikTok.",
-  "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; Shopee vende outros itens; envie planilha nova do TikTok Shop (última 01/12).",
+  "destaque": "YouTube: 40 inscritos; mais visto: Copo térmico 1200ml com alça e canudo, g (624 views).",
+  "atencao": "Pinterest ainda não atualiza sozinho; número do último relatório.",
   "acao": "Hoje saem cortina blackout (10h e 11h) e capa de sofá (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "21/12 08:00 achadinhos de casa (Threads)",
   "21/12 10:00 painel ripado (YT)",
   "21/12 11:00 painel ripado (IG, Facebook, Threads)"
  ]

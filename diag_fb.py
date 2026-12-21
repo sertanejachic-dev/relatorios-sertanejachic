@@ -40,3 +40,18 @@ print("app:", "ok" if a.get("id") else a)
 d = get("debug_token", input_token=TOKEN)
 dd = d.get("data", {})
 print("token tipo:", dd.get("type"), "valido:", dd.get("is_valid"), "expira:", dd.get("expires_at"), "dados ate:", dd.get("data_access_expires_at"))
+print("--- posts de anuncio ---")
+for pid in ("1133232666418436", "1132237423184627"):
+    for oid in (PAG + "_" + pid, pid):
+        c = get(oid + "/comments", tk, filter="toplevel", limit=100, fields="id,created_time,from,comment_count")
+        print(oid[-22:], "comments:", c.get("ERRO") or f"{len(c.get('data', []))} lidos, com_from={sum(1 for y in c.get('data', []) if y.get('from'))}")
+        o = get(oid, tk, fields="id,is_published,created_time,message")
+        print("   objeto:", o.get("ERRO") or f"is_published={o.get('is_published')} tem_texto={bool(o.get('message'))}")
+for nome, path, extra in [("promotable_posts", PAG + "/promotable_posts", {"is_published": "false"}), ("ads_posts", PAG + "/ads_posts", {}),
+                          ("promotable_all", PAG + "/promotable_posts", {})]:
+    r = get(path, tk, limit=50, fields="id,created_time,is_published,comments.summary(true).limit(0)", **extra)
+    if "ERRO" in r: print(nome, r["ERRO"]); continue
+    d = r.get("data", [])
+    print(nome, len(d), "itens; nao publicados:", sum(1 for x in d if x.get("is_published") is False),
+          "; com comentario:", sum(1 for x in d if (x.get("comments") or {}).get("summary", {}).get("total_count")),
+          "; ids alvo presentes:", [x["id"][-16:] for x in d if x["id"].endswith(("1133232666418436", "1132237423184627"))])

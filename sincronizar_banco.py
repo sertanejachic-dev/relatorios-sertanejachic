@@ -29,6 +29,7 @@ TERMOS_FIXOS = {
     "planta-grande": ["costela de adao", "costela-de-adao", "planta artificial", "monstera"],
     "peseira": ["peseira", "manta de trico", "manta tricot", "kit peseira"],
     "escova": ["limpa ventilador", "limpar ventilador", "escova de ventilador", "escova para ventilador"],
+    "tapete-peludo": ["tapete", "tapete peludo", "tapete felpudo", "tapete de quarto"],
 }
 EXTRAS = [{"codigo": "arno", "nome": "Achadinhos Arno e Tefal (pagina da Awin)", "termos": ["arno", "tefal"],
            "links": {r: "https://tinyurl.com/AchadinhosArno" for r in REDES}}]

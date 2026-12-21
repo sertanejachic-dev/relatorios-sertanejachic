@@ -114,5 +114,13 @@
     "Segue o perfil!",
     "Vem seguir a gente!",
     "Segue pra mais dicas!"
+  ],
+  "pedido_produto_ig": [
+    "Oi! 💛 O link desse produto é este: {LINK} Aqui no comentário ele não abre com um toque, então copia e cola no navegador, ou toca no link da nossa bio.",
+    "Oiê! 💛 Tá aqui o link: {LINK} No Instagram o link do comentário não fica clicável, é só copiar e colar no navegador. Se preferir, tem também o link da bio.",
+    "Oi, tudo bem? 💛 Esse é o link do produto: {LINK} Copia e cola no navegador que abre certinho, ou usa o link da nossa bio.",
+    "Claro! 💛 O link é este aqui: {LINK} Como o Instagram não deixa clicar em link de comentário, copia e cola no navegador ou vai pelo link da bio.",
+    "Oi! 💛 Segue o link: {LINK} É só copiar e colar no navegador. Também dá pra achar pelo link da nossa bio.",
+    "Oi, querida! 💛 Aqui está: {LINK} Copia e cola no navegador, tá? Ou toca no link que fica na nossa bio."
   ]
 }

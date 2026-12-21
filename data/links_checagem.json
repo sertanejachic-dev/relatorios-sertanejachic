@@ -603,6 +603,118 @@
    "espera": "produto_shopee"
   },
   {
+   "codigo": "fatiador-shopee",
+   "nome": "Fatiador de legumes multifuncional",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/fatiador-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "lencol-shopee",
+   "nome": "Jogo de lençol 3 peças ponto palito",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/lencol-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "copo-shopee",
+   "nome": "Copo térmico inox 1200ml Romantic Crown com alça e canudo",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/copo-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "liquidificador-shopee",
+   "nome": "Liquidificador Mondial L-99FB 3 velocidades Turbo Power preto",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/liquidificador-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "percarbonato-shopee",
+   "nome": "Percarbonato de sódio",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/percarbonato-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "pastilha-shopee",
+   "nome": "Pastilha efervescente limpa máquina de lavar",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/pastilha-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "escumadeira-shopee",
+   "nome": "Escumadeira pescadora com pegador inox 2 em 1",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escumadeira-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "filtro-shopee",
+   "nome": "Filtro purificador de água giratório 360 para torneira",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/filtro-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "colchao-shopee",
+   "nome": "Protetor de colchão impermeável matelado com elástico Queen",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/colchao-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "escova-shopee",
+   "nome": "Escova limpa ventilador flexível de microfibra",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/escova-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "cortina-shopee",
+   "nome": "Cortina blackout 100% corta luz tecido premium com ilhós cromado (6 cores)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "capa-sofa-shopee",
+   "nome": "Capa de sofá spandex elástica com fixadores 2 3 ou 4 lugares (4 cores)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/capa-sofa-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "planta-grande-shopee",
+   "nome": "Costela de adão artificial grande com vaso polietileno completo (cores)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/planta-grande-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
+   "codigo": "peseira-shopee",
+   "nome": "Kit peseira manta de tricô com almofadas para cama casal queen king (cores)",
+   "rede": "fb",
+   "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira-shopee/fb",
+   "contador": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/peseira-shopee/fb",
+   "espera": "produto_shopee"
+  },
+  {
    "codigo": "fatiador",
    "nome": "Fatiador de legumes multifuncional",
    "rede": "tt",

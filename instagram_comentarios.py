@@ -107,7 +107,9 @@ def main():
            "url_post": "https://www.instagram.com/sertanejachic/",
            "link_produto_desde": LINK_PRODUTO_DESDE, "link_do_post": LINK_DO_POST,
            "rede_codigo": "ig", "texto_do_post": TEXTO_DO_POST,
-           "enviar_direto": mandar_direto if TOKEN else None,
+           # Pedido dela (21/12/2026): resposta no proprio comentario, nunca por mensagem privada.
+           # No Instagram o link escrito em comentario nao fica clicavel: o texto pede para copiar ou usar a bio.
+           "chave_produto": "pedido_produto_ig",
            "enviar": lambda l, t: windsor_acao(KEY, "instagram", "reply_to_comment", CONTA,
                                                {"comment_id": l["id"], "message": t})})
 

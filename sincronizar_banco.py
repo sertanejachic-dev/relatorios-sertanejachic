@@ -76,6 +76,13 @@ def montar(banco):
             if link_ok(u):
                 curtos.setdefault((r.get("codigo") or "").strip().lower(), {})[(r.get("rede") or "").strip().lower()] = u
     out = []
+    # Pedido dela (21/12/2026): no Facebook so link da Shopee. Codigos "-shopee" ativos no banco:
+    shopee = set()
+    with open(os.path.join(banco, "produtos.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            c = (r.get("codigo") or "").strip().lower()
+            if c.endswith("-shopee") and (r.get("ativo") or "sim").strip().lower() not in ("nao", "não", "n", "0"):
+                shopee.add(c)
     with open(os.path.join(banco, "produtos.csv"), encoding="utf-8") as f:
         for r in csv.DictReader(f):
             c = (r.get("codigo") or "").strip().lower()
@@ -87,6 +94,13 @@ def montar(banco):
             extra = [norm(x) for x in (r.get("termos") or "").split(";") if norm(x)]  # coluna opcional no banco
             termos = extra or TERMOS_FIXOS.get(c) or termos_do_nome(nome) or [c]
             links = {rd: curtos.get(c, {}).get(rd) or WORKER.format(c=c, r=rd) for rd in REDES}
+            # Facebook: link da Shopee do produto (/p/CODIGO-shopee/fb). Sem link da Shopee, o Facebook fica sem
+            # link de produto e o robo usa a vitrine da Shopee (nunca o TikTok Shop no Facebook).
+            cs = c + "-shopee"
+            if cs in shopee:
+                links["fb"] = curtos.get(cs, {}).get("fb") or WORKER.format(c=cs, r="fb")
+            else:
+                links.pop("fb", None)
             out.append({"codigo": c, "nome": nome, "termos": termos, "links": links})
     if not out:
         raise SystemExit("Banco vazio ou ilegivel: nada foi mudado.")
@@ -119,7 +133,8 @@ def montar_checagem(banco, robos):
             por((r.get("codigo") or "").strip().lower(), (r.get("rede") or "").strip().lower(), (r.get("link_curto") or "").strip())
     for p in robos:
         for rd, u in p.get("links", {}).items():
-            por(p["codigo"], rd, u)
+            # link do Facebook aponta para o codigo "-shopee" (abre produto da Shopee)
+            por(p["codigo"] + "-shopee" if rd == "fb" and "-shopee" in u else p["codigo"], rd, u)
     return itens
 
 

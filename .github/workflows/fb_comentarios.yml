@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
     inputs:
       somente_ler:
-        description: "1 = só ler e contar (não responde)"
-        default: "1"
+        description: "1 = só ler e contar (não responde). O acionamento automático (Cloudflare) usa 0."
+        default: "0"
 
 permissions:
   contents: write

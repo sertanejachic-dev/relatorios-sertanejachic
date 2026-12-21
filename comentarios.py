@@ -186,18 +186,15 @@ def main():
            f"Modo: {'RESPONDE SOZINHO' if AUTO else 'só avisa (sem publicar)'}.")
         return
     token = None
-    from auto_comentarios import carregar, salvar, escolher, com_convite, _quando, _agora
+    from auto_comentarios import carregar, salvar, escolher, com_convite, _quando, _agora, _parece_pedido
     import datetime
     RESP = "data/youtube_respondidos.json"
     reg = carregar(RESP, [])
     ja = {x["comment_id"] for x in reg}
-    lim = _agora() - datetime.timedelta(hours=24)
-    autores = {(x.get("autor") or "").lower() for x in reg if (_quando(x.get("em")) or lim) > lim}
-    # Pedido dela (18/12/2026): quem pede o link recebe o link do PRODUTO do video (banco de links) e
-    # cada pessoa recebe resposta uma vez so. No YouTube o link no comentario nao e clicavel: o texto pede para copiar.
+    # Pedido dela (18/12/2026): quem pede o link recebe o link do PRODUTO do video (banco de links).
+    # Pedido dela (21/12/2026): UMA resposta por comentario, mesmo que a pessoa comente varias vezes no dia;
+    # nunca duas no mesmo comentario. No YouTube o link no comentario nao e clicavel: o texto pede para copiar.
     novo_modo = _agora() >= datetime.datetime(2026, 12, 18, 3, 0, tzinfo=datetime.timezone.utc)
-    if novo_modo:
-        autores |= {(x.get("autor") or "").lower() for x in reg}
     from produtos import achar_link
     textos_video = {}
 
@@ -210,25 +207,30 @@ def main():
                 print("aviso: nao li o titulo do video", vid, descrever(e)); textos_video[vid] = ""
         return textos_video[vid]
 
-    feitas = 0
+    feitas, adiados = 0, []
     for vid, cid, nome, texto in novos:
+        if AUTO and feitas >= 10:
+            adiados.append(cid)  # passou do limite da rodada: fica para a proxima (nao se perde)
+            continue
         tipo, resp = classify(texto, cid)
-        if resp and (cid in ja or nome.lower() in autores or feitas >= 3):
-            resp = None  # regra: 1 resposta por comentario, 1 por pessoa (desde 18/12, uma vez so), ate 3 por rodada
+        if tipo in ("outro", "elogio") and _parece_pedido(texto, texto_do_video(vid)):
+            tipo = "pedido"
+        evitar = [x.get("resposta", "") for x in reg[-12:]] + [x.get("resposta", "") for x in reg if (x.get("autor") or "").lower() == nome.lower()]
+        if resp and cid in ja:
+            resp = None  # nunca responde duas vezes o mesmo comentario
         elif resp:
             prod = achar_link("yt", texto_do_video(vid), texto) if novo_modo and tipo in ("pedido", "pergunta") else None
             if prod:
-                resp = escolher("pedido_produto_copiar", cid, prod, [x.get("resposta", "") for x in reg[-12:]]) or resp
+                resp = escolher("pedido_produto_copiar", cid, prod, evitar) or resp
             else:
-                resp = escolher(tipo, cid, VITRINE, [x.get("resposta", "") for x in reg[-12:]]) or resp
-            resp = com_convite(resp, cid, None, [x.get("resposta", "") for x in reg[-12:]])
+                resp = escolher(tipo, cid, VITRINE, evitar) or resp
+            resp = com_convite(resp, cid, None, evitar)
         link = f"https://www.youtube.com/watch?v={vid}&lc={cid}"
         linhas = [f"💬 Novo comentário ({tipo})", f"{nome}: {texto[:500]}", link]
         if resp and AUTO and CID and CSEC and RTOK:
             try:
                 token = token or access_token()
                 feitas += 1
-                autores.add(nome.lower())
                 reg.append({"comment_id": cid, "autor": nome, "em": _agora().strftime("%Y-%m-%dT%H:%M:%SZ"), "resposta": resp})
                 salvar(RESP, reg)  # registra antes de responder
                 reply(cid, resp, token)
@@ -248,7 +250,10 @@ def main():
             linhas.append("Sem resposta automática: veja e responda você.")
         tg("\n".join(linhas))
         time.sleep(1)
-    print("novos:", len(novos))
+    if adiados:
+        seen -= set(adiados)
+        json.dump(sorted(seen), open(STATE, "w"))
+    print("novos:", len(novos), "respondidos:", feitas, "| ficaram para a proxima rodada:", len(adiados))
 
 
 if __name__ == "__main__":

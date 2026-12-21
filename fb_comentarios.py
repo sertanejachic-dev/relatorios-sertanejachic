@@ -1,17 +1,24 @@
 #!/usr/bin/env python3
 """Respostas automaticas do Facebook (pagina SertanejaChic) pela API oficial da Meta.
-Mesmas regras das outras redes: 1 resposta por comentario na vida, 1 por pessoa a cada 24 h,
-max. 3 por rodada, textos variados (respostas.json), registra ANTES de responder.
+Regras (pedido dela em 21/12/2026): uma resposta por comentario (a mesma pessoa pode receber varias, uma por
+comentario novo), nunca duas no mesmo comentario, sempre no proprio comentario, textos variados (respostas.json).
+Le os posts da Pagina E os anuncios: comentario feito em anuncio nao aparece na lista de posts da Pagina
+(era por isso que ficavam sem resposta). Os anuncios vem de data/facebook_anuncios.json e, se o token tiver
+a permissao ads_read, da conta de anuncios, sozinhos.
+Link: no Facebook so link da Shopee (pedido dela em 21/12/2026).
 Nunca mostra o token. Com SOMENTE_LER=1 so le e conta (nao responde nem registra)."""
 import os, json, urllib.request, urllib.parse, urllib.error
-from comentarios import executar, tg
+from comentarios import executar
 import datetime
-from auto_comentarios import rodar, link_do_texto
+from auto_comentarios import rodar, carregar
 
 TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
 PAGINA = "117982394610140"
+CONTA_ANUNCIOS = "act_1957845844984283"
 G = "https://graph.facebook.com/v21.0/"
-LINK = "https://tinyurl.com/sertanejachic-fbc"
+# Vitrine da Shopee (no Facebook nunca o TikTok Shop): produto sem link da Shopee e respostas gerais
+LINK = "https://collshp.com/sertanejachic?view=storefront"
+ANUNCIOS = "data/facebook_anuncios.json"
 # Pedido dela (18/12/2026): a partir de 18/12, quem pede o link recebe o link do PRODUTO do post.
 LINK_PRODUTO_DESDE = datetime.datetime(2026, 12, 18, 3, 0, tzinfo=datetime.timezone.utc)  # 18/12 00h em Sao Paulo
 
@@ -31,24 +38,59 @@ def chamar(path, dados=None, **p):
         raise RuntimeError(f"Meta {e.code}: {m.get('message', '')[:200]}")
 
 
+def anuncios(tk):
+    """Videos/posts de anuncio: lista guardada + (com ads_read) os anuncios da conta. {id: texto do anuncio}."""
+    lista = {str(a["id"]): a.get("texto", "") for a in carregar(ANUNCIOS, {"anuncios": []}).get("anuncios", []) if a.get("id")}
+    try:
+        ads = chamar(CONTA_ANUNCIOS + "/ads", limit=100,
+                     fields="name,effective_status,creative{video_id,title,body,object_story_spec}").get("data", [])
+        for ad in ads:
+            cr = ad.get("creative") or {}
+            spec = cr.get("object_story_spec") or {}
+            vd = spec.get("video_data") or {}
+            vid = cr.get("video_id") or vd.get("video_id")
+            if vid and str(vid) not in lista:
+                lista[str(vid)] = " ".join(x for x in (ad.get("name"), cr.get("title"), cr.get("body"), vd.get("title"), vd.get("message")) if x)
+        print("anuncios da conta lidos:", len(ads))
+    except RuntimeError as e:
+        print("anuncios da conta: sem acesso (falta a permissao ads_read no token); uso a lista guardada.", str(e)[:80])
+    return lista
+
+
 def main():
     if not TOKEN:
         print("Falta o segredo INSTAGRAM_TOKEN"); return
     try:
         tk = chamar(PAGINA, fields="access_token").get("access_token") or TOKEN
-        posts = chamar(PAGINA + "/posts", tk=tk, fields="id,created_time,permalink_url,message", limit=15).get("data", [])
+        posts = chamar(PAGINA + "/posts", tk=tk, fields="id,created_time,permalink_url,message", limit=30).get("data", [])
+        alvos = [(po["id"], po.get("message") or "") for po in posts]
+        ads = anuncios(tk)
+        for vid, txt in ads.items():
+            try:
+                info = chamar(vid, tk=tk, fields="title,description")
+                txt = " ".join(x for x in (txt, info.get("title"), info.get("description")) if x)
+            except RuntimeError:
+                pass
+            alvos.append((vid, txt))
         linhas = []
-        link_do_post = {po["id"]: link_do_texto(po.get("message")) for po in posts if link_do_texto(po.get("message"))}
-        for po in posts:
-            for c in chamar(po["id"] + "/comments", tk=tk, filter="toplevel", limit=50,
-                            fields="id,message,created_time,from").get("data", []):
+        for oid, _ in alvos:
+            try:
+                cs = chamar(oid + "/comments", tk=tk, filter="toplevel", limit=100,
+                            fields="id,message,created_time,from,comments.limit(25){id,from}").get("data", [])
+            except RuntimeError as e:
+                print("nao li os comentarios de", oid[-6:], str(e)[:120]); continue
+            for c in cs:
                 de = c.get("from") or {}
                 autor = "sertanejachic" if de.get("id") == PAGINA else (de.get("name") or "pessoa-" + c["id"][-6:])
                 linhas.append({"id": c["id"], "autor": autor, "texto": c.get("message", ""), "pai": None,
-                               "video": po["id"], "ts": c.get("created_time", ""), "url": po.get("permalink_url", "")})
+                               "video": oid, "ts": c.get("created_time", "")})
+                for r in (c.get("comments") or {}).get("data", []):  # resposta da Pagina = ja respondido
+                    if (r.get("from") or {}).get("id") == PAGINA:
+                        linhas.append({"id": r["id"], "autor": "sertanejachic", "texto": "", "pai": c["id"],
+                                       "video": oid, "ts": ""})
     except RuntimeError as e:
         print("Leitura falhou:", e); return
-    print("posts lidos:", len(posts), "| comentarios principais:", len(linhas))
+    print("posts lidos:", len(posts), "| anuncios:", len(ads), "| comentarios:", sum(1 for l in linhas if not l["pai"]))
     if os.environ.get("SOMENTE_LER") == "1":
         print("Modo so leitura: nada registrado nem respondido."); return
 
@@ -58,8 +100,8 @@ def main():
     rodar({"nome": "facebook", "rede": "Facebook", "eu": "sertanejachic", "link": LINK, "linhas": linhas,
            "seen": "data/facebook_comentarios_vistos.json", "resp": "data/facebook_respondidos.json",
            "url_post": "https://www.facebook.com/SertanejaChic", "enviar": enviar,
-           "link_produto_desde": LINK_PRODUTO_DESDE, "link_do_post": link_do_post,
-           "rede_codigo": "fb", "texto_do_post": {po["id"]: po.get("message") or "" for po in posts}})
+           "link_produto_desde": LINK_PRODUTO_DESDE, "max_idade_h": 7 * 24,
+           "rede_codigo": "fb", "texto_do_post": dict(alvos)})
 
 
 if __name__ == "__main__":

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Motor comum das respostas automaticas (TikTok e Instagram) via Windsor.ai.
 Leitura: API REST do Windsor. Resposta: servidor MCP do Windsor (execute_action), com a mesma chave.
-Regras: 1 resposta por comentario na vida; 1 por autor por rodada e nunca 2 em 24 h; maximo 3 por rodada;
-registra ANTES de responder (nunca repete, mesmo se der erro)."""
+Regras (pedido dela em 21/12/2026): cada comentario novo recebe UMA resposta, mesmo que a mesma pessoa comente
+varias vezes no dia; nunca responde duas vezes o mesmo comentario; respostas sempre no proprio comentario (nada de
+mensagem privada); textos variados, sem repetir o que a mesma pessoa ja recebeu; registra ANTES de responder.
+Ate MAX_POR_RODADA por rodada: o que passar do limite fica para a rodada seguinte (nao se perde)."""
 import datetime, json, os, random, re, time, urllib.error, urllib.request
 from comentarios import classify, tg, http
 from produtos import achar_link
 
-MAX_POR_RODADA = 3
+MAX_POR_RODADA = 10
 MCP = "https://mcp.windsor.ai/"
 
 
@@ -151,8 +153,8 @@ def escolher(tipo, seed, link, recentes, limite=None):
         return None
     rec = list(recentes)
     cand = [t.replace("{VITRINE}", link).replace("{LINK}", link) for t in lista]
-    livres = [t for t in cand if not any(r.startswith(t) for r in rec)] or cand
-    return com_convite(random.Random(str(seed)).choice(livres), seed, limite, rec[-12:])
+    livres = [t for t in cand if not any(r.startswith(t) for r in rec if r)] or cand
+    return com_convite(random.Random(str(seed)).choice(livres), seed, limite, rec[-24:])
 
 
 URL = re.compile(r"https?://[^\s<>\"')]+", re.I)
@@ -166,85 +168,94 @@ def link_do_texto(texto):
 
 def modo_link_produto(cfg):
     """Plano de cliques (pedido dela em 18/12/2026, valendo a partir de 18/12): quem pede o link
-    recebe o link do PRODUTO do post (no Instagram por mensagem direta), uma vez por pessoa na vida."""
+    recebe o link do PRODUTO do post, no proprio comentario (desde 21/12/2026 uma resposta por comentario)."""
     desde = cfg.get("link_produto_desde")
     return bool(desde) and _agora() >= desde
 
 
+def _parece_pedido(comentario, texto_post):
+    """Comentario curto que cita o produto do post ("Copo.", "o fatiador") e pedido do link."""
+    from produtos import _norm
+    palavras = [w for w in _norm(comentario).split() if len(w) >= 4]
+    return bool(palavras) and len(palavras) <= 4 and any(" " + w + " " in _norm(texto_post) for w in palavras)
+
+
 def rodar(cfg):
-    """cfg: nome, rede, eu, link, linhas (lista de dicts id/autor/texto/pai/video/ts), seen, resp, enviar(linha, texto)."""
+    """cfg: nome, rede, eu, link, linhas (lista de dicts id/autor/texto/pai/video/ts), seen, resp, enviar(linha, texto).
+    Opcionais: max_idade_h (comentario mais velho que isso nao recebe resposta), limite (tamanho maximo do texto)."""
     seen = set(carregar(cfg["seen"], []))
     primeira = not os.path.exists(cfg["seen"])
     resp = carregar(cfg["resp"], [])
     ja = {x["comment_id"] for x in resp}
     respondidos_por_pai = {l["pai"] for l in cfg["linhas"] if l["pai"] and (l["autor"] or "").lower() == cfg["eu"]}
-    novos = []
+    idade = cfg.get("max_idade_h")
+    corte = _agora() - datetime.timedelta(hours=idade) if idade else None
+    novos, vistos_agora = [], set()
     for l in cfg["linhas"]:
         cid = l["id"]
-        if not cid or l["pai"] or cid in seen:
+        if not cid or l["pai"] or cid in seen or cid in vistos_agora:
             continue
-        seen.add(cid)
+        vistos_agora.add(cid)
         if primeira or (l["autor"] or "").lower() == cfg["eu"] or cid in ja or cid in respondidos_por_pai:
-            continue
+            seen.add(cid); continue
+        q = _quando(l.get("ts"))
+        if corte and q and q < corte:
+            seen.add(cid); continue  # velho demais para resposta automatica
         novos.append(l)
-    salvar(cfg["seen"], sorted(seen))
     if primeira:
+        salvar(cfg["seen"], sorted(seen))
         tg(f"✅ Respostas automáticas do {cfg['rede']} ativadas. {len(seen)} comentários existentes marcados como já vistos.")
         return
-    limite = _agora() - datetime.timedelta(hours=24)
-    recentes_autores = {(x.get("autor") or "").lower() for x in resp if (_quando(x.get("em")) or limite) > limite}
     recentes_txt = [x.get("resposta", "") for x in resp[-12:]]
-    novos.sort(key=lambda l: l["ts"] or "", reverse=True)
-    autores_rodada, feitas = set(), 0
+    novos.sort(key=lambda l: l["ts"] or "")  # mais antigo primeiro: ninguem fica esperando
+    feitas, adiados = 0, 0
     novo_modo = modo_link_produto(cfg)
-    ja_na_vida = {(x.get("autor") or "").lower() for x in resp}
     for l in novos:
+        if feitas >= MAX_POR_RODADA:
+            adiados += 1
+            continue  # fica fora do "visto": responde na proxima rodada
+        seen.add(l["id"])
         tipo, _ = classify(l["texto"] or "", l["id"])
         a = (l["autor"] or "").lower()
+        tp = (cfg.get("texto_do_post") or {}).get(l.get("video")) or ""
+        if tipo in ("outro", "elogio") and _parece_pedido(l["texto"] or "", tp):
+            tipo = "pedido"
         link = f"{cfg['url_post']}".format(video=l.get("video", ""))
         linhas = [f"💬 Novo comentário no {cfg['rede']} ({tipo})", f"{l['autor']}: {(l['texto'] or '')[:500]}", link]
-        texto, canal = None, "comentario"
+        texto = None
         if tipo in ("spam", "negativo"):
             linhas.append("Sem resposta automática (spam ou reclamação): veja você.")
-        elif a in autores_rodada or a in recentes_autores:
-            linhas.append("Não respondi: esta pessoa já recebeu resposta nas últimas 24 h ou nesta rodada.")
-        elif feitas >= MAX_POR_RODADA:
-            linhas.append("Não respondi nesta rodada (limite de 3). Veja você.")
-        elif novo_modo and a in ja_na_vida:
-            linhas.append("Não respondi: esta pessoa já recebeu resposta antes (regra: uma vez por pessoa).")
         else:
+            # nao repetir o que esta pessoa ja recebeu (pode comentar varias vezes no dia)
+            da_pessoa = [x.get("resposta", "") for x in resp if (x.get("autor") or "").lower() == a and not a.startswith("pessoa-")]
+            evitar = recentes_txt + da_pessoa
             prod = None
             if novo_modo:  # banco de links (data/produtos_links.json): produto do post na rede certa
                 if cfg.get("rede_codigo"):
-                    tp = (cfg.get("texto_do_post") or {}).get(l.get("video")) or ""
                     prod = achar_link(cfg["rede_codigo"], tp, l["texto"] or "")
                 prod = prod or (cfg.get("link_do_post") or {}).get(l.get("video"))
-            if novo_modo and tipo in ("pedido", "pergunta") and (prod or cfg.get("enviar_direto")):
-                canal = "direct" if cfg.get("enviar_direto") else "comentario"
-                chave = ("direto" if prod else "direto_vitrine") if canal == "direct" else cfg.get("chave_produto", "pedido_produto")
-                texto = escolher(chave, l["id"], prod or cfg.get("link_direto") or cfg["link"], recentes_txt, cfg.get("limite"))
+            if novo_modo and tipo in ("pedido", "pergunta") and prod:
+                texto = escolher(cfg.get("chave_produto", "pedido_produto"), l["id"], prod, evitar, cfg.get("limite"))
             else:
-                texto = escolher(tipo, l["id"], cfg["link"], recentes_txt, cfg.get("limite"))
+                texto = escolher(tipo, l["id"], cfg["link"], evitar, cfg.get("limite"))
             if not texto:
                 linhas.append("Sem resposta segura: veja você.")
         if texto:
-            autores_rodada.add(a); feitas += 1; ja_na_vida.add(a)
+            feitas += 1
             resp.append({"comment_id": l["id"], "autor": l["autor"], "em": _agora().strftime("%Y-%m-%dT%H:%M:%SZ"),
-                         "resposta": texto, "canal": canal})
+                         "resposta": texto, "canal": "comentario"})
             salvar(cfg["resp"], resp)  # registra ANTES: nunca responde duas vezes
+            salvar(cfg["seen"], sorted(seen))
             recentes_txt.append(texto)
             try:
-                if canal == "direct":
-                    cfg["enviar_direto"](l, texto)
-                    linhas.append("✅ Mandei o link por mensagem direta: " + texto)
-                else:
-                    cfg["enviar"](l, texto)
-                    linhas.append("✅ Respondi: " + texto)
+                cfg["enviar"](l, texto)
+                linhas.append("✅ Respondi: " + texto)
             except Exception as e:
                 linhas.append(f"⚠️ Não consegui responder ({str(e)[:200]}). Sugestão: {texto}")
         tg("\n".join(linhas))
         time.sleep(1)
-    print("novos:", len(novos), "respondidos:", feitas)
+    salvar(cfg["seen"], sorted(seen))
+    print("novos:", len(novos), "respondidos:", feitas, "| ficaram para a proxima rodada:", adiados)
 
 
 if __name__ == "__main__":  # teste de conexao: lista as acoes de comentario do Windsor (nao envia nada)

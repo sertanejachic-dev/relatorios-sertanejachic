@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T03:01:56.797465+00:00",
+ "gerado_em": "2026-12-21T03:37:08.212099+00:00",
  "instagram": [
   {
    "data": "16/11",
@@ -317,17 +317,17 @@
    "data": "15/12",
    "iso": "2026-12-15",
    "nome": "Escumadeira pegador inox Pega a fritura e",
-   "views": 120,
-   "abandono": 83.5,
+   "views": 121,
+   "abandono": 82.8,
    "tempo": 2.9
   },
   {
    "data": "15/12",
    "iso": "2026-12-15",
    "nome": "Percarbonato de Sódio Tira mancha de suor,",
-   "views": 21,
-   "abandono": 85.0,
-   "tempo": 3.3
+   "views": 24,
+   "abandono": 81.8,
+   "tempo": 3.7
   },
   {
    "data": "16/12",
@@ -381,9 +381,9 @@
    "data": "19/12",
    "iso": "2026-12-19",
    "nome": "Achadinhos para casa: 6 soluções para",
-   "views": 102,
-   "abandono": 67.0,
-   "tempo": 4.4
+   "views": 104,
+   "abandono": 68.8,
+   "tempo": 4.3
   },
   {
    "data": "19/12",
@@ -392,6 +392,22 @@
    "views": 45,
    "abandono": 67.6,
    "tempo": 4.1
+  },
+  {
+   "data": "20/12",
+   "iso": "2026-12-20",
+   "nome": "Capa de sofá elástica de spandex com",
+   "views": 198,
+   "abandono": 73.7,
+   "tempo": 4.5
+  },
+  {
+   "data": "20/12",
+   "iso": "2026-12-20",
+   "nome": "Cortina blackout de tecido com ilhós",
+   "views": 60,
+   "abandono": 85.7,
+   "tempo": 2.2
   }
  ],
  "tiktok": [
@@ -773,8 +789,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 74.1,
-  "ig_30d": 63.5,
+  "ig_7d": 74.9,
+  "ig_30d": 64.0,
   "tt_tempo_30d": 3.9
  }
 }

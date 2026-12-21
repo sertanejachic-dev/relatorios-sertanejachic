@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-20T03:16:19+00:00",
- "total": 98,
+ "conferido_em": "2026-12-21T01:29:16+00:00",
+ "total": 104,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -277,6 +277,24 @@
    "situacao": "ok"
   },
   "p:percarbonato:yt": {
+   "situacao": "ok"
+  },
+  "p:peseira-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:peseira:fb": {
+   "situacao": "ok"
+  },
+  "p:peseira:ig": {
+   "situacao": "ok"
+  },
+  "p:peseira:th": {
+   "situacao": "ok"
+  },
+  "p:peseira:tt": {
+   "situacao": "ok"
+  },
+  "p:peseira:yt": {
    "situacao": "ok"
   },
   "p:planta-grande-shopee:pin": {

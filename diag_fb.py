@@ -17,13 +17,14 @@ tk = get(PAG, fields="access_token").get("access_token")
 print("token da pagina:", bool(tk))
 print("tasks:", get("me/accounts", fields="id,tasks").get("data") if True else "")
 for nome, path, extra in [("posts", PAG + "/posts", {}), ("feed", PAG + "/feed", {}), ("published_posts", PAG + "/published_posts", {}),
-                          ("video_reels", PAG + "/video_reels", {}), ("videos", PAG + "/videos", {})]:
-    r = get(path, tk, limit=25, fields="id,created_time,comments.summary(true).limit(0)", **extra)
+                          ("video_reels", PAG + "/video_reels", {}), ("ads_posts", PAG + "/ads_posts", {"include_inline_create": "true"}), ("tagged", PAG + "/tagged", {}), ("videos", PAG + "/videos", {})]:
+    r = get(path, tk, limit=100, fields="id,created_time,comments.filter(stream).summary(true).limit(0),reactions.summary(true).limit(0)", **extra)
     if "ERRO" in r: print(nome, r["ERRO"]); continue
     d = r.get("data", [])
     tot = sum((x.get("comments") or {}).get("summary", {}).get("total_count", 0) for x in d)
-    print(f"{nome}: {len(d)} itens, comentarios (summary) = {tot}, mais novo {d[0].get('created_time') if d else '-'}")
-    for x in d[:25]:
+    rea = sum((x.get("reactions") or {}).get("summary", {}).get("total_count", 0) for x in d)
+    print(f"{nome}: {len(d)} itens, comentarios (summary) = {tot}, reacoes = {rea}, mais novo {d[0].get('created_time') if d else '-'}, mais velho {d[-1].get('created_time') if d else '-'}")
+    for x in d[:100]:
         n = (x.get("comments") or {}).get("summary", {}).get("total_count", 0)
         if n:
             for filt in ("toplevel", "stream"):
@@ -33,3 +34,9 @@ for nome, path, extra in [("posts", PAG + "/posts", {}), ("feed", PAG + "/feed",
                 print(f"   {x['id'][-6:]} summary={n} {filt}: lidos={len(cs)} com_from={sum(1 for y in cs if y.get('from'))} da_pagina={sum(1 for y in cs if (y.get('from') or {}).get('id')==PAG)}")
             if nome == "video_reels" or nome == "videos":
                 pass
+
+a = get("app", fields="id,name")
+print("app:", "ok" if a.get("id") else a)
+d = get("debug_token", input_token=TOKEN)
+dd = d.get("data", {})
+print("token tipo:", dd.get("type"), "valido:", dd.get("is_valid"), "expira:", dd.get("expires_at"), "dados ate:", dd.get("data_access_expires_at"))

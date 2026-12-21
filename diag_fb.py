@@ -48,3 +48,14 @@ for oid in ("1215392537529992", "1132237423184627_1148565881398834", "1148565881
     print("   objeto:", o.get("ERRO") or ("ok " + str(o.get("id"))[-30:]))
 v = get("1215392537529992", tk, fields="id,post_id,permalink_url,published,comments.summary(true).limit(0)")
 print("video:", v.get("ERRO") or {k: (str(v.get(k))[:60]) for k in ("post_id", "published")}, (v.get("comments") or {}).get("summary"))
+print("--- lista de videos ---")
+for nome, path, extra in [("videos", PAG + "/videos", {}), ("videos_uploaded", PAG + "/videos", {"type": "uploaded"}), ("video_reels", PAG + "/video_reels", {})]:
+    url_ids, n, pend, alvo, pag = [], 0, 0, False, None
+    r = get(path, tk, limit=100, fields="id,created_time,published,comments.summary(true).limit(0)", **extra)
+    if "ERRO" in r: print(nome, r["ERRO"]); continue
+    for x in r.get("data", []):
+        n += 1
+        if x["id"] == "1215392537529992": alvo = True
+        if (x.get("comments") or {}).get("summary", {}).get("total_count"): pend += 1
+    print(nome, n, "itens; nao publicados:", sum(1 for x in r.get("data", []) if x.get("published") is False), "; com comentario:", pend, "; video do anuncio na lista:", alvo,
+          "; mais velho:", r.get("data", [{}])[-1].get("created_time") if r.get("data") else "-")

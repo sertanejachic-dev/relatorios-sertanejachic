@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T03:01:55Z",
+ "gerado_em": "2026-12-21T03:43:52Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
@@ -72,38 +72,88 @@
   }
  ],
  "ult7": {
-  "posts": 24,
-  "views": 5971,
+  "posts": 29,
+  "views": 6235,
   "curtidas": 14,
   "respostas": 134,
   "reposts": 0,
-  "engajamento": 2.5
+  "engajamento": 2.4
  },
  "ult30": {
-  "posts": 84,
-  "views": 7681,
+  "posts": 88,
+  "views": 7945,
   "curtidas": 85,
-  "respostas": 142,
-  "reposts": 0,
-  "engajamento": 3.0
- },
- "texto30": {
-  "posts": 41,
-  "views": 6962,
-  "curtidas": 59,
   "respostas": 142,
   "reposts": 0,
   "engajamento": 2.9
  },
+ "texto30": {
+  "posts": 44,
+  "views": 7213,
+  "curtidas": 59,
+  "respostas": 142,
+  "reposts": 0,
+  "engajamento": 2.8
+ },
  "video30": {
-  "posts": 43,
-  "views": 719,
+  "posts": 44,
+  "views": 732,
   "curtidas": 26,
   "respostas": 0,
   "reposts": 0,
-  "engajamento": 3.8
+  "engajamento": 3.7
  },
  "posts": [
+  {
+   "ts": "2026-12-20T18:46:16-03:00",
+   "data": "20/12",
+   "hora": "18:46",
+   "tipo": "Texto",
+   "texto": "Semana de Natal chegando. Os achadinhos de casa e cozinha…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-20T17:02:17-03:00",
+   "data": "20/12",
+   "hora": "17:02",
+   "tipo": "Vídeo",
+   "texto": "Link da capa: Capa de sofá elástica de spandex com…",
+   "views": 9,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-20T12:37:01-03:00",
+   "data": "20/12",
+   "hora": "12:37",
+   "tipo": "Texto",
+   "texto": "Dica de Natal: guarde os enfeites e as luzes numa caixa só,…",
+   "views": 97,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-20T11:05:38-03:00",
+   "data": "20/12",
+   "hora": "11:05",
+   "tipo": "Vídeo",
+   "texto": "Link da cortina: Cortina blackout de tecido com ilhós…",
+   "views": 4,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-20T08:31:05-03:00",
+   "data": "20/12",
+   "hora": "08:31",
+   "tipo": "Texto",
+   "texto": "Domingo é dia de descansar, e a mulher que empreende também…",
+   "views": 151,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-19T19:47:48-03:00",
    "data": "19/12",
@@ -933,16 +983,6 @@
    "views": 0,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-20T17:05:03-03:00",
-   "data": "20/11",
-   "hora": "17:05",
-   "tipo": "Vídeo",
-   "texto": "Proteja seu colchão e garanta mais higiene e conforto para…",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -999,20 +1039,85 @@
    "link": "https://www.threads.com/@sertanejachic/post/Dgs0aKyx8NZ"
   },
   {
-   "ts": "2026-12-13T09:05:39-03:00",
-   "data": "13/12",
-   "hora": "09:05",
+   "ts": "2026-12-20T08:31:05-03:00",
+   "data": "20/12",
+   "hora": "08:31",
    "tipo": "Texto",
-   "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 93,
-   "curtidas": 1,
+   "texto": "Domingo é dia de descansar, e a mulher que empreende também…",
+   "views": 151,
+   "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dg41pv9jibO"
+   "link": "https://www.threads.com/@sertanejachic/post/DhKzQBJDMP_"
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-20T18:46:16-03:00",
+   "data": "20/12",
+   "hora": "18:46",
+   "tipo": "Texto",
+   "texto": "Semana de Natal chegando. Os achadinhos de casa e cozinha…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhL5p2TEQjd"
+  },
+  {
+   "ts": "2026-12-20T17:02:17-03:00",
+   "data": "20/12",
+   "hora": "17:02",
+   "tipo": "Vídeo",
+   "texto": "Link da capa: Capa de sofá elástica de spandex com…",
+   "views": 9,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhLttwfhVMv"
+  },
+  {
+   "ts": "2026-12-20T12:37:01-03:00",
+   "data": "20/12",
+   "hora": "12:37",
+   "tipo": "Texto",
+   "texto": "Dica de Natal: guarde os enfeites e as luzes numa caixa só,…",
+   "views": 97,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhLPZaiDkbd"
+  },
+  {
+   "ts": "2026-12-20T11:05:38-03:00",
+   "data": "20/12",
+   "hora": "11:05",
+   "tipo": "Vídeo",
+   "texto": "Link da cortina: Cortina blackout de tecido com ilhós…",
+   "views": 4,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhLE5e8T6oM"
+  },
+  {
+   "ts": "2026-12-20T08:31:05-03:00",
+   "data": "20/12",
+   "hora": "08:31",
+   "tipo": "Texto",
+   "texto": "Domingo é dia de descansar, e a mulher que empreende também…",
+   "views": 151,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhKzQBJDMP_"
+  },
   {
    "ts": "2026-12-19T19:47:48-03:00",
    "data": "19/12",
@@ -1103,71 +1208,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"
-  },
-  {
-   "ts": "2026-12-18T11:02:53-03:00",
-   "data": "18/12",
-   "hora": "11:02",
-   "tipo": "Vídeo",
-   "texto": "Link do copo: Copo térmico 1200ml com alça e canudo: gelado…",
-   "views": 7,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhF6_mguE01"
-  },
-  {
-   "ts": "2026-12-18T08:38:34-03:00",
-   "data": "18/12",
-   "hora": "08:38",
-   "tipo": "Texto",
-   "texto": "Sexta! A Sertaneja Chic começou pequena e segue assim, um…",
-   "views": 8,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhFqg_4CCVh"
-  },
-  {
-   "ts": "2026-12-17T18:38:05-03:00",
-   "data": "17/12",
-   "hora": "18:38",
-   "tipo": "Texto",
-   "texto": "Um item de organização, um enfeite ou um utensílio de…",
-   "views": 5,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhEKVSQjZnr"
-  },
-  {
-   "ts": "2026-12-17T17:03:37-03:00",
-   "data": "17/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Jogo de lençol 3 peças com elástico e fronhas ponto palito.…",
-   "views": 5,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhD_e3ENJV3"
-  },
-  {
-   "ts": "2026-12-17T12:40:00-03:00",
-   "data": "17/12",
-   "hora": "12:40",
-   "tipo": "Texto",
-   "texto": "Pergunta de limpeza: qual é o canto da casa que mais junta…",
-   "views": 82,
-   "curtidas": 0,
-   "respostas": 2,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhDhXP_jqBe"
   }
  ]
 }

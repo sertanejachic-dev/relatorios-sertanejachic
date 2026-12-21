@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-21T01:29:16+00:00",
- "total": 104,
+ "conferido_em": "2026-12-21T23:18:10+00:00",
+ "total": 118,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -45,6 +45,9 @@
   "bio:zap": {
    "situacao": "ok"
   },
+  "p:capa-sofa-shopee:fb": {
+   "situacao": "ok"
+  },
   "p:capa-sofa-shopee:pin": {
    "situacao": "ok"
   },
@@ -63,6 +66,9 @@
   "p:capa-sofa:yt": {
    "situacao": "ok"
   },
+  "p:colchao-shopee:fb": {
+   "situacao": "ok"
+  },
   "p:colchao-shopee:pin": {
    "situacao": "ok"
   },
@@ -79,6 +85,9 @@
    "situacao": "ok"
   },
   "p:colchao:yt": {
+   "situacao": "ok"
+  },
+  "p:copo-shopee:fb": {
    "situacao": "ok"
   },
   "p:copo-shopee:pin": {
@@ -102,6 +111,9 @@
   "p:copo:yt": {
    "situacao": "ok"
   },
+  "p:cortina-shopee:fb": {
+   "situacao": "ok"
+  },
   "p:cortina-shopee:pin": {
    "situacao": "ok"
   },
@@ -118,6 +130,9 @@
    "situacao": "ok"
   },
   "p:cortina:yt": {
+   "situacao": "ok"
+  },
+  "p:escova-shopee:fb": {
    "situacao": "ok"
   },
   "p:escova-shopee:pin": {
@@ -138,6 +153,9 @@
   "p:escova:yt": {
    "situacao": "ok"
   },
+  "p:escumadeira-shopee:fb": {
+   "situacao": "ok"
+  },
   "p:escumadeira-shopee:pin": {
    "situacao": "ok"
   },
@@ -154,6 +172,9 @@
    "situacao": "ok"
   },
   "p:escumadeira:yt": {
+   "situacao": "ok"
+  },
+  "p:fatiador-shopee:fb": {
    "situacao": "ok"
   },
   "p:fatiador-shopee:pin": {
@@ -174,6 +195,9 @@
   "p:fatiador:yt": {
    "situacao": "ok"
   },
+  "p:filtro-shopee:fb": {
+   "situacao": "ok"
+  },
   "p:filtro-shopee:pin": {
    "situacao": "ok"
   },
@@ -192,6 +216,9 @@
   "p:filtro:yt": {
    "situacao": "ok"
   },
+  "p:lencol-shopee:fb": {
+   "situacao": "ok"
+  },
   "p:lencol-shopee:pin": {
    "situacao": "ok"
   },
@@ -208,6 +235,9 @@
    "situacao": "ok"
   },
   "p:lencol:yt": {
+   "situacao": "ok"
+  },
+  "p:liquidificador-shopee:fb": {
    "situacao": "ok"
   },
   "p:liquidificador-shopee:pin": {
@@ -243,6 +273,9 @@
   "p:painel-ripado:yt": {
    "situacao": "ok"
   },
+  "p:pastilha-shopee:fb": {
+   "situacao": "ok"
+  },
   "p:pastilha-shopee:pin": {
    "situacao": "ok"
   },
@@ -259,6 +292,9 @@
    "situacao": "ok"
   },
   "p:pastilha:yt": {
+   "situacao": "ok"
+  },
+  "p:percarbonato-shopee:fb": {
    "situacao": "ok"
   },
   "p:percarbonato-shopee:pin": {
@@ -279,6 +315,9 @@
   "p:percarbonato:yt": {
    "situacao": "ok"
   },
+  "p:peseira-shopee:fb": {
+   "situacao": "ok"
+  },
   "p:peseira-shopee:pin": {
    "situacao": "ok"
   },
@@ -295,6 +334,9 @@
    "situacao": "ok"
   },
   "p:peseira:yt": {
+   "situacao": "ok"
+  },
+  "p:planta-grande-shopee:fb": {
    "situacao": "ok"
   },
   "p:planta-grande-shopee:pin": {

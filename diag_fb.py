@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Diagnostico SO LEITURA dos comentarios do Facebook. Imprime so contagens (o log e publico)."""
+import os, json, urllib.request, urllib.parse, urllib.error
+TOKEN = os.environ["INSTAGRAM_TOKEN"]; PAG = "117982394610140"; G = "https://graph.facebook.com/v21.0/"
+def get(path, tk=None, **p):
+    p["access_token"] = tk or TOKEN
+    try:
+        with urllib.request.urlopen(G + path + "?" + urllib.parse.urlencode(p), timeout=30) as r: return json.load(r)
+    except urllib.error.HTTPError as e:
+        try: m = json.load(e).get("error", {})
+        except Exception: m = {}
+        return {"ERRO": f"{e.code} {m.get('code')} {m.get('message','')[:160]}"}
+pm = get("me/permissions")
+print("granted:", sorted(x["permission"] for x in pm.get("data", []) if x.get("status") == "granted"))
+print("outros:", sorted((x["permission"], x.get("status")) for x in pm.get("data", []) if x.get("status") != "granted"))
+tk = get(PAG, fields="access_token").get("access_token")
+print("token da pagina:", bool(tk))
+print("tasks:", get("me/accounts", fields="id,tasks").get("data") if True else "")
+for nome, path, extra in [("posts", PAG + "/posts", {}), ("feed", PAG + "/feed", {}), ("published_posts", PAG + "/published_posts", {}),
+                          ("video_reels", PAG + "/video_reels", {}), ("videos", PAG + "/videos", {})]:
+    r = get(path, tk, limit=25, fields="id,created_time,comments.summary(true).limit(0)", **extra)
+    if "ERRO" in r: print(nome, r["ERRO"]); continue
+    d = r.get("data", [])
+    tot = sum((x.get("comments") or {}).get("summary", {}).get("total_count", 0) for x in d)
+    print(f"{nome}: {len(d)} itens, comentarios (summary) = {tot}, mais novo {d[0].get('created_time') if d else '-'}")
+    for x in d[:25]:
+        n = (x.get("comments") or {}).get("summary", {}).get("total_count", 0)
+        if n:
+            for filt in ("toplevel", "stream"):
+                c = get(x["id"] + "/comments", tk, filter=filt, limit=100, fields="id,created_time,from,parent")
+                if "ERRO" in c: print("  ", x["id"][-6:], filt, c["ERRO"]); continue
+                cs = c.get("data", [])
+                print(f"   {x['id'][-6:]} summary={n} {filt}: lidos={len(cs)} com_from={sum(1 for y in cs if y.get('from'))} da_pagina={sum(1 for y in cs if (y.get('from') or {}).get('id')==PAG)}")
+            if nome == "video_reels" or nome == "videos":
+                pass

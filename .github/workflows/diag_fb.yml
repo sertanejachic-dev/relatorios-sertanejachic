@@ -1,0 +1,14 @@
+name: Diagnostico comentarios Facebook (so leitura)
+on:
+  push:
+    branches: [diag-fb-comentarios]
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: python3 diag_fb.py

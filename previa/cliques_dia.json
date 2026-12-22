@@ -1,0 +1,141 @@
+{
+ "atualizado": "2026-12-22T21:36:22.150291+00:00",
+ "dias": {
+  "2026-12-02": {
+   "teste": 6,
+   "vitrine": 3
+  },
+  "2026-12-03": {
+   "ig-bio": 17,
+   "origem": 1,
+   "pin": 2,
+   "tt-bio": 9,
+   "vitrine": 3,
+   "yt-descricao": 8
+  },
+  "2026-12-04": {
+   "ig-bio": 6,
+   "tt-bio": 1
+  },
+  "2026-12-05": {
+   "ig-bio": 6,
+   "tt-bio": 4,
+   "yt-descricao": 1
+  },
+  "2026-12-06": {
+   "ig-bio": 3,
+   "ig-comentario": 1,
+   "threads": 25,
+   "tt-bio": 1,
+   "tt-comentario": 1,
+   "vitrine": 1,
+   "yt-comentario": 1
+  },
+  "2026-12-07": {
+   "ig-bio": 14,
+   "threads": 2
+  },
+  "2026-12-08": {
+   "fb-comentario": 3,
+   "fb-post": 18,
+   "ig-bio": 1,
+   "pin-shopee": 1,
+   "threads": 3,
+   "vitrine": 2
+  },
+  "2026-12-09": {
+   "fb-post": 12,
+   "threads": 1
+  },
+  "2026-12-10": {
+   "fb-post": 13,
+   "ig-comentario": 3,
+   "threads": 6
+  },
+  "2026-12-11": {
+   "fb-post": 8,
+   "threads": 6,
+   "vitrine": 3
+  },
+  "2026-12-12": {
+   "fb-post": 3,
+   "threads": 12
+  },
+  "2026-12-13": {
+   "fb-post": 20,
+   "threads": 6,
+   "vitrine": 6
+  },
+  "2026-12-14": {
+   "fb-post": 6,
+   "ig-bio": 5,
+   "threads": 6
+  },
+  "2026-12-15": {
+   "fb-post": 10,
+   "threads": 7
+  },
+  "2026-12-16": {
+   "ig-bio": 3,
+   "ig-comentario": 5,
+   "pin": 2,
+   "threads": 13,
+   "tt-bio": 14,
+   "vitrine": 2,
+   "yt-comentario": 3
+  },
+  "2026-12-17": {
+   "fb-post": 5,
+   "ig-comentario": 9,
+   "pin": 1,
+   "threads": 6,
+   "yt-comentario": 5
+  },
+  "2026-12-18": {
+   "fb-post": 3,
+   "ig-comentario": 6,
+   "threads": 3,
+   "yt-comentario": 4
+  },
+  "2026-12-19": {
+   "fb-post": 10,
+   "ig-bio": 25,
+   "ig-comentario": 15,
+   "pin": 9,
+   "pin-shopee": 2,
+   "shopee-video": 1,
+   "threads": 23,
+   "tt-bio": 4,
+   "tt-comentario": 8,
+   "vitrine": 4,
+   "yt-comentario": 10,
+   "yt-descricao": 3
+  },
+  "2026-12-20": {
+   "fb-post": 15,
+   "ig-comentario": 26,
+   "threads": 18,
+   "tt-comentario": 3,
+   "vitrine": 8,
+   "yt-comentario": 7
+  },
+  "2026-12-21": {
+   "fb-post": 9,
+   "ig-comentario": 17,
+   "threads": 14,
+   "tt-bio": 2,
+   "tt-comentario": 1,
+   "vitrine": 5,
+   "yt-comentario": 4
+  },
+  "2026-12-22": {
+   "fb-post": 6,
+   "ig-bio": 3,
+   "ig-comentario": 6,
+   "threads": 9,
+   "vitrine": 6,
+   "yt-comentario": 5,
+   "yt-descricao": 2
+  }
+ }
+}

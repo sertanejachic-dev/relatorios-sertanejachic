@@ -1,0 +1,285 @@
+{
+ "gerado_em": "2026-12-22T18:36:22.180626-03:00",
+ "data": "22/12/2026",
+ "hora": "18:36",
+ "kpis": {
+  "seguidores": 2399,
+  "seguidores_semana": 10,
+  "views_semana": 3200,
+  "videos_semana": 7,
+  "cliques_7d": 351,
+  "cliques_dia": 50.1,
+  "pedidos": 23,
+  "gmv": 877.5899999999999,
+  "comissao": 57.69
+ },
+ "redes": [
+  {
+   "rede": "TikTok",
+   "chave": "tiktok",
+   "seguidores": 2087,
+   "semana": 2,
+   "views": 661,
+   "cliques": 32
+  },
+  {
+   "rede": "Instagram",
+   "chave": "instagram",
+   "seguidores": 231,
+   "semana": 3,
+   "views": 376,
+   "cliques": 109
+  },
+  {
+   "rede": "YouTube",
+   "chave": "youtube",
+   "seguidores": 40,
+   "semana": 0,
+   "views": 2163,
+   "cliques": 41
+  },
+  {
+   "rede": "Facebook",
+   "chave": "facebook",
+   "seguidores": 19,
+   "semana": null,
+   "views": 4022,
+   "cliques": 43
+  },
+  {
+   "rede": "Threads",
+   "chave": "threads",
+   "seguidores": 19,
+   "semana": 5,
+   "views": 6201,
+   "cliques": 86
+  },
+  {
+   "rede": "Pinterest",
+   "chave": "pinterest",
+   "seguidores": 3,
+   "semana": 0,
+   "views": 661,
+   "cliques": 14
+  },
+  {
+   "rede": "Loja Arno (Awin)",
+   "seguidores": null,
+   "semana": null,
+   "views": null,
+   "cliques": 7
+  }
+ ],
+ "cliques_outros": 26,
+ "vendas": {
+  "pedidos": 23,
+  "gmv": 877.5899999999999,
+  "comissao": 57.69,
+  "tiktok": {
+   "pedidos": 17,
+   "gmv": 672.18,
+   "comissao": 47.72,
+   "periodo": "06/11 a 01/12/2026"
+  },
+  "shopee": {
+   "pedidos": 6,
+   "gmv": 205.41,
+   "comissao": 9.97,
+   "periodo": "17/11 a 22/12/2026"
+  },
+  "awin": {
+   "cliques_hoje": 0,
+   "cliques_7d": 9,
+   "cliques_30d": 81,
+   "vendas_30d": 0,
+   "valor_30d": 0,
+   "comissao_30d": 0,
+   "atualizado": "2026-12-22T18:15-03:00",
+   "arno": {
+    "cliques_hoje": 0,
+    "cliques_7d": 7,
+    "cliques_30d": 17,
+    "vendas_30d": 0,
+    "comissao_30d": 0
+   }
+  }
+ },
+ "top": [
+  {
+   "nome": "Fatiador de legumes",
+   "data": "17/12",
+   "tiktok": 216,
+   "instagram": 118,
+   "youtube": 404,
+   "facebook": null,
+   "threads": 8,
+   "pinterest": null,
+   "total": 746
+  },
+  {
+   "nome": "Copo térmico",
+   "data": "18/12",
+   "tiktok": 67,
+   "instagram": 19,
+   "youtube": 626,
+   "facebook": null,
+   "threads": 7,
+   "pinterest": null,
+   "total": 719
+  },
+  {
+   "nome": "Jogo de lençol",
+   "data": "17/12",
+   "tiktok": 76,
+   "instagram": 12,
+   "youtube": 508,
+   "facebook": null,
+   "threads": 5,
+   "pinterest": null,
+   "total": 601
+  }
+ ],
+ "resumo": {
+  "destaque": "YouTube: 40 inscritos; mais visto: Copo térmico 1200ml com alça e canudo, g (627 views).",
+  "atencao": "Pinterest ainda não atualiza sozinho; número do último relatório.",
+  "acao": "Hoje saem cortina blackout (10h e 11h) e capa de sofá (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
+ },
+ "proximos": [
+  "Sem agenda lida (Metricool)"
+ ],
+ "ctr": {
+  "d30": {
+   "cliques": 575,
+   "dias": 20,
+   "fim": "2026-12-21",
+   "inicio": "2026-12-02",
+   "outros_cliques": 38,
+   "redes": [
+    {
+     "chave": "tiktok",
+     "cliques": 45,
+     "dias": 19,
+     "taxa": 0.56,
+     "ultimo_dia": "2026-12-20",
+     "views": 8067
+    },
+    {
+     "chave": "instagram",
+     "cliques": 162,
+     "dias": 20,
+     "taxa": 2.26,
+     "ultimo_dia": "2026-12-21",
+     "views": 7181
+    },
+    {
+     "chave": "youtube",
+     "cliques": 42,
+     "dias": 19,
+     "taxa": 0.16,
+     "ultimo_dia": "2026-12-20",
+     "views": 26363
+    },
+    {
+     "chave": "facebook",
+     "cliques": 120,
+     "dias": 13,
+     "taxa": 1.01,
+     "ultimo_dia": "2026-12-21",
+     "views": 11832
+    },
+    {
+     "chave": "threads",
+     "cliques": 151,
+     "dias": 20,
+     "taxa": 1.52,
+     "ultimo_dia": "2026-12-21",
+     "views": 9921
+    },
+    {
+     "chave": "pinterest",
+     "cliques": 17,
+     "dias": 18,
+     "taxa": 0.65,
+     "ultimo_dia": "2026-12-19",
+     "views": 2604
+    }
+   ],
+   "taxa": 0.87,
+   "um_a_cada": 115,
+   "views": 65968
+  },
+  "d7": {
+   "cliques": 322,
+   "dias": 7,
+   "fim": "2026-12-21",
+   "inicio": "2026-12-15",
+   "outros_cliques": 20,
+   "redes": [
+    {
+     "chave": "tiktok",
+     "cliques": 29,
+     "dias": 6,
+     "taxa": 1.43,
+     "ultimo_dia": "2026-12-20",
+     "views": 2029
+    },
+    {
+     "chave": "instagram",
+     "cliques": 106,
+     "dias": 7,
+     "taxa": 5.58,
+     "ultimo_dia": "2026-12-21",
+     "views": 1901
+    },
+    {
+     "chave": "youtube",
+     "cliques": 32,
+     "dias": 6,
+     "taxa": 0.66,
+     "ultimo_dia": "2026-12-20",
+     "views": 4820
+    },
+    {
+     "chave": "facebook",
+     "cliques": 37,
+     "dias": 6,
+     "taxa": 0.68,
+     "ultimo_dia": "2026-12-21",
+     "views": 5412
+    },
+    {
+     "chave": "threads",
+     "cliques": 84,
+     "dias": 7,
+     "taxa": 1.1,
+     "ultimo_dia": "2026-12-21",
+     "views": 7628
+    },
+    {
+     "chave": "pinterest",
+     "cliques": 14,
+     "dias": 5,
+     "taxa": 0.79,
+     "ultimo_dia": "2026-12-19",
+     "views": 1767
+    }
+   ],
+   "taxa": 1.37,
+   "um_a_cada": 73,
+   "views": 23557
+  },
+  "erros": [],
+  "gerado_em": "2026-12-22T18:36:22.150559-03:00",
+  "meta": [
+   {
+    "ate": "03/01",
+    "taxa": 1.5
+   },
+   {
+    "ate": null,
+    "taxa": 2.0
+   }
+  ],
+  "nota": "Views da conta inteira em cada rede (Pinterest = impressões, Threads = views do perfil). Só dias fechados; cada rede só nos dias com views. Vitrine entra no total. Testes fora."
+ }
+}

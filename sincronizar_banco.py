@@ -31,6 +31,7 @@ TERMOS_FIXOS = {
     "escova": ["limpa ventilador", "limpar ventilador", "escova de ventilador", "escova para ventilador"],
     "tapete-peludo": ["tapete", "tapete peludo", "tapete felpudo", "tapete de quarto"],
     "abajur-retratil": ["abajur", "abajur recarregavel", "abajur retratil", "luminaria de cabeceira"],
+    "kit-facas-churrasco": ["faca de churrasco", "facas de churrasco", "faca churrasco", "facas churrasco", "kit de facas", "kit churrasco", "faqueiro"],
 }
 EXTRAS = [{"codigo": "arno", "nome": "Achadinhos Arno e Tefal (pagina da Awin)", "termos": ["arno", "tefal"],
            "links": {r: "https://tinyurl.com/AchadinhosArno" for r in REDES}}]

@@ -50,10 +50,13 @@ No relatório, o clique soma na origem da rede (yt → YouTube comentários, ig 
 fb → Facebook posts, th → Threads, pin → Pinterest, tt → TikTok comentários, zap → WhatsApp, sv → Shopee Vídeo),
 sem separar por produto. Produto sem cadastro cai na vitrine do TikTok Shop.
 
-## Facebook usa a Shopee (desde 21/12/2026, pedido dela)
-Todo post e agendamento do Facebook leva o link da Shopee do produto: `/p/PRODUTO-shopee/fb` (conta como Facebook posts).
-`/p/PRODUTO/fb` leva ao TikTok Shop e não deve mais ir em posts do Facebook. Produto sem versão Shopee: pedir o link a ela antes.
-Os links da bio não mudam.
+## Vídeos agendados levam à Shopee (desde 22/12/2026, pedido dela)
+Todo vídeo agendado no YouTube, Instagram, Facebook, Threads e Pinterest leva ao link da Shopee do produto: `/p/PRODUTO-shopee/REDE`
+(yt, ig, fb, th, pin; o clique conta pela rede). `/p/PRODUTO/REDE` leva ao TikTok Shop e não vai mais nessas redes.
+Exceção: vídeos no próprio TikTok usam o carrinho do TikTok, sem link curto. Produto sem versão Shopee: pedir o link a ela antes.
+(O Facebook já seguia essa regra desde 21/12.) Os links da bio não mudam.
+
+Vitrine da Shopee por rede: /go/ig-comentario/shopee, /go/yt-comentario/shopee, /go/fb-post/shopee, /go/threads/shopee.
 
 ## Anúncios pagos (desde 19/12/2026)
 Final `fba` (anúncio no Facebook) ou `iga` (anúncio no Instagram), ex.: `/p/copo/fba`.

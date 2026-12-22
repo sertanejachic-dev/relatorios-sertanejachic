@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-22T17:55:52.147839-03:00",
+ "gerado_em": "2026-12-22T19:50:18.480920-03:00",
  "data": "22/12/2026",
- "hora": "17:55",
+ "hora": "19:50",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 10,
-  "views_semana": 3200,
+  "views_semana": 3207,
   "videos_semana": 7,
-  "cliques_7d": 351,
-  "cliques_dia": 50.1,
+  "cliques_7d": 365,
+  "cliques_dia": 52.1,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 2,
-   "views": 661,
+   "views": 665,
    "cliques": 32
   },
   {
@@ -28,15 +28,15 @@
    "seguidores": 231,
    "semana": 3,
    "views": 376,
-   "cliques": 109
+   "cliques": 115
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 40,
    "semana": 0,
-   "views": 2163,
-   "cliques": 41
+   "views": 2166,
+   "cliques": 43
   },
   {
    "rede": "Facebook",
@@ -44,7 +44,7 @@
    "seguidores": 19,
    "semana": null,
    "views": 4022,
-   "cliques": 43
+   "cliques": 48
   },
   {
    "rede": "Threads",
@@ -60,7 +60,7 @@
    "seguidores": 3,
    "semana": 0,
    "views": 661,
-   "cliques": 14
+   "cliques": 15
   },
   {
    "rede": "Loja Arno (Awin)",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-22T17:55-03:00",
+   "atualizado": "2026-12-22T19:50-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 7,
@@ -108,35 +108,35 @@
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 216,
+   "tiktok": 220,
    "instagram": 118,
    "youtube": 404,
    "facebook": null,
    "threads": 8,
    "pinterest": null,
-   "total": 746
+   "total": 750
   },
   {
    "nome": "Copo térmico",
    "data": "18/12",
    "tiktok": 67,
    "instagram": 19,
-   "youtube": 626,
+   "youtube": 628,
    "facebook": null,
    "threads": 7,
    "pinterest": null,
-   "total": 719
+   "total": 721
   },
   {
    "nome": "Jogo de lençol",
    "data": "17/12",
    "tiktok": 76,
    "instagram": 12,
-   "youtube": 508,
+   "youtube": 509,
    "facebook": null,
    "threads": 5,
    "pinterest": null,
-   "total": 601
+   "total": 602
   }
  ],
  "resumo": {

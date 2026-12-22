@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-21T23:18:10+00:00",
- "total": 118,
+ "conferido_em": "2026-12-22T00:07:11+00:00",
+ "total": 136,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -43,6 +43,24 @@
    "situacao": "ok"
   },
   "bio:zap": {
+   "situacao": "ok"
+  },
+  "p:abajur-retratil-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:abajur-retratil-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:abajur-retratil:ig": {
+   "situacao": "ok"
+  },
+  "p:abajur-retratil:th": {
+   "situacao": "ok"
+  },
+  "p:abajur-retratil:tt": {
+   "situacao": "ok"
+  },
+  "p:abajur-retratil:yt": {
    "situacao": "ok"
   },
   "p:capa-sofa-shopee:fb": {
@@ -216,6 +234,24 @@
   "p:filtro:yt": {
    "situacao": "ok"
   },
+  "p:kit-facas-churrasco-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:kit-facas-churrasco-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:kit-facas-churrasco:ig": {
+   "situacao": "ok"
+  },
+  "p:kit-facas-churrasco:th": {
+   "situacao": "ok"
+  },
+  "p:kit-facas-churrasco:tt": {
+   "situacao": "ok"
+  },
+  "p:kit-facas-churrasco:yt": {
+   "situacao": "ok"
+  },
   "p:lencol-shopee:fb": {
    "situacao": "ok"
   },
@@ -355,6 +391,24 @@
    "situacao": "ok"
   },
   "p:planta-grande:yt": {
+   "situacao": "ok"
+  },
+  "p:tapete-peludo-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:tapete-peludo-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:tapete-peludo:ig": {
+   "situacao": "ok"
+  },
+  "p:tapete-peludo:th": {
+   "situacao": "ok"
+  },
+  "p:tapete-peludo:tt": {
+   "situacao": "ok"
+  },
+  "p:tapete-peludo:yt": {
    "situacao": "ok"
   }
  }

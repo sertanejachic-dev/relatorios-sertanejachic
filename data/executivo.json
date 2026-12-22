@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T14:13:00.831048-03:00",
+ "gerado_em": "2026-12-22T14:13:46.012918-03:00",
  "data": "22/12/2026",
  "hora": "14:13",
  "kpis": {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": 4022,
+   "views": null,
    "cliques": 43
   },
   {

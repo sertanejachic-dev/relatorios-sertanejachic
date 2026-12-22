@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T01:17:32Z",
+ "gerado_em": "2026-12-22T01:39:20Z",
  "seguidores": {
   "now": 19,
   "d1": 1,
@@ -72,38 +72,88 @@
   }
  ],
  "ult7": {
-  "posts": 29,
-  "views": 6243,
+  "posts": 34,
+  "views": 6649,
   "curtidas": 14,
-  "respostas": 134,
+  "respostas": 139,
   "reposts": 0,
-  "engajamento": 2.4
+  "engajamento": 2.3
  },
  "ult30": {
-  "posts": 88,
-  "views": 7953,
+  "posts": 91,
+  "views": 8359,
   "curtidas": 85,
-  "respostas": 142,
-  "reposts": 0,
-  "engajamento": 2.9
- },
- "texto30": {
-  "posts": 44,
-  "views": 7217,
-  "curtidas": 59,
-  "respostas": 142,
+  "respostas": 147,
   "reposts": 0,
   "engajamento": 2.8
  },
- "video30": {
-  "posts": 44,
-  "views": 736,
-  "curtidas": 26,
-  "respostas": 0,
+ "texto30": {
+  "posts": 46,
+  "views": 7599,
+  "curtidas": 59,
+  "respostas": 142,
   "reposts": 0,
-  "engajamento": 3.7
+  "engajamento": 2.7
+ },
+ "video30": {
+  "posts": 45,
+  "views": 760,
+  "curtidas": 26,
+  "respostas": 5,
+  "reposts": 0,
+  "engajamento": 4.3
  },
  "posts": [
+  {
+   "ts": "2026-12-21T17:03:46-03:00",
+   "data": "21/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link da planta: Costela-de-adão artificial grande com vaso…",
+   "views": 4,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-21T12:49:02-03:00",
+   "data": "21/12",
+   "hora": "12:49",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma amiga que sempre deixa a casa cheirosa…",
+   "views": 364,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-21T11:05:26-03:00",
+   "data": "21/12",
+   "hora": "11:05",
+   "tipo": "Vídeo",
+   "texto": "Link do painel: Painel ripado autocolante de MDF Parede sem…",
+   "views": 8,
+   "curtidas": 0,
+   "respostas": 2
+  },
+  {
+   "ts": "2026-12-21T08:46:35-03:00",
+   "data": "21/12",
+   "hora": "08:46",
+   "tipo": "Texto",
+   "texto": "Bom dia! Qual tarefa de casa você sempre deixa para depois?…",
+   "views": 18,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-21T08:04:22-03:00",
+   "data": "21/12",
+   "hora": "08:04",
+   "tipo": "Vídeo",
+   "texto": "Todos os achadinhos: Achadinhos para casa: 6 soluções 1.…",
+   "views": 12,
+   "curtidas": 0,
+   "respostas": 3
+  },
   {
    "ts": "2026-12-20T18:46:16-03:00",
    "data": "20/12",
@@ -963,26 +1013,6 @@
    "views": 0,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-21T20:13:02-03:00",
-   "data": "21/11",
-   "hora": "20:13",
-   "tipo": "Vídeo",
-   "texto": "Transforme sua cozinha com esse lindo jogo de panelas…",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
-  },
-  {
-   "ts": "2026-11-21T10:47:25-03:00",
-   "data": "21/11",
-   "hora": "10:47",
-   "tipo": "Imagem",
-   "texto": "Link da vitrine na bio.",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -1026,6 +1056,19 @@
    "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"
   },
   {
+   "ts": "2026-12-21T12:49:02-03:00",
+   "data": "21/12",
+   "hora": "12:49",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma amiga que sempre deixa a casa cheirosa…",
+   "views": 364,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhN1kZfji4n"
+  },
+  {
    "ts": "2026-12-08T17:04:19-03:00",
    "data": "08/12",
    "hora": "17:04",
@@ -1037,22 +1080,74 @@
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dgs0aKyx8NZ"
-  },
+  }
+ ],
+ "recentes": [
   {
-   "ts": "2026-12-20T08:31:05-03:00",
-   "data": "20/12",
-   "hora": "08:31",
-   "tipo": "Texto",
-   "texto": "Domingo é dia de descansar, e a mulher que empreende também…",
-   "views": 152,
+   "ts": "2026-12-21T17:03:46-03:00",
+   "data": "21/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link da planta: Costela-de-adão artificial grande com vaso…",
+   "views": 4,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhKzQBJDMP_"
-  }
- ],
- "recentes": [
+   "link": "https://www.threads.com/@sertanejachic/post/DhOSrdkhl7i"
+  },
+  {
+   "ts": "2026-12-21T12:49:02-03:00",
+   "data": "21/12",
+   "hora": "12:49",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma amiga que sempre deixa a casa cheirosa…",
+   "views": 364,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhN1kZfji4n"
+  },
+  {
+   "ts": "2026-12-21T11:05:26-03:00",
+   "data": "21/12",
+   "hora": "11:05",
+   "tipo": "Vídeo",
+   "texto": "Link do painel: Painel ripado autocolante de MDF Parede sem…",
+   "views": 8,
+   "curtidas": 0,
+   "respostas": 2,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhNpq7PgErz"
+  },
+  {
+   "ts": "2026-12-21T08:46:35-03:00",
+   "data": "21/12",
+   "hora": "08:46",
+   "tipo": "Texto",
+   "texto": "Bom dia! Qual tarefa de casa você sempre deixa para depois?…",
+   "views": 18,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhNZ1MpDC74"
+  },
+  {
+   "ts": "2026-12-21T08:04:22-03:00",
+   "data": "21/12",
+   "hora": "08:04",
+   "tipo": "Vídeo",
+   "texto": "Todos os achadinhos: Achadinhos para casa: 6 soluções 1.…",
+   "views": 12,
+   "curtidas": 0,
+   "respostas": 3,
+   "reposts": 0,
+   "compart": 1,
+   "link": "https://www.threads.com/@sertanejachic/post/DhNU8tasF1R"
+  },
   {
    "ts": "2026-12-20T18:46:16-03:00",
    "data": "20/12",
@@ -1143,71 +1238,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhJS9OTDEvk"
-  },
-  {
-   "ts": "2026-12-19T12:32:23-03:00",
-   "data": "19/12",
-   "hora": "12:32",
-   "tipo": "Texto",
-   "texto": "Faxina de sábado rende mais com uma regra: um cômodo por…",
-   "views": 5,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhIqEgsDtXQ"
-  },
-  {
-   "ts": "2026-12-19T08:32:01-03:00",
-   "data": "19/12",
-   "hora": "08:32",
-   "tipo": "Texto",
-   "texto": "Bom dia, sábado! A Sertaneja Chic mostra achadinhos de casa…",
-   "views": 24,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhIOkBwDPMn"
-  },
-  {
-   "ts": "2026-12-18T18:35:54-03:00",
-   "data": "18/12",
-   "hora": "18:35",
-   "tipo": "Texto",
-   "texto": "Fim de semana é bom para olhar produtos de casa com calma.…",
-   "views": 9,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhGu4PXDamG"
-  },
-  {
-   "ts": "2026-12-18T17:06:15-03:00",
-   "data": "18/12",
-   "hora": "17:06",
-   "tipo": "Vídeo",
-   "texto": "Link do kit de facas: Kit de facas Tefal com bloco de…",
-   "views": 17,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhGklGih0xn"
-  },
-  {
-   "ts": "2026-12-18T12:38:15-03:00",
-   "data": "18/12",
-   "hora": "12:38",
-   "tipo": "Texto",
-   "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
-   "views": 569,
-   "curtidas": 1,
-   "respostas": 6,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"
   }
  ]
 }

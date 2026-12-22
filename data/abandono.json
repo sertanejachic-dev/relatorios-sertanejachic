@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-22T01:17:33.318004+00:00",
+ "gerado_em": "2026-12-22T01:39:31.697185+00:00",
  "instagram": [
-  {
-   "data": "16/11",
-   "iso": "2026-11-16",
-   "nome": "Diga adeus à ferrugem! O removedor de",
-   "views": 9,
-   "abandono": 62.5,
-   "tempo": 7.8
-  },
   {
    "data": "17/11",
    "iso": "2026-11-17",
@@ -365,49 +357,65 @@
    "data": "18/12",
    "iso": "2026-12-18",
    "nome": "Kit de facas Tefal com bloco de madeira",
-   "views": 23,
-   "abandono": 68.4,
-   "tempo": 2.9
+   "views": 26,
+   "abandono": 70.0,
+   "tempo": 3.0
   },
   {
    "data": "18/12",
    "iso": "2026-12-18",
    "nome": "Copo térmico 1200ml com alça e canudo Copo",
-   "views": 16,
-   "abandono": 41.7,
-   "tempo": 5.7
+   "views": 19,
+   "abandono": 46.2,
+   "tempo": 5.6
   },
   {
    "data": "19/12",
    "iso": "2026-12-19",
    "nome": "Achadinhos para casa: 6 soluções para",
-   "views": 106,
-   "abandono": 69.1,
+   "views": 109,
+   "abandono": 69.4,
    "tempo": 4.3
   },
   {
    "data": "19/12",
    "iso": "2026-12-19",
    "nome": "Achadinhos para cozinha: 6 dicas e soluções",
-   "views": 45,
-   "abandono": 67.6,
-   "tempo": 4.1
+   "views": 48,
+   "abandono": 68.6,
+   "tempo": 4.0
   },
   {
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Capa de sofá elástica de spandex com",
-   "views": 266,
-   "abandono": 73.1,
-   "tempo": 4.9
+   "views": 310,
+   "abandono": 72.9,
+   "tempo": 5.6
   },
   {
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Cortina blackout de tecido com ilhós",
-   "views": 63,
-   "abandono": 84.5,
-   "tempo": 2.2
+   "views": 66,
+   "abandono": 83.1,
+   "tempo": 2.4
+  },
+  {
+   "data": "21/12",
+   "iso": "2026-12-21",
+   "nome": "Costela-de-adão artificial grande com vaso",
+   "views": 98,
+   "abandono": 59.3,
+   "tempo": 4.6
+  },
+  {
+   "data": "21/12",
+   "iso": "2026-12-21",
+   "nome": "Painel ripado autocolante de MDF Parede sem",
+   "views": 48,
+   "abandono": 72.5,
+   "tempo": 5.8
   }
  ],
  "tiktok": [
@@ -789,8 +797,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 74.4,
-  "ig_30d": 64.0,
+  "ig_7d": 72.8,
+  "ig_30d": 64.1,
   "tt_tempo_30d": 3.8
  }
 }

@@ -216,7 +216,7 @@ def desenhar(e, out):
     tem_arno = any(r["rede"].startswith("Loja Arno") for r in e["redes"])
     ax.text(28, 374, ("Views = vídeos da semana · Pinterest = impressões · Threads = views do perfil · Facebook = alcance · Loja Arno = cliques nos links da Awin"
             if tem_arno else "Views = vídeos da semana (TikTok, Instagram, YouTube) · Pinterest = impressões · Threads = views do perfil · Facebook = alcance")
-            + (f" · outros cliques: {e['cliques_outros']}" if e["cliques_outros"] else ""), fontsize=9, color=MUTED, va="center")
+            + (f" · outros cliques: {e['cliques_outros']}" if e["cliques_outros"] else ""), fontsize=8 if tem_arno else 9, color=MUTED, va="center")
 
     # 3 taxa de cliques por views, 30 dias (22/12/2026)
     top = 840; h = 290
@@ -250,12 +250,12 @@ def desenhar(e, out):
             ax.add_patch(FancyBboxPatch((370, y - 8), 16, 16, boxstyle="round,pad=0,rounding_size=3", fc=COR[r["chave"]], ec="none"))
             ax.text(394, y, NOME_REDE[r["chave"]], fontsize=11.5, color=INK, va="center", fontweight="bold")
             if r.get("taxa") is not None:
-                ax.add_patch(FancyBboxPatch((520, y - 6), max(3, 250 * r["taxa"] / esc_max), 12, boxstyle="round,pad=0,rounding_size=5", fc=COR[r["chave"]], ec="none"))
-                ax.text(860, y, pct(r["taxa"]), fontsize=11.5, color=INK, va="center", ha="right", fontweight="bold")
-                ax.text(940, y, f"{num(r['cliques'])}/{num(r['views'])}" if r["views"] < 100000 else num(r["cliques"]), fontsize=8.5, color=MUTED, va="center", ha="right")
+                ax.add_patch(FancyBboxPatch((520, y - 6), max(3, 230 * r["taxa"] / esc_max), 12, boxstyle="round,pad=0,rounding_size=5", fc=COR[r["chave"]], ec="none"))
+                ax.text(845, y, pct(r["taxa"]), fontsize=11.5, color=INK, va="center", ha="right", fontweight="bold")
+                ax.text(940, y, f"{num(r['cliques'])}/{num(r['views'])}" if r["views"] < 100000 else num(r["cliques"]), fontsize=8, color=MUTED, va="center", ha="right")
             else:
-                ax.text(860, y, "sem dado", fontsize=10.5, color=MUTED, va="center", ha="right")
-        ax.text(370, 268, "cliques / views da conta inteira · Pinterest = impressões · Threads = views do perfil · vitrine só no total", fontsize=7.8, color=MUTED, va="center")
+                ax.text(845, y, "sem dado", fontsize=10.5, color=MUTED, va="center", ha="right")
+        ax.text(370, 268, "cliques/views da conta inteira · Pinterest = impressões · Threads = views do perfil", fontsize=7.8, color=MUTED, va="center")
     else:
         ax.text(28, 110, "Taxa de cliques ainda sem dado (aparece na próxima atualização).", fontsize=12, color=MUTED, va="center")
 

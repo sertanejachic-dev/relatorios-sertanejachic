@@ -5,9 +5,10 @@ name: Prévia da taxa de cliques no executivo
 on:
   push:
     branches: [taxa-cliques-executivo]
+    paths-ignore: ['previa/**']
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   previa:
@@ -26,12 +27,9 @@ jobs:
           python3 render_executivo.py "$ult" executivo_previa.png --json executivo_previa.json
           python3 paginar.py executivo_previa.png
           ls -1 executivo_previa*
-      - uses: actions/upload-artifact@v4
-        with:
-          name: previa
-          path: |
-            executivo_previa*.png
-            executivo_previa.json
-            data/ctr.json
-            data/views_redes.json
-            data/cliques_dia.json
+      - name: Guardar a prévia no próprio branch (pasta previa/)
+        run: |
+          mkdir -p previa && cp executivo_previa*.png executivo_previa.json data/ctr.json data/views_redes.json previa/
+          [ -f data/cliques_dia.json ] && cp data/cliques_dia.json previa/ || true
+          git config user.email noreply@anthropic.com && git config user.name Claude
+          git add previa && git commit -q -m "prévia gerada" && git push -q

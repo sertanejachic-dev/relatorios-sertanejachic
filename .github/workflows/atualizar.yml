@@ -84,7 +84,8 @@ jobs:
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
           WORKER_URL: ${{ secrets.WORKER_URL }}
           WORKER_SYNC_KEY: ${{ secrets.WORKER_SYNC_KEY }}
-        run: python3 ctr_dados.py "$(ls -1 relatorios/*.json | sort | tail -1)" || echo "Taxa de cliques: falhou"
+        run: |
+          python3 ctr_dados.py "$(ls -1 relatorios/*.json | sort | tail -1)" || echo "Taxa de cliques falhou"
 
       - name: Resumo executivo para os apps (mesma imagem do Telegram)
         continue-on-error: true

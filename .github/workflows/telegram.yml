@@ -68,6 +68,8 @@ jobs:
           # Facebook (API da Meta): dados da página no lugar dos zeros do Metricool; se falhar, usa o último arquivo salvo
           if [ -f data/facebook.json ]; then python3 -c "import json;d=json.load(open('relatorio_tmp.json',encoding='utf-8'));f=json.load(open('data/facebook.json',encoding='utf-8'));f.pop('dia',None);f['seguidores'].pop('base',None);d['facebook']=f;json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False)"; fi
           python3 hist_videos.py relatorio_tmp.json || echo 'Histórico de vídeos: falhou'
+          # taxa de cliques por views, 30 dias (22/12/2026): data/ctr.json, lido pelo executivo
+          python3 ctr_dados.py relatorio_tmp.json || echo 'Taxa de cliques: falhou'
           # página 1 fixa: relatório executivo (12/12/2026); também grava data/executivo.json para os apps
           python3 render_executivo.py relatorio_tmp.json painel_exec.png --json data/executivo.json || echo 'Executivo falhou'
           python3 render_geral.py relatorio_tmp.json painel.png
@@ -86,6 +88,7 @@ jobs:
           git config user.name "Claude"; git config user.email "noreply@anthropic.com"
           git add data/videos_hist.json
           [ -f data/executivo.json ] && git add data/executivo.json || true
+          for f in data/ctr.json data/views_redes.json data/cliques_dia.json; do [ -f "$f" ] && git add "$f"; done
           git commit -m "Histórico de vídeos e executivo atualizados" || echo "nada novo"
           for i in 1 2 3 4; do git pull --rebase --autostash -q && git push -q && break; sleep $((i*3)); done || true
 

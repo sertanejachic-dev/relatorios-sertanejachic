@@ -9,9 +9,10 @@ Formato fixo, sempre os mesmos blocos e na mesma ordem, uma única página 1080x
   1. Cabeçalho (data e hora dos dados)
   2. Números da semana: seguidores, views dos vídeos, cliques, pedidos, vendas (GMV), comissão
   3. Redes: seguidores, variação na semana, views/alcance e cliques de cada rede
-  4. Top 3 vídeos da semana
-  5. Destaque, atenção e ação
-  6. Próximos posts
+  4. Taxa de cliques por views, 30 dias (pedido de 22/12/2026; data/ctr.json, ctr_dados.py)
+  5. Top 3 vídeos da semana
+  6. Destaque, atenção e ação
+  7. Próximos posts
 Bloco sem dado mostra "–", nunca some."""
 import json, sys, os, glob, datetime, textwrap
 from paleta import COR, NOME as NOME_REDE, ORDEM, MARCA, OURO, legenda
@@ -148,6 +149,7 @@ def montar(d):
                  "cliques_7d": cl.get("total_cliques"), "cliques_dia": round((cl.get("total_cliques") or 0) / dias_cl, 1),
                  "pedidos": vendas["pedidos"], "gmv": vendas["gmv"], "comissao": vendas["comissao"]},
         "redes": redes, "cliques_outros": cli_outros, "vendas": vendas, "top": top, "resumo": resumo, "proximos": prox,
+        "ctr": ler("data/ctr.json"),
     }
 
 
@@ -184,24 +186,24 @@ def desenhar(e, out):
              ("Pedidos", num(k["pedidos"]), "TikTok Shop + Shopee" + (f" · Awin {num(aw['vendas_30d'])}" if aw else ""), None),
              ("Vendas (GMV)", brl(k["gmv"]), "total das 2 lojas" + (f" · Awin {brl(aw['valor_30d'])}" if aw else ""), None),
              ("Comissão", brl(k["comissao"]), "total das 2 lojas" + (f" · Awin {brl(aw['comissao_30d'])}" if aw else ""), None)]
-    tw, th, gap = 310, 150, 21
+    tw, th, gap = 310, 130, 21
     for i, (t, v, s, sinal) in enumerate(tiles):
         x = 56 + (i % 3) * (tw + gap); top = 140 + (i // 3) * (th + 18)
         ax = card(x, top, tw, th)
         ax.add_patch(FancyBboxPatch((0, 0), 8, th, boxstyle="square,pad=0", fc=MARCA if i < 3 else OURO, ec="none"))
-        ax.text(30, 34, t, fontsize=12.5, color=MUTED, va="center")
-        ax.text(30, 84, esc(v), fontsize=25 if len(v) < 11 else 21, fontweight="bold", color=INK, va="center")
+        ax.text(30, 30, t, fontsize=12.5, color=MUTED, va="center")
+        ax.text(30, 70, esc(v), fontsize=25 if len(v) < 11 else 21, fontweight="bold", color=INK, va="center")
         cor = MUTED if sinal is None else (GOOD if sinal > 0 else BAD if sinal < 0 else MUTED)
-        ax.text(30, 126, esc(s), fontsize=11, color=cor, va="center")
+        ax.text(30, 108, esc(s), fontsize=11, color=cor, va="center")
 
     # 2 redes
-    top = 488; h = 418
+    top = 430; h = 396
     ax = card(56, top, 968, h, "Redes")
     cols = [(28, "Rede", "left"), (380, "Seguidores", "right"), (540, "Semana", "right"), (770, "Views / alcance", "right"), (940, "Cliques", "right")]
     for x, t, ha in cols: ax.text(x, 86, t, fontsize=11, color=MUTED, ha=ha, va="center")
     ax.plot([28, 940], [104, 104], color=LINE, lw=1)
     for i, r in enumerate(e["redes"]):
-        y = 136 + i * (44 if len(e["redes"]) <= 6 else 37)
+        y = (136 + i * 44) if len(e["redes"]) <= 6 else (130 + i * 35)
         cor_r = COR.get(r.get("chave") or "", None)
         if cor_r:
             ax.add_patch(FancyBboxPatch((28, y - 9), 18, 18, boxstyle="round,pad=0,rounding_size=3", fc=cor_r, ec="none"))
@@ -212,17 +214,58 @@ def desenhar(e, out):
         ax.text(770, y, num(r["views"]), fontsize=13.5, color=INK, va="center", ha="right")
         ax.text(940, y, num(r["cliques"]), fontsize=13.5, color=INK, va="center", ha="right")
     tem_arno = any(r["rede"].startswith("Loja Arno") for r in e["redes"])
-    ax.text(28, 398, ("Views = vídeos da semana · Pinterest = impressões · Threads = views do perfil · Facebook = alcance · Loja Arno = cliques nos links da Awin"
+    ax.text(28, 374, ("Views = vídeos da semana · Pinterest = impressões · Threads = views do perfil · Facebook = alcance · Loja Arno = cliques nos links da Awin"
             if tem_arno else "Views = vídeos da semana (TikTok, Instagram, YouTube) · Pinterest = impressões · Threads = views do perfil · Facebook = alcance")
             + (f" · outros cliques: {e['cliques_outros']}" if e["cliques_outros"] else ""), fontsize=9, color=MUTED, va="center")
 
-    # 3 top vídeos
-    top = 924; h = 250
+    # 3 taxa de cliques por views, 30 dias (22/12/2026)
+    top = 840; h = 290
+    ax = card(56, top, 968, h, "Taxa de cliques por views · 30 dias")
+    c = e.get("ctr") or {}
+    m30, m7 = c.get("d30") or {}, c.get("d7") or {}
+    pct = lambda v: "–" if v is None else (f"{v:.2f}".replace(".", ",") + "%")
+    dm = lambda iso: f"{iso[8:10]}/{iso[5:7]}" if iso else "–"
+    if m30.get("taxa") is not None:
+        ax.text(940, 40, f"{dm(m30.get('inicio'))} a {dm(m30.get('fim'))} · dias fechados", fontsize=10, color=MUTED, ha="right", va="center")
+        ax.text(28, 100, pct(m30["taxa"]), fontsize=34, fontweight="bold", color=WINE, va="center")
+        ax.text(28, 142, f"1 clique a cada {num(m30.get('um_a_cada'))} views", fontsize=11.5, color=INK, va="center")
+        ax.text(28, 166, f"{num(m30.get('cliques'))} cliques · {num(m30.get('views'))} views", fontsize=10, color=MUTED, va="center")
+        if m7.get("taxa") is not None:
+            d = m7["taxa"] - m30["taxa"]
+            cor7 = GOOD if d > 0.005 else BAD if d < -0.005 else MUTED
+            ax.text(28, 196, f"Últimos 7 dias: {pct(m7['taxa'])}", fontsize=11, color=cor7, va="center", fontweight="bold")
+        # régua da meta: 0 a 2%, marcas em 1,5% (03/01) e 2%
+        x0, wl, yb = 28, 290, 258
+        ax.add_patch(FancyBboxPatch((x0, yb - 6), wl, 12, boxstyle="round,pad=0,rounding_size=6", fc=LINE, ec="none"))
+        ax.add_patch(FancyBboxPatch((x0, yb - 6), max(4, wl * min(m30["taxa"], 2.0) / 2.0), 12, boxstyle="round,pad=0,rounding_size=6", fc=WINE, ec="none"))
+        for mt, rot in [(1.5, "meta 1,5% em 03/01"), (2.0, "2%")]:
+            xm = x0 + wl * mt / 2.0
+            ax.plot([xm, xm], [yb - 11, yb + 11], color=INK, lw=1.4)
+            ax.text(xm - (4 if mt < 2 else 0), yb - 16, rot, fontsize=8.5, color=MUTED, ha="right" if mt < 2 else "center", va="bottom")
+        # uma linha por rede, na cor da paleta
+        redes_c = [r for r in (m30.get("redes") or [])]
+        esc_max = max([2.0] + [r["taxa"] or 0 for r in redes_c])
+        for i, r in enumerate(redes_c):
+            y = 84 + i * 31
+            ax.add_patch(FancyBboxPatch((370, y - 8), 16, 16, boxstyle="round,pad=0,rounding_size=3", fc=COR[r["chave"]], ec="none"))
+            ax.text(394, y, NOME_REDE[r["chave"]], fontsize=11.5, color=INK, va="center", fontweight="bold")
+            if r.get("taxa") is not None:
+                ax.add_patch(FancyBboxPatch((520, y - 6), max(3, 250 * r["taxa"] / esc_max), 12, boxstyle="round,pad=0,rounding_size=5", fc=COR[r["chave"]], ec="none"))
+                ax.text(860, y, pct(r["taxa"]), fontsize=11.5, color=INK, va="center", ha="right", fontweight="bold")
+                ax.text(940, y, f"{num(r['cliques'])}/{num(r['views'])}" if r["views"] < 100000 else num(r["cliques"]), fontsize=8.5, color=MUTED, va="center", ha="right")
+            else:
+                ax.text(860, y, "sem dado", fontsize=10.5, color=MUTED, va="center", ha="right")
+        ax.text(370, 268, "cliques / views da conta inteira · Pinterest = impressões · Threads = views do perfil · vitrine só no total", fontsize=7.8, color=MUTED, va="center")
+    else:
+        ax.text(28, 110, "Taxa de cliques ainda sem dado (aparece na próxima atualização).", fontsize=12, color=MUTED, va="center")
+
+    # 4 top vídeos
+    top = 1146; h = 216
     ax = card(56, top, 968, h, "Top 3 vídeos da semana")
     if e["top"]:
         m = max(v["total"] for v in e["top"]) or 1
         for i, v in enumerate(e["top"]):
-            y = 100 + i * 52
+            y = 86 + i * 48
             ax.text(28, y, f"{i + 1}. {v['nome']} ({v['data']})", fontsize=13, color=INK, va="center", fontweight="bold")
             x0 = 470
             for r in ORDEM:
@@ -234,21 +277,21 @@ def desenhar(e, out):
         ax.text(28, 110, "Sem vídeos na semana.", fontsize=12, color=MUTED, va="center")
     legenda(ax, 330, 40, passo=105, fs=9.5, transform=ax.transData)
 
-    # 4 destaque / atenção / ação
-    top = 1192; h = 400
+    # 5 destaque / atenção / ação
+    top = 1378; h = 310
     ax = card(56, top, 968, h, "Leitura do dia (texto da manhã)")
     for i, (rot, chave) in enumerate([("Destaque", "destaque"), ("Atenção", "atencao"), ("Ação", "acao")]):
-        y = 92 + i * 104
+        y = 70 + i * 79
         ax.text(28, y, rot, fontsize=13, color=MARCA, fontweight="bold", va="top")
-        ax.text(170, y, esc(wrap(e["resumo"].get(chave), 82)), fontsize=12, color=INK, va="top", linespacing=1.4)
+        ax.text(170, y, esc(wrap(e["resumo"].get(chave), 92)), fontsize=11.5, color=INK, va="top", linespacing=1.3)
 
-    # 5 próximos posts
-    top = 1610; h = 250
+    # 6 próximos posts
+    top = 1704; h = 184
     ax = card(56, top, 968, h, "Próximos posts")
     for i, a in enumerate(e["proximos"] or ["Sem agenda lida"]):
-        ax.text(28, 88 + i * 34, esc(textwrap.shorten(a, 90, placeholder="…")), fontsize=12, color=INK, va="center")
+        ax.text(28, 72 + i * 24, esc(textwrap.shorten(a, 95, placeholder="…")), fontsize=11.5, color=INK, va="center")
 
-    fig.text(X(56), Y(1890), "Página 1: resumo executivo. Nas próximas páginas: painel completo de cada rede, fontes e atrasos dos dados.",
+    fig.text(X(56), Y(1902), "Página 1: resumo executivo. Nas próximas páginas: painel completo de cada rede, fontes e atrasos dos dados.",
              fontsize=9.5, color=MUTED, va="center")
     fig.savefig(out, facecolor=BG, dpi=100)
 

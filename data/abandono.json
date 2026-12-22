@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T06:31:52.815212+00:00",
+ "gerado_em": "2026-12-22T07:50:57.243422+00:00",
  "instagram": [
   {
    "data": "17/11",
@@ -325,8 +325,8 @@
    "data": "16/12",
    "iso": "2026-12-16",
    "nome": "Liquidificador Mondial Turbo Power Cansou",
-   "views": 17,
-   "abandono": 80.0,
+   "views": 18,
+   "abandono": 75.0,
    "tempo": 3.0
   },
   {
@@ -389,8 +389,8 @@
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Capa de sofá elástica de spandex com",
-   "views": 310,
-   "abandono": 72.9,
+   "views": 311,
+   "abandono": 72.6,
    "tempo": 5.6
   },
   {
@@ -405,17 +405,17 @@
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Costela-de-adão artificial grande com vaso",
-   "views": 98,
-   "abandono": 59.3,
-   "tempo": 4.6
+   "views": 168,
+   "abandono": 62.1,
+   "tempo": 5.0
   },
   {
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Painel ripado autocolante de MDF Parede sem",
-   "views": 48,
-   "abandono": 72.5,
-   "tempo": 5.8
+   "views": 50,
+   "abandono": 73.8,
+   "tempo": 5.6
   }
  ],
  "tiktok": [
@@ -813,7 +813,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 72.8,
+  "ig_7d": 72.2,
   "ig_30d": 64.1,
   "tt_tempo_30d": 3.8
  }

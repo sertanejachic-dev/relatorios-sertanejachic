@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-22T10:13:20.794946-03:00",
+ "gerado_em": "2026-12-22T12:00:08.056866-03:00",
  "data": "22/12/2026",
- "hora": "10:13",
+ "hora": "12:00",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 10,
-  "views_semana": 3181,
+  "views_semana": 3187,
   "videos_semana": 7,
-  "cliques_7d": 336,
-  "cliques_dia": 48.0,
+  "cliques_7d": 343,
+  "cliques_dia": 49.0,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 2,
-   "views": 652,
+   "views": 658,
    "cliques": 32
   },
   {
@@ -28,7 +28,7 @@
    "seguidores": 231,
    "semana": 3,
    "views": 372,
-   "cliques": 106
+   "cliques": 109
   },
   {
    "rede": "YouTube",
@@ -44,7 +44,7 @@
    "seguidores": 19,
    "semana": null,
    "views": 4022,
-   "cliques": 42
+   "cliques": 43
   },
   {
    "rede": "Threads",
@@ -52,7 +52,7 @@
    "seguidores": 19,
    "semana": 5,
    "views": 6201,
-   "cliques": 77
+   "cliques": 80
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-22T10:13-03:00",
+   "atualizado": "2026-12-22T11:59-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 7,
@@ -108,13 +108,13 @@
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 207,
+   "tiktok": 213,
    "instagram": 118,
    "youtube": 404,
    "facebook": null,
    "threads": 8,
    "pinterest": null,
-   "total": 737
+   "total": 743
   },
   {
    "nome": "Copo térmico",

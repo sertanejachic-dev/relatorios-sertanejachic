@@ -29,7 +29,8 @@ jobs:
           ls -1 executivo_previa*
       - name: Guardar a prévia no próprio branch (pasta previa/)
         run: |
-          mkdir -p previa && cp executivo_previa*.png executivo_previa.json data/ctr.json data/views_redes.json previa/
+          mkdir -p previa && cp executivo_previa*.png executivo_previa.json data/views_redes.json previa/
+          [ -f data/ctr.json ] && cp data/ctr.json previa/ || true
           [ -f data/cliques_dia.json ] && cp data/cliques_dia.json previa/ || true
           git config user.email noreply@anthropic.com && git config user.name Claude
           git add previa && git commit -q -m "prévia gerada" && git push -q

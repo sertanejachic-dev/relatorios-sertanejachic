@@ -125,7 +125,7 @@ cd.setdefault("dias", {})
 
 
 def worker_cliques(dias):
-    req = urllib.request.Request(f"{WURL}/cliques?dias={dias}", headers={"Authorization": f"Bearer {WKEY}"})
+    req = urllib.request.Request(f"{WURL}/cliques?dias={dias}", headers={"Authorization": f"Bearer {WKEY}", "User-Agent": "curl/8.5.0"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r).get("por_origem") or {}
 
@@ -148,7 +148,7 @@ if WURL and WKEY:
         cd["atualizado"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
         gravar("data/cliques_dia.json", cd)
     except Exception as e:
-        erros.append(f"cliques: {type(e).__name__}")
+        erros.append(f"cliques: {type(e).__name__} {getattr(e, 'code', '')}".strip())
 else:
     erros.append("sem acesso ao contador de cliques")
 

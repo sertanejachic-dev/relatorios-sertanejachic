@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-21T22:40:54.948150-03:00",
+ "gerado_em": "2026-12-22T00:00:46.998438-03:00",
  "data": "21/12/2026",
- "hora": "22:40",
+ "hora": "00:00",
  "kpis": {
-  "seguidores": 2399,
-  "seguidores_semana": 11,
-  "views_semana": 3155,
+  "seguidores": 2398,
+  "seguidores_semana": 10,
+  "views_semana": 3176,
   "videos_semana": 7,
-  "cliques_7d": 344,
-  "cliques_dia": 49.1,
+  "cliques_7d": 327,
+  "cliques_dia": 54.5,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 2,
-   "views": 645,
+   "views": 648,
    "cliques": 32
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 3,
-   "views": 360,
+   "views": 372,
    "cliques": 106
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 40,
    "semana": 0,
-   "views": 2150,
+   "views": 2156,
    "cliques": 36
   },
   {
@@ -43,16 +43,16 @@
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": null,
-   "cliques": 52
+   "views": 4022,
+   "cliques": 42
   },
   {
    "rede": "Threads",
    "chave": "threads",
-   "seguidores": 19,
-   "semana": 6,
+   "seguidores": 18,
+   "semana": 5,
    "views": 7188,
-   "cliques": 84
+   "cliques": 77
   },
   {
    "rede": "Pinterest",
@@ -67,7 +67,7 @@
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 8
+   "cliques": 7
   }
  ],
  "cliques_outros": 20,
@@ -85,7 +85,7 @@
    "pedidos": 6,
    "gmv": 205.41,
    "comissao": 9.97,
-   "periodo": "16/11 a 21/12/2026"
+   "periodo": "17/11 a 22/12/2026"
   },
   "awin": {
    "cliques_hoje": 0,
@@ -94,10 +94,10 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-21T22:39-03:00",
+   "atualizado": "2026-12-22T00:00-03:00",
    "arno": {
     "cliques_hoje": 0,
-    "cliques_7d": 8,
+    "cliques_7d": 7,
     "cliques_30d": 17,
     "vendas_30d": 0,
     "comissao_30d": 0
@@ -108,35 +108,35 @@
   {
    "nome": "Fatiador de legumes",
    "data": "17/12",
-   "tiktok": 203,
+   "tiktok": 205,
    "instagram": 118,
    "youtube": 404,
    "facebook": null,
    "threads": 8,
    "pinterest": null,
-   "total": 733
+   "total": 735
   },
   {
    "nome": "Copo térmico",
    "data": "18/12",
    "tiktok": 66,
-   "instagram": 16,
-   "youtube": 624,
+   "instagram": 19,
+   "youtube": 626,
    "facebook": null,
    "threads": 7,
    "pinterest": null,
-   "total": 713
+   "total": 718
   },
   {
    "nome": "Jogo de lençol",
    "data": "17/12",
-   "tiktok": 75,
+   "tiktok": 76,
    "instagram": 12,
-   "youtube": 498,
+   "youtube": 503,
    "facebook": null,
    "threads": 5,
    "pinterest": null,
-   "total": 590
+   "total": 596
   }
  ],
  "resumo": {

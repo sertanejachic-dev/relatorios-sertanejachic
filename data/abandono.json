@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T16:01:23.141529+00:00",
+ "gerado_em": "2026-12-22T16:30:34.800220+00:00",
  "instagram": [
   {
    "data": "17/11",
@@ -213,9 +213,9 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco baú estofado terracota: a tampa abre",
-   "views": 130,
-   "abandono": 70.8,
-   "tempo": 4.5
+   "views": 131,
+   "abandono": 70.2,
+   "tempo": 4.6
   },
   {
    "data": "09/12",
@@ -373,9 +373,9 @@
    "data": "19/12",
    "iso": "2026-12-19",
    "nome": "Achadinhos para casa: 6 soluções para",
-   "views": 109,
-   "abandono": 69.4,
-   "tempo": 4.3
+   "views": 112,
+   "abandono": 69.7,
+   "tempo": 4.4
   },
   {
    "data": "19/12",
@@ -389,8 +389,8 @@
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Capa de sofá elástica de spandex com",
-   "views": 311,
-   "abandono": 72.6,
+   "views": 313,
+   "abandono": 72.7,
    "tempo": 5.6
   },
   {
@@ -405,9 +405,9 @@
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Costela-de-adão artificial grande com vaso",
-   "views": 168,
-   "abandono": 62.1,
-   "tempo": 5.0
+   "views": 186,
+   "abandono": 59.9,
+   "tempo": 5.1
   },
   {
    "data": "21/12",
@@ -813,7 +813,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 72.2,
+  "ig_7d": 71.8,
   "ig_30d": 64.1,
   "tt_tempo_30d": 3.8
  }

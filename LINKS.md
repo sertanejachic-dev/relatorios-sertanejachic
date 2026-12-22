@@ -56,7 +56,8 @@ Todo vídeo agendado no YouTube, Instagram, Facebook, Threads e Pinterest leva a
 Exceção: vídeos no próprio TikTok usam o carrinho do TikTok, sem link curto. Produto sem versão Shopee: pedir o link a ela antes.
 (O Facebook já seguia essa regra desde 21/12.) Os links da bio não mudam.
 
-Vitrine da Shopee por rede: /go/ig-comentario/shopee, /go/yt-comentario/shopee, /go/fb-post/shopee, /go/threads/shopee.
+Vitrines por rede (formato simples desde 22/12/2026): /go/REDE/LOJA, com REDE = ig, yt, fb, th, pin ou tt e LOJA = shopee ou tiktok.
+Cada clique conta pela rede e pela loja. Os links antigos (/go/ig-comentario/shopee, bio /ig etc.) continuam funcionando.
 
 ## Anúncios pagos (desde 19/12/2026)
 Final `fba` (anúncio no Facebook) ou `iga` (anúncio no Instagram), ex.: `/p/copo/fba`.

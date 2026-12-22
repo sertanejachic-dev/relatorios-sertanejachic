@@ -11,7 +11,7 @@ BG="#FBF7F4"; INK="#2B2320"; MUTED="#7A6D66"; CARD="#FFFFFF"; LINE="#E8DED8"
 PINK="#E5127D"; WINE="#43122A"; GOOD="#2E8B57"; BAD="#C0392B"
 COR={"tiktok":"#1F1F1F","instagram":"#C13584","youtube":"#D62828","pinterest":"#E60023","threads":"#000000"}
 NOME={"tiktok":"TikTok","instagram":"Instagram","youtube":"YouTube","pinterest":"Pinterest","threads":"Threads"}
-ORIGEM={"ig-bio":"Instagram bio","ig-comentario":"Instagram comentários","yt-descricao":"YouTube descrição",
+ORIGEM={"ig":"Instagram vitrine","yt":"YouTube vitrine","fb":"Facebook vitrine","th":"Threads vitrine","tt":"TikTok vitrine","ig-bio":"Instagram bio","ig-comentario":"Instagram comentários","yt-descricao":"YouTube descrição",
         "yt-comentario":"YouTube comentários","pin":"Pinterest","tt-bio":"TikTok bio","tt-comentario":"TikTok comentários",
         "threads":"Threads","whatsapp":"WhatsApp","shopee-video":"Shopee Vídeo","vitrine":"Link antigo"}
 

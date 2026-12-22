@@ -14,7 +14,7 @@ from paleta import COR, NOME, ORDEM, MARCA, rede_da_origem, legenda
 
 BG="#FBF7F4"; INK="#2B2320"; MUTED="#7A6D66"; CARD="#FFFFFF"; LINE="#E8DED8"; NEUTRO="#B9ADA6"
 TESTE={"teste","origem"}
-ORIGEM={"ig-bio":"Instagram bio","ig-comentario":"Instagram comentários","yt-descricao":"YouTube descrição","yt-comentario":"YouTube comentários",
+ORIGEM={"ig":"Instagram vitrine","yt":"YouTube vitrine","fb":"Facebook vitrine","th":"Threads vitrine","tt":"TikTok vitrine","ig-bio":"Instagram bio","ig-comentario":"Instagram comentários","yt-descricao":"YouTube descrição","yt-comentario":"YouTube comentários",
         "pin":"Pinterest","pin-shopee":"Pinterest (Shopee)","tt-bio":"TikTok bio","tt-comentario":"TikTok comentários","threads":"Threads",
         "fb-post":"Facebook posts","fb-comentario":"Facebook comentários","whatsapp":"WhatsApp","shopee-video":"Shopee Vídeo","shopee":"Shopee Vídeo","vitrine":"Link antigo / vitrine"}
 def num(v): return f"{int(v or 0):,}".replace(",",".")

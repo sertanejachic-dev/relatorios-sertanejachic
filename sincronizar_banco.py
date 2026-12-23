@@ -14,6 +14,7 @@ SAIDA = os.path.join(AQUI, "data", "produtos_links.json")
 SAIDA_CHECAGEM = os.path.join(AQUI, "data", "links_checagem.json")
 WORKER = "https://sertaneja-tiktok.sertanejachic.workers.dev/p/{c}/{r}"
 REDES = ("ig", "fb", "th", "yt", "tt")
+REDES_SHOPEE = ("ig", "fb", "th", "yt")  # redes cujo robo responde com o link da Shopee
 HOSTS_OK = ("tinyurl.com", "sertaneja-tiktok.sertanejachic.workers.dev")
 # Palavras de busca escolhidas a mao (evitam confundir com outro produto). Produto novo usa as do nome.
 TERMOS_FIXOS = {
@@ -97,13 +98,15 @@ def montar(banco):
             extra = [norm(x) for x in (r.get("termos") or "").split(";") if norm(x)]  # coluna opcional no banco
             termos = extra or TERMOS_FIXOS.get(c) or termos_do_nome(nome) or [c]
             links = {rd: curtos.get(c, {}).get(rd) or WORKER.format(c=c, r=rd) for rd in REDES}
-            # Facebook: link da Shopee do produto (/p/CODIGO-shopee/fb). Sem link da Shopee, o Facebook fica sem
-            # link de produto e o robo usa a vitrine da Shopee (nunca o TikTok Shop no Facebook).
+            # Pedido dela (21/12 Facebook; 22/12 todas as redes menos o TikTok): link da Shopee do produto
+            # (/p/CODIGO-shopee/REDE). Sem link da Shopee, a rede fica sem link de produto e o robo usa a vitrine
+            # da Shopee daquela rede (/go/REDE/shopee). O TikTok continua com o link do TikTok.
             cs = c + "-shopee"
-            if cs in shopee:
-                links["fb"] = curtos.get(cs, {}).get("fb") or WORKER.format(c=cs, r="fb")
-            else:
-                links.pop("fb", None)
+            for rd in REDES_SHOPEE:
+                if cs in shopee:
+                    links[rd] = curtos.get(cs, {}).get(rd) or WORKER.format(c=cs, r=rd)
+                else:
+                    links.pop(rd, None)
             out.append({"codigo": c, "nome": nome, "termos": termos, "links": links})
     if not out:
         raise SystemExit("Banco vazio ou ilegivel: nada foi mudado.")
@@ -136,8 +139,8 @@ def montar_checagem(banco, robos):
             por((r.get("codigo") or "").strip().lower(), (r.get("rede") or "").strip().lower(), (r.get("link_curto") or "").strip())
     for p in robos:
         for rd, u in p.get("links", {}).items():
-            # link do Facebook aponta para o codigo "-shopee" (abre produto da Shopee)
-            por(p["codigo"] + "-shopee" if rd == "fb" and "-shopee" in u else p["codigo"], rd, u)
+            # link da Shopee aponta para o codigo "-shopee" (abre produto da Shopee)
+            por(p["codigo"] + "-shopee" if "-shopee/" in u else p["codigo"], rd, u)
     return itens
 
 

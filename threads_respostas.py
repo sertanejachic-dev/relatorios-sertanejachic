@@ -43,7 +43,7 @@ def main():
     linhas = [{"id": r.get("reply_id"), "autor": r.get("reply_username"), "texto": r.get("reply_text"),
                "pai": None if r.get("reply_to_id") == r.get("reply_root_post_id") else r.get("reply_to_id"),
                "video": str(r.get("reply_root_post_id") or ""), "ts": r.get("reply_timestamp") or ""} for r in rows]
-    rodar({"nome": "threads", "rede": "Threads", "eu": "sertanejachic", "link": "https://tinyurl.com/sertanejachic-th",
+    rodar({"nome": "threads", "rede": "Threads", "eu": "sertanejachic", "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/go/th/shopee",
            "linhas": linhas, "seen": "data/threads_comentarios_vistos.json", "resp": "data/threads_respondidos.json",
            "url_post": "https://www.threads.com/@sertanejachic",
            "link_produto_desde": LINK_PRODUTO_DESDE, "rede_codigo": "th", "texto_do_post": textos,

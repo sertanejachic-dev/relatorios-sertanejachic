@@ -12,7 +12,7 @@ CID = os.environ.get("YT_CLIENT_ID", "")
 CSEC = os.environ.get("YT_CLIENT_SECRET", "")
 RTOK = os.environ.get("YT_REFRESH_TOKEN", "")
 HANDLE = "SertanejaChic"
-VITRINE = "https://tinyurl.com/sertanejachic-ytc"  # link rastreavel do YouTube (comentarios)
+VITRINE = "https://sertaneja-tiktok.sertanejachic.workers.dev/go/yt/shopee"  # vitrine da Shopee (pedido dela em 22/12/2026), conta o clique do YouTube
 STATE = "data/comentarios_vistos.json"
 
 

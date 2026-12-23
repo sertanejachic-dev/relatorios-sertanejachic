@@ -16,8 +16,8 @@ TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
 PAGINA = "117982394610140"
 CONTA_ANUNCIOS = "act_1957845844984283"
 G = "https://graph.facebook.com/v21.0/"
-# Vitrine da Shopee (no Facebook nunca o TikTok Shop): produto sem link da Shopee e respostas gerais
-LINK = "https://collshp.com/sertanejachic?view=storefront"
+# Vitrine da Shopee do Facebook (no Facebook nunca o TikTok Shop): produto sem link da Shopee e respostas gerais
+LINK = "https://sertaneja-tiktok.sertanejachic.workers.dev/go/fb/shopee"  # conta o clique (Facebook > Shopee)
 ANUNCIOS = "data/facebook_anuncios.json"
 # Pedido dela (18/12/2026): a partir de 18/12, quem pede o link recebe o link do PRODUTO do post.
 LINK_PRODUTO_DESDE = datetime.datetime(2026, 12, 18, 3, 0, tzinfo=datetime.timezone.utc)  # 18/12 00h em Sao Paulo

@@ -1,15 +1,15 @@
 {
   "pergunta": [
-    "Oi! 💛 O link do produto está na vitrine, no link do nosso perfil: {VITRINE}",
-    "Olá! 😊 Você encontra esse produto na nossa vitrine, é só abrir o link do perfil: {VITRINE}",
-    "Oi, tudo bem? 💛 Deixamos o link na vitrine do nosso perfil: {VITRINE} Qualquer dúvida, pode perguntar por aqui!",
-    "Que bom o seu interesse! 🛒 O produto está na vitrine, no link do nosso perfil: {VITRINE}",
-    "Oi! Está tudo na nossa vitrine 😊 É só tocar no link do perfil: {VITRINE}",
+    "Oi! 💛 O produto está na nossa vitrine, neste link: {VITRINE}",
+    "Olá! 😊 Você encontra esse produto na nossa vitrine, é só abrir este link: {VITRINE}",
+    "Oi, tudo bem? 💛 Ele está na nossa vitrine: {VITRINE} Qualquer dúvida, pode perguntar por aqui!",
+    "Que bom o seu interesse! 🛒 O produto está na vitrine, aqui: {VITRINE}",
+    "Oi! Está tudo na nossa vitrine 😊 É só abrir este link: {VITRINE}",
     "Boa pergunta! 💛 Dá uma olhadinha na vitrine, o produto está por lá: {VITRINE}",
-    "Olá! 🛒 Os produtos dos vídeos ficam na vitrine do nosso perfil: {VITRINE}",
+    "Olá! 🛒 Os produtos dos vídeos ficam na nossa vitrine: {VITRINE}",
     "Oi, que bom que gostou! 😊 Procura na vitrine, o link está aqui: {VITRINE}",
     "Pode olhar na nossa vitrine 💛 Deixei o link aqui: {VITRINE} Se não achar, me chama!",
-    "Oi! Você acha pela vitrine do perfil 🛒 {VITRINE}",
+    "Oi! Você acha pela nossa vitrine 🛒 {VITRINE}",
     "Olá, tudo bem? 😊 A vitrine tem o item do vídeo, é só abrir: {VITRINE}",
     "Que bom te ver por aqui! 💛 O produto está na vitrine: {VITRINE}"
   ],

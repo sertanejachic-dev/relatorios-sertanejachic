@@ -47,6 +47,9 @@ BIO = [
 # contador None = o link curto pode apontar para qualquer endereço do contador; confere o destino final.
 BIO_SHOPEE = [("shopee", "Shopee Vídeo (vitrine da Shopee)", WORKER + "/shopee", WORKER + "/shopee"),
               ("pin-shopee", "Pinterest (vitrine da Shopee)", "https://tinyurl.com/sertanejachic-pin-shopee", None)]
+# Vitrine da Shopee usada pelos robos de comentarios (desde 22/12/2026) quando o produto nao tem link da Shopee
+BIO_SHOPEE += [("go-" + r + "-shopee", "Robô de comentários " + n + " (vitrine da Shopee)", WORKER + "/go/" + r + "/shopee",
+                WORKER + "/go/" + r + "/shopee") for r, n in (("ig", "Instagram"), ("yt", "YouTube"), ("fb", "Facebook"), ("th", "Threads"))]
 REDES = {"yt": "YouTube", "ig": "Instagram", "fb": "Facebook", "th": "Threads", "pin": "Pinterest",
          "tt": "TikTok", "zap": "WhatsApp", "sv": "Shopee Vídeo", "fba": "anúncio do Facebook", "iga": "anúncio do Instagram"}
 ENCURTADORES = ("vt.tiktok.com", "vm.tiktok.com", "s.shopee.com.br", "shope.ee", "collshp.com")

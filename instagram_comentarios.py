@@ -102,7 +102,7 @@ def main():
         json.dump(sorted(vistos), open("data/instagram_comentarios_vistos.json", "w"), ensure_ascii=False, indent=1)
         ids = {l["id"] for l in velhos}
         linhas = [l for l in linhas if l["id"] not in ids]
-    rodar({"nome": "instagram", "rede": "Instagram", "eu": "sertanejachic", "link": "https://tinyurl.com/sertanejachic-igc",
+    rodar({"nome": "instagram", "rede": "Instagram", "eu": "sertanejachic", "link": "https://sertaneja-tiktok.sertanejachic.workers.dev/go/ig/shopee",
            "linhas": linhas, "seen": "data/instagram_comentarios_vistos.json", "resp": "data/instagram_respondidos.json",
            "url_post": "https://www.instagram.com/sertanejachic/",
            "link_produto_desde": LINK_PRODUTO_DESDE, "link_do_post": LINK_DO_POST,

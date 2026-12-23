@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-23T04:41:08Z",
+ "gerado_em": "2026-12-23T05:38:43Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 2143,
-  "views_30d": 9978,
-  "curtidas_7d": 17,
-  "curtidas_30d": 17,
-  "respostas_7d": 7,
-  "respostas_30d": 7
+  "views_7d": 2278,
+  "views_30d": 10113,
+  "curtidas_7d": 22,
+  "curtidas_30d": 22,
+  "respostas_7d": 11,
+  "respostas_30d": 11
  },
  "serie": [
-  {
-   "data": "08/12",
-   "views": 332
-  },
   {
    "data": "09/12",
    "views": 78
@@ -69,41 +65,85 @@
   {
    "data": "21/12",
    "views": 440
+  },
+  {
+   "data": "22/12",
+   "views": 135
   }
  ],
  "ult7": {
-  "posts": 24,
-  "views": 1552,
+  "posts": 28,
+  "views": 1672,
   "curtidas": 1,
-  "respostas": 13,
+  "respostas": 17,
   "reposts": 0,
-  "engajamento": 1.0
+  "engajamento": 1.1
  },
  "ult30": {
-  "posts": 91,
-  "views": 8378,
+  "posts": 94,
+  "views": 8498,
   "curtidas": 85,
-  "respostas": 147,
+  "respostas": 151,
   "reposts": 0,
   "engajamento": 2.8
  },
  "texto30": {
-  "posts": 46,
-  "views": 7611,
+  "posts": 48,
+  "views": 7717,
   "curtidas": 59,
-  "respostas": 142,
+  "respostas": 144,
   "reposts": 0,
-  "engajamento": 2.7
+  "engajamento": 2.6
  },
  "video30": {
-  "posts": 45,
-  "views": 767,
+  "posts": 46,
+  "views": 781,
   "curtidas": 26,
-  "respostas": 5,
+  "respostas": 7,
   "reposts": 0,
-  "engajamento": 4.3
+  "engajamento": 4.5
  },
  "posts": [
+  {
+   "ts": "2026-12-22T17:03:52-03:00",
+   "data": "22/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link do tapete: Tapete peludo felpudo para quarto 2,00 x…",
+   "views": 12,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-22T12:47:03-03:00",
+   "data": "22/12",
+   "hora": "12:47",
+   "tipo": "Texto",
+   "texto": "Comenta EU se você já comprou um utensílio de cozinha que…",
+   "views": 39,
+   "curtidas": 0,
+   "respostas": 2
+  },
+  {
+   "ts": "2026-12-22T11:02:37-03:00",
+   "data": "22/12",
+   "hora": "11:02",
+   "tipo": "Vídeo",
+   "texto": "Link da peseira: Kit peseira de tricô com almofadas para…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 2
+  },
+  {
+   "ts": "2026-12-22T08:43:01-03:00",
+   "data": "22/12",
+   "hora": "08:43",
+   "tipo": "Texto",
+   "texto": "Ceia de Natal: você faz tudo em casa ou divide os pratos…",
+   "views": 65,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-21T17:03:46-03:00",
    "data": "21/12",
@@ -140,7 +180,7 @@
    "hora": "08:46",
    "tipo": "Texto",
    "texto": "Bom dia! Qual tarefa de casa você sempre deixa para depois?…",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "respostas": 0
   },
@@ -180,7 +220,7 @@
    "hora": "12:37",
    "tipo": "Texto",
    "texto": "Dica de Natal: guarde os enfeites e as luzes numa caixa só,…",
-   "views": 98,
+   "views": 99,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1003,16 +1043,6 @@
    "views": 0,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-22T18:18:09-03:00",
-   "data": "22/11",
-   "hora": "18:18",
-   "tipo": "Vídeo",
-   "texto": "Mais praticidade e organização para sua cozinha! Kit com 3…",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -1084,6 +1114,58 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-22T17:03:52-03:00",
+   "data": "22/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link do tapete: Tapete peludo felpudo para quarto 2,00 x…",
+   "views": 12,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhQ3fBZxskB"
+  },
+  {
+   "ts": "2026-12-22T12:47:03-03:00",
+   "data": "22/12",
+   "hora": "12:47",
+   "tipo": "Texto",
+   "texto": "Comenta EU se você já comprou um utensílio de cozinha que…",
+   "views": 39,
+   "curtidas": 0,
+   "respostas": 2,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhQaJKRjErg"
+  },
+  {
+   "ts": "2026-12-22T11:02:37-03:00",
+   "data": "22/12",
+   "hora": "11:02",
+   "tipo": "Vídeo",
+   "texto": "Link da peseira: Kit peseira de tricô com almofadas para…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 2,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhQOJEyuAq0"
+  },
+  {
+   "ts": "2026-12-22T08:43:01-03:00",
+   "data": "22/12",
+   "hora": "08:43",
+   "tipo": "Texto",
+   "texto": "Ceia de Natal: você faz tudo em casa ou divide os pratos…",
+   "views": 65,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhP-NNbDl4Z"
+  },
+  {
    "ts": "2026-12-21T17:03:46-03:00",
    "data": "21/12",
    "hora": "17:03",
@@ -1128,7 +1210,7 @@
    "hora": "08:46",
    "tipo": "Texto",
    "texto": "Bom dia! Qual tarefa de casa você sempre deixa para depois?…",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1180,64 +1262,12 @@
    "hora": "12:37",
    "tipo": "Texto",
    "texto": "Dica de Natal: guarde os enfeites e as luzes numa caixa só,…",
-   "views": 98,
+   "views": 99,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhLPZaiDkbd"
-  },
-  {
-   "ts": "2026-12-20T11:05:38-03:00",
-   "data": "20/12",
-   "hora": "11:05",
-   "tipo": "Vídeo",
-   "texto": "Link da cortina: Cortina blackout de tecido com ilhós…",
-   "views": 6,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhLE5e8T6oM"
-  },
-  {
-   "ts": "2026-12-20T08:31:05-03:00",
-   "data": "20/12",
-   "hora": "08:31",
-   "tipo": "Texto",
-   "texto": "Domingo é dia de descansar, e a mulher que empreende também…",
-   "views": 153,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhKzQBJDMP_"
-  },
-  {
-   "ts": "2026-12-19T19:47:48-03:00",
-   "data": "19/12",
-   "hora": "19:47",
-   "tipo": "Vídeo",
-   "texto": "Todos os achadinhos: Achadinhos para cozinha: 6 dicas 1.…",
-   "views": 15,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhJb3Kjh6b_"
-  },
-  {
-   "ts": "2026-12-19T18:29:33-03:00",
-   "data": "19/12",
-   "hora": "18:29",
-   "tipo": "Texto",
-   "texto": "Sábado à noite, casa arrumada e vitrine aberta: os produtos…",
-   "views": 87,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhJS9OTDEvk"
   }
  ]
 }

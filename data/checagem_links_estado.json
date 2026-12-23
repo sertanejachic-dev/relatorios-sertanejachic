@@ -1,12 +1,24 @@
 {
- "conferido_em": "2026-12-22T00:07:11+00:00",
- "total": 136,
+ "conferido_em": "2026-12-23T00:08:55+00:00",
+ "total": 191,
  "quebrados": 0,
  "links": {
   "bio:fb": {
    "situacao": "ok"
   },
   "bio:fbc": {
+   "situacao": "ok"
+  },
+  "bio:go-fb-shopee": {
+   "situacao": "ok"
+  },
+  "bio:go-ig-shopee": {
+   "situacao": "ok"
+  },
+  "bio:go-th-shopee": {
+   "situacao": "ok"
+  },
+  "bio:go-yt-shopee": {
    "situacao": "ok"
   },
   "bio:ig": {
@@ -48,7 +60,16 @@
   "p:abajur-retratil-shopee:fb": {
    "situacao": "ok"
   },
+  "p:abajur-retratil-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:abajur-retratil-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:abajur-retratil-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:abajur-retratil-shopee:yt": {
    "situacao": "ok"
   },
   "p:abajur-retratil:ig": {
@@ -66,7 +87,16 @@
   "p:capa-sofa-shopee:fb": {
    "situacao": "ok"
   },
+  "p:capa-sofa-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:capa-sofa-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:capa-sofa-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:capa-sofa-shopee:yt": {
    "situacao": "ok"
   },
   "p:capa-sofa:fb": {
@@ -87,7 +117,16 @@
   "p:colchao-shopee:fb": {
    "situacao": "ok"
   },
+  "p:colchao-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:colchao-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:colchao-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:colchao-shopee:yt": {
    "situacao": "ok"
   },
   "p:colchao:fb": {
@@ -108,7 +147,16 @@
   "p:copo-shopee:fb": {
    "situacao": "ok"
   },
+  "p:copo-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:copo-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:copo-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:copo-shopee:yt": {
    "situacao": "ok"
   },
   "p:copo:fb": {
@@ -132,7 +180,16 @@
   "p:cortina-shopee:fb": {
    "situacao": "ok"
   },
+  "p:cortina-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:cortina-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:cortina-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:cortina-shopee:yt": {
    "situacao": "ok"
   },
   "p:cortina:fb": {
@@ -153,7 +210,16 @@
   "p:escova-shopee:fb": {
    "situacao": "ok"
   },
+  "p:escova-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:escova-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:escova-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:escova-shopee:yt": {
    "situacao": "ok"
   },
   "p:escova:fb": {
@@ -174,7 +240,16 @@
   "p:escumadeira-shopee:fb": {
    "situacao": "ok"
   },
+  "p:escumadeira-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:escumadeira-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:escumadeira-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:escumadeira-shopee:yt": {
    "situacao": "ok"
   },
   "p:escumadeira:fb": {
@@ -195,7 +270,16 @@
   "p:fatiador-shopee:fb": {
    "situacao": "ok"
   },
+  "p:fatiador-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:fatiador-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:fatiador-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:fatiador-shopee:yt": {
    "situacao": "ok"
   },
   "p:fatiador:fb": {
@@ -216,7 +300,16 @@
   "p:filtro-shopee:fb": {
    "situacao": "ok"
   },
+  "p:filtro-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:filtro-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:filtro-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:filtro-shopee:yt": {
    "situacao": "ok"
   },
   "p:filtro:fb": {
@@ -237,7 +330,16 @@
   "p:kit-facas-churrasco-shopee:fb": {
    "situacao": "ok"
   },
+  "p:kit-facas-churrasco-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:kit-facas-churrasco-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:kit-facas-churrasco-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:kit-facas-churrasco-shopee:yt": {
    "situacao": "ok"
   },
   "p:kit-facas-churrasco:ig": {
@@ -255,7 +357,16 @@
   "p:lencol-shopee:fb": {
    "situacao": "ok"
   },
+  "p:lencol-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:lencol-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:lencol-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:lencol-shopee:yt": {
    "situacao": "ok"
   },
   "p:lencol:fb": {
@@ -276,7 +387,16 @@
   "p:liquidificador-shopee:fb": {
    "situacao": "ok"
   },
+  "p:liquidificador-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:liquidificador-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:liquidificador-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:liquidificador-shopee:yt": {
    "situacao": "ok"
   },
   "p:liquidificador:fb": {
@@ -312,7 +432,16 @@
   "p:pastilha-shopee:fb": {
    "situacao": "ok"
   },
+  "p:pastilha-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:pastilha-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:pastilha-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:pastilha-shopee:yt": {
    "situacao": "ok"
   },
   "p:pastilha:fb": {
@@ -333,7 +462,16 @@
   "p:percarbonato-shopee:fb": {
    "situacao": "ok"
   },
+  "p:percarbonato-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:percarbonato-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:percarbonato-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:percarbonato-shopee:yt": {
    "situacao": "ok"
   },
   "p:percarbonato:fb": {
@@ -354,7 +492,16 @@
   "p:peseira-shopee:fb": {
    "situacao": "ok"
   },
+  "p:peseira-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:peseira-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:peseira-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:peseira-shopee:yt": {
    "situacao": "ok"
   },
   "p:peseira:fb": {
@@ -375,7 +522,16 @@
   "p:planta-grande-shopee:fb": {
    "situacao": "ok"
   },
+  "p:planta-grande-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:planta-grande-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:planta-grande-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:planta-grande-shopee:yt": {
    "situacao": "ok"
   },
   "p:planta-grande:fb": {
@@ -396,7 +552,16 @@
   "p:tapete-peludo-shopee:fb": {
    "situacao": "ok"
   },
+  "p:tapete-peludo-shopee:ig": {
+   "situacao": "ok"
+  },
   "p:tapete-peludo-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:tapete-peludo-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:tapete-peludo-shopee:yt": {
    "situacao": "ok"
   },
   "p:tapete-peludo:ig": {

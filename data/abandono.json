@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T22:22:54.469441+00:00",
+ "gerado_em": "2026-12-23T22:51:38.195253+00:00",
  "instagram": [
   {
    "data": "18/11",
@@ -397,8 +397,8 @@
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Costela-de-adão artificial grande com vaso",
-   "views": 193,
-   "abandono": 60.9,
+   "views": 196,
+   "abandono": 60.5,
    "tempo": 4.9
   },
   {
@@ -413,17 +413,17 @@
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Tapete peludo felpudo para quarto 2,00 x",
-   "views": 8,
-   "abandono": 62.5,
-   "tempo": 3.4
+   "views": 23,
+   "abandono": 56.5,
+   "tempo": 4.9
   },
   {
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Kit peseira de tricô com almofadas para",
-   "views": 15,
-   "abandono": 73.3,
-   "tempo": 2.8
+   "views": 16,
+   "abandono": 75.0,
+   "tempo": 2.7
   }
  ],
  "tiktok": [
@@ -837,8 +837,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 70.6,
-  "ig_30d": 64.2,
+  "ig_7d": 70.2,
+  "ig_30d": 64.1,
   "tt_tempo_30d": 3.8
  }
 }

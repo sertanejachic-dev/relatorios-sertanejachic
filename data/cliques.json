@@ -1,28 +1,27 @@
 {
- "gerado_em": "2026-12-23T02:58:55.361Z",
+ "gerado_em": "2026-12-23T03:52:35.151Z",
  "d7": {
-  "total_cliques": 382,
+  "total_cliques": 340,
   "por_origem": {
-   "ig-bio": 34,
-   "ig-comentario": 91,
-   "pin": 12,
-   "threads": 89,
-   "tt-bio": 20,
-   "vitrine": 25,
-   "yt-comentario": 41,
    "fb-post": 48,
+   "ig-comentario": 86,
+   "pin": 10,
+   "threads": 76,
+   "yt-comentario": 38,
+   "ig-bio": 31,
    "pin-shopee": 3,
    "shopee-video": 1,
+   "tt-bio": 6,
    "tt-comentario": 12,
+   "vitrine": 23,
    "yt-descricao": 5,
    "ig": 1
   },
   "por_destino": {
-   "tiktok": 346,
-   "shopee": 36
+   "tiktok": 306,
+   "shopee": 34
   },
   "por_dia": {
-   "2026-12-16": 42,
    "2026-12-17": 26,
    "2026-12-18": 16,
    "2026-12-19": 114,

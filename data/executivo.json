@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-22T23:59:08.394895-03:00",
- "data": "22/12/2026",
- "hora": "23:59",
+ "gerado_em": "2026-12-23T06:44:06.651159-03:00",
+ "data": "23/12/2026",
+ "hora": "06:44",
  "kpis": {
   "seguidores": 2399,
-  "seguidores_semana": 10,
-  "views_semana": 3211,
+  "seguidores_semana": 13,
+  "views_semana": 1610,
   "videos_semana": 7,
-  "cliques_7d": 382,
-  "cliques_dia": 54.6,
+  "cliques_7d": 340,
+  "cliques_dia": 56.7,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -18,59 +18,59 @@
    "rede": "TikTok",
    "chave": "tiktok",
    "seguidores": 2087,
-   "semana": 2,
-   "views": 665,
-   "cliques": 32
+   "semana": 1,
+   "views": 602,
+   "cliques": 18
   },
   {
    "rede": "Instagram",
    "chave": "instagram",
    "seguidores": 231,
    "semana": 3,
-   "views": 380,
-   "cliques": 126
+   "views": 695,
+   "cliques": 118
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 40,
-   "semana": 0,
-   "views": 2166,
-   "cliques": 46
+   "semana": 8,
+   "views": 313,
+   "cliques": 43
   },
   {
    "rede": "Facebook",
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": 4022,
+   "views": null,
    "cliques": 48
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 19,
-   "semana": 5,
-   "views": 6201,
-   "cliques": 89
+   "semana": 1,
+   "views": 2278,
+   "cliques": 76
   },
   {
    "rede": "Pinterest",
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 661,
-   "cliques": 15
+   "views": 2285,
+   "cliques": 13
   },
   {
    "rede": "Loja Arno (Awin)",
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 7
+   "cliques": 0
   }
  ],
- "cliques_outros": 26,
+ "cliques_outros": 24,
  "vendas": {
   "pedidos": 23,
   "gmv": 877.5899999999999,
@@ -89,15 +89,15 @@
   },
   "awin": {
    "cliques_hoje": 0,
-   "cliques_7d": 9,
-   "cliques_30d": 81,
+   "cliques_7d": 2,
+   "cliques_30d": 75,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-22T23:59-03:00",
+   "atualizado": "2026-12-23T06:28-03:00",
    "arno": {
     "cliques_hoje": 0,
-    "cliques_7d": 7,
+    "cliques_7d": 0,
     "cliques_30d": 17,
     "vendas_30d": 0,
     "comissao_30d": 0
@@ -106,45 +106,49 @@
  },
  "top": [
   {
-   "nome": "Fatiador de legumes",
-   "data": "17/12",
-   "tiktok": 220,
-   "instagram": 120,
-   "youtube": 404,
+   "nome": "Capa de sofá",
+   "data": "20/12",
+   "tiktok": 176,
+   "instagram": 314,
+   "youtube": 5,
    "facebook": null,
-   "threads": 8,
+   "threads": 13,
    "pinterest": null,
-   "total": 752
+   "total": 508
   },
   {
-   "nome": "Copo térmico",
-   "data": "18/12",
-   "tiktok": 67,
-   "instagram": 19,
-   "youtube": 628,
+   "nome": "Achadinhos de cozinha (6)",
+   "data": "19/12",
+   "tiktok": 81,
+   "instagram": 48,
+   "youtube": 210,
    "facebook": null,
-   "threads": 7,
+   "threads": null,
    "pinterest": null,
-   "total": 721
+   "total": 339
   },
   {
-   "nome": "Jogo de lençol",
-   "data": "17/12",
-   "tiktok": 76,
-   "instagram": 14,
-   "youtube": 509,
+   "nome": "Costela-de-adão",
+   "data": "21/12",
+   "tiktok": 87,
+   "instagram": 193,
+   "youtube": 2,
    "facebook": null,
-   "threads": 5,
+   "threads": 6,
    "pinterest": null,
-   "total": 604
+   "total": 288
   }
  ],
  "resumo": {
-  "destaque": "YouTube: 40 inscritos; mais visto: Copo térmico 1200ml com alça e canudo, g (627 views).",
-  "atencao": "Pinterest ainda não atualiza sozinho; número do último relatório.",
-  "acao": "Hoje saem cortina blackout (10h e 11h) e capa de sofá (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
+  "destaque": "Capa de sofá lidera: 495 views somadas (314 no Instagram); tapete peludo é o pior, 26 views em 22/12.",
+  "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; envie planilha nova do TikTok Shop (última 01/12).",
+  "acao": "Hoje saem abajur (10h e 11h) e kit de facas (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "Sem agenda lida (Metricool)"
+  "23/12 10:00 abajur recarregável (YouTube)",
+  "23/12 11:00 abajur recarregável (Instagram, Facebook, Pinterest, Threads)",
+  "23/12 16:00 kit de facas para churrasco (YouTube)",
+  "23/12 17:00 kit de facas (Pinterest, Threads)",
+  "23/12 18:30 kit de facas (Instagram, Facebook)"
  ]
 }

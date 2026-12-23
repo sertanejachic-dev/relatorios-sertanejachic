@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-22T19:50:18.480920-03:00",
+ "gerado_em": "2026-12-22T22:20:28.916460-03:00",
  "data": "22/12/2026",
- "hora": "19:50",
+ "hora": "22:20",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 10,
-  "views_semana": 3207,
+  "views_semana": 3211,
   "videos_semana": 7,
-  "cliques_7d": 365,
-  "cliques_dia": 52.1,
+  "cliques_7d": 382,
+  "cliques_dia": 54.6,
   "pedidos": 23,
   "gmv": 877.5899999999999,
   "comissao": 57.69
@@ -27,8 +27,8 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 3,
-   "views": 376,
-   "cliques": 115
+   "views": 380,
+   "cliques": 126
   },
   {
    "rede": "YouTube",
@@ -36,7 +36,7 @@
    "seguidores": 40,
    "semana": 0,
    "views": 2166,
-   "cliques": 43
+   "cliques": 46
   },
   {
    "rede": "Facebook",
@@ -52,7 +52,7 @@
    "seguidores": 19,
    "semana": 5,
    "views": 6201,
-   "cliques": 86
+   "cliques": 89
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-22T19:50-03:00",
+   "atualizado": "2026-12-22T22:20-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 7,
@@ -109,12 +109,12 @@
    "nome": "Fatiador de legumes",
    "data": "17/12",
    "tiktok": 220,
-   "instagram": 118,
+   "instagram": 120,
    "youtube": 404,
    "facebook": null,
    "threads": 8,
    "pinterest": null,
-   "total": 750
+   "total": 752
   },
   {
    "nome": "Copo térmico",
@@ -131,12 +131,12 @@
    "nome": "Jogo de lençol",
    "data": "17/12",
    "tiktok": 76,
-   "instagram": 12,
+   "instagram": 14,
    "youtube": 509,
    "facebook": null,
    "threads": 5,
    "pinterest": null,
-   "total": 602
+   "total": 604
   }
  ],
  "resumo": {

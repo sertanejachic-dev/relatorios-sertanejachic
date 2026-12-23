@@ -1,16 +1,16 @@
 {
- "fonte": "API de afiliados da Shopee, lida em 23/12/2026 07:57",
+ "fonte": "API de afiliados da Shopee, lida em 23/12/2026 10:14",
  "periodo": "18/11 a 23/12/2026",
- "pedidos": 6,
- "gmv": 205.41,
- "comissao": 9.97,
+ "pedidos": 7,
+ "gmv": 258.33,
+ "comissao": 12.19,
  "comissao_concluida": 9.97,
- "comissao_pendente": 0.0,
+ "comissao_pendente": 2.22,
  "concluidos": 6,
- "pendentes": 0,
+ "pendentes": 1,
  "reembolsos": 0,
  "canais": {
-  "----": 6
+  "----": 7
  },
  "produtos": [
   {
@@ -18,6 +18,12 @@
    "pedidos": 1,
    "valor": 116.96,
    "comissao": 7.02
+  },
+  {
+   "nome": "1700ml Garrafa Térmica Inox 316 Grande Capacidade |  Anti-Va",
+   "pedidos": 1,
+   "valor": 52.92,
+   "comissao": 2.22
   },
   {
    "nome": "Super Gel 30 Ervas 250 Gr Mary Life",
@@ -36,12 +42,6 @@
    "pedidos": 1,
    "valor": 19.86,
    "comissao": 0.6
-  },
-  {
-   "nome": "Esponja Mágica Tira Manchas e Riscos Multiuso Melamina Branc",
-   "pedidos": 1,
-   "valor": 14.9,
-   "comissao": 0.45
   }
  ],
  "destaque": "Pote Decorativo Multiuso Com Tampa Em Cerâmica Design Rústic (R$ 116,96) rendeu R$ 7,02 de comissão"

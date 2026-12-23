@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-23T04:34:37.457009+00:00",
+ "gerado_em": "2026-12-23T05:32:57.164142+00:00",
  "instagram": [
-  {
-   "data": "17/11",
-   "iso": "2026-11-17",
-   "nome": "Pia sempre limpinha e seca! O rodinho de",
-   "views": 8,
-   "abandono": 57.1,
-   "tempo": 9.1
-  },
   {
    "data": "18/11",
    "iso": "2026-11-18",
@@ -341,16 +333,16 @@
    "data": "17/12",
    "iso": "2026-12-17",
    "nome": "Jogo de lençol 3 peças com elástico e",
-   "views": 12,
-   "abandono": 57.1,
-   "tempo": 4.7
+   "views": 14,
+   "abandono": 62.5,
+   "tempo": 4.5
   },
   {
    "data": "17/12",
    "iso": "2026-12-17",
    "nome": "Fatiador de legumes multifuncional Chorando",
-   "views": 118,
-   "abandono": 76.9,
+   "views": 120,
+   "abandono": 77.4,
    "tempo": 3.9
   },
   {
@@ -373,8 +365,8 @@
    "data": "19/12",
    "iso": "2026-12-19",
    "nome": "Achadinhos para casa: 6 soluções para",
-   "views": 113,
-   "abandono": 70.0,
+   "views": 114,
+   "abandono": 70.3,
    "tempo": 4.3
   },
   {
@@ -389,8 +381,8 @@
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Capa de sofá elástica de spandex com",
-   "views": 313,
-   "abandono": 72.7,
+   "views": 314,
+   "abandono": 72.8,
    "tempo": 5.6
   },
   {
@@ -405,17 +397,33 @@
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Costela-de-adão artificial grande com vaso",
-   "views": 192,
-   "abandono": 60.1,
-   "tempo": 5.0
+   "views": 193,
+   "abandono": 60.9,
+   "tempo": 4.9
   },
   {
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Painel ripado autocolante de MDF Parede sem",
-   "views": 50,
-   "abandono": 73.8,
-   "tempo": 5.6
+   "views": 51,
+   "abandono": 74.4,
+   "tempo": 5.5
+  },
+  {
+   "data": "22/12",
+   "iso": "2026-12-22",
+   "nome": "Tapete peludo felpudo para quarto 2,00 x",
+   "views": 8,
+   "abandono": 62.5,
+   "tempo": 3.4
+  },
+  {
+   "data": "22/12",
+   "iso": "2026-12-22",
+   "nome": "Kit peseira de tricô com almofadas para",
+   "views": 11,
+   "abandono": 72.7,
+   "tempo": 2.6
   }
  ],
  "tiktok": [
@@ -829,7 +837,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 70.2,
+  "ig_7d": 70.5,
   "ig_30d": 64.1,
   "tt_tempo_30d": 3.8
  }

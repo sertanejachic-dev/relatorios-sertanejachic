@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-23T10:14:37.902659-03:00",
+ "gerado_em": "2026-12-23T12:04:06.363288-03:00",
  "data": "23/12/2026",
- "hora": "10:14",
+ "hora": "12:04",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 13,
-  "views_semana": 1619,
+  "views_semana": 1666,
   "videos_semana": 7,
-  "cliques_7d": 347,
-  "cliques_dia": 49.6,
+  "cliques_7d": 359,
+  "cliques_dia": 51.3,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 1,
-   "views": 610,
+   "views": 657,
    "cliques": 18
   },
   {
@@ -28,7 +28,7 @@
    "seguidores": 231,
    "semana": 3,
    "views": 695,
-   "cliques": 118
+   "cliques": 124
   },
   {
    "rede": "YouTube",
@@ -44,7 +44,7 @@
    "seguidores": 19,
    "semana": null,
    "views": 5420,
-   "cliques": 48
+   "cliques": 52
   },
   {
    "rede": "Threads",
@@ -52,7 +52,7 @@
    "seguidores": 19,
    "semana": 1,
    "views": 2278,
-   "cliques": 76
+   "cliques": 78
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-23T10:14-03:00",
+   "atualizado": "2026-12-23T12:03-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -108,13 +108,13 @@
   {
    "nome": "Capa de sofá",
    "data": "20/12",
-   "tiktok": 176,
+   "tiktok": 178,
    "instagram": 314,
    "youtube": 5,
    "facebook": null,
    "threads": 13,
    "pinterest": null,
-   "total": 508
+   "total": 510
   },
   {
    "nome": "Achadinhos de cozinha (6)",
@@ -145,10 +145,10 @@
   "acao": "Hoje saem abajur (10h e 11h) e kit de facas (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "23/12 10:00 abajur recarregável (YouTube)",
-  "23/12 11:00 abajur recarregável (Instagram, Facebook, Pinterest, Threads)",
   "23/12 16:00 kit de facas para churrasco (YouTube)",
   "23/12 17:00 kit de facas (Pinterest, Threads)",
-  "23/12 18:30 kit de facas (Instagram, Facebook)"
+  "23/12 18:30 kit de facas (Instagram, Facebook)",
+  "24/12 10:00 mensagem de Natal (YouTube)",
+  "24/12 11:00 mensagem de Natal (Instagram, Facebook, Pinterest, Threads)"
  ]
 }

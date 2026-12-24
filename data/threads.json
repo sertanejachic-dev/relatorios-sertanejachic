@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T02:40:49Z",
+ "gerado_em": "2026-12-24T02:59:56Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
@@ -72,31 +72,31 @@
   }
  ],
  "ult7": {
-  "posts": 28,
-  "views": 1675,
+  "posts": 32,
+  "views": 2311,
   "curtidas": 1,
-  "respostas": 17,
+  "respostas": 21,
   "reposts": 0,
-  "engajamento": 1.1
+  "engajamento": 1.0
  },
  "ult30": {
-  "posts": 94,
-  "views": 8501,
+  "posts": 97,
+  "views": 9137,
   "curtidas": 85,
-  "respostas": 151,
+  "respostas": 155,
   "reposts": 0,
-  "engajamento": 2.8
+  "engajamento": 2.7
  },
  "texto30": {
-  "posts": 48,
-  "views": 7718,
+  "posts": 50,
+  "views": 8354,
   "curtidas": 59,
-  "respostas": 144,
+  "respostas": 148,
   "reposts": 0,
-  "engajamento": 2.6
+  "engajamento": 2.5
  },
  "video30": {
-  "posts": 46,
+  "posts": 47,
   "views": 783,
   "curtidas": 26,
   "respostas": 7,
@@ -104,6 +104,46 @@
   "engajamento": 4.5
  },
  "posts": [
+  {
+   "ts": "2026-12-23T17:03:55-03:00",
+   "data": "23/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link do kit de facas: Kit de facas para churrasco 8 peças…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-23T12:47:27-03:00",
+   "data": "23/12",
+   "hora": "12:47",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
+   "views": 413,
+   "curtidas": 0,
+   "respostas": 4
+  },
+  {
+   "ts": "2026-12-23T11:06:56-03:00",
+   "data": "23/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Link do abajur: Abajur recarregável retrátil para mesa de…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-23T08:42:54-03:00",
+   "data": "23/12",
+   "hora": "08:42",
+   "tipo": "Texto",
+   "texto": "Dica para a ceia: deixe a mesa posta na noite anterior, com…",
+   "views": 223,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-22T17:03:52-03:00",
    "data": "22/12",
@@ -1033,16 +1073,6 @@
    "views": 1,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-23T19:04:08-03:00",
-   "data": "23/11",
-   "hora": "19:04",
-   "tipo": "Vídeo",
-   "texto": "Ilumine sua decoração com essa linda cortina de LED!…",
-   "views": 0,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -1086,6 +1116,19 @@
    "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"
   },
   {
+   "ts": "2026-12-23T12:47:27-03:00",
+   "data": "23/12",
+   "hora": "12:47",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
+   "views": 413,
+   "curtidas": 0,
+   "respostas": 4,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhS---JDcxM"
+  },
+  {
    "ts": "2026-12-21T12:49:02-03:00",
    "data": "21/12",
    "hora": "12:49",
@@ -1097,22 +1140,61 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhN1kZfji4n"
-  },
-  {
-   "ts": "2026-12-08T17:04:19-03:00",
-   "data": "08/12",
-   "hora": "17:04",
-   "tipo": "Vídeo",
-   "texto": "Gancho verde para pendurar guirlanda de Natal na porta:…",
-   "views": 324,
-   "curtidas": 5,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 1,
-   "link": "https://www.threads.com/@sertanejachic/post/Dgs0aKyx8NZ"
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-23T17:03:55-03:00",
+   "data": "23/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link do kit de facas: Kit de facas para churrasco 8 peças…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhTcSLSPOJ7"
+  },
+  {
+   "ts": "2026-12-23T12:47:27-03:00",
+   "data": "23/12",
+   "hora": "12:47",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
+   "views": 413,
+   "curtidas": 0,
+   "respostas": 4,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhS---JDcxM"
+  },
+  {
+   "ts": "2026-12-23T11:06:56-03:00",
+   "data": "23/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Link do abajur: Abajur recarregável retrátil para mesa de…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhSzb1mqDZb"
+  },
+  {
+   "ts": "2026-12-23T08:42:54-03:00",
+   "data": "23/12",
+   "hora": "08:42",
+   "tipo": "Texto",
+   "texto": "Dica para a ceia: deixe a mesa posta na noite anterior, com…",
+   "views": 223,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhSi_PrjtAB"
+  },
   {
    "ts": "2026-12-22T17:03:52-03:00",
    "data": "22/12",
@@ -1216,58 +1298,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhNZ1MpDC74"
-  },
-  {
-   "ts": "2026-12-21T08:04:22-03:00",
-   "data": "21/12",
-   "hora": "08:04",
-   "tipo": "Vídeo",
-   "texto": "Todos os achadinhos: Achadinhos para casa: 6 soluções 1.…",
-   "views": 14,
-   "curtidas": 0,
-   "respostas": 3,
-   "reposts": 0,
-   "compart": 1,
-   "link": "https://www.threads.com/@sertanejachic/post/DhNU8tasF1R"
-  },
-  {
-   "ts": "2026-12-20T18:46:16-03:00",
-   "data": "20/12",
-   "hora": "18:46",
-   "tipo": "Texto",
-   "texto": "Semana de Natal chegando. Os achadinhos de casa e cozinha…",
-   "views": 5,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhL5p2TEQjd"
-  },
-  {
-   "ts": "2026-12-20T17:02:17-03:00",
-   "data": "20/12",
-   "hora": "17:02",
-   "tipo": "Vídeo",
-   "texto": "Link da capa: Capa de sofá elástica de spandex com…",
-   "views": 13,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhLttwfhVMv"
-  },
-  {
-   "ts": "2026-12-20T12:37:01-03:00",
-   "data": "20/12",
-   "hora": "12:37",
-   "tipo": "Texto",
-   "texto": "Dica de Natal: guarde os enfeites e as luzes numa caixa só,…",
-   "views": 99,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhLPZaiDkbd"
   }
  ]
 }

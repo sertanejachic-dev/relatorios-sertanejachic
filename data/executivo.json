@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-23T22:18:26.755316-03:00",
+ "gerado_em": "2026-12-23T22:38:55.634636-03:00",
  "data": "23/12/2026",
- "hora": "22:18",
+ "hora": "22:38",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 13,
-  "views_semana": 1724,
+  "views_semana": 1727,
   "videos_semana": 7,
   "cliques_7d": 368,
   "cliques_dia": 52.6,
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 40,
    "semana": 8,
-   "views": 316,
+   "views": 319,
    "cliques": 47
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-23T22:18-03:00",
+   "atualizado": "2026-12-23T22:38-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,

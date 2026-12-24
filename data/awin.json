@@ -1,12 +1,43 @@
 {
- "atualizado": "2026-12-24T19:54-03:00",
+ "atualizado": "2026-12-24T20:21-03:00",
  "status": "ok",
- "hoje": [],
+ "hoje": [
+  {
+   "anunciante": "Kabum BR",
+   "id": 17729,
+   "cliques": 11,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  },
+  {
+   "anunciante": "Stanley BR",
+   "id": 30599,
+   "cliques": 2,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  }
+ ],
  "ontem": [],
  "ultimos_7_dias": [
   {
    "anunciante": "Kabum BR",
    "id": 17729,
+   "cliques": 13,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  },
+  {
+   "anunciante": "Stanley BR",
+   "id": 30599,
    "cliques": 2,
    "vendas": 0,
    "valor_vendido": 0.0,
@@ -19,7 +50,7 @@
   {
    "anunciante": "Kabum BR",
    "id": 17729,
-   "cliques": 46,
+   "cliques": 57,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,
@@ -29,7 +60,7 @@
   {
    "anunciante": "Stanley BR",
    "id": 30599,
-   "cliques": 9,
+   "cliques": 11,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,

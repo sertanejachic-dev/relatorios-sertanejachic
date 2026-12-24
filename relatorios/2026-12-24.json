@@ -1,0 +1,271 @@
+{
+ "date": "24/12/2026",
+ "resumo": [
+  "Capa de sofá lidera: 506 views somadas (314 no Instagram); tapete peludo é o pior fechado, 73 views em 22/12.",
+  "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
+  "Hoje saem Natal (10h e 11h) e caixa térmica (16h a 18:30); mostre o resultado no 1º segundo e peça A, B ou C."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2087,
+   "d1": 0,
+   "d7": 1
+  },
+  "instagram": {
+   "now": 231,
+   "d1": 0,
+   "d7": 3
+  },
+  "youtube": {
+   "now": 40,
+   "d1": 0,
+   "d7": 4
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Capa de sofá",
+   "data": "20/12",
+   "tiktok": 187,
+   "instagram": 314,
+   "youtube": 5
+  },
+  {
+   "nome": "Painel ripado",
+   "data": "21/12",
+   "tiktok": 129,
+   "instagram": 51,
+   "youtube": 39
+  },
+  {
+   "nome": "Costela-de-adão",
+   "data": "21/12",
+   "tiktok": 93,
+   "instagram": 196,
+   "youtube": 3
+  },
+  {
+   "nome": "Kit peseira de tricô",
+   "data": "22/12",
+   "tiktok": 84,
+   "instagram": 17,
+   "youtube": 18
+  },
+  {
+   "nome": "Tapete peludo",
+   "data": "22/12",
+   "tiktok": 48,
+   "instagram": 23,
+   "youtube": 2
+  },
+  {
+   "nome": "Abajur recarregável",
+   "data": "23/12",
+   "tiktok": 18,
+   "instagram": 16,
+   "youtube": 6
+  },
+  {
+   "nome": "Kit de facas churrasco",
+   "data": "23/12",
+   "tiktok": 89,
+   "instagram": 22,
+   "youtube": 7
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "15/12",
+   "views": 1274
+  },
+  {
+   "d": "16/12",
+   "views": 670
+  },
+  {
+   "d": "17/12",
+   "views": 1034
+  },
+  {
+   "d": "18/12",
+   "views": 1070
+  },
+  {
+   "d": "19/12",
+   "views": 603
+  },
+  {
+   "d": "20/12",
+   "views": 164
+  },
+  {
+   "d": "21/12",
+   "views": 140
+  }
+ ],
+ "youtube_nota": "Lido 24/12 (Windsor sem force_refresh, cache vazio; Metricool ao vivo). YouTube por dia só até 21/12 (Google atrasa); inscritos d7 = ganhos − perdas, 15 a 21/12. TikTok de 23/12 zerado no Windsor, usei 22/12.",
+ "pinterest": {
+  "periodo": "15/12 a 21/12 (22 e 23/12 sem dado)",
+  "pins": 13,
+  "impressoes": 2625,
+  "saves": 4,
+  "cliques": 100,
+  "saida": 2,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 18,
+    "saves": 0,
+    "cliques": 3
+   },
+   {
+    "nome": "Liquidificador",
+    "data": "02/12",
+    "impressoes": 13,
+    "saves": 0,
+    "cliques": 4
+   },
+   {
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 7,
+    "saves": 0,
+    "cliques": 1
+   }
+  ],
+  "nota": "Metricool: 3 seguidores, 0 novos. Lista dos pins repetida de 19/12 (Metricool não traz dado por pin)."
+ },
+ "facebook": {
+  "periodo": "7 dias (17/12 a 23/12)",
+  "seguidores": {
+   "now": 19,
+   "d1": 0
+  },
+  "posts": 26,
+  "alcance": 5549,
+  "reacoes": 23,
+  "comentarios": 0,
+  "nota": "Metricool: 17 a 23/12, 23/12 parcial (página nova, pode atrasar 1 a 3 dias); alcance = visualizações da página, 20/12 veio 0 (atraso); comentários sem dado."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; capa de colchão lidera, hoje postamos Natal e caixa térmica.",
+ "agenda": [
+  "24/12 09:30 mensagem de Natal (Threads)",
+  "24/12 10:00 mensagem de Natal (YouTube)",
+  "24/12 11:00 mensagem de Natal (Instagram, Facebook, Pinterest, Threads)",
+  "24/12 16:00 caixa térmica 32 L (YouTube)",
+  "24/12 17:00 caixa térmica 32 L (Pinterest, Threads)",
+  "24/12 18:30 caixa térmica 32 L (Instagram, Facebook)",
+  "25/12 a 27/12: nada agendado no Metricool ainda"
+ ],
+ "influencers": [
+  {
+   "tema": "Achadinhos de cozinha",
+   "criador": "@coisaslegaisshop",
+   "views": "2,3 mi",
+   "gancho": "Hipótese (só pela descrição): utensílio de cozinha em uso logo no início, legenda só com hashtags de cozinha e achadinhos.",
+   "aplicar": "Nosso 15 s: utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+  },
+  {
+   "tema": "Máquina de lavar caseira no quintal",
+   "criador": "@servicobruto",
+   "views": "294,7 mil",
+   "gancho": "Hipótese (só pela descrição): a engenhoca já aparece pronta e funcionando, resultado antes da explicação.",
+   "aplicar": "15 s: mostrar a roupa limpa saindo da máquina no 1º segundo, texto de 4 a 6 palavras, pergunta A, B ou C no final.",
+   "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "Copiada do relatório de 23/12 (sem nova verificação em 24/12: shortsintel recusou o acesso e não há conector de tendências).",
+  "hashtags": [
+   {
+    "tag": "#gambiarra",
+    "views": "20,1 mi",
+    "cresc": "+10%"
+   },
+   {
+    "tag": "#cozinha",
+    "views": "29,7 mi",
+    "cresc": "+40%"
+   },
+   {
+    "tag": "#achadinhos",
+    "views": "24,5 mi",
+    "cresc": "+20%"
+   },
+   {
+    "tag": "#tempero",
+    "views": "23,6 mi",
+    "cresc": "+14%"
+   },
+   {
+    "tag": "#tomada",
+    "views": "27,5 mi",
+    "cresc": "+278%"
+   },
+   {
+    "tag": "#presente",
+    "views": "50,1 mi",
+    "cresc": "+18%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Achadinhos de cozinha",
+    "criador": "@coisaslegaisshop",
+    "views": "2,3 mi",
+    "porque": "Hipótese: legenda só com hashtags de cozinha e achadinhos; tema de utilidade ampla.",
+    "ideia": "Nosso: 15 s, utensílio em uso no 1º segundo, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@coisaslegaisshop/video/7556380072681213240"
+   },
+   {
+    "tema": "Máquina de lavar caseira",
+    "criador": "@servicobruto",
+    "views": "294,7 mil",
+    "porque": "Hipótese: resultado visível logo no início; tema de limpeza de roupa.",
+    "ideia": "Nosso: 15 s, roupa limpa primeiro, texto de 4 a 6 palavras e pergunta A, B ou C.",
+    "link": "https://www.tiktok.com/@servicobruto/video/7708414126418070785"
+   }
+  ],
+  "sugeridas": "#publi #natal #achadinhos #casaorganizada #decoracaodesala"
+ },
+ "destaque": "Capa de sofá lidera: 506 views somadas (314 no Instagram); tapete peludo é o pior fechado, 73 views em 22/12.",
+ "alerta": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
+ "acao": "Hoje saem Natal (10h e 11h) e caixa térmica (16h a 18:30); mostre o resultado no 1º segundo e peça A, B ou C."
+}

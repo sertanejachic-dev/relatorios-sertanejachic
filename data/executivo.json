@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-24T11:59:59.407135-03:00",
+ "gerado_em": "2026-12-24T13:59:03.705318-03:00",
  "data": "24/12/2026",
- "hora": "11:59",
+ "hora": "13:59",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 9,
-  "views_semana": 1369,
+  "views_semana": 1393,
   "videos_semana": 7,
   "cliques_7d": 349,
   "cliques_dia": 49.9,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 1,
-   "views": 650,
+   "views": 674,
    "cliques": 18
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-24T11:59-03:00",
+   "atualizado": "2026-12-24T13:58-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -108,24 +108,24 @@
   {
    "nome": "Capa de sofá",
    "data": "20/12",
-   "tiktok": 187,
+   "tiktok": 188,
    "instagram": 314,
    "youtube": 5,
    "facebook": null,
    "threads": 13,
    "pinterest": null,
-   "total": 519
+   "total": 520
   },
   {
    "nome": "Costela-de-adão",
    "data": "21/12",
-   "tiktok": 93,
+   "tiktok": 94,
    "instagram": 196,
    "youtube": 3,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 298
+   "total": 299
   },
   {
    "nome": "Painel ripado",

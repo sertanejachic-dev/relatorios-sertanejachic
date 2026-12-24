@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-24T00:00:23.569005-03:00",
- "data": "23/12/2026",
- "hora": "00:00",
+ "gerado_em": "2026-12-24T06:48:04.979284-03:00",
+ "data": "24/12/2026",
+ "hora": "06:48",
  "kpis": {
   "seguidores": 2399,
-  "seguidores_semana": 13,
-  "views_semana": 1727,
+  "seguidores_semana": 9,
+  "views_semana": 1367,
   "videos_semana": 7,
   "cliques_7d": 342,
   "cliques_dia": 57.0,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 1,
-   "views": 694,
+   "views": 648,
    "cliques": 18
   },
   {
@@ -27,15 +27,15 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 3,
-   "views": 714,
+   "views": 639,
    "cliques": 117
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 40,
-   "semana": 8,
-   "views": 319,
+   "semana": 4,
+   "views": 80,
    "cliques": 42
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": 5420,
+   "views": null,
    "cliques": 51
   },
   {
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 19,
    "semana": 1,
-   "views": 2908,
+   "views": 2440,
    "cliques": 73
   },
   {
@@ -59,7 +59,7 @@
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 2285,
+   "views": 2625,
    "cliques": 12
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-24T00:00-03:00",
+   "atualizado": "2026-12-24T06:29-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -117,35 +117,38 @@
    "total": 519
   },
   {
-   "nome": "Achadinhos de cozinha (6)",
-   "data": "19/12",
-   "tiktok": 81,
-   "instagram": 48,
-   "youtube": 210,
-   "facebook": null,
-   "threads": null,
-   "pinterest": null,
-   "total": 339
-  },
-  {
    "nome": "Costela-de-adão",
    "data": "21/12",
-   "tiktok": 91,
+   "tiktok": 93,
    "instagram": 196,
    "youtube": 3,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 296
+   "total": 298
+  },
+  {
+   "nome": "Painel ripado",
+   "data": "21/12",
+   "tiktok": 129,
+   "instagram": 51,
+   "youtube": 39,
+   "facebook": null,
+   "threads": 9,
+   "pinterest": null,
+   "total": 228
   }
  ],
  "resumo": {
-  "destaque": "Capa de sofá lidera: 495 views somadas (314 no Instagram); tapete peludo é o pior, 26 views em 22/12.",
-  "atencao": "2 lojas: 23 pedidos, R$ 877,59, comissão R$ 57,69; envie planilha nova do TikTok Shop (última 01/12).",
-  "acao": "Hoje saem abajur (10h e 11h) e kit de facas (16h a 18h30); mostre o resultado no 1º segundo e peça A, B ou C."
+  "destaque": "Capa de sofá lidera: 506 views somadas (314 no Instagram); tapete peludo é o pior fechado, 73 views em 22/12.",
+  "atencao": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
+  "acao": "Hoje saem Natal (10h e 11h) e caixa térmica (16h a 18:30); mostre o resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
+  "24/12 09:30 mensagem de Natal (Threads)",
   "24/12 10:00 mensagem de Natal (YouTube)",
-  "24/12 11:00 mensagem de Natal (Instagram, Facebook, Pinterest, Threads)"
+  "24/12 11:00 mensagem de Natal (Instagram, Facebook, Pinterest, Threads)",
+  "24/12 16:00 caixa térmica 32 L (YouTube)",
+  "24/12 17:00 caixa térmica 32 L (Pinterest, Threads)"
  ]
 }

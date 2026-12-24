@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-24T04:36:12.755141+00:00",
+ "gerado_em": "2026-12-24T05:34:33.548069+00:00",
  "instagram": [
-  {
-   "data": "18/11",
-   "iso": "2026-11-18",
-   "nome": "Deixe sua árvore de Natal ainda mais linda",
-   "views": 126,
-   "abandono": 64.0,
-   "tempo": 7.3
-  },
   {
    "data": "20/11",
    "iso": "2026-11-20",
@@ -349,17 +341,17 @@
    "data": "18/12",
    "iso": "2026-12-18",
    "nome": "Kit de facas Tefal com bloco de madeira",
-   "views": 26,
-   "abandono": 70.0,
-   "tempo": 3.0
+   "views": 29,
+   "abandono": 71.4,
+   "tempo": 3.4
   },
   {
    "data": "18/12",
    "iso": "2026-12-18",
    "nome": "Copo térmico 1200ml com alça e canudo Copo",
-   "views": 19,
-   "abandono": 46.2,
-   "tempo": 5.6
+   "views": 20,
+   "abandono": 50.0,
+   "tempo": 5.3
   },
   {
    "data": "19/12",
@@ -421,9 +413,25 @@
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Kit peseira de tricô com almofadas para",
+   "views": 17,
+   "abandono": 70.6,
+   "tempo": 2.9
+  },
+  {
+   "data": "23/12",
+   "iso": "2026-12-23",
+   "nome": "Kit de facas para churrasco 8 peças Vem com",
+   "views": 17,
+   "abandono": 81.8,
+   "tempo": 3.5
+  },
+  {
+   "data": "23/12",
+   "iso": "2026-12-23",
+   "nome": "Abajur recarregável retrátil para mesa de",
    "views": 16,
-   "abandono": 75.0,
-   "tempo": 2.7
+   "abandono": 60.0,
+   "tempo": 5.0
   }
  ],
  "tiktok": [
@@ -838,7 +846,7 @@
  ],
  "resumo": {
   "ig_7d": 70.2,
-  "ig_30d": 64.1,
+  "ig_30d": 64.2,
   "tt_tempo_30d": 3.8
  }
 }

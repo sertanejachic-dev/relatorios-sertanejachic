@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-23T16:00-03:00",
+ "atualizado": "2026-12-23T22:11-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 51,
- "fora_por_esgotado": 0,
+ "no_ar": 50,
+ "fora_por_esgotado": 1,
  "produtos": [
   {
    "id": "926",
@@ -1654,50 +1654,6 @@
     [
      "Comp. Cabo (cm)",
      "160cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1002",
-   "nome": "Ventilador Torre Arno Silence Force Plus Silencioso Bivolt Verde Petróleo TF03",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-torre-arno-silence-force-plus-silencioso-bivolt-verde-petroleo-tf031-830009917/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-torre-arno-silence-force-plus-silencioso-bivolt-verde-petroleo-tf031-830009917%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184875/3121040099179_01.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184876/3121040099179_02.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184877/3121040099179_03.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184878/3121040099179_04.jpg"
-   ],
-   "resumo": "O Ventilador de Torre Arno Silence Force Plus oferece ventilação potente com funcionamento silencioso de apenas 22 dB(A). Conta com difusor de aroma integrado para perfumar o ambiente, indicador de temperatura com modo automático, que ajusta a velocidade da ve",
-   "destaques": [
-    "Funcionamento silencioso com apenas 22 dB(A), ideal para ambientes que exigem mais tranquilidade, como quartos e salas.",
-    "Oscilação de 60° e 90°, que distribui melhor o ar pelo ambiente, garantindo ventilação mais eficiente.",
-    "Possui controle remoto, timer de até 12 horas e display digital, trazendo mais praticidade no dia a dia.",
-    "Acompanha capa protetora, ideal para armazenar o produto com mais cuidado e proteção."
-   ],
-   "caracteristicas": [
-    [
-     "Voltagem",
-     "Bivolt"
-    ],
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "48W"
-    ],
-    [
-     "Número de Velocidades",
-     "12"
     ]
    ],
    "disponivel": true

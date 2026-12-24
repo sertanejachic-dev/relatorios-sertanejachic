@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T02:59:43.866008+00:00",
+ "gerado_em": "2026-12-24T10:10:32.539228+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -22,24 +22,10 @@
   "youtube": {
    "now": 40,
    "d1": 0,
-   "d7": 8
+   "d7": 4
   }
  },
  "videos": [
-  {
-   "nome": "Achadinhos de cozinha (6)",
-   "data": "19/12",
-   "tiktok": 81,
-   "instagram": 48,
-   "youtube": 210
-  },
-  {
-   "nome": "Cortina blackout",
-   "data": "20/12",
-   "tiktok": 75,
-   "instagram": 66,
-   "youtube": 43
-  },
   {
    "nome": "Capa de sofá",
    "data": "20/12",
@@ -50,14 +36,14 @@
   {
    "nome": "Painel ripado",
    "data": "21/12",
-   "tiktok": 128,
+   "tiktok": 129,
    "instagram": 51,
    "youtube": 39
   },
   {
    "nome": "Costela-de-adão",
    "data": "21/12",
-   "tiktok": 91,
+   "tiktok": 93,
    "instagram": 196,
    "youtube": 3
   },
@@ -65,8 +51,8 @@
    "nome": "Kit peseira de tricô",
    "data": "22/12",
    "tiktok": 84,
-   "instagram": 16,
-   "youtube": 17
+   "instagram": 17,
+   "youtube": 18
   },
   {
    "nome": "Tapete peludo",
@@ -74,6 +60,20 @@
    "tiktok": 48,
    "instagram": 23,
    "youtube": 2
+  },
+  {
+   "nome": "Abajur recarregável",
+   "data": "23/12",
+   "tiktok": 20,
+   "instagram": 16,
+   "youtube": 6
+  },
+  {
+   "nome": "Kit de facas churrasco",
+   "data": "23/12",
+   "tiktok": 89,
+   "instagram": 22,
+   "youtube": 7
   }
  ]
 }

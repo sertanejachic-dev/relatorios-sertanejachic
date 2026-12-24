@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-24T09:56:28.234844-03:00",
+ "gerado_em": "2026-12-24T10:12:45.174686-03:00",
  "data": "24/12/2026",
- "hora": "09:56",
+ "hora": "10:12",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 9,
   "views_semana": 1369,
   "videos_semana": 7,
-  "cliques_7d": 342,
-  "cliques_dia": 57.0,
+  "cliques_7d": 347,
+  "cliques_dia": 49.6,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -36,7 +36,7 @@
    "seguidores": 40,
    "semana": 4,
    "views": 80,
-   "cliques": 42
+   "cliques": 44
   },
   {
    "rede": "Facebook",
@@ -70,7 +70,7 @@
    "cliques": 0
   }
  ],
- "cliques_outros": 29,
+ "cliques_outros": 32,
  "vendas": {
   "pedidos": 24,
   "gmv": 930.51,
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-24T09:56-03:00",
+   "atualizado": "2026-12-24T10:12-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -145,10 +145,10 @@
   "acao": "Hoje saem Natal (10h e 11h) e caixa térmica (16h a 18:30); mostre o resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "24/12 09:30 mensagem de Natal (Threads)",
   "24/12 10:00 mensagem de Natal (YouTube)",
   "24/12 11:00 mensagem de Natal (Instagram, Facebook, Pinterest, Threads)",
   "24/12 16:00 caixa térmica 32 L (YouTube)",
-  "24/12 17:00 caixa térmica 32 L (Pinterest, Threads)"
+  "24/12 17:00 caixa térmica 32 L (Pinterest, Threads)",
+  "24/12 18:30 caixa térmica 32 L (Instagram, Facebook)"
  ]
 }

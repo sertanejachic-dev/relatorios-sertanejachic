@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T15:36:24Z",
+ "gerado_em": "2026-12-24T16:35:17Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
@@ -73,25 +73,25 @@
  ],
  "ult7": {
   "posts": 27,
-  "views": 2233,
+  "views": 2328,
   "curtidas": 1,
-  "respostas": 19,
+  "respostas": 23,
   "reposts": 0,
-  "engajamento": 0.9
+  "engajamento": 1.1
  },
  "ult30": {
   "posts": 97,
-  "views": 9174,
+  "views": 9269,
   "curtidas": 85,
-  "respostas": 155,
+  "respostas": 159,
   "reposts": 0,
-  "engajamento": 2.6
+  "engajamento": 2.7
  },
  "texto30": {
   "posts": 50,
-  "views": 8391,
+  "views": 8486,
   "curtidas": 59,
-  "respostas": 148,
+  "respostas": 152,
   "reposts": 0,
   "engajamento": 2.5
  },
@@ -120,9 +120,9 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 448,
+   "views": 542,
    "curtidas": 0,
-   "respostas": 4
+   "respostas": 8
   },
   {
    "ts": "2026-12-23T11:06:56-03:00",
@@ -140,7 +140,7 @@
    "hora": "08:42",
    "tipo": "Texto",
    "texto": "Dica para a ceia: deixe a mesa posta na noite anterior, com…",
-   "views": 225,
+   "views": 226,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1121,9 +1121,9 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 448,
+   "views": 542,
    "curtidas": 0,
-   "respostas": 4,
+   "respostas": 8,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhS---JDcxM"
@@ -1162,9 +1162,9 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 448,
+   "views": 542,
    "curtidas": 0,
-   "respostas": 4,
+   "respostas": 8,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhS---JDcxM"
@@ -1188,7 +1188,7 @@
    "hora": "08:42",
    "tipo": "Texto",
    "texto": "Dica para a ceia: deixe a mesa posta na noite anterior, com…",
-   "views": 225,
+   "views": 226,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-25T04:43:20Z",
+ "gerado_em": "2026-12-25T05:42:30Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 1894,
-  "views_30d": 10808,
-  "curtidas_7d": 21,
-  "curtidas_30d": 21,
-  "respostas_7d": 13,
-  "respostas_30d": 13
+  "views_7d": 2882,
+  "views_30d": 11796,
+  "curtidas_7d": 23,
+  "curtidas_30d": 23,
+  "respostas_7d": 19,
+  "respostas_30d": 19
  },
  "serie": [
-  {
-   "data": "10/12",
-   "views": 35
-  },
   {
    "data": "11/12",
    "views": 552
@@ -69,41 +65,95 @@
   {
    "data": "23/12",
    "views": 696
+  },
+  {
+   "data": "24/12",
+   "views": 988
   }
  ],
  "ult7": {
-  "posts": 22,
-  "views": 1728,
+  "posts": 27,
+  "views": 2600,
   "curtidas": 0,
-  "respostas": 17,
+  "respostas": 19,
   "reposts": 0,
-  "engajamento": 1.0
+  "engajamento": 0.8
  },
  "ult30": {
-  "posts": 97,
-  "views": 9279,
+  "posts": 102,
+  "views": 10151,
   "curtidas": 85,
-  "respostas": 159,
-  "reposts": 0,
-  "engajamento": 2.7
- },
- "texto30": {
-  "posts": 50,
-  "views": 8496,
-  "curtidas": 59,
-  "respostas": 152,
+  "respostas": 161,
   "reposts": 0,
   "engajamento": 2.5
  },
- "video30": {
-  "posts": 47,
-  "views": 783,
-  "curtidas": 26,
-  "respostas": 7,
+ "texto30": {
+  "posts": 52,
+  "views": 9349,
+  "curtidas": 59,
+  "respostas": 152,
   "reposts": 0,
-  "engajamento": 4.5
+  "engajamento": 2.3
+ },
+ "video30": {
+  "posts": 50,
+  "views": 802,
+  "curtidas": 26,
+  "respostas": 9,
+  "reposts": 0,
+  "engajamento": 4.6
  },
  "posts": [
+  {
+   "ts": "2026-12-24T17:03:50-03:00",
+   "data": "24/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link da caixa: Caixa térmica 32 litros Cabem 45 latas de…",
+   "views": 16,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-24T12:47:57-03:00",
+   "data": "24/12",
+   "hora": "12:47",
+   "tipo": "Texto",
+   "texto": "Marca aqui quem vai passar a ceia com você.",
+   "views": 216,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-24T11:06:50-03:00",
+   "data": "24/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Link dos achadinhos: Feliz Natal! Da nossa casa pra sua:…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 2
+  },
+  {
+   "ts": "2026-12-24T09:32:25-03:00",
+   "data": "24/12",
+   "hora": "09:32",
+   "tipo": "Imagem",
+   "texto": "Hoje é véspera de Natal e a gente só quer dizer uma coisa:…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-24T08:45:38-03:00",
+   "data": "24/12",
+   "hora": "08:45",
+   "tipo": "Texto",
+   "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
+   "views": 634,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-23T17:03:55-03:00",
    "data": "23/12",
@@ -120,7 +170,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 552,
+   "views": 555,
    "curtidas": 0,
    "respostas": 8
   },
@@ -1103,6 +1153,19 @@
    "link": "https://www.threads.com/@sertanejachic/post/Dg0KyHPCHlG"
   },
   {
+   "ts": "2026-12-24T08:45:38-03:00",
+   "data": "24/12",
+   "hora": "08:45",
+   "tipo": "Texto",
+   "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
+   "views": 634,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhVIGt3jc-0"
+  },
+  {
    "ts": "2026-12-18T12:38:15-03:00",
    "data": "18/12",
    "hora": "12:38",
@@ -1121,28 +1184,80 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 552,
+   "views": 555,
    "curtidas": 0,
    "respostas": 8,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhS---JDcxM"
-  },
+  }
+ ],
+ "recentes": [
   {
-   "ts": "2026-12-21T12:49:02-03:00",
-   "data": "21/12",
-   "hora": "12:49",
-   "tipo": "Texto",
-   "texto": "Marca aqui uma amiga que sempre deixa a casa cheirosa…",
-   "views": 372,
+   "ts": "2026-12-24T17:03:50-03:00",
+   "data": "24/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link da caixa: Caixa térmica 32 litros Cabem 45 latas de…",
+   "views": 16,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhN1kZfji4n"
-  }
- ],
- "recentes": [
+   "link": "https://www.threads.com/@sertanejachic/post/DhWBEeBOKGT"
+  },
+  {
+   "ts": "2026-12-24T12:47:57-03:00",
+   "data": "24/12",
+   "hora": "12:47",
+   "tipo": "Texto",
+   "texto": "Marca aqui quem vai passar a ceia com você.",
+   "views": 216,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhVj1aOCF57"
+  },
+  {
+   "ts": "2026-12-24T11:06:50-03:00",
+   "data": "24/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Link dos achadinhos: Feliz Natal! Da nossa casa pra sua:…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 2,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhVYN1Fz-9y"
+  },
+  {
+   "ts": "2026-12-24T09:32:25-03:00",
+   "data": "24/12",
+   "hora": "09:32",
+   "tipo": "Imagem",
+   "texto": "Hoje é véspera de Natal e a gente só quer dizer uma coisa:…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhVNZkCFy6_"
+  },
+  {
+   "ts": "2026-12-24T08:45:38-03:00",
+   "data": "24/12",
+   "hora": "08:45",
+   "tipo": "Texto",
+   "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
+   "views": 634,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhVIGt3jc-0"
+  },
   {
    "ts": "2026-12-23T17:03:55-03:00",
    "data": "23/12",
@@ -1162,7 +1277,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 552,
+   "views": 555,
    "curtidas": 0,
    "respostas": 8,
    "reposts": 0,
@@ -1233,71 +1348,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhQOJEyuAq0"
-  },
-  {
-   "ts": "2026-12-22T08:43:01-03:00",
-   "data": "22/12",
-   "hora": "08:43",
-   "tipo": "Texto",
-   "texto": "Ceia de Natal: você faz tudo em casa ou divide os pratos…",
-   "views": 65,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhP-NNbDl4Z"
-  },
-  {
-   "ts": "2026-12-21T17:03:46-03:00",
-   "data": "21/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Link da planta: Costela-de-adão artificial grande com vaso…",
-   "views": 6,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhOSrdkhl7i"
-  },
-  {
-   "ts": "2026-12-21T12:49:02-03:00",
-   "data": "21/12",
-   "hora": "12:49",
-   "tipo": "Texto",
-   "texto": "Marca aqui uma amiga que sempre deixa a casa cheirosa…",
-   "views": 372,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhN1kZfji4n"
-  },
-  {
-   "ts": "2026-12-21T11:05:26-03:00",
-   "data": "21/12",
-   "hora": "11:05",
-   "tipo": "Vídeo",
-   "texto": "Link do painel: Painel ripado autocolante de MDF Parede sem…",
-   "views": 9,
-   "curtidas": 0,
-   "respostas": 2,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhNpq7PgErz"
-  },
-  {
-   "ts": "2026-12-21T08:46:35-03:00",
-   "data": "21/12",
-   "hora": "08:46",
-   "tipo": "Texto",
-   "texto": "Bom dia! Qual tarefa de casa você sempre deixa para depois?…",
-   "views": 22,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhNZ1MpDC74"
   }
  ]
 }

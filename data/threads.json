@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-25T11:29:04Z",
+ "gerado_em": "2026-12-25T12:22:06Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 2882,
-  "views_30d": 11796,
-  "curtidas_7d": 23,
-  "curtidas_30d": 23,
-  "respostas_7d": 19,
-  "respostas_30d": 19
+  "views_7d": 2887,
+  "views_30d": 11801,
+  "curtidas_7d": 234,
+  "curtidas_30d": 234,
+  "respostas_7d": 171,
+  "respostas_30d": 171
  },
  "serie": [
   {
@@ -68,12 +68,12 @@
   },
   {
    "data": "24/12",
-   "views": 988
+   "views": 993
   }
  ],
  "ult7": {
   "posts": 27,
-  "views": 2600,
+  "views": 2607,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 102,
-  "views": 10151,
+  "views": 10158,
   "curtidas": 85,
   "respostas": 161,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 52,
-  "views": 9349,
+  "views": 9356,
   "curtidas": 59,
   "respostas": 152,
   "reposts": 0,
@@ -120,7 +120,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui quem vai passar a ceia com você.",
-   "views": 216,
+   "views": 217,
    "curtidas": 0,
    "respostas": 0
   },
@@ -150,7 +150,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 634,
+   "views": 640,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1158,7 +1158,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 634,
+   "views": 640,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1212,7 +1212,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui quem vai passar a ceia com você.",
-   "views": 216,
+   "views": 217,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1251,7 +1251,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 634,
+   "views": 640,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

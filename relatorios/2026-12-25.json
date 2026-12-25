@@ -1,0 +1,268 @@
+{
+ "date": "25/12/2026",
+ "resumo": [
+  "Costela-de-adão lidera os últimos 7: 297 views (198 no Instagram); abajur é o mais fraco, 64 views.",
+  "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
+  "Hoje só há parafusadeira (9h e 10h); agende a tarde (16h e 18:30), resultado no 1º segundo e peça A, B ou C."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2087,
+   "d1": 0,
+   "d7": 1
+  },
+  "instagram": {
+   "now": 231,
+   "d1": 0,
+   "d7": 3
+  },
+  "youtube": {
+   "now": 41,
+   "d1": 0,
+   "d7": 3
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Costela-de-adão",
+   "data": "21/12",
+   "tiktok": 96,
+   "instagram": 198,
+   "youtube": 3
+  },
+  {
+   "nome": "Tapete peludo",
+   "data": "22/12",
+   "tiktok": 48,
+   "instagram": 25,
+   "youtube": 2
+  },
+  {
+   "nome": "Kit peseira de tricô",
+   "data": "22/12",
+   "tiktok": 84,
+   "instagram": 18,
+   "youtube": 19
+  },
+  {
+   "nome": "Kit de facas churrasco",
+   "data": "23/12",
+   "tiktok": 117,
+   "instagram": 35,
+   "youtube": 7
+  },
+  {
+   "nome": "Abajur recarregável",
+   "data": "23/12",
+   "tiktok": 37,
+   "instagram": 18,
+   "youtube": 9
+  },
+  {
+   "nome": "Mensagem de Natal",
+   "data": "24/12",
+   "tiktok": 0,
+   "instagram": 9,
+   "youtube": 70
+  },
+  {
+   "nome": "Caixa térmica 32 L",
+   "data": "24/12",
+   "tiktok": 0,
+   "instagram": 20,
+   "youtube": 6
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "16/12",
+   "views": 670
+  },
+  {
+   "d": "17/12",
+   "views": 1034
+  },
+  {
+   "d": "18/12",
+   "views": 1070
+  },
+  {
+   "d": "19/12",
+   "views": 608
+  },
+  {
+   "d": "20/12",
+   "views": 158
+  },
+  {
+   "d": "21/12",
+   "views": 140
+  },
+  {
+   "d": "22/12",
+   "views": 154
+  }
+ ],
+ "youtube_nota": "Lido 25/12 (Windsor sem force_refresh; Metricool ao vivo). YouTube por dia só até 22/12 (Google atrasa); inscritos d7 = ganhos − perdas, 16 a 22/12. TikTok de 24/12 só traz 1 post de link (76 views), Natal e caixa térmica ficaram sem views no TikTok.",
+ "pinterest": {
+  "periodo": "16/12 a 22/12 (23 e 24/12 sem dado)",
+  "pins": 12,
+  "impressoes": 3094,
+  "saves": 7,
+  "cliques": 107,
+  "saida": 2,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 18,
+    "saves": 0,
+    "cliques": 3
+   },
+   {
+    "nome": "Liquidificador",
+    "data": "02/12",
+    "impressoes": 13,
+    "saves": 0,
+    "cliques": 4
+   },
+   {
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 7,
+    "saves": 0,
+    "cliques": 1
+   }
+  ],
+  "nota": "Metricool: 3 seguidores, 0 novos. Lista dos pins repetida de 19/12 (Metricool não traz dado por pin)."
+ },
+ "facebook": {
+  "periodo": "7 dias (18/12 a 24/12)",
+  "seguidores": {
+   "now": 19,
+   "d1": 0
+  },
+  "posts": 27,
+  "alcance": 5415,
+  "reacoes": 24,
+  "comentarios": 0,
+  "nota": "Metricool: 18 a 24/12, 24/12 parcial (página nova, pode atrasar 1 a 3 dias); alcance = visualizações da página, 20/12 veio 0 (atraso); comentários sem dado."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; capa de colchão lidera, hoje postamos parafusadeira.",
+ "agenda": [
+  "25/12 09:00 parafusadeira 12V (YouTube)",
+  "25/12 10:00 parafusadeira 12V (Instagram, Facebook, Pinterest, Threads)",
+  "25/12 tarde (16h a 18:30): nada agendado",
+  "26/12 a 28/12: nada agendado no Metricool ainda"
+ ],
+ "influencers": [
+  {
+   "tema": "Dica de cozinha: abrir bisnaga de Catupiry",
+   "criador": "@ocontadordosrestaurantes",
+   "views": "2,8 mi",
+   "gancho": "Abre falando 'Corta no meio.' com texto na tela sobre a técnica; mostra o corte da embalagem logo de cara, sem apresentação.",
+   "aplicar": "Vídeo de 15 s: começar já com o gesto que resolve o problema (corte, encaixe, uso), texto de 4 a 6 palavras, pergunta A, B ou C no final.",
+   "link": "https://www.instagram.com/reel/DeUSPUKg-db/"
+  },
+  {
+   "tema": "Sofá novo para sala",
+   "criador": "@marcospitzer",
+   "views": "1,2 mi",
+   "gancho": "Hipótese (só pela descrição): sofá já aparece no primeiro quadro, com texto na tela dizendo onde achou e que a entrega é rápida.",
+   "aplicar": "15 s: sala já transformada no 1º segundo (nossa capa de sofá vestida), texto de 4 a 6 palavras sem preço, pergunta A, B ou C.",
+   "link": "https://www.instagram.com/reel/DesKQIRoZX6/"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "shortsintel.com/trending/hashtags (cópia de 24/12 17:52 UTC, lida em 25/12) e biblioteca de reels do Buzzfy (lida em 25/12). Nenhuma hashtag de casa ou Natal em alta; tags em inglês.",
+  "hashtags": [
+   {
+    "tag": "#tiktokmademebuyit",
+    "views": "114 mi",
+    "cresc": "+72%"
+   },
+   {
+    "tag": "#gadget",
+    "views": "30,5 mi",
+    "cresc": "-18%"
+   },
+   {
+    "tag": "#powertools",
+    "views": "15,5 mi",
+    "cresc": "+132%"
+   },
+   {
+    "tag": "#tiktokshopfinds",
+    "views": "13,1 mi",
+    "cresc": "+64%"
+   },
+   {
+    "tag": "#tools",
+    "views": "8,8 mi",
+    "cresc": "-24%"
+   },
+   {
+    "tag": "#tiktokshopholidayhaul",
+    "views": "2,4 mi",
+    "cresc": "-30%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Dica de cozinha",
+    "criador": "@ocontadordosrestaurantes",
+    "views": "2,8 mi",
+    "porque": "Resultado da técnica logo no início e pergunta que gera comentário.",
+    "ideia": "Nosso: 15 s, gesto que resolve no 1º segundo, texto curto e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DeUSPUKg-db/"
+   },
+   {
+    "tema": "Sofá novo para sala",
+    "criador": "@marcospitzer",
+    "views": "1,2 mi",
+    "porque": "Hipótese: ambiente pronto no primeiro quadro; tema de decoração de sala.",
+    "ideia": "Nosso: sala transformada primeiro, texto curto e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DesKQIRoZX6/"
+   }
+  ],
+  "sugeridas": "#publi #tiktokmademebuyit #tiktokshopfinds #achadinhosparacasa #ferramentas"
+ },
+ "destaque": "Costela-de-adão lidera os últimos 7: 297 views (198 no Instagram); abajur é o mais fraco, 64 views.",
+ "alerta": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
+ "acao": "Hoje só há parafusadeira (9h e 10h); agende a tarde (16h e 18:30), resultado no 1º segundo e peça A, B ou C."
+}

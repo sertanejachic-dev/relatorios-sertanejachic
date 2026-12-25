@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T04:38:20.517796+00:00",
+ "gerado_em": "2026-12-25T05:37:18.800499+00:00",
  "instagram": [
   {
    "data": "20/11",
@@ -365,8 +365,8 @@
    "data": "19/12",
    "iso": "2026-12-19",
    "nome": "Achadinhos para cozinha: 6 dicas e soluções",
-   "views": 48,
-   "abandono": 68.6,
+   "views": 50,
+   "abandono": 69.4,
    "tempo": 4.0
   },
   {
@@ -389,49 +389,65 @@
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Costela-de-adão artificial grande com vaso",
-   "views": 196,
-   "abandono": 60.5,
+   "views": 198,
+   "abandono": 60.9,
    "tempo": 4.9
   },
   {
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Painel ripado autocolante de MDF Parede sem",
-   "views": 51,
-   "abandono": 74.4,
-   "tempo": 5.5
+   "views": 52,
+   "abandono": 75.0,
+   "tempo": 5.4
   },
   {
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Tapete peludo felpudo para quarto 2,00 x",
-   "views": 24,
-   "abandono": 54.2,
-   "tempo": 5.2
+   "views": 25,
+   "abandono": 56.0,
+   "tempo": 5.0
   },
   {
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Kit peseira de tricô com almofadas para",
-   "views": 17,
-   "abandono": 70.6,
-   "tempo": 2.9
+   "views": 18,
+   "abandono": 72.2,
+   "tempo": 2.8
   },
   {
    "data": "23/12",
    "iso": "2026-12-23",
    "nome": "Kit de facas para churrasco 8 peças Vem com",
-   "views": 33,
-   "abandono": 76.0,
+   "views": 34,
+   "abandono": 76.9,
    "tempo": 3.0
   },
   {
    "data": "23/12",
    "iso": "2026-12-23",
    "nome": "Abajur recarregável retrátil para mesa de",
-   "views": 17,
-   "abandono": 63.6,
-   "tempo": 4.8
+   "views": 18,
+   "abandono": 66.7,
+   "tempo": 4.5
+  },
+  {
+   "data": "24/12",
+   "iso": "2026-12-24",
+   "nome": "Caixa térmica 32 litros Cabem 45 latas de",
+   "views": 19,
+   "abandono": 72.2,
+   "tempo": 3.6
+  },
+  {
+   "data": "24/12",
+   "iso": "2026-12-24",
+   "nome": "Feliz Natal: mensagem de Natal da Sertaneja",
+   "views": 9,
+   "abandono": 75.0,
+   "tempo": 3.6
   }
  ],
  "tiktok": [
@@ -853,8 +869,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 69.4,
-  "ig_30d": 64.2,
+  "ig_7d": 69.8,
+  "ig_30d": 64.3,
   "tt_tempo_30d": 3.8
  }
 }

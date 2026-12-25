@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T18:20:42.700999+00:00",
+ "gerado_em": "2026-12-25T18:57:33.227075+00:00",
  "instagram": [
   {
    "data": "20/11",
@@ -437,17 +437,17 @@
    "data": "24/12",
    "iso": "2026-12-24",
    "nome": "Caixa térmica 32 litros Cabem 45 latas de",
-   "views": 25,
-   "abandono": 70.8,
-   "tempo": 3.8
+   "views": 79,
+   "abandono": 46.7,
+   "tempo": 5.0
   },
   {
    "data": "24/12",
    "iso": "2026-12-24",
    "nome": "Feliz Natal: mensagem de Natal da Sertaneja",
-   "views": 9,
-   "abandono": 75.0,
-   "tempo": 3.6
+   "views": 10,
+   "abandono": 80.0,
+   "tempo": 2.7
   }
  ],
  "tiktok": [
@@ -869,8 +869,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 69.8,
-  "ig_30d": 64.3,
+  "ig_7d": 68.1,
+  "ig_30d": 64.1,
   "tt_tempo_30d": 3.8
  }
 }

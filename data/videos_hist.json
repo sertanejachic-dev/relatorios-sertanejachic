@@ -546,7 +546,7 @@
   "instagram": 18,
   "youtube": 11,
   "facebook": null,
-  "threads": 0,
+  "threads": 1,
   "pinterest": null
  },
  {
@@ -556,27 +556,27 @@
   "instagram": 35,
   "youtube": 7,
   "facebook": null,
-  "threads": 0,
+  "threads": 1,
   "pinterest": null
  },
  {
   "nome": "Mensagem de Natal",
   "data": "24/12",
   "tiktok": 76,
-  "instagram": 9,
+  "instagram": 10,
   "youtube": 74,
   "facebook": null,
-  "threads": 3,
+  "threads": 5,
   "pinterest": null
  },
  {
   "nome": "Caixa térmica 32 L",
   "data": "24/12",
   "tiktok": 76,
-  "instagram": 23,
+  "instagram": 79,
   "youtube": 14,
   "facebook": null,
-  "threads": 16,
+  "threads": 17,
   "pinterest": null
  }
 ]

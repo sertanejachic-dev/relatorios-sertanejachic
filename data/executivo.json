@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-25T06:44:41.068346-03:00",
+ "gerado_em": "2026-12-25T07:37:44.030259-03:00",
  "data": "25/12/2026",
- "hora": "06:44",
+ "hora": "07:37",
  "kpis": {
   "seguidores": 2400,
-  "seguidores_semana": 9,
-  "views_semana": 809,
+  "seguidores_semana": 8,
+  "views_semana": 977,
   "videos_semana": 7,
   "cliques_7d": 344,
   "cliques_dia": 49.1,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 1,
-   "views": 372,
+   "views": 535,
    "cliques": 18
   },
   {
@@ -27,15 +27,15 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 3,
-   "views": 321,
+   "views": 325,
    "cliques": 117
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 41,
-   "semana": 4,
-   "views": 116,
+   "semana": 3,
+   "views": 117,
    "cliques": 43
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": null,
+   "views": 5415,
    "cliques": 50
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-25T06:26-03:00",
+   "atualizado": "2026-12-25T07:37-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -108,35 +108,35 @@
   {
    "nome": "Costela-de-adão",
    "data": "21/12",
-   "tiktok": 94,
+   "tiktok": 97,
    "instagram": 197,
    "youtube": 3,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 300
+   "total": 303
   },
   {
    "nome": "Kit de facas churrasco",
    "data": "23/12",
-   "tiktok": 109,
-   "instagram": 34,
+   "tiktok": 117,
+   "instagram": 35,
    "youtube": 7,
    "facebook": null,
    "threads": 0,
    "pinterest": null,
-   "total": 150
+   "total": 159
   },
   {
-   "nome": "Kit peseira de tricô",
-   "data": "22/12",
-   "tiktok": 84,
-   "instagram": 18,
-   "youtube": 19,
+   "nome": "Mensagem de Natal",
+   "data": "24/12",
+   "tiktok": 76,
+   "instagram": 9,
+   "youtube": 71,
    "facebook": null,
-   "threads": 2,
+   "threads": 3,
    "pinterest": null,
-   "total": 123
+   "total": 159
   }
  ],
  "resumo": {

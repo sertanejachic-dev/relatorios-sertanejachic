@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T03:12:38.274824+00:00",
+ "gerado_em": "2026-12-25T10:37:03.991406+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -22,37 +22,16 @@
   "youtube": {
    "now": 41,
    "d1": 0,
-   "d7": 4
+   "d7": 3
   }
  },
  "videos": [
   {
-   "nome": "Capa de sofá",
-   "data": "20/12",
-   "tiktok": 189,
-   "instagram": 314,
-   "youtube": 5
-  },
-  {
-   "nome": "Painel ripado",
-   "data": "21/12",
-   "tiktok": 129,
-   "instagram": 52,
-   "youtube": 46
-  },
-  {
    "nome": "Costela-de-adão",
    "data": "21/12",
-   "tiktok": 94,
+   "tiktok": 97,
    "instagram": 197,
    "youtube": 3
-  },
-  {
-   "nome": "Kit peseira de tricô",
-   "data": "22/12",
-   "tiktok": 84,
-   "instagram": 18,
-   "youtube": 19
   },
   {
    "nome": "Tapete peludo",
@@ -62,6 +41,20 @@
    "youtube": 2
   },
   {
+   "nome": "Kit peseira de tricô",
+   "data": "22/12",
+   "tiktok": 84,
+   "instagram": 18,
+   "youtube": 19
+  },
+  {
+   "nome": "Kit de facas churrasco",
+   "data": "23/12",
+   "tiktok": 117,
+   "instagram": 35,
+   "youtube": 7
+  },
+  {
    "nome": "Abajur recarregável",
    "data": "23/12",
    "tiktok": 37,
@@ -69,11 +62,18 @@
    "youtube": 9
   },
   {
-   "nome": "Kit de facas churrasco",
-   "data": "23/12",
-   "tiktok": 109,
-   "instagram": 34,
-   "youtube": 7
+   "nome": "Mensagem de Natal",
+   "data": "24/12",
+   "tiktok": 76,
+   "instagram": 9,
+   "youtube": 71
+  },
+  {
+   "nome": "Caixa térmica 32 L",
+   "data": "24/12",
+   "tiktok": 76,
+   "instagram": 23,
+   "youtube": 6
   }
  ]
 }

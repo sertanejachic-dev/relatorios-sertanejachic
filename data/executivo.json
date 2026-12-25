@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-24T19:55:00.534101-03:00",
+ "gerado_em": "2026-12-24T21:27:50.065571-03:00",
  "data": "24/12/2026",
- "hora": "19:55",
+ "hora": "21:27",
  "kpis": {
-  "seguidores": 2399,
+  "seguidores": 2400,
   "seguidores_semana": 9,
-  "views_semana": 1412,
+  "views_semana": 1428,
   "videos_semana": 7,
-  "cliques_7d": 358,
-  "cliques_dia": 51.1,
+  "cliques_7d": 359,
+  "cliques_dia": 51.3,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 1,
-   "views": 674,
+   "views": 690,
    "cliques": 18
   },
   {
@@ -28,12 +28,12 @@
    "seguidores": 231,
    "semana": 3,
    "views": 649,
-   "cliques": 122
+   "cliques": 123
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
-   "seguidores": 40,
+   "seguidores": 41,
    "semana": 4,
    "views": 89,
    "cliques": 47
@@ -88,13 +88,13 @@
    "periodo": "19/11 a 24/12/2026"
   },
   "awin": {
-   "cliques_hoje": 0,
-   "cliques_7d": 2,
-   "cliques_30d": 72,
+   "cliques_hoje": 13,
+   "cliques_7d": 15,
+   "cliques_30d": 85,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-24T19:54-03:00",
+   "atualizado": "2026-12-24T21:27-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -108,13 +108,13 @@
   {
    "nome": "Capa de sofá",
    "data": "20/12",
-   "tiktok": 188,
+   "tiktok": 189,
    "instagram": 314,
    "youtube": 5,
    "facebook": null,
    "threads": 13,
    "pinterest": null,
-   "total": 520
+   "total": 521
   },
   {
    "nome": "Costela-de-adão",

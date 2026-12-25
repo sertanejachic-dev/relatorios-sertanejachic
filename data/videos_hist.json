@@ -558,5 +558,25 @@
   "facebook": null,
   "threads": 0,
   "pinterest": null
+ },
+ {
+  "nome": "Mensagem de Natal",
+  "data": "24/12",
+  "tiktok": 0,
+  "instagram": 9,
+  "youtube": 70,
+  "facebook": null,
+  "threads": 3,
+  "pinterest": null
+ },
+ {
+  "nome": "Caixa térmica 32 L",
+  "data": "24/12",
+  "tiktok": 0,
+  "instagram": 20,
+  "youtube": 6,
+  "facebook": null,
+  "threads": 16,
+  "pinterest": null
  }
 ]

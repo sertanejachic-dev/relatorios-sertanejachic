@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-25T00:13:03.344149-03:00",
- "data": "24/12/2026",
- "hora": "00:13",
+ "gerado_em": "2026-12-25T06:44:41.068346-03:00",
+ "data": "25/12/2026",
+ "hora": "06:44",
  "kpis": {
   "seguidores": 2400,
   "seguidores_semana": 9,
-  "views_semana": 1439,
+  "views_semana": 809,
   "videos_semana": 7,
-  "cliques_7d": 343,
-  "cliques_dia": 57.2,
+  "cliques_7d": 344,
+  "cliques_dia": 49.1,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 1,
-   "views": 690,
+   "views": 372,
    "cliques": 18
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 3,
-   "views": 658,
+   "views": 321,
    "cliques": 117
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 41,
    "semana": 4,
-   "views": 91,
+   "views": 116,
    "cliques": 43
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": 5549,
+   "views": null,
    "cliques": 50
   },
   {
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 19,
    "semana": 1,
-   "views": 1894,
+   "views": 2882,
    "cliques": 71
   },
   {
@@ -59,7 +59,7 @@
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 2625,
+   "views": 3094,
    "cliques": 12
   },
   {
@@ -70,7 +70,7 @@
    "cliques": 0
   }
  ],
- "cliques_outros": 32,
+ "cliques_outros": 33,
  "vendas": {
   "pedidos": 24,
   "gmv": 930.51,
@@ -88,13 +88,13 @@
    "periodo": "20/11 a 25/12/2026"
   },
   "awin": {
-   "cliques_hoje": 0,
-   "cliques_7d": 15,
-   "cliques_30d": 83,
+   "cliques_hoje": 1,
+   "cliques_7d": 16,
+   "cliques_30d": 84,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-25T00:12-03:00",
+   "atualizado": "2026-12-25T06:26-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -105,17 +105,6 @@
   }
  },
  "top": [
-  {
-   "nome": "Capa de sofá",
-   "data": "20/12",
-   "tiktok": 189,
-   "instagram": 314,
-   "youtube": 5,
-   "facebook": null,
-   "threads": 13,
-   "pinterest": null,
-   "total": 521
-  },
   {
    "nome": "Costela-de-adão",
    "data": "21/12",
@@ -128,23 +117,37 @@
    "total": 300
   },
   {
-   "nome": "Painel ripado",
-   "data": "21/12",
-   "tiktok": 129,
-   "instagram": 52,
-   "youtube": 46,
+   "nome": "Kit de facas churrasco",
+   "data": "23/12",
+   "tiktok": 109,
+   "instagram": 34,
+   "youtube": 7,
    "facebook": null,
-   "threads": 9,
+   "threads": 0,
    "pinterest": null,
-   "total": 236
+   "total": 150
+  },
+  {
+   "nome": "Kit peseira de tricô",
+   "data": "22/12",
+   "tiktok": 84,
+   "instagram": 18,
+   "youtube": 19,
+   "facebook": null,
+   "threads": 2,
+   "pinterest": null,
+   "total": 123
   }
  ],
  "resumo": {
-  "destaque": "Capa de sofá lidera: 506 views somadas (314 no Instagram); tapete peludo é o pior fechado, 73 views em 22/12.",
+  "destaque": "Costela-de-adão lidera os últimos 7: 297 views (198 no Instagram); abajur é o mais fraco, 64 views.",
   "atencao": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
-  "acao": "Hoje saem Natal (10h e 11h) e caixa térmica (16h a 18:30); mostre o resultado no 1º segundo e peça A, B ou C."
+  "acao": "Hoje só há parafusadeira (9h e 10h); agende a tarde (16h e 18:30), resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "25/12 a 27/12: nada agendado no Metricool ainda"
+  "25/12 09:00 parafusadeira 12V (YouTube)",
+  "25/12 10:00 parafusadeira 12V (Instagram, Facebook, Pinterest, Threads)",
+  "25/12 tarde (16h a 18:30): nada agendado",
+  "26/12 a 28/12: nada agendado no Metricool ainda"
  ]
 }

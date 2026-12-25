@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-25T17:28:13Z",
+ "gerado_em": "2026-12-25T18:30:27Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 2887,
-  "views_30d": 11801,
+  "views_7d": 2888,
+  "views_30d": 11802,
   "curtidas_7d": 234,
   "curtidas_30d": 234,
   "respostas_7d": 171,
@@ -68,12 +68,12 @@
   },
   {
    "data": "24/12",
-   "views": 993
+   "views": 994
   }
  ],
  "ult7": {
   "posts": 27,
-  "views": 2607,
+  "views": 2616,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
@@ -81,15 +81,15 @@
  },
  "ult30": {
   "posts": 102,
-  "views": 10158,
+  "views": 10167,
   "curtidas": 85,
   "respostas": 161,
   "reposts": 0,
-  "engajamento": 2.5
+  "engajamento": 2.4
  },
  "texto30": {
   "posts": 52,
-  "views": 9356,
+  "views": 9360,
   "curtidas": 59,
   "respostas": 152,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 50,
-  "views": 802,
+  "views": 807,
   "curtidas": 26,
   "respostas": 9,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link da caixa: Caixa térmica 32 litros Cabem 45 latas de…",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +120,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui quem vai passar a ceia com você.",
-   "views": 217,
+   "views": 218,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +130,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link dos achadinhos: Feliz Natal! Da nossa casa pra sua:…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 2
   },
@@ -140,7 +140,7 @@
    "hora": "09:32",
    "tipo": "Imagem",
    "texto": "Hoje é véspera de Natal e a gente só quer dizer uma coisa:…",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "respostas": 0
   },
@@ -150,7 +150,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 640,
+   "views": 641,
    "curtidas": 0,
    "respostas": 0
   },
@@ -160,7 +160,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do kit de facas: Kit de facas para churrasco 8 peças…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 0
   },
@@ -170,7 +170,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 555,
+   "views": 557,
    "curtidas": 0,
    "respostas": 8
   },
@@ -180,7 +180,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do abajur: Abajur recarregável retrátil para mesa de…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1158,7 +1158,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 640,
+   "views": 641,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1184,7 +1184,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 555,
+   "views": 557,
    "curtidas": 0,
    "respostas": 8,
    "reposts": 0,
@@ -1199,7 +1199,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link da caixa: Caixa térmica 32 litros Cabem 45 latas de…",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1212,7 +1212,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui quem vai passar a ceia com você.",
-   "views": 217,
+   "views": 218,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1225,7 +1225,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link dos achadinhos: Feliz Natal! Da nossa casa pra sua:…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 2,
    "reposts": 0,
@@ -1238,7 +1238,7 @@
    "hora": "09:32",
    "tipo": "Imagem",
    "texto": "Hoje é véspera de Natal e a gente só quer dizer uma coisa:…",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1251,7 +1251,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 640,
+   "views": 641,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1264,7 +1264,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do kit de facas: Kit de facas para churrasco 8 peças…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1277,7 +1277,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 555,
+   "views": 557,
    "curtidas": 0,
    "respostas": 8,
    "reposts": 0,
@@ -1290,7 +1290,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do abajur: Abajur recarregável retrátil para mesa de…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

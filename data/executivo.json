@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-24T21:27:50.065571-03:00",
+ "gerado_em": "2026-12-24T22:19:05.852662-03:00",
  "data": "24/12/2026",
- "hora": "21:27",
+ "hora": "22:19",
  "kpis": {
   "seguidores": 2400,
   "seguidores_semana": 9,
-  "views_semana": 1428,
+  "views_semana": 1437,
   "videos_semana": 7,
   "cliques_7d": 359,
   "cliques_dia": 51.3,
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 3,
-   "views": 649,
+   "views": 658,
    "cliques": 123
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-24T21:27-03:00",
+   "atualizado": "2026-12-24T22:18-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -120,23 +120,23 @@
    "nome": "Costela-de-adão",
    "data": "21/12",
    "tiktok": 94,
-   "instagram": 196,
+   "instagram": 197,
    "youtube": 3,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 299
+   "total": 300
   },
   {
    "nome": "Painel ripado",
    "data": "21/12",
    "tiktok": 129,
-   "instagram": 51,
+   "instagram": 52,
    "youtube": 44,
    "facebook": null,
    "threads": 9,
    "pinterest": null,
-   "total": 233
+   "total": 234
   }
  ],
  "resumo": {

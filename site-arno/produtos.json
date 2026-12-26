@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-26T04:05-03:00",
+ "atualizado": "2026-12-26T09:56-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 49,
- "fora_por_esgotado": 2,
+ "no_ar": 48,
+ "fora_por_esgotado": 3,
  "produtos": [
   {
    "id": "926",
@@ -541,44 +541,6 @@
     [
      "Revestimento Externo",
      "Antiaderente"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "988",
-   "nome": "Descalcificante para a cafeteira Krups Coffee Crush",
-   "marca": "Krups",
-   "categoria": "Cozinha",
-   "url": "https://www.arno.com.br/descalcificante-para-a-cafeteira-krups-coffee-crush-8000033616/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fdescalcificante-para-a-cafeteira-krups-coffee-crush-8000033616%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184418/10942206781_01.jpg"
-   ],
-   "resumo": "O Descalcificante Krups remove o acúmulo de calcário e resíduos minerais do circuito interno da Coffee Crush, ajudando a manter o desempenho, a qualidade do café e a vida útil da máquina. Modo de uso: 1- Dissolva o descalcificante em 1 litro de água fresca. 2-",
-   "destaques": [
-    "Descalcificante original Krups."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Largura (cm)",
-     "4,40"
-    ],
-    [
-     "Altura (cm)",
-     "13,30"
-    ],
-    [
-     "Profundidade (cm)",
-     "7,60"
-    ],
-    [
-     "Peso (kg)",
-     "0,11"
     ]
    ],
    "disponivel": true

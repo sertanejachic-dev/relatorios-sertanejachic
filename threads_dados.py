@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Dados do Threads (Windsor.ai, REST) para o relatorio diario e os apps. Grava data/threads.json e data/threads_hist.json (seguidores por dia)."""
+"""Dados do Threads (API do Threads ou Metricool pelo fontes.py; Windsor so de reserva) para o relatorio diario e os apps. Grava data/threads.json e data/threads_hist.json (seguidores por dia)."""
 import datetime, json, os, re, urllib.parse
 from comentarios import http
 from auto_comentarios import carregar, salvar
+import fontes
 
 KEY = os.environ.get("WINDSOR_API_KEY", "")
 FZ = datetime.timezone(datetime.timedelta(hours=-3))
 
 
 def pull(fields, dias=30):
-    q = urllib.parse.urlencode({"api_key": KEY, "date_preset": f"last_{dias}d", "fields": ",".join(fields)})
-    return http("https://connectors.windsor.ai/threads?" + q).get("data", [])
+    return fontes.ler("threads", fields, dias)
 
 
 def curto(t, n=60):

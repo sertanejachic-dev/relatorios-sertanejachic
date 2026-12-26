@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Leitura 'ao vivo' para o botão Atualizar dos apps.
-Lê TikTok e Instagram no Windsor (seguidores e views por vídeo) e grava data/ao_vivo.json.
+Lê TikTok e Instagram (seguidores e views por vídeo) pelas fontes grátis do fontes.py (Windsor só de reserva) e grava data/ao_vivo.json.
 NÃO mexe em relatorios/*.json (por isso nada vai ao Telegram). O app mistura este arquivo com o último relatório."""
 import os, json, glob, re, datetime, unicodedata, urllib.request, urllib.parse
 WK = os.environ.get("WINDSOR_API_KEY", "")
@@ -9,10 +9,9 @@ agora = datetime.datetime.now(datetime.timezone.utc)
 hoje = datetime.datetime.now(fz).date()
 out = {"gerado_em": agora.isoformat(), "fontes": [], "erros": []}
 
+import fontes
 def windsor(conector, campos, dias=30):
-    q = urllib.parse.urlencode({"api_key": WK, "date_preset": f"last_{dias}d", "fields": ",".join(campos)})
-    with urllib.request.urlopen(f"https://connectors.windsor.ai/{conector}?" + q, timeout=90) as r:
-        return json.load(r).get("data", [])
+    return fontes.ler(conector, campos, dias)
 
 def norm(t):
     t = unicodedata.normalize("NFD", str(t or "").lower())
@@ -31,19 +30,21 @@ def varia(rede, now):
             "d1": now - a(1) if a(1) is not None else ant.get("d1", 0),
             "d7": now - a(7) if a(7) is not None else ant.get("d7", 0)}
 
-if not WK:
-    out["erros"].append("Sem chave do Windsor")
-else:
+if True:
     seg = {}
+    # cada rede separada: se o TikTok falhar, o Instagram continua (e o contrário)
     try:
         r = [x for x in windsor("tiktok_organic", ["date", "total_followers_count"], 5) if x.get("total_followers_count")]
         if r:
             seg["tiktok"] = varia("tiktok", int(r[-1]["total_followers_count"])); out["fontes"].append("TikTok")
+    except Exception as e:
+        out["erros"].append("Seguidores TikTok: " + type(e).__name__)
+    try:
         r = [x for x in windsor("instagram", ["date", "followers_count"], 5) if x.get("followers_count")]
         if r:
             seg["instagram"] = varia("instagram", int(r[-1]["followers_count"])); out["fontes"].append("Instagram")
     except Exception as e:
-        out["erros"].append("Seguidores: " + type(e).__name__)
+        out["erros"].append("Seguidores Instagram: " + type(e).__name__)
     out["followers"] = seg
     try:
         def itens(linhas, campo, leg):
@@ -57,7 +58,10 @@ else:
             if pont[0][0] > 0 and (len(pont) == 1 or pont[0][0] > pont[1][0]): return pont[0][1]["v"]
             if len(dia) == 1: return dia[0]["v"]
             return None
-        tt = itens(windsor("tiktok_organic", ["date", "video_id", "video_caption", "video_views_count"]), "video_views_count", "video_caption")
+        try:
+            tt = itens(windsor("tiktok_organic", ["date", "video_id", "video_caption", "video_views_count"]), "video_views_count", "video_caption")
+        except Exception as e:
+            tt = []; out["erros"].append("Vídeos TikTok: " + type(e).__name__)
         ig = itens(windsor("instagram", ["date", "media_id", "media_caption", "media_views"]), "media_views", "media_caption")
         vids = []
         for v in base.get("videos", []):
@@ -69,7 +73,7 @@ else:
         out["videos"] = vids; out["fontes"].append("views dos vídeos")
     except Exception as e:
         out["erros"].append("Vídeos: " + type(e).__name__)
-# ---- YouTube (13/12/2026): inscritos pela API do Google e views por vídeo pelo Windsor ----
+# ---- YouTube (13/12/2026): inscritos e views por vídeo pela API do Google (26/12: sem Windsor) ----
 YK = os.environ.get("YOUTUBE_API_KEY", "")
 if YK:
     try:
@@ -86,7 +90,7 @@ if YK:
         out["fontes"].append("YouTube inscritos")
     except Exception as e:
         out["erros"].append("YouTube inscritos: " + type(e).__name__)
-if WK:
+if True:
     try:
         linhas = windsor("youtube", ["video_title", "published_at", "video_view_count"])
         yv = []

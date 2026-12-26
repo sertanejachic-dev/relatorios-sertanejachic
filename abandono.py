@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Taxas de abandono/retencao por video (Windsor.ai, API REST). Grava data/abandono.json.
+"""Taxas de abandono/retencao por video (fontes gratis: Meta e Metricool; Windsor so de reserva, ver fontes.py). Grava data/abandono.json.
 Instagram: media_reel_skip_rate = % das views que sairam nos 3 primeiros segundos.
 TikTok: so tempo medio assistido (a taxa de 'assistiu ate o fim' vem arredondada em 0,1 e nao serve; nao ha abandono nos 3 s)."""
 import datetime, json, os, re, urllib.parse
 from comentarios import http
+import fontes
 
 KEY = os.environ.get("WINDSOR_API_KEY", "")
 SAIDA = "data/abandono.json"
 
 
 def pull(conn, fields, dias=35):
-    q = urllib.parse.urlencode({"api_key": KEY, "date_preset": f"last_{dias}d", "fields": ",".join(fields)})
-    return http(f"https://connectors.windsor.ai/{conn}?" + q).get("data", [])
+    return fontes.ler(conn, fields, dias)
 
 
 def curto(t, n=44):
@@ -60,6 +60,4 @@ def main():
 
 
 if __name__ == "__main__":
-    if not KEY:
-        raise SystemExit("falta WINDSOR_API_KEY")
     main()

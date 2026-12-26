@@ -58,12 +58,11 @@ except Exception as e:
     print("ERRO YouTube:", type(e).__name__, det.replace(KEY, "***") if KEY else det)
     notas.append(f"YouTube não atualizado ({type(e).__name__}).")
 
-# ---- Windsor: TikTok e Instagram (seguidores e views por vídeo) ----
+# ---- TikTok e Instagram (seguidores e views por vídeo): fontes grátis pelo fontes.py, Windsor só de reserva ----
 WK = os.environ.get("WINDSOR_API_KEY", "")
+import fontes
 def windsor(conector, campos, dias=30):
-    q = urllib.parse.urlencode({"api_key": WK, "date_preset": f"last_{dias}d", "fields": ",".join(campos)})
-    with urllib.request.urlopen(f"https://connectors.windsor.ai/{conector}?" + q, timeout=60) as r:
-        return json.load(r).get("data", [])
+    return fontes.ler(conector, campos, dias)
 
 sp = "data/seguidores_hist.json"
 sh = json.load(open(sp)) if os.path.exists(sp) else {}
@@ -73,9 +72,12 @@ def varia(rede, now):
     return {"now": now, "d1": now - a(1) if a(1) is not None else d["followers"].get(rede, {}).get("d1", 0),
             "d7": now - a(7) if a(7) is not None else d["followers"].get(rede, {}).get("d7", 0)}
 atualizou = []
-if WK:
+if True:
     try:
-        r = [x for x in windsor("tiktok_organic", ["date", "total_followers_count"], 5) if x.get("total_followers_count")]
+        try:
+            r = [x for x in windsor("tiktok_organic", ["date", "total_followers_count"], 5) if x.get("total_followers_count")]
+        except Exception as e:
+            r = []; notas.append(f"Seguidores do TikTok não atualizados ({type(e).__name__}).")
         if r:
             d["followers"]["tiktok"] = varia("tiktok", int(r[-1]["total_followers_count"])); atualizou.append("TikTok")
         r = [x for x in windsor("instagram", ["date", "followers_count"], 5) if x.get("followers_count")]
@@ -98,7 +100,10 @@ if WK:
             if pont[0][0] > 0 and (len(pont) == 1 or pont[0][0] > pont[1][0]): return pont[0][1]["v"]
             if len(dia) == 1: return dia[0]["v"]
             return None
-        tt = itens(windsor("tiktok_organic", ["date", "video_id", "video_caption", "video_views_count"]), "video_views_count", "video_caption")
+        try:
+            tt = itens(windsor("tiktok_organic", ["date", "video_id", "video_caption", "video_views_count"]), "video_views_count", "video_caption")
+        except Exception as e:
+            tt = []; notas.append(f"TikTok não atualizado ({type(e).__name__}).")
         ig = itens(windsor("instagram", ["date", "media_id", "media_caption", "media_views"]), "media_views", "media_caption")
         for v in d.get("videos", []):
             r1, r2 = casa(v, tt), casa(v, ig)
@@ -106,7 +111,7 @@ if WK:
             if r2 is not None: v["instagram"] = r2
         atualizou.append("views dos vídeos")
     except Exception as e:
-        print("ERRO Windsor:", type(e).__name__, str(e)[:200].replace(WK, "***"))
+        print("ERRO TikTok/Instagram:", type(e).__name__, str(e)[:200].replace(WK, "***") if WK else str(e)[:200])
         notas.append(f"TikTok/Instagram não atualizados ({type(e).__name__}).")
 else:
     notas.append("Sem chave do Windsor: TikTok/Instagram não atualizados.")

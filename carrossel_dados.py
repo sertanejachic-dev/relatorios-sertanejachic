@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Desempenho dos carrosséis do Instagram (Windsor.ai, REST). Grava data/carrossel.json."""
+"""Desempenho dos carrosséis do Instagram (API da Meta pelo fontes.py; Windsor so de reserva). Grava data/carrossel.json."""
 import datetime, json, os, re, urllib.parse
 from comentarios import http
 from auto_comentarios import salvar
+import fontes
 
 KEY = os.environ.get("WINDSOR_API_KEY", "")
 FZ = datetime.timezone(datetime.timedelta(hours=-3))
@@ -21,8 +22,7 @@ def curto(t, k=48):
 
 
 def main():
-    q = urllib.parse.urlencode({"api_key": KEY, "date_preset": "last_30d", "fields": ",".join(CAMPOS)})
-    rows = http("https://connectors.windsor.ai/instagram?" + q).get("data", [])
+    rows = fontes.ler("instagram", CAMPOS, 30)
     car, reels = [], []
     for r in rows:
         tipo = str(r.get("media_type") or "").upper()

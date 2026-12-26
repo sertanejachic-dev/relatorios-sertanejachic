@@ -11,9 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Ler os carrosséis no Windsor
+      - name: Ler os carrosséis (Meta)
         env:
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
         run: python3 carrossel_dados.py
       - name: Salvar no repositório
         run: |

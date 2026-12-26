@@ -6,6 +6,7 @@ on:
       - "ferramentas/diag_fontes.py"
       - "ferramentas/compara_fontes.py"
       - "fontes.py"
+      - "ferramentas/teste_scripts.sh"
       - ".github/workflows/diag_fontes.yml"
   workflow_dispatch:
 
@@ -35,8 +36,15 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
         run: python3 ferramentas/compara_fontes.py
+      - name: Rodar os scripts trocados sem gravar nada no ar (teste)
+        continue-on-error: true
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+        run: bash ferramentas/teste_scripts.sh
       - name: Guardar resultado
         run: |
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git add data/diag_fontes.json; [ -f data/compara_fontes.json ] && git add data/compara_fontes.json; git commit -q -m "Diagnóstico das fontes grátis" || exit 0
+          git add data/diag_fontes.json; [ -f data/compara_fontes.json ] && git add data/compara_fontes.json; [ -f data/teste_scripts.txt ] && git add data/teste_scripts.txt; git commit -q -m "Diagnóstico das fontes grátis" || exit 0
           for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-26T07:45:37.075903-03:00",
+ "gerado_em": "2026-12-26T08:34:38.272662-03:00",
  "data": "26/12/2026",
- "hora": "07:45",
+ "hora": "08:34",
  "kpis": {
   "seguidores": 2400,
   "seguidores_semana": 4,
   "views_semana": 1195,
   "videos_semana": 7,
-  "cliques_7d": 268,
-  "cliques_dia": 44.7,
+  "cliques_7d": 271,
+  "cliques_dia": 38.7,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -28,7 +28,7 @@
    "seguidores": 231,
    "semana": 2,
    "views": 450,
-   "cliques": 93
+   "cliques": 96
   },
   {
    "rede": "YouTube",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-26T07:45-03:00",
+   "atualizado": "2026-12-26T08:34-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,

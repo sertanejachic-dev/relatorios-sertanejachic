@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T23:05:29.814794+00:00",
+ "gerado_em": "2026-12-26T23:26:57.734859+00:00",
  "instagram": {
   "permissoes": [
    "instagram_basic",
@@ -60,7 +60,7 @@
   "videos_com_views": 20
  },
  "segredos": {
-  "THREADS_TOKEN": false,
+  "THREADS_TOKEN": true,
   "THREADS_ACCESS_TOKEN": false,
   "TIKTOK_TOKEN": false,
   "TIKTOK_ACCESS_TOKEN": false,

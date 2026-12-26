@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-25T19:49:23.306381-03:00",
+ "gerado_em": "2026-12-25T21:28:38.800530-03:00",
  "data": "25/12/2026",
- "hora": "19:49",
+ "hora": "21:28",
  "kpis": {
   "seguidores": 2400,
   "seguidores_semana": 8,
-  "views_semana": 1057,
+  "views_semana": 1078,
   "videos_semana": 7,
-  "cliques_7d": 377,
-  "cliques_dia": 53.9,
+  "cliques_7d": 380,
+  "cliques_dia": 54.3,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 1,
-   "views": 541,
+   "views": 553,
    "cliques": 18
   },
   {
@@ -28,14 +28,14 @@
    "seguidores": 231,
    "semana": 3,
    "views": 382,
-   "cliques": 128
+   "cliques": 131
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 41,
    "semana": 3,
-   "views": 134,
+   "views": 143,
    "cliques": 47
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-25T19:49-03:00",
+   "atualizado": "2026-12-25T21:28-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -108,35 +108,35 @@
   {
    "nome": "Costela-de-adão",
    "data": "21/12",
-   "tiktok": 98,
+   "tiktok": 99,
    "instagram": 197,
    "youtube": 5,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 306
+   "total": 307
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
-   "tiktok": 76,
+   "tiktok": 78,
    "instagram": 79,
-   "youtube": 14,
+   "youtube": 18,
    "facebook": null,
    "threads": 17,
    "pinterest": null,
-   "total": 186
+   "total": 192
   },
   {
    "nome": "Kit de facas churrasco",
    "data": "23/12",
-   "tiktok": 122,
+   "tiktok": 128,
    "instagram": 35,
    "youtube": 7,
    "facebook": null,
    "threads": 1,
    "pinterest": null,
-   "total": 165
+   "total": 171
   }
  ],
  "resumo": {

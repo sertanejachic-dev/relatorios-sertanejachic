@@ -20,3 +20,21 @@ def resp():
 t("respostas_10d", resp)
 json.dump(out, open("data/teste_threads.json", "w"), ensure_ascii=False, indent=1, default=str)
 print(json.dumps(out, ensure_ascii=False, indent=1, default=str))
+
+# Quantos comentarios a leitura nova mandaria responder agora (sem responder nada)
+try:
+    import auto_comentarios as ac
+    linhas, textos, eu = fontes.threads_respostas(30)
+    seen = set(ac.carregar("data/threads_comentarios_vistos.json", []))
+    ja = {x["comment_id"] for x in ac.carregar("data/threads_respondidos.json", [])}
+    corte = ac._agora() - datetime.timedelta(hours=36)
+    topo = [l for l in linhas if l["reply_to_id"] == l["reply_root_post_id"]]
+    meus_pais = {l["reply_to_id"] for l in linhas if (l["reply_username"] or "").lower() == "sertanejachic"}
+    novos = [l for l in topo if l["reply_id"] not in seen and l["reply_id"] not in ja and l["reply_id"] not in meus_pais
+             and (l["reply_username"] or "").lower() != "sertanejachic" and (ac._quando(l["reply_timestamp"]) or corte) >= corte]
+    out["simulacao"] = {"comentarios_topo": len(topo), "ja_vistos": sum(1 for l in topo if l["reply_id"] in seen),
+                        "responderia_agora": len(novos)}
+except Exception as e:
+    out["simulacao"] = f"ERRO {type(e).__name__}: {str(e)[:200]}"
+json.dump(out, open("data/teste_threads.json", "w"), ensure_ascii=False, indent=1, default=str)
+print(out["simulacao"])

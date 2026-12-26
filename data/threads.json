@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T00:28:14Z",
+ "gerado_em": "2026-12-26T00:31:22Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
@@ -72,38 +72,78 @@
   }
  ],
  "ult7": {
-  "posts": 27,
-  "views": 2616,
+  "posts": 31,
+  "views": 3198,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
-  "engajamento": 0.8
+  "engajamento": 0.6
  },
  "ult30": {
-  "posts": 102,
-  "views": 10167,
+  "posts": 105,
+  "views": 10748,
   "curtidas": 85,
   "respostas": 161,
   "reposts": 0,
-  "engajamento": 2.4
+  "engajamento": 2.3
  },
  "texto30": {
-  "posts": 52,
-  "views": 9360,
+  "posts": 54,
+  "views": 9921,
   "curtidas": 59,
   "respostas": 152,
   "reposts": 0,
-  "engajamento": 2.3
+  "engajamento": 2.1
  },
  "video30": {
-  "posts": 50,
-  "views": 807,
+  "posts": 51,
+  "views": 827,
   "curtidas": 26,
   "respostas": 9,
   "reposts": 0,
-  "engajamento": 4.6
+  "engajamento": 4.5
  },
  "posts": [
+  {
+   "ts": "2026-12-25T17:02:18-03:00",
+   "data": "25/12",
+   "hora": "17:02",
+   "tipo": "Vídeo",
+   "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-25T12:41:33-03:00",
+   "data": "25/12",
+   "hora": "12:41",
+   "tipo": "Texto",
+   "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
+   "views": 486,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-25T10:05:56-03:00",
+   "data": "25/12",
+   "hora": "10:05",
+   "tipo": "Vídeo",
+   "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
+   "views": 20,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-25T08:39:57-03:00",
+   "data": "25/12",
+   "hora": "08:39",
+   "tipo": "Texto",
+   "texto": "Feliz Natal! Deixa aqui um feliz Natal para quem está lendo.",
+   "views": 75,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-24T17:03:50-03:00",
    "data": "24/12",
@@ -1113,16 +1153,6 @@
    "views": 1,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-25T13:08:04-03:00",
-   "data": "25/11",
-   "hora": "13:08",
-   "tipo": "Vídeo",
-   "texto": "Perfeita para decorar quartos, salas, festas e deixar seu…",
-   "views": 1,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -1193,6 +1223,58 @@
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-25T17:02:18-03:00",
+   "data": "25/12",
+   "hora": "17:02",
+   "tipo": "Vídeo",
+   "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhYlsPGBFNp"
+  },
+  {
+   "ts": "2026-12-25T12:41:33-03:00",
+   "data": "25/12",
+   "hora": "12:41",
+   "tipo": "Texto",
+   "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
+   "views": 486,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhYH5YdiBJq"
+  },
+  {
+   "ts": "2026-12-25T10:05:56-03:00",
+   "data": "25/12",
+   "hora": "10:05",
+   "tipo": "Vídeo",
+   "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
+   "views": 20,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhX2Cg-uTmq"
+  },
+  {
+   "ts": "2026-12-25T08:39:57-03:00",
+   "data": "25/12",
+   "hora": "08:39",
+   "tipo": "Texto",
+   "texto": "Feliz Natal! Deixa aqui um feliz Natal para quem está lendo.",
+   "views": 75,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhXsPYkDZgE"
+  },
   {
    "ts": "2026-12-24T17:03:50-03:00",
    "data": "24/12",
@@ -1296,58 +1378,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhSzb1mqDZb"
-  },
-  {
-   "ts": "2026-12-23T08:42:54-03:00",
-   "data": "23/12",
-   "hora": "08:42",
-   "tipo": "Texto",
-   "texto": "Dica para a ceia: deixe a mesa posta na noite anterior, com…",
-   "views": 226,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhSi_PrjtAB"
-  },
-  {
-   "ts": "2026-12-22T17:03:52-03:00",
-   "data": "22/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Link do tapete: Tapete peludo felpudo para quarto 2,00 x…",
-   "views": 14,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhQ3fBZxskB"
-  },
-  {
-   "ts": "2026-12-22T12:47:03-03:00",
-   "data": "22/12",
-   "hora": "12:47",
-   "tipo": "Texto",
-   "texto": "Comenta EU se você já comprou um utensílio de cozinha que…",
-   "views": 39,
-   "curtidas": 0,
-   "respostas": 2,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhQaJKRjErg"
-  },
-  {
-   "ts": "2026-12-22T11:02:37-03:00",
-   "data": "22/12",
-   "hora": "11:02",
-   "tipo": "Vídeo",
-   "texto": "Link da peseira: Kit peseira de tricô com almofadas para…",
-   "views": 2,
-   "curtidas": 0,
-   "respostas": 2,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhQOJEyuAq0"
   }
  ]
 }

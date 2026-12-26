@@ -48,6 +48,11 @@ def main():
                        "completo": round(float(r["video_full_watched_rate"]), 1)})
     except Exception as e:
         print("aviso TikTok:", type(e).__name__)
+    if not tt and os.path.exists(SAIDA):  # sem dado novo do TikTok: fica o ultimo lido, em vez de sumir do painel
+        try:
+            tt = json.load(open(SAIDA, encoding="utf-8")).get("tiktok") or []
+        except Exception:
+            pass
     ig.sort(key=lambda x: x["iso"]); tt.sort(key=lambda x: x["iso"])
     hoje = datetime.date.today()
     corte7 = (hoje - datetime.timedelta(days=7)).isoformat()

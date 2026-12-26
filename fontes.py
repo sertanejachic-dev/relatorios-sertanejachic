@@ -6,8 +6,8 @@ ler(conector, campos, dias) devolve linhas no MESMO formato da API REST do Winds
 (https://connectors.windsor.ai/<conector>?fields=...), para os scripts antigos seguirem iguais:
 - instagram      -> API oficial da Meta (segredo INSTAGRAM_TOKEN, ja usado nos comentarios e no Facebook)
 - youtube        -> API do YouTube (segredo YOUTUBE_API_KEY, ja usado nos inscritos)
-- tiktok_organic -> arquivo data/tiktok_metricool.json, gravado pela rotina do Claude que le o Metricool
-- threads        -> API do Threads (segredo THREADS_TOKEN), ou data/threads_metricool.json (rotina do Claude)
+- tiktok_organic -> arquivo data/metricool/tiktok.json, gravado pela rotina do Claude que le o Metricool
+- threads        -> API do Threads (segredo THREADS_TOKEN), ou data/metricool/threads.json (rotina do Claude)
 Se a fonte gratis falhar e ainda existir WINDSOR_API_KEY, usa o Windsor como reserva.
 """
 import datetime, json, os, urllib.error, urllib.parse, urllib.request
@@ -155,25 +155,75 @@ def youtube(campos, dias=30):
 
 
 # ---------------- TikTok (Metricool, pela rotina do Claude) ----------------
-def _arquivo(caminho, max_horas=36):
+# A rotina do Claude das 6h40 chama o Metricool (getAnalyticsDataByMetrics, brandId 8393597) e grava a resposta
+# como veio em data/metricool/tiktok.json e data/metricool/threads.json: {"gerado_em": ISO, "resposta": {...}}.
+# Metricas pedidas (nao mudar a ordem nao importa: o leitor usa o nome de cada coluna):
+TIKTOK_METRICAS = ["TKEV07", "TKPO02", "TKPO03", "TKPO05", "TKPO07", "TKPO08", "TKPO09", "TKPO10", "TKPO15", "TKPO13"]
+THREADS_METRICAS = ["THEV01", "THEV11", "THEV07", "THEV08", "THEV09", "THEV10",
+                    "THPO02", "THPO03", "THPO04", "THPO06", "THPO07", "THPO08", "THPO09", "THPO10", "THPO11", "THPO13"]
+
+
+def _metricool(caminho, max_horas=40):
     d = json.load(open(caminho, encoding="utf-8"))
     ger = datetime.datetime.fromisoformat(str(d["gerado_em"]).replace("Z", "+00:00"))
+    if ger.tzinfo is None:
+        ger = ger.replace(tzinfo=FZ)
     if datetime.datetime.now(datetime.timezone.utc) - ger > datetime.timedelta(hours=max_horas):
         raise RuntimeError(f"{caminho} velho ({d['gerado_em']})")
-    return d
+    r = d["resposta"]
+    tabelas, pos = [], 0
+    for h in r.get("headers", []):
+        cols, n = h["columns"], h.get("rowCount", 0)
+        tabelas.append([dict(zip(cols, linha)) for linha in r.get("rows", [])[pos:pos + n]])
+        pos += n
+    return tabelas
+
+
+def _num(x, inteiro=True):
+    try:
+        v = float(x)
+        return int(round(v)) if inteiro else v
+    except Exception:
+        return None
+
+
+def _mc_ts(s):
+    """'20261225212956' (fuso da marca, Fortaleza) -> '2026-12-25T21:29:56-03:00'."""
+    s = str(s or "")
+    if len(s) >= 14:
+        return f"{s[:4]}-{s[4:6]}-{s[6:8]}T{s[8:10]}:{s[10:12]}:{s[12:14]}-03:00"
+    if len(s) >= 8:
+        return f"{s[:4]}-{s[4:6]}-{s[6:8]}T12:00:00-03:00"
+    return s
+
+
+def _mc_dia(s):
+    s = str(s or "")
+    return f"{s[:4]}-{s[4:6]}-{s[6:8]}"
 
 
 def tiktok_organic(campos, dias=30):
-    d = _arquivo("data/tiktok_metricool.json")
+    tabelas = _metricool("data/metricool/tiktok.json")
     campos = set(campos)
+    ev = next((t for t in tabelas if t and "evdate" in t[0]), [])
+    po = next((t for t in tabelas if t and "TKPO02" in t[0]), [])
     if "total_followers_count" in campos and "video_id" not in campos:
-        return [{"date": x["date"], "total_followers_count": x["followers"]} for x in d.get("seguidores", []) if x.get("followers")]
+        return sorted([{"date": _mc_dia(x["evdate"]), "total_followers_count": _num(x.get("TKEV07"))}
+                       for x in ev if _num(x.get("TKEV07"))], key=lambda x: x["date"])
     limite = (_hoje() - datetime.timedelta(days=dias)).isoformat()
-    return [{"date": _data_local(v.get("publicado")), "video_id": v.get("id") or v.get("url"), "video_caption": v.get("legenda") or "",
-             "video_views_count": v.get("views"), "video_likes": v.get("curtidas"), "video_comments": v.get("comentarios"),
-             "video_shares": v.get("compart"), "video_average_time_watched": v.get("tempo_medio"),
-             "video_full_watched_rate": v.get("assistiu_tudo")}
-            for v in d.get("videos", []) if _data_local(v.get("publicado")) >= limite]
+    linhas = []
+    for x in po:
+        ts = _mc_ts(x.get("TKPO02"))
+        if ts[:10] < limite:
+            continue
+        url = str(x.get("TKPO03") or "").split("?")[0]
+        cheio = _num(x.get("TKPO13"), False)
+        linhas.append({"date": ts[:10], "video_id": url.rstrip("/").split("/")[-1] or url, "video_caption": x.get("TKPO05") or "",
+                       "video_views_count": _num(x.get("TKPO07")), "video_likes": _num(x.get("TKPO08")),
+                       "video_comments": _num(x.get("TKPO09")), "video_shares": _num(x.get("TKPO10")),
+                       "video_average_time_watched": _num(x.get("TKPO15"), False),
+                       "video_full_watched_rate": round(cheio * 100, 2) if cheio is not None else None})
+    return linhas
 
 
 # ---------------- Threads (API do Threads ou Metricool) ----------------
@@ -222,15 +272,18 @@ def threads(campos, dias=30):
                 break
             pag = _get(prox)
         return linhas
-    d = _arquivo("data/threads_metricool.json")
+    tabelas = _metricool("data/metricool/threads.json")
+    ev = next((t for t in tabelas if t and "evdate" in t[0]), [])
+    po = next((t for t in tabelas if t and "THPO02" in t[0]), [])
     if perfil:
-        return [{"date": x["date"], "profile_views": x.get("views_perfil"), "profile_likes": x.get("curtidas"),
-                 "profile_replies": x.get("respostas"), "profile_reposts": x.get("reposts"), "profile_quotes": x.get("citacoes"),
-                 "profile_followers_count": x.get("seguidores")} for x in d.get("dias", [])]
-    return [{"post_id": p.get("id") or p.get("url"), "post_timestamp": p.get("publicado"), "post_media_type": p.get("tipo"),
-             "post_text": p.get("texto") or "", "post_views": p.get("views"), "post_likes": p.get("curtidas"),
-             "post_replies": p.get("respostas"), "post_reposts": p.get("reposts"), "post_shares": p.get("compart"),
-             "post_permalink": p.get("url")} for p in d.get("posts", [])]
+        return sorted([{"date": _mc_dia(x["evdate"]), "profile_views": _num(x.get("THEV11")), "profile_likes": _num(x.get("THEV07")),
+                        "profile_replies": _num(x.get("THEV08")), "profile_reposts": _num(x.get("THEV09")),
+                        "profile_quotes": _num(x.get("THEV10")), "profile_followers_count": _num(x.get("THEV01"))} for x in ev],
+                      key=lambda x: x["date"])
+    return [{"post_id": x.get("THPO04") or x.get("THPO06"), "post_timestamp": _mc_ts(x.get("THPO02")), "post_media_type": x.get("THPO07"),
+             "post_text": x.get("THPO03") or "", "post_views": _num(x.get("THPO08")), "post_likes": _num(x.get("THPO09")),
+             "post_replies": _num(x.get("THPO10")), "post_reposts": _num(x.get("THPO11")), "post_shares": _num(x.get("THPO13")),
+             "post_permalink": x.get("THPO06")} for x in po]
 
 
 DIRETO = {"instagram": instagram, "youtube": youtube, "tiktok_organic": tiktok_organic, "threads": threads}

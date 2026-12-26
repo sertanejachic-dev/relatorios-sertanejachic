@@ -1,0 +1,270 @@
+{
+ "date": "26/12/2026",
+ "resumo": [
+  "Parafusadeira lidera os últimos 7: 270 views (165 no Instagram); abajur é o mais fraco, 68 views.",
+  "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
+  "Hoje cabeceira (10h e 11h) e pendente (16h a 18:30) estão agendados; resultado no 1º segundo e peça A, B ou C."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2087,
+   "d1": 0,
+   "d7": 0
+  },
+  "instagram": {
+   "now": 231,
+   "d1": 0,
+   "d7": 2
+  },
+  "youtube": {
+   "now": 41,
+   "d1": 0,
+   "d7": 1
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Kit peseira de tricô",
+   "data": "22/12",
+   "tiktok": 84,
+   "instagram": 19,
+   "youtube": 20
+  },
+  {
+   "nome": "Kit de facas churrasco",
+   "data": "23/12",
+   "tiktok": 129,
+   "instagram": 37,
+   "youtube": 8
+  },
+  {
+   "nome": "Abajur recarregável",
+   "data": "23/12",
+   "tiktok": 38,
+   "instagram": 19,
+   "youtube": 11
+  },
+  {
+   "nome": "Mensagem de Natal",
+   "data": "24/12",
+   "tiktok": 0,
+   "instagram": 12,
+   "youtube": 78
+  },
+  {
+   "nome": "Caixa térmica 32 L",
+   "data": "24/12",
+   "tiktok": 0,
+   "instagram": 150,
+   "youtube": 28
+  },
+  {
+   "nome": "Garrafa térmica 1,7 L",
+   "data": "25/12",
+   "tiktok": 64,
+   "instagram": 47,
+   "youtube": 2
+  },
+  {
+   "nome": "Parafusadeira 12V",
+   "data": "25/12",
+   "tiktok": 92,
+   "instagram": 165,
+   "youtube": 13
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "17/12",
+   "views": 1034
+  },
+  {
+   "d": "18/12",
+   "views": 1070
+  },
+  {
+   "d": "19/12",
+   "views": 603
+  },
+  {
+   "d": "20/12",
+   "views": 164
+  },
+  {
+   "d": "21/12",
+   "views": 139
+  },
+  {
+   "d": "22/12",
+   "views": 154
+  },
+  {
+   "d": "23/12",
+   "views": 121
+  }
+ ],
+ "youtube_nota": "Lido 26/12 (Windsor sem force_refresh, sem cache informado; Metricool ao vivo). YouTube por dia e inscritos só até 23/12 (Google atrasa); d1/d7 de inscritos = diferença, 16 a 23/12. TikTok 25/12 veio 0 (ignorado); Natal e caixa térmica sem views no TikTok.",
+ "pinterest": {
+  "periodo": "19/12 a 25/12 (24 e 25/12 sem dado)",
+  "pins": 12,
+  "impressoes": 2756,
+  "saves": 5,
+  "cliques": 92,
+  "saida": 2,
+  "lista": [
+   {
+    "nome": "Abajur",
+    "data": "01/12",
+    "impressoes": 18,
+    "saves": 0,
+    "cliques": 3
+   },
+   {
+    "nome": "Liquidificador",
+    "data": "02/12",
+    "impressoes": 13,
+    "saves": 0,
+    "cliques": 4
+   },
+   {
+    "nome": "Mop giratório",
+    "data": "03/12",
+    "impressoes": 7,
+    "saves": 0,
+    "cliques": 1
+   }
+  ],
+  "nota": "Metricool: 3 seguidores, 0 novos. Lista dos pins repetida de 19/12 (Metricool não traz dado por pin)."
+ },
+ "facebook": {
+  "periodo": "7 dias (19/12 a 25/12)",
+  "seguidores": {
+   "now": 19,
+   "d1": 0
+  },
+  "posts": 27,
+  "alcance": 6813,
+  "reacoes": 23,
+  "comentarios": 0,
+  "nota": "Metricool: 19 a 25/12; hoje (26/12) ainda sem dado (página nova, pode atrasar 1 a 3 dias); alcance = visualizações da página; comentários sem dado."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; capa de colchão lidera, hoje postamos cabeceira e pendente.",
+ "agenda": [
+  "26/12 10:00 cabeceira modular (YouTube)",
+  "26/12 11:00 cabeceira modular (Instagram, Facebook, Threads, Pinterest)",
+  "26/12 16:00 pendente borboleta LED (YouTube)",
+  "26/12 17:00 pendente borboleta LED (Pinterest, Threads)",
+  "26/12 18:30 pendente borboleta LED (Instagram, Facebook)",
+  "27/12 a 29/12: nada agendado no Metricool ainda"
+ ],
+ "influencers": [
+  {
+   "tema": "Dica de cozinha pequena: 10 ideias",
+   "criador": "@laurahyrma",
+   "views": "42 mil",
+   "gancho": "Abre com texto 'Diez tips' e a promessa de casa pequena ficar bonita, cozinha primeiro (hipótese: só pela descrição e texto de abertura).",
+   "aplicar": "Vídeo de 15 s: mostrar o canto de cozinha já arrumado no 1º segundo, texto de 4 a 6 palavras, pergunta A, B ou C no final.",
+   "link": "https://www.instagram.com/reel/DekveqduDH0/"
+  },
+  {
+   "tema": "Detalhe esperto de armário de cozinha",
+   "criador": "@lauramollidor",
+   "views": "13 mil",
+   "gancho": "Abre com texto-pergunta 'Por que a cozinha não tem isso?' e mostra o recorte do armário em ação, em 12 s (hipótese: pela descrição).",
+   "aplicar": "15 s: mostrar o nosso organizador resolvendo o problema de cara, texto de 4 a 6 palavras sem preço, fechar com A, B ou C.",
+   "link": "https://www.instagram.com/reel/DcwFEngKDsB/"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "shortsintel.com/trending/hashtags (cópia de 25/12 20:29 UTC, lida em 26/12) e biblioteca de reels do Buzzfy (lida em 26/12). Nenhuma hashtag de casa em alta; tags em inglês e parte repetida do relatório anterior.",
+  "hashtags": [
+   {
+    "tag": "#howitsmade",
+    "views": "77,8 mi",
+    "cresc": "-11%"
+   },
+   {
+    "tag": "#gadget",
+    "views": "30,5 mi",
+    "cresc": "-18%"
+   },
+   {
+    "tag": "#photodump",
+    "views": "18,9 mi",
+    "cresc": "+6%"
+   },
+   {
+    "tag": "#bubblewrap",
+    "views": "13,3 mi",
+    "cresc": "+48%"
+   },
+   {
+    "tag": "#tiktokshopfinds",
+    "views": "13,1 mi",
+    "cresc": "+64%"
+   },
+   {
+    "tag": "#christmasoutfit",
+    "views": "2,9 mi",
+    "cresc": "+1399%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Dica de cozinha pequena",
+    "criador": "@laurahyrma",
+    "views": "42 mil",
+    "porque": "Promessa clara no texto de abertura e tema de casa pequena.",
+    "ideia": "Nosso: 15 s, canto arrumado primeiro, texto curto e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DekveqduDH0/"
+   },
+   {
+    "tema": "Detalhe esperto de armário",
+    "criador": "@lauramollidor",
+    "views": "13 mil",
+    "porque": "12 s, pergunta na tela e resultado visível de cara.",
+    "ideia": "Nosso: organizador em ação no 1º segundo e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DcwFEngKDsB/"
+   }
+  ],
+  "sugeridas": "#publi #tiktokshopfinds #howitsmade #achadinhosparacasa #decoracaodequarto"
+ },
+ "destaque": "Parafusadeira lidera os últimos 7: 270 views (165 no Instagram); abajur é o mais fraco, 68 views.",
+ "alerta": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
+ "acao": "Hoje cabeceira (10h e 11h) e pendente (16h a 18:30) estão agendados; resultado no 1º segundo e peça A, B ou C."
+}

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-25T23:57:24.683921-03:00",
- "data": "25/12/2026",
- "hora": "23:57",
+ "gerado_em": "2026-12-26T06:43:18.669617-03:00",
+ "data": "26/12/2026",
+ "hora": "06:43",
  "kpis": {
   "seguidores": 2400,
-  "seguidores_semana": 8,
-  "views_semana": 1157,
+  "seguidores_semana": 4,
+  "views_semana": 1016,
   "videos_semana": 7,
-  "cliques_7d": 382,
-  "cliques_dia": 54.6,
+  "cliques_7d": 268,
+  "cliques_dia": 44.7,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -18,49 +18,49 @@
    "rede": "TikTok",
    "chave": "tiktok",
    "seguidores": 2087,
-   "semana": 1,
-   "views": 553,
-   "cliques": 18
+   "semana": 0,
+   "views": 407,
+   "cliques": 6
   },
   {
    "rede": "Instagram",
    "chave": "instagram",
    "seguidores": 231,
-   "semana": 3,
-   "views": 461,
-   "cliques": 133
+   "semana": 2,
+   "views": 449,
+   "cliques": 93
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 41,
-   "semana": 3,
-   "views": 143,
-   "cliques": 47
+   "semana": 1,
+   "views": 160,
+   "cliques": 34
   },
   {
    "rede": "Facebook",
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": 5415,
-   "cliques": 55
+   "views": null,
+   "cliques": 45
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 19,
    "semana": 1,
-   "views": 3486,
-   "cliques": 81
+   "views": 3163,
+   "cliques": 58
   },
   {
    "rede": "Pinterest",
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 3094,
-   "cliques": 12
+   "views": 2756,
+   "cliques": 1
   },
   {
    "rede": "Loja Arno (Awin)",
@@ -70,7 +70,7 @@
    "cliques": 0
   }
  ],
- "cliques_outros": 36,
+ "cliques_outros": 31,
  "vendas": {
   "pedidos": 24,
   "gmv": 930.51,
@@ -88,13 +88,13 @@
    "periodo": "20/11 a 25/12/2026"
   },
   "awin": {
-   "cliques_hoje": 1,
-   "cliques_7d": 16,
-   "cliques_30d": 84,
+   "cliques_hoje": 0,
+   "cliques_7d": 15,
+   "cliques_30d": 79,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-25T23:57-03:00",
+   "atualizado": "2026-12-26T06:15-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -106,46 +106,49 @@
  },
  "top": [
   {
-   "nome": "Costela-de-adão",
-   "data": "21/12",
-   "tiktok": 99,
-   "instagram": 197,
-   "youtube": 5,
+   "nome": "Parafusadeira 12V",
+   "data": "25/12",
+   "tiktok": 92,
+   "instagram": 165,
+   "youtube": 13,
    "facebook": null,
-   "threads": 6,
+   "threads": 20,
    "pinterest": null,
-   "total": 307
+   "total": 290
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
-   "tiktok": 78,
+   "tiktok": 0,
    "instagram": 150,
-   "youtube": 18,
+   "youtube": 28,
    "facebook": null,
    "threads": 17,
    "pinterest": null,
-   "total": 263
+   "total": 195
   },
   {
    "nome": "Kit de facas churrasco",
    "data": "23/12",
-   "tiktok": 128,
+   "tiktok": 129,
    "instagram": 37,
-   "youtube": 7,
+   "youtube": 8,
    "facebook": null,
    "threads": 1,
    "pinterest": null,
-   "total": 173
+   "total": 175
   }
  ],
  "resumo": {
-  "destaque": "Costela-de-adão lidera os últimos 7: 297 views (198 no Instagram); abajur é o mais fraco, 64 views.",
+  "destaque": "Parafusadeira lidera os últimos 7: 270 views (165 no Instagram); abajur é o mais fraco, 68 views.",
   "atencao": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
-  "acao": "Hoje só há parafusadeira (9h e 10h); agende a tarde (16h e 18:30), resultado no 1º segundo e peça A, B ou C."
+  "acao": "Hoje cabeceira (10h e 11h) e pendente (16h a 18:30) estão agendados; resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "25/12 tarde (16h a 18:30): nada agendado",
-  "26/12 a 28/12: nada agendado no Metricool ainda"
+  "26/12 10:00 cabeceira modular (YouTube)",
+  "26/12 11:00 cabeceira modular (Instagram, Facebook, Threads, Pinterest)",
+  "26/12 16:00 pendente borboleta LED (YouTube)",
+  "26/12 17:00 pendente borboleta LED (Pinterest, Threads)",
+  "26/12 18:30 pendente borboleta LED (Instagram, Facebook)"
  ]
 }

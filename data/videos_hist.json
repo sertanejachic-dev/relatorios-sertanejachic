@@ -552,9 +552,9 @@
  {
   "nome": "Kit de facas churrasco",
   "data": "23/12",
-  "tiktok": 128,
+  "tiktok": 129,
   "instagram": 37,
-  "youtube": 7,
+  "youtube": 8,
   "facebook": null,
   "threads": 1,
   "pinterest": null
@@ -574,9 +574,29 @@
   "data": "24/12",
   "tiktok": 78,
   "instagram": 150,
-  "youtube": 18,
+  "youtube": 28,
   "facebook": null,
   "threads": 17,
+  "pinterest": null
+ },
+ {
+  "nome": "Garrafa térmica 1,7 L",
+  "data": "25/12",
+  "tiktok": 64,
+  "instagram": 47,
+  "youtube": 2,
+  "facebook": null,
+  "threads": 1,
+  "pinterest": null
+ },
+ {
+  "nome": "Parafusadeira 12V",
+  "data": "25/12",
+  "tiktok": 92,
+  "instagram": 165,
+  "youtube": 13,
+  "facebook": null,
+  "threads": 20,
   "pinterest": null
  }
 ]

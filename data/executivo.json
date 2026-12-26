@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-26T14:57:31.533618-03:00",
+ "gerado_em": "2026-12-26T15:55:50.107070-03:00",
  "data": "26/12/2026",
- "hora": "14:57",
+ "hora": "15:55",
  "kpis": {
   "seguidores": 2400,
   "seguidores_semana": 4,
-  "views_semana": 1269,
+  "views_semana": 1278,
   "videos_semana": 7,
   "cliques_7d": 284,
   "cliques_dia": 40.6,
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 41,
    "semana": 1,
-   "views": 172,
+   "views": 181,
    "cliques": 36
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-26T14:57-03:00",
+   "atualizado": "2026-12-26T15:55-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -110,33 +110,33 @@
    "data": "25/12",
    "tiktok": 92,
    "instagram": 175,
-   "youtube": 14,
+   "youtube": 16,
    "facebook": null,
    "threads": 21,
    "pinterest": null,
-   "total": 302
+   "total": 304
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
    "instagram": 151,
-   "youtube": 33,
+   "youtube": 38,
    "facebook": null,
    "threads": 17,
    "pinterest": null,
-   "total": 279
+   "total": 284
   },
   {
    "nome": "Garrafa térmica 1,7 L",
    "data": "25/12",
    "tiktok": 129,
    "instagram": 53,
-   "youtube": 7,
+   "youtube": 9,
    "facebook": null,
    "threads": 2,
    "pinterest": null,
-   "total": 191
+   "total": 193
   }
  ],
  "resumo": {

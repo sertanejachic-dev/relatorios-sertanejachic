@@ -350,6 +350,90 @@
       "rotulo": "dom 27/12",
       "hora": 12,
       "texto": "Em 2027, qual canto da casa você quer organizar primeiro? Cozinha, guarda-roupa ou lavanderia?"
+    },
+    {
+      "dia": 23,
+      "rotulo": "seg 28/12",
+      "hora": 8,
+      "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que ajuda. Concorda?"
+    },
+    {
+      "dia": 23,
+      "rotulo": "seg 28/12",
+      "hora": 12,
+      "texto": "Marca aqui uma mulher que faz doces ou salgados por encomenda. Tem muita gente procurando para a virada do ano."
+    },
+    {
+      "dia": 24,
+      "rotulo": "ter 29/12",
+      "hora": 8,
+      "texto": "Complete a frase: casa arrumada para mim é..."
+    },
+    {
+      "dia": 24,
+      "rotulo": "ter 29/12",
+      "hora": 12,
+      "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados viram dica aqui na semana que vem."
+    },
+    {
+      "dia": 25,
+      "rotulo": "qua 30/12",
+      "hora": 8,
+      "texto": "Confissão: aqui tem uma gaveta onde vai parar tudo que não tem lugar. Você também tem a sua?"
+    },
+    {
+      "dia": 25,
+      "rotulo": "qua 30/12",
+      "hora": 12,
+      "texto": "Marca aqui uma mulher que trabalha com faxina, organização ou passadoria. Quem faz esse serviço bem merece ser lembrada no começo do ano."
+    },
+    {
+      "dia": 26,
+      "rotulo": "qui 31/12",
+      "hora": 8,
+      "texto": "Último dia do ano. O que sai da sua casa antes de 2027 chegar? Aqui vai ser aquele pote sem tampa."
+    },
+    {
+      "dia": 26,
+      "rotulo": "qui 31/12",
+      "hora": 12,
+      "texto": "Na virada, você veste branco, pula sete ondas ou come lentilha? Conta qual simpatia é tradição na sua casa."
+    },
+    {
+      "dia": 27,
+      "rotulo": "sex 01/01",
+      "hora": 8,
+      "texto": "Feliz 2027! Que a sua casa tenha paz e mesa cheia o ano todo. Deixa aqui um feliz ano novo para quem está lendo."
+    },
+    {
+      "dia": 27,
+      "rotulo": "sex 01/01",
+      "hora": 12,
+      "texto": "Uma meta só para a casa em 2027. Qual é a sua? A minha é nunca mais deixar a louça para o dia seguinte."
+    },
+    {
+      "dia": 28,
+      "rotulo": "sáb 02/01",
+      "hora": 8,
+      "texto": "Primeiro sábado do ano: faxina geral ou descanso total?"
+    },
+    {
+      "dia": 28,
+      "rotulo": "sáb 02/01",
+      "hora": 12,
+      "texto": "Marca aqui uma mulher que faz artesanato para casa, como crochê, vela, tapete ou quadro. Começo de ano é bom para conhecer gente nova."
+    },
+    {
+      "dia": 29,
+      "rotulo": "dom 03/01",
+      "hora": 8,
+      "texto": "Quem ainda está com a árvore de Natal montada? Levanta a mão."
+    },
+    {
+      "dia": 29,
+      "rotulo": "dom 03/01",
+      "hora": 12,
+      "texto": "Qual foi a melhor compra para a casa que você fez em 2026? Pode ser coisa pequena."
     }
   ]
 }

@@ -1,0 +1,33 @@
+name: Diagnóstico das fontes grátis (troca do Windsor)
+
+on:
+  push:
+    paths:
+      - "ferramentas/diag_fontes.py"
+      - ".github/workflows/diag_fontes.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testar leituras (sem enviar nada)
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          TIKTOK_TOKEN: ${{ secrets.TIKTOK_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          METRICOOL_TOKEN: ${{ secrets.METRICOOL_TOKEN }}
+          METRICOOL_API_KEY: ${{ secrets.METRICOOL_API_KEY }}
+        run: python3 ferramentas/diag_fontes.py
+      - name: Guardar resultado
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add data/diag_fontes.json; git commit -q -m "Diagnóstico das fontes grátis" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

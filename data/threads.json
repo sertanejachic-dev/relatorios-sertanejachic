@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-26T13:35:34Z",
+ "gerado_em": "2026-12-26T14:00:37Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3163,
-  "views_30d": 12405,
+  "views_7d": 3164,
+  "views_30d": 12406,
   "curtidas_7d": 240,
   "curtidas_30d": 240,
   "respostas_7d": 171,
@@ -68,20 +68,20 @@
   },
   {
    "data": "25/12",
-   "views": 604
+   "views": 605
   }
  ],
  "ult7": {
   "posts": 27,
-  "views": 3069,
+  "views": 3077,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
-  "engajamento": 0.7
+  "engajamento": 0.6
  },
  "ult30": {
   "posts": 105,
-  "views": 10750,
+  "views": 10758,
   "curtidas": 85,
   "respostas": 161,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 54,
-  "views": 9923,
+  "views": 9929,
   "curtidas": 59,
   "respostas": 152,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 51,
-  "views": 827,
+  "views": 829,
   "curtidas": 26,
   "respostas": 9,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +120,7 @@
    "hora": "12:41",
    "tipo": "Texto",
    "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
-   "views": 487,
+   "views": 491,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +130,7 @@
    "hora": "10:05",
    "tipo": "Vídeo",
    "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "respostas": 0
   },
@@ -160,7 +160,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui quem vai passar a ceia com você.",
-   "views": 218,
+   "views": 219,
    "curtidas": 0,
    "respostas": 0
   },
@@ -190,7 +190,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 641,
+   "views": 642,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1188,7 +1188,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 641,
+   "views": 642,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1229,7 +1229,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1242,7 +1242,7 @@
    "hora": "12:41",
    "tipo": "Texto",
    "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
-   "views": 487,
+   "views": 491,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1255,7 +1255,7 @@
    "hora": "10:05",
    "tipo": "Vídeo",
    "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1294,7 +1294,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui quem vai passar a ceia com você.",
-   "views": 218,
+   "views": 219,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1333,7 +1333,7 @@
    "hora": "08:45",
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 641,
+   "views": 642,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

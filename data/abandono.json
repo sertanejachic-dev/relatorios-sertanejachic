@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T22:44:55.322436+00:00",
+ "gerado_em": "2026-12-26T23:13:48.639830+00:00",
  "instagram": [
   {
    "data": "21/11",
@@ -221,9 +221,9 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Escuta esse barulho: é gelo sendo feito!",
-   "views": 130,
-   "abandono": 80.0,
-   "tempo": 2.8
+   "views": 132,
+   "abandono": 79.3,
+   "tempo": 2.9
   },
   {
    "data": "11/12",
@@ -381,8 +381,8 @@
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Costela-de-adão artificial grande com vaso",
-   "views": 198,
-   "abandono": 60.9,
+   "views": 199,
+   "abandono": 61.1,
    "tempo": 4.9
   },
   {
@@ -429,9 +429,9 @@
    "data": "24/12",
    "iso": "2026-12-24",
    "nome": "Caixa térmica 32 litros Cabem 45 latas de",
-   "views": 151,
-   "abandono": 59.7,
-   "tempo": 4.6
+   "views": 154,
+   "abandono": 60.0,
+   "tempo": 4.8
   },
   {
    "data": "24/12",
@@ -445,17 +445,33 @@
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Garrafa térmica 1,7 L aço inox 316 com",
-   "views": 54,
-   "abandono": 87.8,
+   "views": 55,
+   "abandono": 88.0,
    "tempo": 1.9
   },
   {
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Parafusadeira e furadeira 12V com maleta",
-   "views": 176,
-   "abandono": 68.7,
-   "tempo": 3.5
+   "views": 178,
+   "abandono": 67.9,
+   "tempo": 3.6
+  },
+  {
+   "data": "26/12",
+   "iso": "2026-12-26",
+   "nome": "Pendente borboleta LED dourado Eu não",
+   "views": 7,
+   "abandono": 100.0,
+   "tempo": 2.7
+  },
+  {
+   "data": "26/12",
+   "iso": "2026-12-26",
+   "nome": "Cabeceira modular estofada sem obra Placas",
+   "views": 17,
+   "abandono": 81.3,
+   "tempo": 2.7
   }
  ],
  "tiktok": [
@@ -885,8 +901,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 69.5,
-  "ig_30d": 64.4,
+  "ig_7d": 69.7,
+  "ig_30d": 64.5,
   "tt_tempo_30d": 3.7
  }
 }

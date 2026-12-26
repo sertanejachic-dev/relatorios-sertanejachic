@@ -1,19 +1,19 @@
 == abandono.py
 fontes: instagram pela fonte gratis (68 linhas)
-fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/tiktok_metricool.json')
+fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/metricool/tiktok.json')
 aviso TikTok: RuntimeError
-IG: 59 TikTok: 0 {'ig_7d': 69.7, 'ig_30d': 64.5, 'tt_tempo_30d': None}
+IG: 59 TikTok: 53 {'ig_7d': 69.7, 'ig_30d': 64.5, 'tt_tempo_30d': 3.7}
 == carrossel_dados.py
 fontes: instagram pela fonte gratis (63 linhas)
 Carrosséis: 8 | Reels: 55
 == ao_vivo.py
-fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/tiktok_metricool.json')
+fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/metricool/tiktok.json')
 fontes: instagram pela fonte gratis (1 linhas)
-fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/tiktok_metricool.json')
+fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/metricool/tiktok.json')
 fontes: instagram pela fonte gratis (63 linhas)
 fontes: youtube pela fonte gratis (54 linhas)
 ao_vivo: ['Instagram', 'views dos vídeos', 'YouTube inscritos', 'YouTube por vídeo'] ['Seguidores TikTok: RuntimeError', 'Vídeos TikTok: RuntimeError']
 == resumo dos arquivos
-abandono IG 59 TikTok 0 {'ig_7d': 69.7, 'ig_30d': 64.5, 'tt_tempo_30d': None}
+abandono IG 59 TikTok 53 {'ig_7d': 69.7, 'ig_30d': 64.5, 'tt_tempo_30d': 3.7}
 carrosseis 8 views 208
 ao_vivo fontes ['Instagram', 'views dos vídeos', 'YouTube inscritos', 'YouTube por vídeo'] erros ['Seguidores TikTok: RuntimeError', 'Vídeos TikTok: RuntimeError'] videos 7 seguidores {'instagram': 231, 'youtube': 41}

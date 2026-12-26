@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-26T11:46:46.791199-03:00",
+ "gerado_em": "2026-12-26T13:48:37.498520-03:00",
  "data": "26/12/2026",
- "hora": "11:46",
+ "hora": "13:48",
  "kpis": {
   "seguidores": 2400,
   "seguidores_semana": 4,
-  "views_semana": 1195,
+  "views_semana": 1269,
   "videos_semana": 7,
-  "cliques_7d": 283,
-  "cliques_dia": 40.4,
+  "cliques_7d": 284,
+  "cliques_dia": 40.6,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 0,
-   "views": 585,
+   "views": 630,
    "cliques": 6
   },
   {
@@ -27,15 +27,15 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 2,
-   "views": 450,
-   "cliques": 97
+   "views": 467,
+   "cliques": 98
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 41,
    "semana": 1,
-   "views": 160,
+   "views": 172,
    "cliques": 36
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-26T11:46-03:00",
+   "atualizado": "2026-12-26T13:48-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -109,34 +109,34 @@
    "nome": "Parafusadeira 12V",
    "data": "25/12",
    "tiktok": 92,
-   "instagram": 166,
-   "youtube": 13,
+   "instagram": 175,
+   "youtube": 14,
    "facebook": null,
    "threads": 21,
    "pinterest": null,
-   "total": 292
+   "total": 302
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
-   "instagram": 150,
-   "youtube": 28,
+   "instagram": 151,
+   "youtube": 33,
    "facebook": null,
    "threads": 17,
    "pinterest": null,
-   "total": 273
+   "total": 279
   },
   {
-   "nome": "Kit de facas churrasco",
-   "data": "23/12",
+   "nome": "Garrafa térmica 1,7 L",
+   "data": "25/12",
    "tiktok": 129,
-   "instagram": 37,
-   "youtube": 8,
+   "instagram": 53,
+   "youtube": 7,
    "facebook": null,
-   "threads": 1,
+   "threads": 2,
    "pinterest": null,
-   "total": 175
+   "total": 191
   }
  ],
  "resumo": {

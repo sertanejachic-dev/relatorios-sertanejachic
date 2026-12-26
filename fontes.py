@@ -286,6 +286,59 @@ def threads(campos, dias=30):
              "post_permalink": x.get("THPO06")} for x in po]
 
 
+# ---------------- Threads: ler respostas, responder e publicar (API oficial, THREADS_TOKEN) ----------------
+def _th_post(path, **p):
+    p["access_token"] = os.environ["THREADS_TOKEN"]
+    req = urllib.request.Request(TH + path, data=urllib.parse.urlencode(p).encode(), method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            m = json.load(e).get("error", {}).get("message", "")
+        except Exception:
+            m = ""
+        raise PermissionError(f"Threads {e.code}: {m[:200]}")
+
+
+def threads_respostas(dias=30):
+    """Comentarios (respostas de outras pessoas) nos nossos posts, no formato que o Windsor dava."""
+    limite = (_hoje() - datetime.timedelta(days=dias)).isoformat()
+    eu = _th("me", fields="id,username")
+    posts, pag = [], _th("me/threads", fields="id,text,timestamp", limit=50)
+    while True:
+        novos = [p for p in pag.get("data", []) if _data_local(p.get("timestamp")) >= limite]
+        posts += novos
+        prox = (pag.get("paging") or {}).get("next")
+        if not prox or len(novos) < len(pag.get("data", [])):
+            break
+        pag = _get(prox)
+    linhas, textos = [], {}
+    for p in posts:
+        textos[p["id"]] = p.get("text") or ""
+        try:
+            conv = _th(p["id"] + "/conversation", fields="id,text,username,timestamp,replied_to,root_post", limit=100)
+        except Exception as e:
+            print("fontes: conversa do post nao lida:", str(e)[:120]); continue
+        for r in conv.get("data", []):
+            linhas.append({"reply_id": r["id"], "reply_username": r.get("username"), "reply_text": r.get("text") or "",
+                           "reply_to_id": (r.get("replied_to") or {}).get("id"),
+                           "reply_root_post_id": (r.get("root_post") or {}).get("id") or p["id"],
+                           "reply_timestamp": r.get("timestamp")})
+    return linhas, textos, eu
+
+
+def threads_publicar(texto, responder_a=None):
+    """Cria e publica um post de texto (ou uma resposta). Erro claro da Meta vira PermissionError;
+    queda de rede no meio NAO deve ser repetida por quem chama (nunca publicar duas vezes)."""
+    p = {"media_type": "TEXT", "text": texto}
+    if responder_a:
+        p["reply_to_id"] = responder_a
+    cont = _th_post("me/threads", **p)
+    import time; time.sleep(3)
+    return _th_post("me/threads_publish", creation_id=cont["id"])
+
+
 DIRETO = {"instagram": instagram, "youtube": youtube, "tiktok_organic": tiktok_organic, "threads": threads}
 
 

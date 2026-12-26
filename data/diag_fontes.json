@@ -1,0 +1,70 @@
+{
+ "gerado_em": "2026-12-26T22:54:43.919063+00:00",
+ "instagram": {
+  "permissoes": [
+   "instagram_basic",
+   "instagram_manage_comments",
+   "instagram_manage_insights",
+   "instagram_manage_messages",
+   "pages_manage_engagement",
+   "pages_read_engagement",
+   "pages_read_user_content",
+   "pages_show_list",
+   "public_profile"
+  ],
+  "perfil_ok": true,
+  "perfil_erro": null,
+  "posts_lidos": 30,
+  "reel": {
+   "v21.0:views": "ok",
+   "v21.0:reach": "ok",
+   "v21.0:likes": "ok",
+   "v21.0:comments": "ok",
+   "v21.0:saved": "ok",
+   "v21.0:shares": "ok",
+   "v21.0:total_interactions": "ok",
+   "v21.0:ig_reels_avg_watch_time": "ok",
+   "v21.0:ig_reels_video_view_total_time": "ok",
+   "v21.0:reels_skip_rate": "ok",
+   "v23.0:views": "ok",
+   "v23.0:reach": "ok",
+   "v23.0:likes": "ok",
+   "v23.0:comments": "ok",
+   "v23.0:saved": "ok",
+   "v23.0:shares": "ok",
+   "v23.0:total_interactions": "ok",
+   "v23.0:ig_reels_avg_watch_time": "ok",
+   "v23.0:ig_reels_video_view_total_time": "ok",
+   "v23.0:reels_skip_rate": "ok"
+  },
+  "carrossel": {
+   "v21.0:views": "ok",
+   "v21.0:reach": "ok",
+   "v21.0:likes": "ok",
+   "v21.0:comments": "ok",
+   "v21.0:saved": "ok",
+   "v21.0:shares": "ok",
+   "v21.0:total_interactions": "ok",
+   "v23.0:views": "ok",
+   "v23.0:reach": "ok",
+   "v23.0:likes": "ok",
+   "v23.0:comments": "ok",
+   "v23.0:saved": "ok",
+   "v23.0:shares": "ok",
+   "v23.0:total_interactions": "ok"
+  },
+  "seguidores_por_dia": "ok"
+ },
+ "youtube": {
+  "canal_ok": true,
+  "videos_com_views": 20
+ },
+ "segredos": {
+  "THREADS_TOKEN": false,
+  "THREADS_ACCESS_TOKEN": false,
+  "TIKTOK_TOKEN": false,
+  "TIKTOK_ACCESS_TOKEN": false,
+  "METRICOOL_TOKEN": false,
+  "METRICOOL_API_KEY": false
+ }
+}

@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-26T06:43:18.669617-03:00",
+ "gerado_em": "2026-12-26T07:45:37.075903-03:00",
  "data": "26/12/2026",
- "hora": "06:43",
+ "hora": "07:45",
  "kpis": {
   "seguidores": 2400,
   "seguidores_semana": 4,
-  "views_semana": 1016,
+  "views_semana": 1195,
   "videos_semana": 7,
   "cliques_7d": 268,
   "cliques_dia": 44.7,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2087,
    "semana": 0,
-   "views": 407,
+   "views": 585,
    "cliques": 6
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 2,
-   "views": 449,
+   "views": 450,
    "cliques": 93
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": null,
+   "views": 6813,
    "cliques": 45
   },
   {
@@ -85,16 +85,16 @@
    "pedidos": 7,
    "gmv": 258.33,
    "comissao": 12.19,
-   "periodo": "20/11 a 25/12/2026"
+   "periodo": "21/11 a 26/12/2026"
   },
   "awin": {
-   "cliques_hoje": 0,
-   "cliques_7d": 15,
-   "cliques_30d": 79,
+   "cliques_hoje": 2,
+   "cliques_7d": 17,
+   "cliques_30d": 81,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-26T06:15-03:00",
+   "atualizado": "2026-12-26T07:45-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 0,
@@ -109,23 +109,23 @@
    "nome": "Parafusadeira 12V",
    "data": "25/12",
    "tiktok": 92,
-   "instagram": 165,
+   "instagram": 166,
    "youtube": 13,
    "facebook": null,
    "threads": 20,
    "pinterest": null,
-   "total": 290
+   "total": 291
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
-   "tiktok": 0,
+   "tiktok": 78,
    "instagram": 150,
    "youtube": 28,
    "facebook": null,
    "threads": 17,
    "pinterest": null,
-   "total": 195
+   "total": 273
   },
   {
    "nome": "Kit de facas churrasco",

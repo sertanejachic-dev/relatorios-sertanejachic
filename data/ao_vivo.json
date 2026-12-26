@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T02:56:49.569453+00:00",
+ "gerado_em": "2026-12-26T10:44:58.060850+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -12,34 +12,20 @@
   "tiktok": {
    "now": 2087,
    "d1": 0,
-   "d7": 1
+   "d7": 0
   },
   "instagram": {
    "now": 231,
    "d1": 0,
-   "d7": 3
+   "d7": 2
   },
   "youtube": {
    "now": 41,
    "d1": 0,
-   "d7": 3
+   "d7": 1
   }
  },
  "videos": [
-  {
-   "nome": "Costela-de-adão",
-   "data": "21/12",
-   "tiktok": 99,
-   "instagram": 197,
-   "youtube": 5
-  },
-  {
-   "nome": "Tapete peludo",
-   "data": "22/12",
-   "tiktok": 48,
-   "instagram": 27,
-   "youtube": 4
-  },
   {
    "nome": "Kit peseira de tricô",
    "data": "22/12",
@@ -50,9 +36,9 @@
   {
    "nome": "Kit de facas churrasco",
    "data": "23/12",
-   "tiktok": 128,
+   "tiktok": 129,
    "instagram": 37,
-   "youtube": 7
+   "youtube": 8
   },
   {
    "nome": "Abajur recarregável",
@@ -73,7 +59,21 @@
    "data": "24/12",
    "tiktok": 78,
    "instagram": 150,
-   "youtube": 18
+   "youtube": 28
+  },
+  {
+   "nome": "Garrafa térmica 1,7 L",
+   "data": "25/12",
+   "tiktok": 86,
+   "instagram": 47,
+   "youtube": 2
+  },
+  {
+   "nome": "Parafusadeira 12V",
+   "data": "25/12",
+   "tiktok": 92,
+   "instagram": 166,
+   "youtube": 13
   }
  ]
 }

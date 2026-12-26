@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-26T23:19:36Z",
+ "gerado_em": "2026-12-26T23:27:50Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3164,
-  "views_30d": 12406,
-  "curtidas_7d": 240,
-  "curtidas_30d": 240,
-  "respostas_7d": 171,
-  "respostas_30d": 171
+  "views_7d": 3855,
+  "views_30d": 13097,
+  "curtidas_7d": 2,
+  "curtidas_30d": 2,
+  "respostas_7d": 0,
+  "respostas_30d": 0
  },
  "serie": [
-  {
-   "data": "12/12",
-   "views": 394
-  },
   {
    "data": "13/12",
    "views": 130
@@ -69,41 +65,85 @@
   {
    "data": "25/12",
    "views": 605
+  },
+  {
+   "data": "26/12",
+   "views": 691
   }
  ],
  "ult7": {
-  "posts": 27,
-  "views": 3079,
+  "posts": 31,
+  "views": 3757,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
-  "engajamento": 0.6
+  "engajamento": 0.5
  },
  "ult30": {
-  "posts": 105,
-  "views": 10760,
-  "curtidas": 85,
-  "respostas": 161,
+  "posts": 109,
+  "views": 11572,
+  "curtidas": 86,
+  "respostas": 162,
   "reposts": 0,
-  "engajamento": 2.3
+  "engajamento": 2.2
  },
  "texto30": {
-  "posts": 54,
-  "views": 9931,
+  "posts": 56,
+  "views": 10669,
   "curtidas": 59,
-  "respostas": 152,
+  "respostas": 153,
   "reposts": 0,
-  "engajamento": 2.1
+  "engajamento": 2.0
  },
  "video30": {
-  "posts": 51,
-  "views": 829,
-  "curtidas": 26,
+  "posts": 53,
+  "views": 903,
+  "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
-  "engajamento": 4.5
+  "engajamento": 4.2
  },
  "posts": [
+  {
+   "ts": "2026-12-26T17:03:33-03:00",
+   "data": "26/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
+   "views": 5,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-26T12:33:25-03:00",
+   "data": "26/12",
+   "hora": "12:33",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
+   "views": 609,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-26T11:03:54-03:00",
+   "data": "26/12",
+   "hora": "11:03",
+   "tipo": "Vídeo",
+   "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-26T08:31:46-03:00",
+   "data": "26/12",
+   "hora": "08:31",
+   "tipo": "Texto",
+   "texto": "Depois da festa vem a louça. Você lava tudo na hora ou…",
+   "views": 61,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-25T17:02:18-03:00",
    "data": "25/12",
@@ -440,7 +480,7 @@
    "hora": "12:38",
    "tipo": "Texto",
    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
-   "views": 569,
+   "views": 570,
    "curtidas": 1,
    "respostas": 6
   },
@@ -570,7 +610,7 @@
    "hora": "19:14",
    "tipo": "Texto",
    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
-   "views": 21,
+   "views": 23,
    "curtidas": 0,
    "respostas": 0
   },
@@ -580,7 +620,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
-   "views": 19,
+   "views": 21,
    "curtidas": 0,
    "respostas": 0
   },
@@ -590,9 +630,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4919,
+   "views": 4952,
    "curtidas": 11,
-   "respostas": 126
+   "respostas": 127
   },
   {
    "ts": "2026-12-15T11:04:05-03:00",
@@ -600,7 +640,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
-   "views": 20,
+   "views": 22,
    "curtidas": 1,
    "respostas": 0
   },
@@ -610,7 +650,7 @@
    "hora": "09:31",
    "tipo": "Texto",
    "texto": "Mulher que empreende também cuida da casa, da família, das…",
-   "views": 44,
+   "views": 47,
    "curtidas": 1,
    "respostas": 0
   },
@@ -620,7 +660,7 @@
    "hora": "19:03",
    "tipo": "Texto",
    "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "respostas": 0
   },
@@ -630,7 +670,7 @@
    "hora": "13:38",
    "tipo": "Texto",
    "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
-   "views": 14,
+   "views": 16,
    "curtidas": 1,
    "respostas": 1
   },
@@ -640,7 +680,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Protetor de colchão impermeável: tem elástico em toda a…",
-   "views": 6,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0
   },
@@ -650,7 +690,7 @@
    "hora": "09:42",
    "tipo": "Texto",
    "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de…",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0
   },
@@ -660,7 +700,7 @@
    "hora": "19:04",
    "tipo": "Texto",
    "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
-   "views": 32,
+   "views": 33,
    "curtidas": 1,
    "respostas": 0
   },
@@ -670,7 +710,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Olha o que cabe na torneira da sua pia! Filtro para…",
-   "views": 15,
+   "views": 17,
    "curtidas": 1,
    "respostas": 0
   },
@@ -680,7 +720,7 @@
    "hora": "13:04",
    "tipo": "Texto",
    "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo…",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "respostas": 0
   },
@@ -690,7 +730,7 @@
    "hora": "11:02",
    "tipo": "Vídeo",
    "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
-   "views": 4,
+   "views": 6,
    "curtidas": 1,
    "respostas": 0
   },
@@ -700,7 +740,7 @@
    "hora": "09:05",
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
-   "views": 93,
+   "views": 94,
    "curtidas": 1,
    "respostas": 0
   },
@@ -710,7 +750,7 @@
    "hora": "19:11",
    "tipo": "Texto",
    "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de…",
-   "views": 6,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0
   },
@@ -720,7 +760,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Escova para limpar ventilador sem desmontar. A escova dobra…",
-   "views": 8,
+   "views": 11,
    "curtidas": 1,
    "respostas": 0
   },
@@ -730,7 +770,7 @@
    "hora": "13:04",
    "tipo": "Texto",
    "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que…",
-   "views": 65,
+   "views": 67,
    "curtidas": 1,
    "respostas": 0
   },
@@ -740,7 +780,7 @@
    "hora": "11:05",
    "tipo": "Vídeo",
    "texto": "Air fryer Elgin Facilita Fry preta de 3,5 litros e 1.400 W,…",
-   "views": 2,
+   "views": 5,
    "curtidas": 1,
    "respostas": 0
   },
@@ -750,7 +790,7 @@
    "hora": "09:07",
    "tipo": "Texto",
    "texto": "Sábado de faxina leve: coloca uma música, escolhe um cômodo…",
-   "views": 19,
+   "views": 21,
    "curtidas": 1,
    "respostas": 0
   },
@@ -760,7 +800,7 @@
    "hora": "19:07",
    "tipo": "Texto",
    "texto": "O Natal está chegando e a casa pede um toque de decoração.…",
-   "views": 4,
+   "views": 6,
    "curtidas": 1,
    "respostas": 0
   },
@@ -780,7 +820,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 774,
+   "views": 776,
    "curtidas": 22,
    "respostas": 6
   },
@@ -810,7 +850,7 @@
    "hora": "19:19",
    "tipo": "Texto",
    "texto": "Casa, cozinha, decoração e organização reunidas num lugar…",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "respostas": 0
   },
@@ -820,7 +860,7 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Caminho de mesa de Natal com a estampa Feliz Natal e…",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "respostas": 0
   },
@@ -910,7 +950,7 @@
    "hora": "18:57",
    "tipo": "Texto",
    "texto": "Quem gosta de ver o produto funcionando antes de decidir…",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "respostas": 0
   },
@@ -920,7 +960,7 @@
    "hora": "17:04",
    "tipo": "Vídeo",
    "texto": "Gancho verde para pendurar guirlanda de Natal na porta:…",
-   "views": 324,
+   "views": 325,
    "curtidas": 5,
    "respostas": 0
   },
@@ -930,8 +970,8 @@
    "hora": "14:12",
    "tipo": "Vídeo",
    "texto": "Banco baú estofado terracota: a tampa abre e vira um baú,…",
-   "views": 8,
-   "curtidas": 0,
+   "views": 9,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -940,7 +980,7 @@
    "hora": "13:04",
    "tipo": "Texto",
    "texto": "Dica de organização: guarde cada pote junto com a própria…",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "respostas": 0
   },
@@ -950,7 +990,7 @@
    "hora": "09:02",
    "tipo": "Texto",
    "texto": "Bom dia, mulher que empreende! Começar pequeno também é…",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "respostas": 0
   },
@@ -960,7 +1000,7 @@
    "hora": "18:59",
    "tipo": "Texto",
    "texto": "Você já conhece a vitrine da Sertaneja Chic? Reuni ali os…",
-   "views": 6,
+   "views": 7,
    "curtidas": 1,
    "respostas": 0
   },
@@ -970,7 +1010,7 @@
    "hora": "17:58",
    "tipo": "Vídeo",
    "texto": "Tampa transparente para micro-ondas, com alça e respiro…",
-   "views": 8,
+   "views": 9,
    "curtidas": 1,
    "respostas": 0
   },
@@ -980,7 +1020,7 @@
    "hora": "13:08",
    "tipo": "Texto",
    "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a…",
-   "views": 13,
+   "views": 15,
    "curtidas": 1,
    "respostas": 0
   },
@@ -990,7 +1030,7 @@
    "hora": "11:10",
    "tipo": "Vídeo",
    "texto": "Air fryer Elgin Facilita Fry de 3,5 litros e 1.400 W, com…",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1000,7 +1040,7 @@
    "hora": "08:59",
    "tipo": "Texto",
    "texto": "Bom dia! Segunda-feira começou. Qual cômodo você quer…",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "respostas": 1
   },
@@ -1010,7 +1050,7 @@
    "hora": "18:49",
    "tipo": "Texto",
    "texto": "Domingo à noite pede casa em ordem para começar a semana.…",
-   "views": 8,
+   "views": 9,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1020,7 +1060,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pote organizador de geladeira com divisórias removíveis e…",
-   "views": 27,
+   "views": 28,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1030,7 +1070,7 @@
    "hora": "12:10",
    "tipo": "Texto",
    "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de…",
-   "views": 23,
+   "views": 24,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1040,7 +1080,7 @@
    "hora": "11:53",
    "tipo": "Vídeo",
    "texto": "✨ Permanganato de Sódio ✨ Um produto químico de ação…",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1050,7 +1090,7 @@
    "hora": "18:10",
    "tipo": "Vídeo",
    "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
-   "views": 13,
+   "views": 14,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1060,7 +1100,7 @@
    "hora": "11:13",
    "tipo": "Vídeo",
    "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
-   "views": 24,
+   "views": 25,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1070,7 +1110,7 @@
    "hora": "17:15",
    "tipo": "Vídeo",
    "texto": "✨ Mais organização e praticidade para o seu dia a dia! Com…",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1080,7 +1120,7 @@
    "hora": "08:12",
    "tipo": "Vídeo",
    "texto": "Elegância e charme em cada detalhe! O garrafão decorativo é…",
-   "views": 8,
+   "views": 9,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1090,7 +1130,7 @@
    "hora": "17:24",
    "tipo": "Vídeo",
    "texto": "✨ Limpeza prática e sem esforço! Com o Mop Rotatório,…",
-   "views": 7,
+   "views": 9,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1100,7 +1140,7 @@
    "hora": "18:11",
    "tipo": "Vídeo",
    "texto": "Prepare sucos, vitaminas, molhos e diversas receitas com…",
-   "views": 1,
+   "views": 8,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1110,7 +1150,7 @@
    "hora": "18:57",
    "tipo": "Vídeo",
    "texto": "💡✨ Ilumine seu cantinho com charme e praticidade! A…",
-   "views": 2,
+   "views": 9,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1120,7 +1160,7 @@
    "hora": "18:06",
    "tipo": "Vídeo",
    "texto": "🎄✨ Deixe sua casa ainda mais encantadora neste Natal! Linda…",
-   "views": 2,
+   "views": 9,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1130,7 +1170,7 @@
    "hora": "19:19",
    "tipo": "Vídeo",
    "texto": "Mais praticidade e sabor para sua cozinha! Prepare…",
-   "views": 10,
+   "views": 16,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1140,7 +1180,7 @@
    "hora": "18:02",
    "tipo": "Vídeo",
    "texto": "O porta-talheres com 5 divisórias é perfeito para manter…",
-   "views": 0,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1150,7 +1190,7 @@
    "hora": "18:18",
    "tipo": "Vídeo",
    "texto": "A escova multiuso com cerdas duras é ideal para remover…",
-   "views": 1,
+   "views": 6,
    "curtidas": 0,
    "respostas": 0
   }
@@ -1162,9 +1202,9 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4919,
+   "views": 4952,
    "curtidas": 11,
-   "respostas": 126,
+   "respostas": 127,
    "reposts": 0,
    "compart": 1,
    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
@@ -1175,7 +1215,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 774,
+   "views": 776,
    "curtidas": 22,
    "respostas": 6,
    "reposts": 0,
@@ -1196,33 +1236,85 @@
    "link": "https://www.threads.com/@sertanejachic/post/DhVIGt3jc-0"
   },
   {
+   "ts": "2026-12-26T12:33:25-03:00",
+   "data": "26/12",
+   "hora": "12:33",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
+   "views": 609,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DharwPNjVuR"
+  },
+  {
    "ts": "2026-12-18T12:38:15-03:00",
    "data": "18/12",
    "hora": "12:38",
    "tipo": "Texto",
    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
-   "views": 569,
+   "views": 570,
    "curtidas": 1,
    "respostas": 6,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"
-  },
-  {
-   "ts": "2026-12-23T12:47:27-03:00",
-   "data": "23/12",
-   "hora": "12:47",
-   "tipo": "Texto",
-   "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 557,
-   "curtidas": 0,
-   "respostas": 8,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhS---JDcxM"
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-26T17:03:33-03:00",
+   "data": "26/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
+   "views": 5,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhbKoQGhRkD"
+  },
+  {
+   "ts": "2026-12-26T12:33:25-03:00",
+   "data": "26/12",
+   "hora": "12:33",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
+   "views": 609,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DharwPNjVuR"
+  },
+  {
+   "ts": "2026-12-26T11:03:54-03:00",
+   "data": "26/12",
+   "hora": "11:03",
+   "tipo": "Vídeo",
+   "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
+   "views": 3,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhaheB4sbXY"
+  },
+  {
+   "ts": "2026-12-26T08:31:46-03:00",
+   "data": "26/12",
+   "hora": "08:31",
+   "tipo": "Texto",
+   "texto": "Depois da festa vem a louça. Você lava tudo na hora ou…",
+   "views": 61,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhaQGerDNcR"
+  },
   {
    "ts": "2026-12-25T17:02:18-03:00",
    "data": "25/12",
@@ -1326,58 +1418,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhVNZkCFy6_"
-  },
-  {
-   "ts": "2026-12-24T08:45:38-03:00",
-   "data": "24/12",
-   "hora": "08:45",
-   "tipo": "Texto",
-   "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
-   "views": 642,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhVIGt3jc-0"
-  },
-  {
-   "ts": "2026-12-23T17:03:55-03:00",
-   "data": "23/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Link do kit de facas: Kit de facas para churrasco 8 peças…",
-   "views": 1,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhTcSLSPOJ7"
-  },
-  {
-   "ts": "2026-12-23T12:47:27-03:00",
-   "data": "23/12",
-   "hora": "12:47",
-   "tipo": "Texto",
-   "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
-   "views": 557,
-   "curtidas": 0,
-   "respostas": 8,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhS---JDcxM"
-  },
-  {
-   "ts": "2026-12-23T11:06:56-03:00",
-   "data": "23/12",
-   "hora": "11:06",
-   "tipo": "Vídeo",
-   "texto": "Link do abajur: Abajur recarregável retrátil para mesa de…",
-   "views": 1,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhSzb1mqDZb"
   }
  ]
 }

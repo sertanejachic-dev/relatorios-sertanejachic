@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Publica os textos do Threads (08h, 12h e 18h de Fortaleza) via Windsor. So publica se data/threads_agenda.json tiver "aprovado": true.
+"""Publica os textos do Threads (08h, 12h e 18h de Fortaleza) pela API oficial do Threads (THREADS_TOKEN; Windsor so de reserva). So publica se data/threads_agenda.json tiver "aprovado": true.
 Cada texto sai uma unica vez (registro em data/threads_postados.json)."""
 import datetime, os
 from comentarios import tg, executar
 from auto_comentarios import carregar, salvar, windsor_acao
+import fontes
 
 KEY = os.environ.get("WINDSOR_API_KEY", "")
 CONTA = "29448576544796069"
@@ -30,7 +31,16 @@ def main():
         return
     reg.append(chave); salvar(REG, reg)  # registra ANTES: nunca publica duas vezes
     try:
-        windsor_acao(KEY, "threads", "create_text_post", CONTA, {"text": p["texto"]})
+        if os.environ.get("THREADS_TOKEN"):
+            try:
+                fontes.threads_publicar(p["texto"])
+            except PermissionError as e:  # recusa clara: tenta o Windsor (nunca repete apos queda de rede)
+                if not KEY:
+                    raise
+                print("Threads recusou, tentando pelo Windsor:", str(e)[:150])
+                windsor_acao(KEY, "threads", "create_text_post", CONTA, {"text": p["texto"]})
+        else:
+            windsor_acao(KEY, "threads", "create_text_post", CONTA, {"text": p["texto"]})
         tg(f"🧵 Threads publicado ({slot}h):\n{p['texto']}")
     except Exception as e:
         tg(f"⚠️ Threads: não consegui publicar o texto das {slot}h ({str(e)[:200]}).")

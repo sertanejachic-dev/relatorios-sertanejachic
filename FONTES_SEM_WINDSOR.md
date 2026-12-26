@@ -21,7 +21,11 @@ COMO VEIO, sem mexer, dentro de `{"gerado_em": "<agora ISO com fuso>", "resposta
 - `data/metricool/threads.json`: `fontes.THREADS_METRICAS`
 Arquivo com mais de 40 h é ignorado (o painel fica com o último número bom).
 
-## Ainda dependem do Windsor (param quando o teste acabar)
+## Threads (26/12/2026)
+Chave `THREADS_TOKEN` criada por ela no app "Sertaneja Threads" (Meta for Developers, testadora @sertanejachic).
+Posts de texto (`threads_postar.py`), respostas (`threads_respostas.py`) e números (`threads_dados.py`) usam a API
+oficial do Threads. A chave vale cerca de 60 dias (até ~24/02/2027): gerar outra no mesmo "Gerador de token do
+usuário" e trocar o segredo no GitHub antes disso.
+
+## Ainda depende do Windsor (para quando o teste acabar)
 - Respostas automáticas do TikTok (`tiktok_comentarios.py`): o TikTok não tem API grátis aberta para responder comentários.
-- Respostas e posts de texto do Threads (`threads_respostas.py`, `threads_postar.py`): voltam a funcionar de graça
-  com o segredo `THREADS_TOKEN` (API oficial do Threads).

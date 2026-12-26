@@ -26,6 +26,7 @@ jobs:
       - name: Ler e responder respostas do Threads
         env:
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 threads_respostas.py

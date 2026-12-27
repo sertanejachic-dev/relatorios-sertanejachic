@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T21:15:58.367059+00:00",
+ "gerado_em": "2026-12-27T22:16:46.066196+00:00",
  "instagram": [
   {
    "data": "22/11",
@@ -421,8 +421,8 @@
    "data": "24/12",
    "iso": "2026-12-24",
    "nome": "Caixa térmica 32 litros Cabem 45 latas de",
-   "views": 156,
-   "abandono": 60.6,
+   "views": 157,
+   "abandono": 60.8,
    "tempo": 4.7
   },
   {
@@ -468,9 +468,17 @@
   {
    "data": "27/12",
    "iso": "2026-12-27",
+   "nome": "Torneira gourmet preta monocomando com mola",
+   "views": 5,
+   "abandono": 40.0,
+   "tempo": 2.3
+  },
+  {
+   "data": "27/12",
+   "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 353,
-   "abandono": 63.6,
+   "views": 382,
+   "abandono": 64.1,
    "tempo": 4.2
   }
  ],

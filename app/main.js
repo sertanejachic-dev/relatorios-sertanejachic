@@ -84,6 +84,7 @@ ipcMain.handle('dados', async () => {
     vendas: await tentar('data/vendas.json'),
     audiencia: await tentar('data/audiencia.json'),
     cliques: await tentar('data/cliques.json'),
+    ctr: await tentar('data/ctr.json'),
     abandono: await tentar('data/abandono.json'),
     aoVivo: await tentar('data/ao_vivo.json'),
     atualizadoEm: ((await tentar('data/atualizado.json')) || {}).gerado_em,

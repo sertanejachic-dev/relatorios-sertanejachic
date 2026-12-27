@@ -38,7 +38,7 @@ jobs:
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: python3 shopee_dados.py || echo "Shopee falhou"
 
-      - name: Threads, retenção e carrosséis
+      - name: Threads e retenção
         continue-on-error: true
         env:
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
@@ -48,7 +48,6 @@ jobs:
         run: |
           python3 threads_dados.py || echo "Threads: falhou"
           python3 abandono.py || echo "Retenção: falhou"
-          python3 carrossel_dados.py || echo "Carrosséis: falhou"
 
       - name: Facebook
         continue-on-error: true
@@ -82,6 +81,18 @@ jobs:
         env:
           AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
         run: python3 awin_dados.py || echo "Awin falhou"
+
+      - name: Taxa de cliques por views (aba Taxa de cliques dos apps)
+        continue-on-error: true
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WORKER_SYNC_KEY: ${{ secrets.WORKER_SYNC_KEY }}
+        run: |
+          python3 ctr_dados.py || echo "Taxa de cliques falhou"
 
       - name: Resumo executivo para os apps (mesma imagem do Telegram)
         continue-on-error: true

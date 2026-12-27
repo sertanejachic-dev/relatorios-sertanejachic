@@ -65,12 +65,12 @@ jobs:
           # Threads (Windsor): engajamento e seguidores; se falhar, usa o último arquivo salvo
           python3 threads_dados.py || echo 'Threads: leitura falhou'
           if [ -f data/threads.json ]; then python3 -c "import json;d=json.load(open('relatorio_tmp.json',encoding='utf-8'));t=json.load(open('data/threads.json',encoding='utf-8'));d['threads']=t;d.setdefault('followers',{})['threads']=t['seguidores'];json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False)"; fi
-          # carrosséis do Instagram (Windsor): painel próprio
-          python3 carrossel_dados.py || echo 'Carrosséis: leitura falhou'
-          if [ -f data/carrossel.json ]; then python3 render_carrossel.py data/carrossel.json painel_carrossel.png || echo 'Painel de carrosséis falhou'; fi
+          # carrosséis do Instagram: saíram do relatório em 26/12/2026 (pedido dela), não gera nem envia mais
           # Facebook (API da Meta): dados da página no lugar dos zeros do Metricool; se falhar, usa o último arquivo salvo
           if [ -f data/facebook.json ]; then python3 -c "import json;d=json.load(open('relatorio_tmp.json',encoding='utf-8'));f=json.load(open('data/facebook.json',encoding='utf-8'));f.pop('dia',None);f['seguidores'].pop('base',None);d['facebook']=f;json.dump(d,open('relatorio_tmp.json','w',encoding='utf-8'),ensure_ascii=False)"; fi
           python3 hist_videos.py relatorio_tmp.json || echo 'Histórico de vídeos: falhou'
+          # taxa de cliques por views, semana e mês (22 e 26/12/2026): data/ctr.json, aba "Taxa de cliques" dos apps
+          python3 ctr_dados.py || echo 'Taxa de cliques: falhou'
           # página 1 fixa: relatório executivo (12/12/2026); também grava data/executivo.json para os apps
           python3 render_executivo.py relatorio_tmp.json painel_exec.png --json data/executivo.json || echo 'Executivo falhou'
           python3 render_geral.py relatorio_tmp.json painel.png
@@ -89,13 +89,14 @@ jobs:
           git config user.name "Claude"; git config user.email "noreply@anthropic.com"
           git add data/videos_hist.json
           [ -f data/executivo.json ] && git add data/executivo.json || true
+          for f in data/ctr.json data/views_redes.json data/cliques_dia.json; do [ -f "$f" ] && git add "$f"; done
           git commit -m "Histórico de vídeos e executivo atualizados" || echo "nada novo"
           for i in 1 2 3 4; do git pull --rebase --autostash -q && git push -q && break; sleep $((i*3)); done || true
 
       - name: Formato 9:16 (1080x1920, sem exceder)
         run: |
           pip install pillow
-          for f in painel_exec.png painel.png painel_cliques.png painel_vendas.png painel_abandono.png painel2.png painel3.png painel_publico.png painel_carrossel.png; do
+          for f in painel_exec.png painel.png painel_cliques.png painel_vendas.png painel_abandono.png painel2.png painel3.png painel_publico.png; do
             [ -f "$f" ] && python3 paginar.py "$f"
           done
           ls -1 painel*_p*.png
@@ -116,7 +117,7 @@ jobs:
           if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: segredo TELEGRAM_TOKEN vazio ou inexistente."; exit 1; fi
           if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: segredo TELEGRAM_CHAT_ID vazio ou inexistente."; exit 1; fi
           falhou=0
-          for base in painel_exec painel painel_cliques painel_vendas painel_abandono painel2 painel3 painel_publico painel_carrossel; do
+          for base in painel_exec painel painel_cliques painel_vendas painel_abandono painel2 painel3 painel_publico; do
             for f in $(ls -1 ${base}_p[0-9]*.png 2>/dev/null | sort -V); do
               # 14/12/2026: uma falha de rede momentânea (curl código 35) parava o envio no meio; agora tenta de novo e segue para as próximas imagens
               code=000

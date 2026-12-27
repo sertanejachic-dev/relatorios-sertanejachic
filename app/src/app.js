@@ -1,5 +1,5 @@
 const $ = s => document.querySelector(s);
-const abas = ['Executivo', 'Views', 'Vídeos', 'Threads', 'Retenção', 'Cliques', 'Nosso Público', 'Vendas', 'Comentários', 'Nicho', 'Agenda', 'Links', 'Integrações'];
+const abas = ['Executivo', 'Views', 'Vídeos', 'Threads', 'Retenção', 'Cliques', 'Taxa de cliques', 'Nosso Público', 'Vendas', 'Comentários', 'Nicho', 'Agenda', 'Links', 'Integrações'];
 let D = null, aba = 'Executivo';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmt = n => Number(n || 0).toLocaleString('pt-BR');
@@ -181,6 +181,25 @@ const telas = {
     <div class="card"><b>De onde vêm os cliques (30 dias)</b>${barras(o30, soma(o30))}</div>
     <div class="card"><b>Destino (7 dias, inclui testes)</b><p>${destino || 'Sem dados'}</p></div>
     <p class="mut">Atualizado em ${esc(quando)} (a cada hora). Cliques de teste ficam de fora. Cliques não são vendas: confira as vendas na aba Vendas.</p>`;
+  },
+  'Taxa de cliques'() {
+    // pedido dela em 26/12/2026: cliques semanais ÷ views semanais e cliques mensais ÷ views mensais de cada rede
+    const T = D.ctr; if (!T || !T.d7 || !T.d30) return '<div class="card"><p class="mut">A taxa de cliques ainda não foi calculada. Toque em Atualizar.</p></div>';
+    const pct = v => v == null ? '–' : v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '%';
+    const dm = iso => iso ? iso.slice(8, 10) + '/' + iso.slice(5, 7) : '–';
+    const s = Object.fromEntries((T.d7.redes || []).map(r => [r.chave, r])), m = Object.fromEntries((T.d30.redes || []).map(r => [r.chave, r]));
+    const cor = v => v == null ? '' : v >= 2 ? 'up' : v >= 1.5 ? '' : 'dn';
+    const cel = r => r && r.taxa != null ? `<b class="${cor(r.taxa)}">${pct(r.taxa)}</b><br><span class="mut">${fmt(r.cliques)} / ${fmt(r.views)}</span>` : '<span class="mut">sem dado</span>';
+    const linhas = ORDEM_REDES.map(k => `<tr><td><i style="display:inline-block;width:12px;height:12px;border-radius:3px;background:${CORES_REDE[k]};margin-right:6px"></i><b>${NOME_REDE[k]}</b></td><td>${cel(s[k])}</td><td>${cel(m[k])}</td></tr>`).join('');
+    const tot = `<tr><td><b>Todas as redes</b></td><td>${cel(T.d7)}</td><td>${cel(T.d30)}</td></tr>`;
+    const meta = (T.meta || []).map(x => pct(x.taxa) + (x.ate ? ' até ' + esc(x.ate) : ' depois')).join(' e ');
+    const quando = T.gerado_em ? new Date(T.gerado_em).toLocaleString('pt-BR', { timeZone: 'America/Fortaleza' }) : '';
+    return `<div class="grid"><div class="card"><div class="mut">Semana (${dm(T.d7.inicio)} a ${dm(T.d7.fim)})</div><div class="big">${pct(T.d7.taxa)}</div><div class="mut">1 clique a cada ${fmt(T.d7.um_a_cada)} views</div></div>
+    <div class="card"><div class="mut">Mês (${dm(T.d30.inicio)} a ${dm(T.d30.fim)})</div><div class="big">${pct(T.d30.taxa)}</div><div class="mut">1 clique a cada ${fmt(T.d30.um_a_cada)} views</div></div></div>
+    <div class="card"><b>Cliques ÷ views de cada rede</b>${legendaRedes()}
+    <table><tr><th>Rede</th><th>Semana<br><span class="mut">cliques ÷ views</span></th><th>Mês<br><span class="mut">cliques ÷ views</span></th></tr>${linhas}${tot}</table>
+    <p class="mut">Meta: ${meta}. Verde = 2% ou mais; vermelho = abaixo de 1,5%.</p></div>
+    <p class="mut">Só dias fechados (até ontem). Views da conta inteira em cada rede: Pinterest = impressões, Threads = views do perfil, Facebook = visualizações da página. Cada rede conta só os dias em que já tem views. Vitrine entra só no total; cliques de teste ficam de fora. O contador de cliques começou em 02/12. Calculado em ${esc(quando)}.</p>`;
   },
   Vendas() {
     const v = D.vendas; if (!v) return '<p>Sem dados de vendas.</p>';

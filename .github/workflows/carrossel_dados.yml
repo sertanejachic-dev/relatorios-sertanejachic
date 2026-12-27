@@ -1,7 +1,6 @@
 name: Dados dos carrosséis para o app e o relatório
+# 26/12/2026: carrosséis saíram do relatório (pedido dela); só roda se alguém mandar rodar
 on:
-  schedule:
-    - cron: "50 * * * *"
   workflow_dispatch:
 permissions:
   contents: write

@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-23T00:08:55+00:00",
- "total": 191,
+ "conferido_em": "2026-12-27T00:06:39+00:00",
+ "total": 223,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -82,6 +82,33 @@
    "situacao": "ok"
   },
   "p:abajur-retratil:yt": {
+   "situacao": "ok"
+  },
+  "p:cabeceira-modular-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:cabeceira-modular-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:cabeceira-modular-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:cabeceira-modular-shopee:yt": {
+   "situacao": "ok"
+  },
+  "p:caixa-termica-32l-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:caixa-termica-32l-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:caixa-termica-32l-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:caixa-termica-32l-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:caixa-termica-32l-shopee:yt": {
    "situacao": "ok"
   },
   "p:capa-sofa-shopee:fb": {
@@ -327,6 +354,33 @@
   "p:filtro:yt": {
    "situacao": "ok"
   },
+  "p:garrafa-termica-vokru-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:garrafa-termica-vokru-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:garrafa-termica-vokru-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:garrafa-termica-vokru-shopee:yt": {
+   "situacao": "ok"
+  },
+  "p:kit-ano-novo-2027-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:kit-ano-novo-2027-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:kit-ano-novo-2027-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:kit-ano-novo-2027-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:kit-ano-novo-2027-shopee:yt": {
+   "situacao": "ok"
+  },
   "p:kit-facas-churrasco-shopee:fb": {
    "situacao": "ok"
   },
@@ -414,6 +468,18 @@
   "p:liquidificador:yt": {
    "situacao": "ok"
   },
+  "p:luminaria-borboleta-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:luminaria-borboleta-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:luminaria-borboleta-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:luminaria-borboleta-shopee:yt": {
+   "situacao": "ok"
+  },
   "p:painel-ripado:fb": {
    "situacao": "ok"
   },
@@ -427,6 +493,21 @@
    "situacao": "ok"
   },
   "p:painel-ripado:yt": {
+   "situacao": "ok"
+  },
+  "p:parafusadeira-wap-12v-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:parafusadeira-wap-12v-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:parafusadeira-wap-12v-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:parafusadeira-wap-12v-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:parafusadeira-wap-12v-shopee:yt": {
    "situacao": "ok"
   },
   "p:pastilha-shopee:fb": {
@@ -574,6 +655,21 @@
    "situacao": "ok"
   },
   "p:tapete-peludo:yt": {
+   "situacao": "ok"
+  },
+  "p:torneira-gourmet-preta-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:torneira-gourmet-preta-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:torneira-gourmet-preta-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:torneira-gourmet-preta-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:torneira-gourmet-preta-shopee:yt": {
    "situacao": "ok"
   }
  }

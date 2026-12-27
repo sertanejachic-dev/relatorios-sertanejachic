@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T23:15:06.538867+00:00",
+ "gerado_em": "2026-12-27T23:59:08.108345+00:00",
  "instagram": [
   {
    "data": "22/11",
@@ -469,17 +469,17 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Torneira gourmet preta monocomando com mola",
-   "views": 9,
-   "abandono": 44.4,
-   "tempo": 2.3
+   "views": 19,
+   "abandono": 42.1,
+   "tempo": 3.5
   },
   {
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 415,
-   "abandono": 62.5,
-   "tempo": 4.4
+   "views": 445,
+   "abandono": 60.5,
+   "tempo": 4.6
   }
  ],
  "tiktok": [
@@ -901,8 +901,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 67.7,
-  "ig_30d": 64.4,
+  "ig_7d": 66.9,
+  "ig_30d": 64.2,
   "tt_tempo_30d": 3.3
  }
 }

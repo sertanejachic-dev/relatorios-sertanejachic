@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-27T23:21:33Z",
+ "gerado_em": "2026-12-27T23:58:42Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3634,
-  "views_30d": 13170,
-  "curtidas_7d": 0,
-  "curtidas_30d": 0,
+  "views_7d": 3636,
+  "views_30d": 13172,
+  "curtidas_7d": 2,
+  "curtidas_30d": 2,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
@@ -68,12 +68,12 @@
   },
   {
    "data": "27/12",
-   "views": 54
+   "views": 56
   }
  ],
  "ult7": {
   "posts": 30,
-  "views": 3542,
+  "views": 3544,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 112,
-  "views": 11630,
+  "views": 11632,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 58,
-  "views": 10722,
+  "views": 10723,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 54,
-  "views": 908,
+  "views": 909,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
@@ -140,7 +140,7 @@
    "hora": "08:38",
    "tipo": "Texto",
    "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "respostas": 0
   },
@@ -170,7 +170,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1338,7 +1338,7 @@
    "hora": "08:38",
    "tipo": "Texto",
    "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1377,7 +1377,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

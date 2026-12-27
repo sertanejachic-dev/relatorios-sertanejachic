@@ -116,6 +116,13 @@ jobs:
         run: |
           if [ -z "$TELEGRAM_TOKEN" ]; then echo "ERRO: segredo TELEGRAM_TOKEN vazio ou inexistente."; exit 1; fi
           if [ -z "$TELEGRAM_CHAT_ID" ]; then echo "ERRO: segredo TELEGRAM_CHAT_ID vazio ou inexistente."; exit 1; fi
+          # 26/12/2026: o envio agendado das 22h chegou com mais de 1 h de atraso e foi disparado na mão.
+          # Se um envio saiu nos últimos 75 min, o envio agendado atrasado (workflow_dispatch) não repete as imagens.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -f data/ultimo_envio.json ]; then
+            if python3 -c "import json,datetime,sys;t=datetime.datetime.fromisoformat(json.load(open('data/ultimo_envio.json'))['enviado_em']);sys.exit(0 if datetime.datetime.now(datetime.timezone.utc)-t<datetime.timedelta(minutes=75) else 1)"; then
+              echo "Já saiu um envio há menos de 75 min: não repito."; echo "pulou=1" >> "$GITHUB_ENV"; exit 0
+            fi
+          fi
           falhou=0
           for base in painel_exec painel painel_cliques painel_vendas painel_abandono painel2 painel3 painel_publico; do
             for f in $(ls -1 ${base}_p[0-9]*.png 2>/dev/null | sort -V); do
@@ -132,3 +139,11 @@ jobs:
             done
           done
           exit $falhou
+
+      - name: Guardar a hora do envio
+        if: success() && env.pulou != '1'
+        run: |
+          python3 -c "import json,datetime;json.dump({'enviado_em':datetime.datetime.now(datetime.timezone.utc).isoformat()},open('data/ultimo_envio.json','w'))"
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add data/ultimo_envio.json; git commit -q -m "Hora do último envio ao Telegram" || exit 0
+          for i in 1 2 3 4; do git pull --rebase --autostash -q && git push -q && break; sleep $((i*3)); done || true

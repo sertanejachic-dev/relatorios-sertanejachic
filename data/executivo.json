@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-27T13:50:41.642519-03:00",
+ "gerado_em": "2026-12-27T14:01:08.260925-03:00",
  "data": "27/12/2026",
- "hora": "13:50",
+ "hora": "14:01",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 3,
-  "views_semana": 1470,
+  "views_semana": 1472,
   "videos_semana": 7,
   "cliques_7d": 265,
   "cliques_dia": 37.9,
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 41,
    "semana": 1,
-   "views": 200,
+   "views": 202,
    "cliques": 37
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-27T13:50-03:00",
+   "atualizado": "2026-12-27T14:00-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -132,11 +132,11 @@
    "data": "24/12",
    "tiktok": 78,
    "instagram": 154,
-   "youtube": 49,
+   "youtube": 51,
    "facebook": null,
    "threads": 17,
    "pinterest": null,
-   "total": 298
+   "total": 300
   }
  ],
  "resumo": {

@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-27T02:59:40Z",
+ "gerado_em": "2026-12-27T03:39:19Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3865,
+  "views_7d": 3571,
   "views_30d": 13107,
   "curtidas_7d": 2,
   "curtidas_30d": 2,
@@ -14,10 +14,6 @@
   "respostas_30d": 0
  },
  "serie": [
-  {
-   "data": "13/12",
-   "views": 130
-  },
   {
    "data": "14/12",
    "views": 46
@@ -69,19 +65,23 @@
   {
    "data": "26/12",
    "views": 701
+  },
+  {
+   "data": "27/12",
+   "views": 0
   }
  ],
  "ult7": {
-  "posts": 31,
-  "views": 3761,
+  "posts": 26,
+  "views": 3485,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
-  "engajamento": 0.5
+  "engajamento": 0.6
  },
  "ult30": {
-  "posts": 109,
-  "views": 11577,
+  "posts": 108,
+  "views": 11571,
   "curtidas": 86,
   "respostas": 162,
   "reposts": 0,
@@ -96,8 +96,8 @@
   "engajamento": 2.0
  },
  "video30": {
-  "posts": 53,
-  "views": 904,
+  "posts": 52,
+  "views": 898,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
@@ -1181,16 +1181,6 @@
    "tipo": "Vídeo",
    "texto": "O porta-talheres com 5 divisórias é perfeito para manter…",
    "views": 5,
-   "curtidas": 0,
-   "respostas": 0
-  },
-  {
-   "ts": "2026-11-26T18:18:54-03:00",
-   "data": "26/11",
-   "hora": "18:18",
-   "tipo": "Vídeo",
-   "texto": "A escova multiuso com cerdas duras é ideal para remover…",
-   "views": 6,
    "curtidas": 0,
    "respostas": 0
   }

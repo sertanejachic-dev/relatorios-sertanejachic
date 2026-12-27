@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-27T14:02:25Z",
+ "gerado_em": "2026-12-27T14:25:13Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3606,
-  "views_30d": 13142,
+  "views_7d": 3607,
+  "views_30d": 13143,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,11 +68,11 @@
   },
   {
    "data": "27/12",
-   "views": 26
+   "views": 27
   }
  ],
  "ult7": {
-  "posts": 27,
+  "posts": 28,
   "views": 3516,
   "curtidas": 0,
   "respostas": 19,
@@ -80,7 +80,7 @@
   "engajamento": 0.6
  },
  "ult30": {
-  "posts": 109,
+  "posts": 110,
   "views": 11604,
   "curtidas": 86,
   "respostas": 165,
@@ -96,7 +96,7 @@
   "engajamento": 2.0
  },
  "video30": {
-  "posts": 52,
+  "posts": 53,
   "views": 898,
   "curtidas": 27,
   "respostas": 9,
@@ -104,6 +104,16 @@
   "engajamento": 4.2
  },
  "posts": [
+  {
+   "ts": "2026-12-27T11:03:58-03:00",
+   "data": "27/12",
+   "hora": "11:03",
+   "tipo": "Vídeo",
+   "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-27T08:38:55-03:00",
    "data": "27/12",
@@ -1264,6 +1274,19 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-27T11:03:58-03:00",
+   "data": "27/12",
+   "hora": "11:03",
+   "tipo": "Vídeo",
+   "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhdGRgIAp_Y"
+  },
+  {
    "ts": "2026-12-27T08:38:55-03:00",
    "data": "27/12",
    "hora": "08:38",
@@ -1405,19 +1428,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhVj1aOCF57"
-  },
-  {
-   "ts": "2026-12-24T11:06:50-03:00",
-   "data": "24/12",
-   "hora": "11:06",
-   "tipo": "Vídeo",
-   "texto": "Link dos achadinhos: Feliz Natal! Da nossa casa pra sua:…",
-   "views": 1,
-   "curtidas": 0,
-   "respostas": 2,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhVYN1Fz-9y"
   }
  ]
 }

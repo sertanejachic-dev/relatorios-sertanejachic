@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-27T00:00:33.291168-03:00",
+ "gerado_em": "2026-12-27T05:06:11.863320-03:00",
  "data": "26/12/2026",
- "hora": "00:00",
+ "hora": "05:06",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 4,
-  "views_semana": 1375,
+  "views_semana": 1462,
   "videos_semana": 7,
-  "cliques_7d": 225,
-  "cliques_dia": 37.5,
+  "cliques_7d": 226,
+  "cliques_dia": 32.3,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2086,
    "semana": 0,
-   "views": 710,
+   "views": 790,
    "cliques": 3
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 2,
-   "views": 476,
+   "views": 477,
    "cliques": 76
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 41,
    "semana": 1,
-   "views": 189,
+   "views": 195,
    "cliques": 33
   },
   {
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 19,
    "semana": 1,
-   "views": 3865,
+   "views": 3580,
    "cliques": 45
   },
   {
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 25,
+ "cliques_outros": 26,
  "vendas": {
   "pedidos": 24,
   "gmv": 930.51,
@@ -85,7 +85,7 @@
    "pedidos": 7,
    "gmv": 258.33,
    "comissao": 12.19,
-   "periodo": "21/11 a 26/12/2026"
+   "periodo": "22/11 a 27/12/2026"
   },
   "awin": {
    "cliques_hoje": 0,
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-27T00:00-03:00",
+   "atualizado": "2026-12-27T05:06-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -106,37 +106,37 @@
  },
  "top": [
   {
+   "nome": "Garrafa térmica 1,7 L",
+   "data": "25/12",
+   "tiktok": 283,
+   "instagram": 55,
+   "youtube": 10,
+   "facebook": null,
+   "threads": 2,
+   "pinterest": null,
+   "total": 350
+  },
+  {
    "nome": "Parafusadeira 12V",
    "data": "25/12",
    "tiktok": 92,
-   "instagram": 178,
+   "instagram": 179,
    "youtube": 20,
    "facebook": null,
    "threads": 21,
    "pinterest": null,
-   "total": 311
+   "total": 312
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
    "instagram": 154,
-   "youtube": 41,
+   "youtube": 46,
    "facebook": null,
    "threads": 17,
    "pinterest": null,
-   "total": 290
-  },
-  {
-   "nome": "Garrafa térmica 1,7 L",
-   "data": "25/12",
-   "tiktok": 207,
-   "instagram": 55,
-   "youtube": 9,
-   "facebook": null,
-   "threads": 2,
-   "pinterest": null,
-   "total": 273
+   "total": 295
   }
  ],
  "resumo": {

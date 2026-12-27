@@ -1,10 +1,10 @@
 {
  "d30": {
-  "cliques": 732,
-  "dias": 24,
-  "fim": "2026-12-25",
+  "cliques": 748,
+  "dias": 25,
+  "fim": "2026-12-26",
   "inicio": "2026-12-02",
-  "outros_cliques": 56,
+  "outros_cliques": 58,
   "redes": [
    {
     "chave": "tiktok",
@@ -16,11 +16,11 @@
    },
    {
     "chave": "instagram",
-    "cliques": 212,
-    "dias": 24,
-    "taxa": 2.71,
-    "ultimo_dia": "2026-12-25",
-    "views": 7810
+    "cliques": 221,
+    "dias": 25,
+    "taxa": 2.8,
+    "ultimo_dia": "2026-12-26",
+    "views": 7897
    },
    {
     "chave": "youtube",
@@ -40,11 +40,11 @@
    },
    {
     "chave": "threads",
-    "cliques": 177,
-    "dias": 24,
-    "taxa": 1.43,
-    "ultimo_dia": "2026-12-25",
-    "views": 12351
+    "cliques": 182,
+    "dias": 25,
+    "taxa": 1.39,
+    "ultimo_dia": "2026-12-26",
+    "views": 13052
    },
    {
     "chave": "pinterest",
@@ -55,72 +55,72 @@
     "views": 4382
    }
   ],
-  "taxa": 0.96,
-  "um_a_cada": 105,
-  "views": 76527
+  "taxa": 0.97,
+  "um_a_cada": 103,
+  "views": 77315
  },
  "d7": {
-  "cliques": 378,
+  "cliques": 280,
   "dias": 7,
-  "fim": "2026-12-25",
-  "inicio": "2026-12-19",
-  "outros_cliques": 36,
+  "fim": "2026-12-26",
+  "inicio": "2026-12-20",
+  "outros_cliques": 33,
   "redes": [
    {
     "chave": "tiktok",
-    "cliques": 18,
-    "dias": 6,
-    "taxa": 0.86,
+    "cliques": 6,
+    "dias": 5,
+    "taxa": 0.36,
     "ultimo_dia": "2026-12-24",
-    "views": 2086
+    "views": 1657
    },
    {
     "chave": "instagram",
-    "cliques": 133,
+    "cliques": 102,
     "dias": 7,
-    "taxa": 6.65,
-    "ultimo_dia": "2026-12-25",
-    "views": 1999
+    "taxa": 5.53,
+    "ultimo_dia": "2026-12-26",
+    "views": 1844
    },
    {
     "chave": "youtube",
-    "cliques": 43,
-    "dias": 6,
-    "taxa": 3.15,
+    "cliques": 30,
+    "dias": 5,
+    "taxa": 3.94,
     "ultimo_dia": "2026-12-24",
-    "views": 1364
+    "views": 761
    },
    {
     "chave": "facebook",
-    "cliques": 55,
-    "dias": 7,
-    "taxa": 0.81,
+    "cliques": 45,
+    "dias": 6,
+    "taxa": 0.79,
     "ultimo_dia": "2026-12-25",
-    "views": 6813
+    "views": 5696
    },
    {
     "chave": "threads",
-    "cliques": 81,
+    "cliques": 63,
     "dias": 7,
-    "taxa": 2.32,
-    "ultimo_dia": "2026-12-25",
-    "views": 3493
+    "taxa": 1.63,
+    "ultimo_dia": "2026-12-26",
+    "views": 3865
    },
    {
     "chave": "pinterest",
-    "cliques": 12,
-    "dias": 5,
-    "taxa": 0.44,
+    "cliques": 1,
+    "dias": 4,
+    "taxa": 0.06,
     "ultimo_dia": "2026-12-23",
-    "views": 2756
+    "views": 1778
    }
   ],
-  "taxa": 2.04,
-  "um_a_cada": 49,
-  "views": 18511
+  "taxa": 1.79,
+  "um_a_cada": 56,
+  "views": 15601
  },
  "erros": [],
- "gerado_em": "2026-12-26T23:04:31.574990-03:00",
+ "gerado_em": "2026-12-27T00:00:26.471338-03:00",
  "meta": [
   {
    "ate": "03/01",

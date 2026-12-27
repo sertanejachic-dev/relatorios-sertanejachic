@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-26T23:04:39.096140-03:00",
+ "gerado_em": "2026-12-27T00:00:33.291168-03:00",
  "data": "26/12/2026",
- "hora": "23:04",
+ "hora": "00:00",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 4,
   "views_semana": 1375,
   "videos_semana": 7,
-  "cliques_7d": 302,
-  "cliques_dia": 43.1,
+  "cliques_7d": 225,
+  "cliques_dia": 37.5,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -20,7 +20,7 @@
    "seguidores": 2086,
    "semana": 0,
    "views": 710,
-   "cliques": 6
+   "cliques": 3
   },
   {
    "rede": "Instagram",
@@ -28,7 +28,7 @@
    "seguidores": 231,
    "semana": 2,
    "views": 476,
-   "cliques": 102
+   "cliques": 76
   },
   {
    "rede": "YouTube",
@@ -36,7 +36,7 @@
    "seguidores": 41,
    "semana": 1,
    "views": 189,
-   "cliques": 40
+   "cliques": 33
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 19,
    "semana": null,
    "views": 6813,
-   "cliques": 56
+   "cliques": 41
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 19,
    "semana": 1,
-   "views": 3860,
-   "cliques": 63
+   "views": 3865,
+   "cliques": 45
   },
   {
    "rede": "Pinterest",
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 33,
+ "cliques_outros": 25,
  "vendas": {
   "pedidos": 24,
   "gmv": 930.51,
@@ -88,15 +88,15 @@
    "periodo": "21/11 a 26/12/2026"
   },
   "awin": {
-   "cliques_hoje": 4,
+   "cliques_hoje": 0,
    "cliques_7d": 19,
-   "cliques_30d": 83,
+   "cliques_30d": 80,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-26T23:04-03:00",
+   "atualizado": "2026-12-27T00:00-03:00",
    "arno": {
-    "cliques_hoje": 1,
+    "cliques_hoje": 0,
     "cliques_7d": 1,
     "cliques_30d": 18,
     "vendas_30d": 0,

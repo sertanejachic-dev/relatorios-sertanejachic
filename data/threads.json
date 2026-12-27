@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-27T16:11:13Z",
+ "gerado_em": "2026-12-27T16:25:00Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3620,
-  "views_30d": 13156,
+  "views_7d": 3628,
+  "views_30d": 13164,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,12 +68,12 @@
   },
   {
    "data": "27/12",
-   "views": 40
+   "views": 48
   }
  ],
  "ult7": {
   "posts": 29,
-  "views": 3528,
+  "views": 3536,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 111,
-  "views": 11616,
+  "views": 11624,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 58,
-  "views": 10714,
+  "views": 10722,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "12:32",
    "tipo": "Texto",
    "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
-   "views": 6,
+   "views": 14,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1289,7 +1289,7 @@
    "hora": "12:32",
    "tipo": "Texto",
    "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
-   "views": 6,
+   "views": 14,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

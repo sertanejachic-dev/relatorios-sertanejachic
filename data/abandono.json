@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T20:48:26.150942+00:00",
+ "gerado_em": "2026-12-27T21:15:58.367059+00:00",
  "instagram": [
   {
    "data": "22/11",
@@ -455,7 +455,7 @@
    "nome": "Pendente borboleta LED dourado Eu não",
    "views": 19,
    "abandono": 92.3,
-   "tempo": 2.3
+   "tempo": 3.0
   },
   {
    "data": "26/12",
@@ -463,15 +463,15 @@
    "nome": "Cabeceira modular estofada sem obra Placas",
    "views": 26,
    "abandono": 75.0,
-   "tempo": 3.3
+   "tempo": 3.5
   },
   {
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 333,
-   "abandono": 64.4,
-   "tempo": 4.1
+   "views": 353,
+   "abandono": 63.6,
+   "tempo": 4.2
   }
  ],
  "tiktok": [
@@ -893,7 +893,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 68.5,
+  "ig_7d": 68.3,
   "ig_30d": 64.5,
   "tt_tempo_30d": 3.3
  }

@@ -1,11 +1,21 @@
 {
- "atualizado": "2026-12-26T21:20-03:00",
+ "atualizado": "2026-12-26T22:17-03:00",
  "status": "ok",
  "hoje": [
   {
    "anunciante": "Kabum BR",
    "id": 17729,
    "cliques": 3,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  },
+  {
+   "anunciante": "Arno BR",
+   "id": 108626,
+   "cliques": 1,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,
@@ -45,6 +55,16 @@
    "comissao": 0.0,
    "comissao_pendente": 0.0,
    "comissao_confirmada": 0.0
+  },
+  {
+   "anunciante": "Arno BR",
+   "id": 108626,
+   "cliques": 1,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
   }
  ],
  "ultimos_30_dias": [
@@ -71,7 +91,7 @@
   {
    "anunciante": "Arno BR",
    "id": 108626,
-   "cliques": 17,
+   "cliques": 18,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,

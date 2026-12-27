@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-26T21:20:37.317587-03:00",
+ "gerado_em": "2026-12-26T22:17:38.938891-03:00",
  "data": "26/12/2026",
- "hora": "21:20",
+ "hora": "22:17",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 4,
-  "views_semana": 1371,
+  "views_semana": 1372,
   "videos_semana": 7,
-  "cliques_7d": 297,
-  "cliques_dia": 42.4,
+  "cliques_7d": 302,
+  "cliques_dia": 43.1,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -27,8 +27,8 @@
    "chave": "instagram",
    "seguidores": 231,
    "semana": 2,
-   "views": 475,
-   "cliques": 101
+   "views": 476,
+   "cliques": 102
   },
   {
    "rede": "YouTube",
@@ -36,7 +36,7 @@
    "seguidores": 41,
    "semana": 1,
    "views": 186,
-   "cliques": 39
+   "cliques": 40
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 19,
    "semana": null,
    "views": 6813,
-   "cliques": 55
+   "cliques": 56
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 19,
    "semana": 1,
-   "views": 3856,
-   "cliques": 62
+   "views": 3859,
+   "cliques": 63
   },
   {
    "rede": "Pinterest",
@@ -60,14 +60,14 @@
    "seguidores": 3,
    "semana": 0,
    "views": 2756,
-   "cliques": 1
+   "cliques": 2
   },
   {
    "rede": "Loja Arno (Awin)",
    "seguidores": null,
    "semana": null,
    "views": null,
-   "cliques": 0
+   "cliques": 1
   }
  ],
  "cliques_outros": 33,
@@ -88,17 +88,17 @@
    "periodo": "21/11 a 26/12/2026"
   },
   "awin": {
-   "cliques_hoje": 3,
-   "cliques_7d": 18,
-   "cliques_30d": 82,
+   "cliques_hoje": 4,
+   "cliques_7d": 19,
+   "cliques_30d": 83,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-26T21:20-03:00",
+   "atualizado": "2026-12-26T22:17-03:00",
    "arno": {
-    "cliques_hoje": 0,
-    "cliques_7d": 0,
-    "cliques_30d": 17,
+    "cliques_hoje": 1,
+    "cliques_7d": 1,
+    "cliques_30d": 18,
     "vendas_30d": 0,
     "comissao_30d": 0
    }

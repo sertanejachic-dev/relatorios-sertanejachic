@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T16:17:15.712124+00:00",
+ "gerado_em": "2026-12-27T16:50:16.834783+00:00",
  "instagram": [
   {
    "data": "22/11",
@@ -453,8 +453,8 @@
    "data": "26/12",
    "iso": "2026-12-26",
    "nome": "Pendente borboleta LED dourado Eu não",
-   "views": 17,
-   "abandono": 100.0,
+   "views": 18,
+   "abandono": 91.7,
    "tempo": 2.2
   },
   {
@@ -469,9 +469,9 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 227,
-   "abandono": 69.6,
-   "tempo": 3.6
+   "views": 244,
+   "abandono": 69.4,
+   "tempo": 3.7
   }
  ],
  "tiktok": [
@@ -893,7 +893,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 69.8,
+  "ig_7d": 69.7,
   "ig_30d": 64.7,
   "tt_tempo_30d": 3.3
  }

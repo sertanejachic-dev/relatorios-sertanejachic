@@ -29,6 +29,10 @@ TERMOS_FIXOS = {
     "painel-ripado": ["painel ripado", "placa ripada", "placas ripadas", "ripado"],
     "planta-grande": ["costela de adao", "costela-de-adao", "planta artificial", "monstera"],
     "peseira": ["peseira", "manta de trico", "manta tricot", "kit peseira"],
+    "kit-ano-novo-2027": ["ano novo 2027", "kit ano novo", "kit decoracao ano novo", "decoracao ano novo",
+                          "decoracao de ano novo", "reveillon", "baloes 2027"],
+    "torneira-gourmet-preta": ["torneira gourmet", "torneira monocomando", "torneira preta", "chuveirinho extensor",
+                               "spray extensor"],
     "escova": ["limpa ventilador", "limpar ventilador", "escova de ventilador", "escova para ventilador"],
     "tapete-peludo": ["tapete", "tapete peludo", "tapete felpudo", "tapete de quarto"],
     "abajur-retratil": ["abajur", "abajur recarregavel", "abajur retratil", "luminaria de cabeceira"],
@@ -39,7 +43,7 @@ EXTRAS = [{"codigo": "arno", "nome": "Achadinhos Arno e Tefal (pagina da Awin)",
 # Palavras que sozinhas sao vagas demais (ha muitos produtos com elas)
 VAGAS = {"kit", "jogo", "copo", "escova", "filtro", "pote", "potes", "capa", "tapete", "cortina", "luminaria", "organizador",
          "suporte", "conjunto", "panela", "tampa", "porta", "cesto", "caixa", "lixeira", "pano", "toalha", "almofada",
-         "espelho", "planta", "placa", "placas", "cabeceira", "mini", "super", "novo", "nova"}
+         "espelho", "planta", "placa", "placas", "cabeceira", "mini", "super", "novo", "nova", "garrafa", "pendente"}
 LIGA = {"de", "da", "do", "das", "dos", "com", "para", "e", "em", "a", "o"}
 
 
@@ -108,6 +112,23 @@ def montar(banco):
                 else:
                     links.pop(rd, None)
             out.append({"codigo": c, "nome": nome, "termos": termos, "links": links})
+    # Produto que so existe na Shopee (codigo "-shopee" sem versao do TikTok, ex.: kit-ano-novo-2027-shopee):
+    # entra com o nome sem "-shopee" e so com os links das redes da Shopee (o TikTok cai na vitrine do TikTok).
+    feitos = {p["codigo"] for p in out}
+    with open(os.path.join(banco, "produtos.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            cs = (r.get("codigo") or "").strip().lower()
+            if cs not in shopee or cs.startswith("vitrine") or not re.fullmatch(r"[a-z0-9-]+", cs):
+                continue
+            c = cs[: -len("-shopee")]
+            if c in feitos:
+                continue
+            feitos.add(c)
+            nome = (r.get("nome") or c).strip()
+            extra = [norm(x) for x in (r.get("termos") or "").split(";") if norm(x)]
+            termos = extra or TERMOS_FIXOS.get(c) or termos_do_nome(nome) or [c]
+            links = {rd: curtos.get(cs, {}).get(rd) or WORKER.format(c=cs, r=rd) for rd in REDES_SHOPEE}
+            out.append({"codigo": c, "nome": nome, "termos": termos, "links": links, "so_shopee": True})
     if not out:
         raise SystemExit("Banco vazio ou ilegivel: nada foi mudado.")
     out += EXTRAS

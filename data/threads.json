@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T19:28:22Z",
+ "gerado_em": "2026-12-27T20:20:53Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
@@ -72,16 +72,16 @@
   }
  ],
  "ult7": {
-  "posts": 29,
-  "views": 3536,
+  "posts": 30,
+  "views": 3537,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
   "engajamento": 0.6
  },
  "ult30": {
-  "posts": 111,
-  "views": 11624,
+  "posts": 112,
+  "views": 11625,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -96,14 +96,24 @@
   "engajamento": 2.0
  },
  "video30": {
-  "posts": 53,
-  "views": 902,
+  "posts": 54,
+  "views": 903,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
   "engajamento": 4.2
  },
  "posts": [
+  {
+   "ts": "2026-12-27T17:05:12-03:00",
+   "data": "27/12",
+   "hora": "17:05",
+   "tipo": "Vídeo",
+   "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-27T12:32:46-03:00",
    "data": "27/12",
@@ -140,7 +150,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1284,6 +1294,19 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-27T17:05:12-03:00",
+   "data": "27/12",
+   "hora": "17:05",
+   "tipo": "Vídeo",
+   "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhdvnHbON44"
+  },
+  {
    "ts": "2026-12-27T12:32:46-03:00",
    "data": "27/12",
    "hora": "12:32",
@@ -1328,7 +1351,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1425,19 +1448,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhXsPYkDZgE"
-  },
-  {
-   "ts": "2026-12-24T17:03:50-03:00",
-   "data": "24/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Link da caixa: Caixa térmica 32 litros Cabem 45 latas de…",
-   "views": 17,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhWBEeBOKGT"
   }
  ]
 }

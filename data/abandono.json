@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T01:17:09.631988+00:00",
+ "gerado_em": "2026-12-27T01:35:35.152657+00:00",
  "instagram": [
   {
    "data": "21/11",
@@ -438,8 +438,8 @@
    "iso": "2026-12-24",
    "nome": "Feliz Natal: mensagem de Natal da Sertaneja",
    "views": 14,
-   "abandono": 62.5,
-   "tempo": 2.5
+   "abandono": 75.0,
+   "tempo": 2.3
   },
   {
    "data": "25/12",
@@ -461,9 +461,9 @@
    "data": "26/12",
    "iso": "2026-12-26",
    "nome": "Pendente borboleta LED dourado Eu não",
-   "views": 12,
-   "abandono": 83.3,
-   "tempo": 2.2
+   "views": 13,
+   "abandono": 85.7,
+   "tempo": 2.3
   },
   {
    "data": "26/12",
@@ -901,7 +901,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 69.5,
+  "ig_7d": 69.7,
   "ig_30d": 64.5,
   "tt_tempo_30d": 3.7
  }

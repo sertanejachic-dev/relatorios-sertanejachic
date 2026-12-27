@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-27T01:16:37Z",
+ "gerado_em": "2026-12-27T01:34:59Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3859,
-  "views_30d": 13101,
+  "views_7d": 3860,
+  "views_30d": 13102,
   "curtidas_7d": 2,
   "curtidas_30d": 2,
   "respostas_7d": 0,
@@ -68,7 +68,7 @@
   },
   {
    "data": "26/12",
-   "views": 695
+   "views": 696
   }
  ],
  "ult7": {
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 109,
-  "views": 11574,
+  "views": 11575,
   "curtidas": 86,
   "respostas": 162,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 56,
-  "views": 10670,
+  "views": 10671,
   "curtidas": 59,
   "respostas": 153,
   "reposts": 0,
@@ -480,7 +480,7 @@
    "hora": "12:38",
    "tipo": "Texto",
    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
-   "views": 570,
+   "views": 571,
    "curtidas": 1,
    "respostas": 6
   },
@@ -1254,7 +1254,7 @@
    "hora": "12:38",
    "tipo": "Texto",
    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
-   "views": 570,
+   "views": 571,
    "curtidas": 1,
    "respostas": 6,
    "reposts": 0,

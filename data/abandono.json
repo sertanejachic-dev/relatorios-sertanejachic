@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T02:04:13.253108+00:00",
+ "gerado_em": "2026-12-27T02:28:22.937460+00:00",
  "instagram": [
   {
    "data": "21/11",
@@ -461,28 +461,20 @@
    "data": "26/12",
    "iso": "2026-12-26",
    "nome": "Pendente borboleta LED dourado Eu não",
-   "views": 14,
+   "views": 15,
    "abandono": 100.0,
-   "tempo": 2.3
+   "tempo": 2.2
   },
   {
    "data": "26/12",
    "iso": "2026-12-26",
    "nome": "Cabeceira modular estofada sem obra Placas",
-   "views": 17,
-   "abandono": 81.3,
-   "tempo": 2.7
+   "views": 18,
+   "abandono": 76.5,
+   "tempo": 2.8
   }
  ],
  "tiktok": [
-  {
-   "data": "21/11",
-   "iso": "2026-11-21",
-   "nome": "Transforme sua cozinha com esse lindo jogo",
-   "views": 68,
-   "tempo": 3.2,
-   "completo": 0.1
-  },
   {
    "data": "22/11",
    "iso": "2026-11-22",
@@ -519,7 +511,7 @@
    "data": "28/11",
    "iso": "2026-11-28",
    "nome": "Elegância e sofisticação em cada detalhe! O",
-   "views": 75,
+   "views": 76,
    "tempo": 4.8,
    "completo": 0.1
   },
@@ -615,7 +607,7 @@
    "data": "06/12",
    "iso": "2026-12-06",
    "nome": "Permanganato de Sódio Um produto químico de",
-   "views": 702,
+   "views": 704,
    "tempo": 4.2,
    "completo": 0.1
   },
@@ -647,7 +639,7 @@
    "data": "08/12",
    "iso": "2026-12-08",
    "nome": "Banco Baú: beleza, praticidade e",
-   "views": 191,
+   "views": 193,
    "tempo": 3.5,
    "completo": 0.0
   },
@@ -775,7 +767,7 @@
    "data": "17/12",
    "iso": "2026-12-17",
    "nome": "Fatiador de legumes multifuncional Chorando",
-   "views": 307,
+   "views": 315,
    "tempo": 2.5,
    "completo": 0.1
   },
@@ -784,7 +776,7 @@
    "iso": "2026-12-18",
    "nome": "Copo térmico 1200ml com alça e canudo Copo",
    "views": 72,
-   "tempo": 2.7,
+   "tempo": 4.0,
    "completo": 0.1
   },
   {
@@ -831,8 +823,8 @@
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Costela-de-adão artificial grande com vaso",
-   "views": 101,
-   "tempo": 4.4,
+   "views": 102,
+   "tempo": 4.5,
    "completo": 0.0
   },
   {
@@ -863,8 +855,8 @@
    "data": "23/12",
    "iso": "2026-12-23",
    "nome": "Kit de facas para churrasco 8 peças Vem com",
-   "views": 132,
-   "tempo": 4.1,
+   "views": 134,
+   "tempo": 4.2,
    "completo": 0.1
   },
   {
@@ -887,8 +879,8 @@
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Garrafa térmica de 1,7 litros em aço inox",
-   "views": 158,
-   "tempo": 5.7,
+   "views": 263,
+   "tempo": 5.0,
    "completo": 0.1
   },
   {
@@ -897,6 +889,22 @@
    "nome": "Parafusadeira e furadeira 12V com maleta",
    "views": 92,
    "tempo": 2.1,
+   "completo": 0.0
+  },
+  {
+   "data": "26/12",
+   "iso": "2026-12-26",
+   "nome": "Pendente borboleta LED dourado Eu não",
+   "views": 15,
+   "tempo": 3.3,
+   "completo": 0.1
+  },
+  {
+   "data": "26/12",
+   "iso": "2026-12-26",
+   "nome": "Cabeceira estofada modular para cama box",
+   "views": 30,
+   "tempo": 2.9,
    "completo": 0.0
   }
  ],

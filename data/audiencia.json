@@ -1,5 +1,5 @@
 {
- "fonte": "Lido em 26/12/2026: horas do Instagram (Metricool, 19 a 25/12). Demais itens mantidos da leitura de 25/12 (TikTok gênero, idade e cidades) e anteriores.",
+ "fonte": "Lido em 27/12/2026: TikTok gênero e países (Metricool) e horas do Instagram (Metricool, 20 a 26/12). Demais itens mantidos de leituras anteriores.",
  "genero": {
   "tiktok": {
    "f": 26,
@@ -104,15 +104,15 @@
   "tiktok": [
    [
     "Brasil",
-    87.1
+    87.3
    ],
    [
     "México",
-    1.2
+    1.1
    ],
    [
     "EUA",
-    0.6
+    0.5
    ]
   ],
   "instagram": [
@@ -278,7 +278,7 @@
    96
   ]
  },
- "horas_nota": "Instagram: melhores horas do Metricool (19 a 25/12, Fortaleza), pico às 10h, depois 11h, 12h e 18h. YouTube mantido de 11/12. TikTok: seguidores online por hora, fuso não informado, mantido de 11/12.",
- "leitura": "Instagram rende mais às 10h, 11h e 12h, com segundo pico às 18h; hoje a cabeceira às 11h e o pendente às 18:30 caem nesses picos. TikTok segue 73% masculino e 35+; YouTube 76% feminino.",
- "nota": "Relido em 26/12: só as horas do Instagram. TikTok (audiência) não voltou pelo Windsor hoje e ficou como em 25/12; países, YouTube e Instagram gênero/idade mantidos de leituras anteriores."
+ "horas_nota": "Instagram: melhores horas do Metricool (20 a 26/12, Fortaleza), pico às 10h, depois 11h, 12h e 18h. YouTube mantido de 11/12. TikTok: mantido de 11/12.",
+ "leitura": "Instagram rende mais às 10h, 11h e 12h, com pico às 18h; hoje o kit às 11h e a torneira às 18:30 caem nesses picos. TikTok segue 73% masculino e 87% Brasil.",
+ "nota": "Relido em 27/12: TikTok gênero e países e horas do Instagram. Idade, cidades, YouTube e Instagram gênero/idade mantidos de leituras anteriores."
 }

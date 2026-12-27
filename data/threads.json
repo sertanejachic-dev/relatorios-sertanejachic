@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-27T04:38:55Z",
+ "gerado_em": "2026-12-27T05:32:43Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3576,
-  "views_30d": 13112,
-  "curtidas_7d": 2,
-  "curtidas_30d": 2,
-  "respostas_7d": 0,
-  "respostas_30d": 0
+  "views_7d": 3579,
+  "views_30d": 13115,
+  "curtidas_7d": 3,
+  "curtidas_30d": 3,
+  "respostas_7d": 3,
+  "respostas_30d": 3
  },
  "serie": [
   {
@@ -64,7 +64,7 @@
   },
   {
    "data": "26/12",
-   "views": 706
+   "views": 709
   },
   {
    "data": "27/12",
@@ -81,17 +81,17 @@
  },
  "ult30": {
   "posts": 108,
-  "views": 11576,
+  "views": 11578,
   "curtidas": 86,
-  "respostas": 162,
+  "respostas": 165,
   "reposts": 0,
   "engajamento": 2.2
  },
  "texto30": {
   "posts": 56,
-  "views": 10678,
+  "views": 10680,
   "curtidas": 59,
-  "respostas": 153,
+  "respostas": 156,
   "reposts": 0,
   "engajamento": 2.0
  },
@@ -480,9 +480,9 @@
    "hora": "12:38",
    "tipo": "Texto",
    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
-   "views": 571,
+   "views": 572,
    "curtidas": 1,
-   "respostas": 6
+   "respostas": 9
   },
   {
    "ts": "2026-12-18T11:02:53-03:00",
@@ -820,7 +820,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 776,
+   "views": 777,
    "curtidas": 22,
    "respostas": 6
   },
@@ -1205,7 +1205,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 776,
+   "views": 777,
    "curtidas": 22,
    "respostas": 6,
    "reposts": 0,
@@ -1244,9 +1244,9 @@
    "hora": "12:38",
    "tipo": "Texto",
    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
-   "views": 571,
+   "views": 572,
    "curtidas": 1,
-   "respostas": 6,
+   "respostas": 9,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"

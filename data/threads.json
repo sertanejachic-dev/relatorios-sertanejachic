@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-27T21:22:41Z",
+ "gerado_em": "2026-12-27T22:23:54Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3633,
-  "views_30d": 13169,
+  "views_7d": 3634,
+  "views_30d": 13170,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,12 +68,12 @@
   },
   {
    "data": "27/12",
-   "views": 53
+   "views": 54
   }
  ],
  "ult7": {
   "posts": 30,
-  "views": 3540,
+  "views": 3542,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 112,
-  "views": 11628,
+  "views": 11630,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 54,
-  "views": 906,
+  "views": 908,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1299,7 +1299,7 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

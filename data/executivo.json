@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-27T11:03:22.140754-03:00",
+ "gerado_em": "2026-12-27T11:48:24.857702-03:00",
  "data": "27/12/2026",
- "hora": "11:03",
+ "hora": "11:48",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 3,
   "views_semana": 1468,
   "videos_semana": 7,
-  "cliques_7d": 249,
-  "cliques_dia": 35.6,
+  "cliques_7d": 261,
+  "cliques_dia": 37.3,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -28,7 +28,7 @@
    "seguidores": 231,
    "semana": 2,
    "views": 480,
-   "cliques": 79
+   "cliques": 80
   },
   {
    "rede": "YouTube",
@@ -44,15 +44,15 @@
    "seguidores": 19,
    "semana": null,
    "views": 6124,
-   "cliques": 42
+   "cliques": 49
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 19,
    "semana": 1,
-   "views": 3606,
-   "cliques": 46
+   "views": 3609,
+   "cliques": 50
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-27T11:03-03:00",
+   "atualizado": "2026-12-27T11:48-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -145,7 +145,6 @@
   "acao": "Hoje kit Ano Novo (10h e 11h) e torneira (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "27/12 11:00 kit Ano Novo 2027 (Instagram, Facebook, Threads, Pinterest)",
   "27/12 16:00 torneira gourmet preta (YouTube)",
   "27/12 17:00 torneira gourmet preta (Pinterest, Threads)",
   "27/12 18:30 torneira gourmet preta (Instagram, Facebook)",

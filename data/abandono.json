@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T18:14:30.111153+00:00",
+ "gerado_em": "2026-12-27T18:46:17.737925+00:00",
  "instagram": [
   {
    "data": "22/11",
@@ -422,7 +422,7 @@
    "iso": "2026-12-24",
    "nome": "Caixa térmica 32 litros Cabem 45 latas de",
    "views": 156,
-   "abandono": 59.9,
+   "abandono": 60.6,
    "tempo": 4.7
   },
   {
@@ -439,7 +439,7 @@
    "nome": "Garrafa térmica 1,7 L aço inox 316 com",
    "views": 57,
    "abandono": 84.6,
-   "tempo": 2.0
+   "tempo": 2.1
   },
   {
    "data": "25/12",
@@ -469,9 +469,9 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 290,
-   "abandono": 68.6,
-   "tempo": 3.7
+   "views": 296,
+   "abandono": 67.7,
+   "tempo": 3.8
   }
  ],
  "tiktok": [
@@ -893,7 +893,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 69.5,
+  "ig_7d": 69.4,
   "ig_30d": 64.7,
   "tt_tempo_30d": 3.3
  }

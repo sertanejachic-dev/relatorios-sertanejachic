@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T13:31:54.101097+00:00",
+ "gerado_em": "2026-12-27T14:02:56.077093+00:00",
  "instagram": [
   {
    "data": "22/11",
@@ -397,9 +397,9 @@
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Kit peseira de tricô com almofadas para",
-   "views": 19,
-   "abandono": 73.7,
-   "tempo": 2.7
+   "views": 20,
+   "abandono": 70.0,
+   "tempo": 2.8
   },
   {
    "data": "23/12",
@@ -437,33 +437,33 @@
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Garrafa térmica 1,7 L aço inox 316 com",
-   "views": 55,
-   "abandono": 88.0,
-   "tempo": 1.9
+   "views": 56,
+   "abandono": 86.3,
+   "tempo": 2.0
   },
   {
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Parafusadeira e furadeira 12V com maleta",
-   "views": 179,
-   "abandono": 67.5,
+   "views": 180,
+   "abandono": 67.6,
    "tempo": 3.6
   },
   {
    "data": "26/12",
    "iso": "2026-12-26",
    "nome": "Pendente borboleta LED dourado Eu não",
-   "views": 16,
+   "views": 17,
    "abandono": 100.0,
-   "tempo": 2.1
+   "tempo": 2.2
   },
   {
    "data": "26/12",
    "iso": "2026-12-26",
    "nome": "Cabeceira modular estofada sem obra Placas",
-   "views": 24,
-   "abandono": 77.3,
-   "tempo": 3.4
+   "views": 25,
+   "abandono": 78.3,
+   "tempo": 3.3
   }
  ],
  "tiktok": [
@@ -885,7 +885,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 69.9,
+  "ig_7d": 69.8,
   "ig_30d": 64.5,
   "tt_tempo_30d": 3.3
  }

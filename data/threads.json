@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-27T11:28:28Z",
+ "gerado_em": "2026-12-27T12:28:16Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3583,
-  "views_30d": 13119,
+  "views_7d": 3605,
+  "views_30d": 13141,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,28 +68,28 @@
   },
   {
    "data": "27/12",
-   "views": 3
+   "views": 25
   }
  ],
  "ult7": {
-  "posts": 26,
-  "views": 3493,
+  "posts": 27,
+  "views": 3515,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
   "engajamento": 0.6
  },
  "ult30": {
-  "posts": 108,
-  "views": 11581,
+  "posts": 109,
+  "views": 11603,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
   "engajamento": 2.2
  },
  "texto30": {
-  "posts": 56,
-  "views": 10683,
+  "posts": 57,
+  "views": 10705,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -104,6 +104,16 @@
   "engajamento": 4.2
  },
  "posts": [
+  {
+   "ts": "2026-12-27T08:38:55-03:00",
+   "data": "27/12",
+   "hora": "08:38",
+   "tipo": "Texto",
+   "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
+   "views": 22,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-26T17:03:33-03:00",
    "data": "26/12",
@@ -1254,6 +1264,19 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-27T08:38:55-03:00",
+   "data": "27/12",
+   "hora": "08:38",
+   "tipo": "Texto",
+   "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
+   "views": 22,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dhc1t4TnFND"
+  },
+  {
    "ts": "2026-12-26T17:03:33-03:00",
    "data": "26/12",
    "hora": "17:03",
@@ -1395,19 +1418,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhVYN1Fz-9y"
-  },
-  {
-   "ts": "2026-12-24T09:32:25-03:00",
-   "data": "24/12",
-   "hora": "09:32",
-   "tipo": "Imagem",
-   "texto": "Hoje é véspera de Natal e a gente só quer dizer uma coisa:…",
-   "views": 4,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhVNZkCFy6_"
   }
  ]
 }

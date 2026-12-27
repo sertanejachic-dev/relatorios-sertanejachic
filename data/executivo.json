@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-27T05:06:11.863320-03:00",
- "data": "26/12/2026",
- "hora": "05:06",
+ "gerado_em": "2026-12-27T06:49:35.167422-03:00",
+ "data": "27/12/2026",
+ "hora": "06:49",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 4,
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 19,
    "semana": null,
-   "views": 6813,
+   "views": null,
    "cliques": 41
   },
   {
@@ -59,7 +59,7 @@
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 2756,
+   "views": 3110,
    "cliques": 2
   },
   {
@@ -140,11 +140,15 @@
   }
  ],
  "resumo": {
-  "destaque": "Parafusadeira lidera os últimos 7: 270 views (165 no Instagram); abajur é o mais fraco, 68 views.",
-  "atencao": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12, envie nova; Shopee vende pote e garrafa que não postamos.",
-  "acao": "Hoje cabeceira (10h e 11h) e pendente (16h a 18:30) estão agendados; resultado no 1º segundo e peça A, B ou C."
+  "destaque": "Garrafa térmica lidera os 7 vídeos: 348 views (283 no TikTok); abajur é o mais fraco, 69 views.",
+  "atencao": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12; Shopee vende pote que não postamos.",
+  "acao": "Hoje kit Ano Novo (10h e 11h) e torneira (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "27/12 a 29/12: nada agendado no Metricool ainda"
+  "27/12 10:00 kit Ano Novo 2027 (YouTube)",
+  "27/12 11:00 kit Ano Novo 2027 (Instagram, Facebook, Threads, Pinterest)",
+  "27/12 16:00 torneira gourmet preta (YouTube)",
+  "27/12 17:00 torneira gourmet preta (Pinterest, Threads)",
+  "27/12 18:30 torneira gourmet preta (Instagram, Facebook)"
  ]
 }

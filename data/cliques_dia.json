@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T18:57:23.698409+00:00",
+ "atualizado": "2026-12-27T20:48:45.560314+00:00",
  "dias": {
   "2026-12-02": {
    "teste": 6,
@@ -177,9 +177,9 @@
    "ig-comentario": 8,
    "pin": 1,
    "th": 1,
-   "threads": 5,
+   "threads": 12,
    "vitrine": 13,
-   "yt-comentario": 4
+   "yt-comentario": 6
   }
  }
 }

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-27T15:57:30.424325-03:00",
+ "gerado_em": "2026-12-27T17:48:52.707435-03:00",
  "data": "27/12/2026",
- "hora": "15:57",
+ "hora": "17:48",
  "kpis": {
   "seguidores": 2399,
   "seguidores_semana": 3,
-  "views_semana": 1475,
+  "views_semana": 1479,
   "videos_semana": 7,
-  "cliques_7d": 265,
-  "cliques_dia": 37.9,
+  "cliques_7d": 274,
+  "cliques_dia": 39.1,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -35,8 +35,8 @@
    "chave": "youtube",
    "seguidores": 41,
    "semana": 1,
-   "views": 202,
-   "cliques": 37
+   "views": 206,
+   "cliques": 39
   },
   {
    "rede": "Facebook",
@@ -51,8 +51,8 @@
    "chave": "threads",
    "seguidores": 19,
    "semana": 1,
-   "views": 3628,
-   "cliques": 50
+   "views": 3631,
+   "cliques": 57
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-27T15:57-03:00",
+   "atualizado": "2026-12-27T17:48-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -121,22 +121,22 @@
    "data": "25/12",
    "tiktok": 92,
    "instagram": 180,
-   "youtube": 20,
+   "youtube": 21,
    "facebook": null,
    "threads": 21,
    "pinterest": null,
-   "total": 313
+   "total": 314
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
    "instagram": 156,
-   "youtube": 51,
+   "youtube": 52,
    "facebook": null,
    "threads": 17,
    "pinterest": null,
-   "total": 302
+   "total": 303
   }
  ],
  "resumo": {
@@ -145,8 +145,6 @@
   "acao": "Hoje kit Ano Novo (10h e 11h) e torneira (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "27/12 16:00 torneira gourmet preta (YouTube)",
-  "27/12 17:00 torneira gourmet preta (Pinterest, Threads)",
   "27/12 18:30 torneira gourmet preta (Instagram, Facebook)",
   "28/12 a 30/12: nada agendado no Metricool ainda"
  ]

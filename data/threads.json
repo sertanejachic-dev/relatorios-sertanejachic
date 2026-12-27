@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-27T15:30:50Z",
+ "gerado_em": "2026-12-27T16:11:13Z",
  "seguidores": {
   "now": 19,
   "d1": 0,
   "d7": 1
  },
  "perfil": {
-  "views_7d": 3614,
-  "views_30d": 13150,
+  "views_7d": 3620,
+  "views_30d": 13156,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,28 +68,28 @@
   },
   {
    "data": "27/12",
-   "views": 34
+   "views": 40
   }
  ],
  "ult7": {
-  "posts": 28,
-  "views": 3522,
+  "posts": 29,
+  "views": 3528,
   "curtidas": 0,
   "respostas": 19,
   "reposts": 0,
   "engajamento": 0.6
  },
  "ult30": {
-  "posts": 110,
-  "views": 11610,
+  "posts": 111,
+  "views": 11616,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
   "engajamento": 2.2
  },
  "texto30": {
-  "posts": 57,
-  "views": 10708,
+  "posts": 58,
+  "views": 10714,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -104,6 +104,16 @@
   "engajamento": 4.2
  },
  "posts": [
+  {
+   "ts": "2026-12-27T12:32:46-03:00",
+   "data": "27/12",
+   "hora": "12:32",
+   "tipo": "Texto",
+   "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
+   "views": 6,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-27T11:03:58-03:00",
    "data": "27/12",
@@ -1274,6 +1284,19 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-27T12:32:46-03:00",
+   "data": "27/12",
+   "hora": "12:32",
+   "tipo": "Texto",
+   "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
+   "views": 6,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhdQep1lB4Q"
+  },
+  {
    "ts": "2026-12-27T11:03:58-03:00",
    "data": "27/12",
    "hora": "11:03",
@@ -1415,19 +1438,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhWBEeBOKGT"
-  },
-  {
-   "ts": "2026-12-24T12:47:57-03:00",
-   "data": "24/12",
-   "hora": "12:47",
-   "tipo": "Texto",
-   "texto": "Marca aqui quem vai passar a ceia com você.",
-   "views": 219,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhVj1aOCF57"
   }
  ]
 }

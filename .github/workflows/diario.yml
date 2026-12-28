@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   diario:
@@ -45,3 +46,12 @@ jobs:
           [ -d data ] && git add data || true
           git commit -m "Relatório diário automático" || echo "nada novo"
           git push
+
+      # 28/12/2026: a rotina das 6h40 falhou e este relatório de reserva ficou só no GitHub, sem ir ao Telegram
+      # (um push feito aqui dentro não dispara o telegram.yml). Agora ele mesmo pede o envio.
+      - name: Enviar ao Telegram
+        if: steps.chk.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run telegram.yml --ref main || echo "Não consegui pedir o envio ao Telegram"

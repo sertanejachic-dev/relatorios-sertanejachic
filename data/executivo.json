@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-28T14:18:38.673143-03:00",
+ "gerado_em": "2026-12-28T17:52:01.743006-03:00",
  "data": "28/12/2026",
- "hora": "14:18",
+ "hora": "17:52",
  "kpis": {
   "seguidores": 2402,
   "seguidores_semana": 1,
-  "views_semana": 1503,
+  "views_semana": 1512,
   "videos_semana": 7,
-  "cliques_7d": 234,
-  "cliques_dia": 33.4,
+  "cliques_7d": 240,
+  "cliques_dia": 34.3,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 232,
    "semana": 1,
-   "views": 491,
+   "views": 493,
    "cliques": 71
   },
   {
@@ -35,15 +35,15 @@
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 222,
-   "cliques": 37
+   "views": 229,
+   "cliques": 39
   },
   {
    "rede": "Facebook",
    "chave": "facebook",
    "seguidores": 21,
    "semana": null,
-   "views": null,
+   "views": 6124,
    "cliques": 44
   },
   {
@@ -51,8 +51,8 @@
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 3751,
-   "cliques": 45
+   "views": 3287,
+   "cliques": 49
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-28T14:16-03:00",
+   "atualizado": "2026-12-28T17:51-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -117,6 +117,17 @@
    "total": 360
   },
   {
+   "nome": "Caixa térmica 32 L",
+   "data": "24/12",
+   "tiktok": 78,
+   "instagram": 158,
+   "youtube": 63,
+   "facebook": null,
+   "threads": 19,
+   "pinterest": null,
+   "total": 318
+  },
+  {
    "nome": "Parafusadeira 12V",
    "data": "25/12",
    "tiktok": 92,
@@ -126,17 +137,6 @@
    "threads": 23,
    "pinterest": null,
    "total": 318
-  },
-  {
-   "nome": "Caixa térmica 32 L",
-   "data": "24/12",
-   "tiktok": 78,
-   "instagram": 158,
-   "youtube": 56,
-   "facebook": null,
-   "threads": 19,
-   "pinterest": null,
-   "total": 311
   }
  ],
  "resumo": {

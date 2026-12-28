@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-28T17:16:04Z",
+ "gerado_em": "2026-12-28T20:50:58Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3751,
-  "views_30d": 13727,
-  "curtidas_7d": 1,
-  "curtidas_30d": 1,
-  "respostas_7d": 0,
-  "respostas_30d": 0
+  "views_7d": 3757,
+  "views_30d": 13733,
+  "curtidas_7d": 2,
+  "curtidas_30d": 2,
+  "respostas_7d": 1,
+  "respostas_30d": 1
  },
  "serie": [
   {
@@ -68,20 +68,20 @@
   },
   {
    "data": "28/12",
-   "views": 466
+   "views": 472
   }
  ],
  "ult7": {
-  "posts": 27,
-  "views": 3638,
+  "posts": 28,
+  "views": 3639,
   "curtidas": 0,
   "respostas": 14,
   "reposts": 0,
   "engajamento": 0.4
  },
  "ult30": {
-  "posts": 113,
-  "views": 12177,
+  "posts": 114,
+  "views": 12178,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -89,14 +89,14 @@
  },
  "texto30": {
   "posts": 59,
-  "views": 11213,
+  "views": 11214,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 1.9
  },
  "video30": {
-  "posts": 54,
+  "posts": 55,
   "views": 964,
   "curtidas": 27,
   "respostas": 9,
@@ -104,6 +104,16 @@
   "engajamento": 3.9
  },
  "posts": [
+  {
+   "ts": "2026-12-28T17:06:13-03:00",
+   "data": "28/12",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-28T11:04:20-03:00",
    "data": "28/12",
@@ -120,7 +130,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 447,
+   "views": 448,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1304,6 +1314,19 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-28T17:06:13-03:00",
+   "data": "28/12",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhgUh3KCQPE"
+  },
+  {
    "ts": "2026-12-28T11:04:20-03:00",
    "data": "28/12",
    "hora": "11:04",
@@ -1322,7 +1345,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 447,
+   "views": 448,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1445,19 +1468,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhYlsPGBFNp"
-  },
-  {
-   "ts": "2026-12-25T12:41:33-03:00",
-   "data": "25/12",
-   "hora": "12:41",
-   "tipo": "Texto",
-   "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
-   "views": 495,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhYH5YdiBJq"
   }
  ]
 }

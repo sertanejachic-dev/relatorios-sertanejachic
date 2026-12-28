@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-28T12:14:43Z",
+ "gerado_em": "2026-12-28T13:50:32Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3287,
-  "views_30d": 13263,
+  "views_7d": 3727,
+  "views_30d": 13703,
   "curtidas_7d": 1,
   "curtidas_30d": 1,
   "respostas_7d": 0,
@@ -68,12 +68,12 @@
   },
   {
    "data": "28/12",
-   "views": 2
+   "views": 442
   }
  ],
  "ult7": {
   "posts": 26,
-  "views": 3175,
+  "views": 3614,
   "curtidas": 0,
   "respostas": 14,
   "reposts": 0,
@@ -81,23 +81,23 @@
  },
  "ult30": {
   "posts": 112,
-  "views": 11714,
+  "views": 12153,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
-  "engajamento": 2.2
+  "engajamento": 2.1
  },
  "texto30": {
   "posts": 59,
-  "views": 10767,
+  "views": 11205,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
-  "engajamento": 2.0
+  "engajamento": 1.9
  },
  "video30": {
   "posts": 53,
-  "views": 947,
+  "views": 948,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 1,
+   "views": 439,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +120,7 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1299,7 +1299,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 1,
+   "views": 439,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1312,7 +1312,7 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

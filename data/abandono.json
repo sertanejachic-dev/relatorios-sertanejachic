@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-28T01:46:42.468209+00:00",
+ "gerado_em": "2026-12-28T06:41:29.460720+00:00",
  "instagram": [
-  {
-   "data": "22/11",
-   "iso": "2026-11-22",
-   "nome": "Mais praticidade e organização para sua",
-   "views": 27,
-   "abandono": 77.8,
-   "tempo": 11.8
-  },
   {
    "data": "23/11",
    "iso": "2026-11-23",
@@ -335,7 +327,7 @@
    "nome": "Copo térmico 1200ml com alça e canudo Copo",
    "views": 20,
    "abandono": 50.0,
-   "tempo": 5.3
+   "tempo": 5.7
   },
   {
    "data": "19/12",
@@ -469,17 +461,17 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Torneira gourmet preta monocomando com mola",
-   "views": 63,
-   "abandono": 68.9,
-   "tempo": 2.9
+   "views": 71,
+   "abandono": 75.4,
+   "tempo": 2.8
   },
   {
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 512,
-   "abandono": 58.2,
-   "tempo": 4.8
+   "views": 586,
+   "abandono": 56.8,
+   "tempo": 5.0
   }
  ],
  "tiktok": [
@@ -901,8 +893,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 64.1,
-  "ig_30d": 64.1,
+  "ig_7d": 63.6,
+  "ig_30d": 64.0,
   "tt_tempo_30d": 3.3
  }
 }

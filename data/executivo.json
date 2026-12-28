@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-27T22:49:01.593412-03:00",
+ "gerado_em": "2026-12-28T03:42:00.485335-03:00",
  "data": "27/12/2026",
- "hora": "22:49",
+ "hora": "03:42",
  "kpis": {
-  "seguidores": 2400,
-  "seguidores_semana": 2,
-  "views_semana": 1483,
+  "seguidores": 2401,
+  "seguidores_semana": 0,
+  "views_semana": 1488,
   "videos_semana": 7,
-  "cliques_7d": 279,
-  "cliques_dia": 39.9,
+  "cliques_7d": 227,
+  "cliques_dia": 37.8,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -20,39 +20,39 @@
    "seguidores": 2086,
    "semana": -1,
    "views": 790,
-   "cliques": 3
+   "cliques": 0
   },
   {
    "rede": "Instagram",
    "chave": "instagram",
    "seguidores": 231,
-   "semana": 2,
+   "semana": 0,
    "views": 484,
-   "cliques": 86
+   "cliques": 69
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
-   "semana": 1,
-   "views": 209,
-   "cliques": 39
+   "semana": 2,
+   "views": 214,
+   "cliques": 35
   },
   {
    "rede": "Facebook",
    "chave": "facebook",
-   "seguidores": 20,
+   "seguidores": 21,
    "semana": null,
-   "views": null,
-   "cliques": 52
+   "views": 6124,
+   "cliques": 43
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
-   "semana": 0,
-   "views": 3676,
-   "cliques": 57
+   "semana": -1,
+   "views": 3285,
+   "cliques": 43
   },
   {
    "rede": "Pinterest",
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 39,
+ "cliques_outros": 34,
  "vendas": {
   "pedidos": 24,
   "gmv": 930.51,
@@ -85,16 +85,16 @@
    "pedidos": 7,
    "gmv": 258.33,
    "comissao": 12.19,
-   "periodo": "22/11 a 27/12/2026"
+   "periodo": "23/11 a 28/12/2026"
   },
   "awin": {
    "cliques_hoje": 0,
-   "cliques_7d": 19,
-   "cliques_30d": 80,
+   "cliques_7d": 18,
+   "cliques_30d": 74,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-27T22:47-03:00",
+   "atualizado": "2026-12-28T03:41-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -110,11 +110,11 @@
    "data": "25/12",
    "tiktok": 283,
    "instagram": 57,
-   "youtube": 13,
+   "youtube": 14,
    "facebook": null,
-   "threads": 3,
+   "threads": 4,
    "pinterest": null,
-   "total": 356
+   "total": 358
   },
   {
    "nome": "Parafusadeira 12V",
@@ -123,20 +123,20 @@
    "instagram": 180,
    "youtube": 21,
    "facebook": null,
-   "threads": 22,
+   "threads": 23,
    "pinterest": null,
-   "total": 315
+   "total": 316
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
    "instagram": 157,
-   "youtube": 52,
+   "youtube": 56,
    "facebook": null,
-   "threads": 18,
+   "threads": 19,
    "pinterest": null,
-   "total": 305
+   "total": 310
   }
  ],
  "resumo": {

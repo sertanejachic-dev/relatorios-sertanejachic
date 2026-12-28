@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T01:45:23.855383+00:00",
+ "gerado_em": "2026-12-28T06:39:40.865837+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -17,12 +17,12 @@
   "instagram": {
    "now": 231,
    "d1": 0,
-   "d7": 2
+   "d7": 0
   },
   "youtube": {
    "now": 42,
    "d1": 0,
-   "d7": 1
+   "d7": 2
   }
  },
  "videos": [
@@ -59,14 +59,14 @@
    "data": "24/12",
    "tiktok": 78,
    "instagram": 157,
-   "youtube": 52
+   "youtube": 56
   },
   {
    "nome": "Garrafa térmica 1,7 L",
    "data": "25/12",
    "tiktok": 283,
    "instagram": 57,
-   "youtube": 13
+   "youtube": 14
   },
   {
    "nome": "Parafusadeira 12V",

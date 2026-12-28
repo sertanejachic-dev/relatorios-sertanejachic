@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-27T22:19-03:00",
+ "atualizado": "2026-12-28T13:36-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 45,
- "fora_por_esgotado": 6,
+ "no_ar": 46,
+ "fora_por_esgotado": 5,
  "produtos": [
   {
    "id": "926",
@@ -569,6 +569,54 @@
     [
      "Volume",
      "1L"
+    ],
+    [
+     "Tipo de Material",
+     "Alumínio"
+    ],
+    [
+     "Revestimento Interno",
+     "Titanium 3x"
+    ],
+    [
+     "Garantia",
+     "3 meses"
+    ],
+    [
+     "Base do Produto",
+     "Base limpa fácil"
+    ],
+    [
+     "Revestimento Externo",
+     "Antiaderente"
+    ]
+   ],
+   "disponivel": true
+  },
+  {
+   "id": "1010",
+   "nome": "Frigideira Rochedo Zen Lovers Off White 24cm",
+   "marca": "Rochedo",
+   "categoria": "Cozinha",
+   "url": "https://www.arno.com.br/frigideira-rochedo-zen-lovers-off-white-24cm-5861037814/p",
+   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffrigideira-rochedo-zen-lovers-off-white-24cm-5861037814%2Fp",
+   "imagens": [
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184798/7702073029799_1.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184799/7702073029799_2.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184800/7702073029799_3.jpg",
+    "https://lojaarno.vteximg.com.br/arquivos/ids/184801/7702073029799_4.jpg"
+   ],
+   "resumo": "Prepare receitas maiores com praticidade usando a Frigideira Rochedo Zen Lovers 24 cm. Com Antiaderente Titanium 3X com partículas de cerâmica e acabamento em tons naturais, ela evita que os alimentos grudem, facilita a limpeza e traz um visual leve e moderno ",
+   "destaques": [
+    "Antiaderente titanium 3x: com partículas de cerâmica, não gruda nada",
+    "Base limpa fácil: com revestimento que reduz o acúmulo de resídos",
+    "Acabamento sofisticado: revestimento antiaderente com tons naturais",
+    "Cabo ergonômico: Maior segurança e conforto ao cozinhar"
+   ],
+   "caracteristicas": [
+    [
+     "Volume",
+     "1,7L"
     ],
     [
      "Tipo de Material",

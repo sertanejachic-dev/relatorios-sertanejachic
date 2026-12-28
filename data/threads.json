@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-28T10:32:48Z",
+ "gerado_em": "2026-12-28T12:14:43Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3285,
-  "views_30d": 13261,
-  "curtidas_7d": 0,
-  "curtidas_30d": 0,
+  "views_7d": 3287,
+  "views_30d": 13263,
+  "curtidas_7d": 1,
+  "curtidas_30d": 1,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
@@ -68,28 +68,28 @@
   },
   {
    "data": "28/12",
-   "views": 0
+   "views": 2
   }
  ],
  "ult7": {
-  "posts": 25,
-  "views": 3174,
+  "posts": 26,
+  "views": 3175,
   "curtidas": 0,
   "respostas": 14,
   "reposts": 0,
   "engajamento": 0.4
  },
  "ult30": {
-  "posts": 111,
-  "views": 11713,
+  "posts": 112,
+  "views": 11714,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
   "engajamento": 2.2
  },
  "texto30": {
-  "posts": 58,
-  "views": 10766,
+  "posts": 59,
+  "views": 10767,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -104,6 +104,16 @@
   "engajamento": 4.0
  },
  "posts": [
+  {
+   "ts": "2026-12-28T08:48:19-03:00",
+   "data": "28/12",
+   "hora": "08:48",
+   "tipo": "Texto",
+   "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-27T17:05:12-03:00",
    "data": "27/12",
@@ -1284,6 +1294,19 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-28T08:48:19-03:00",
+   "data": "28/12",
+   "hora": "08:48",
+   "tipo": "Texto",
+   "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
+   "views": 1,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhfblsRkflJ"
+  },
+  {
    "ts": "2026-12-27T17:05:12-03:00",
    "data": "27/12",
    "hora": "17:05",
@@ -1425,19 +1448,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhX2Cg-uTmq"
-  },
-  {
-   "ts": "2026-12-25T08:39:57-03:00",
-   "data": "25/12",
-   "hora": "08:39",
-   "tipo": "Texto",
-   "texto": "Feliz Natal! Deixa aqui um feliz Natal para quem está lendo.",
-   "views": 78,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhXsPYkDZgE"
   }
  ]
 }

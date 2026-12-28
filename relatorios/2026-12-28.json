@@ -1,0 +1,1698 @@
+{
+ "date": "28/12/2026",
+ "resumo": [
+  "Garrafa térmica lidera os 7 vídeos: 348 views (283 no TikTok); abajur é o mais fraco, 69 views.",
+  "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12; Shopee vende pote que não postamos.",
+  "Hoje kit Ano Novo (10h e 11h) e torneira (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2086,
+   "d1": -1,
+   "d7": -1
+  },
+  "instagram": {
+   "now": 232,
+   "d1": 0,
+   "d7": 1
+  },
+  "youtube": {
+   "now": 42,
+   "d1": 0,
+   "d7": 2
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  },
+  "threads": {
+   "now": 18,
+   "d1": 0,
+   "d7": -1
+  }
+ },
+ "videos": [
+  {
+   "nome": "Kit peseira de tricô",
+   "data": "22/12",
+   "tiktok": 84,
+   "instagram": 20,
+   "youtube": 23
+  },
+  {
+   "nome": "Kit de facas churrasco",
+   "data": "23/12",
+   "tiktok": 136,
+   "instagram": 37,
+   "youtube": 8
+  },
+  {
+   "nome": "Abajur recarregável",
+   "data": "23/12",
+   "tiktok": 39,
+   "instagram": 19,
+   "youtube": 11
+  },
+  {
+   "nome": "Mensagem de Natal",
+   "data": "24/12",
+   "tiktok": 78,
+   "instagram": 14,
+   "youtube": 78
+  },
+  {
+   "nome": "Caixa térmica 32 L",
+   "data": "24/12",
+   "tiktok": 78,
+   "instagram": 157,
+   "youtube": 46
+  },
+  {
+   "nome": "Garrafa térmica 1,7 L",
+   "data": "25/12",
+   "tiktok": 283,
+   "instagram": 57,
+   "youtube": 10
+  },
+  {
+   "nome": "Parafusadeira 12V",
+   "data": "25/12",
+   "tiktok": 92,
+   "instagram": 180,
+   "youtube": 20
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "29/11",
+   "views": 1388
+  },
+  {
+   "d": "05/12",
+   "views": 4068
+  },
+  {
+   "d": "06/12",
+   "views": 2472
+  },
+  {
+   "d": "21/12",
+   "views": 20643
+  },
+  {
+   "d": "22/12",
+   "views": 144
+  },
+  {
+   "d": "28/12",
+   "views": 949
+  }
+ ],
+ "youtube_nota": "YouTube lido pela API do Google. Variações a partir de amanhã. Atualizado agora: TikTok, Instagram, views dos vídeos, Threads. Pinterest: último dado do Metricool (27/12).",
+ "pinterest": {
+  "periodo": "19/12 a 25/12 (26 e 27/12 sem dado)",
+  "pins": 12,
+  "impressoes": 3110,
+  "saves": 5,
+  "cliques": 105,
+  "saida": 2,
+  "lista": [],
+  "nota": "Metricool: 3 seguidores, 0 novos. Sem lista de pins: o Metricool não traz dado por pin."
+ },
+ "facebook": {
+  "periodo": "7 dias (20/12 a 26/12)",
+  "seguidores": {
+   "now": 19,
+   "d1": 0
+  },
+  "posts": 28,
+  "alcance": 6124,
+  "reacoes": 22,
+  "comentarios": 0,
+  "nota": "Metricool até 26/12; hoje (27/12) ainda sem dado (pode atrasar 1 a 3 dias); alcance = visualizações da página; comentários sem dado."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; garrafa térmica vendeu na Shopee; hoje kit Ano Novo e torneira.",
+ "agenda": [
+  "28/12 a 30/12: nada agendado no Metricool ainda"
+ ],
+ "influencers": [
+  {
+   "tema": "Utensílios de silicone para a ceia",
+   "criador": "@chefdornelles",
+   "views": "419 mil",
+   "gancho": "Abre com texto na tela sobre ser quem cozinha a ceia e já mostra o preparo, 11 s (hipótese: só pelo texto de abertura e resumo).",
+   "aplicar": "15 s: mostrar o utensílio resolvendo o problema no 1º segundo, texto de 4 a 6 palavras sem preço, fechar com A, B ou C.",
+   "link": "https://www.instagram.com/reel/DgNUHHRuvnv/"
+  },
+  {
+   "tema": "Cadeira que vira cama de solteiro com baú",
+   "criador": "@costcobestiee",
+   "views": "715 mil",
+   "gancho": "Abre com fala e texto 'cama escondida?' e mostra a cadeira virando cama, 20 s (hipótese: pelo texto e resumo).",
+   "aplicar": "15 s: mostrar o nosso móvel multiuso (banco baú ou cabeceira) mudando o espaço no 1º segundo, texto curto, fechar com A, B ou C.",
+   "link": "https://www.instagram.com/reel/DgjngzsuMpr/"
+  }
+ ],
+ "destaque": "YouTube: 42 inscritos; mais visto: Kit decoração Ano Novo 2027 balões doura (197 views).",
+ "alerta": "Pinterest ainda não atualiza sozinho; número do último relatório.",
+ "acao": "Hoje kit Ano Novo (10h e 11h) e torneira (16h a 18:30); resultado no 1º segundo e peça A, B ou C.",
+ "inspiracao": {
+  "fonte": "Hashtags copiadas do relatório de 26/12 (shortsintel.com não abriu hoje, 27/12). Vídeos: biblioteca de reels do Buzzfy, lida em 27/12.",
+  "hashtags": [
+   {
+    "tag": "#howitsmade",
+    "views": "77,8 mi",
+    "cresc": "-11%"
+   },
+   {
+    "tag": "#gadget",
+    "views": "30,5 mi",
+    "cresc": "-18%"
+   },
+   {
+    "tag": "#photodump",
+    "views": "18,9 mi",
+    "cresc": "+6%"
+   },
+   {
+    "tag": "#bubblewrap",
+    "views": "13,3 mi",
+    "cresc": "+48%"
+   },
+   {
+    "tag": "#tiktokshopfinds",
+    "views": "13,1 mi",
+    "cresc": "+64%"
+   },
+   {
+    "tag": "#christmasoutfit",
+    "views": "2,9 mi",
+    "cresc": "+1399%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Utensílios de silicone para a ceia",
+    "criador": "@chefdornelles",
+    "views": "419 mil",
+    "porque": "Texto na tela com situação familiar e produto em ação em 11 s.",
+    "ideia": "Nosso: 15 s, produto resolvendo de cara e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DgNUHHRuvnv/"
+   },
+   {
+    "tema": "Cadeira que vira cama",
+    "criador": "@costcobestiee",
+    "views": "715 mil",
+    "porque": "Transformação visível e pergunta no título, 20 s.",
+    "ideia": "Nosso: móvel multiuso mudando o espaço no 1º segundo e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DgjngzsuMpr/"
+   }
+  ],
+  "sugeridas": "#publi #tiktokshopfinds #gadget #organizacaodecasa #cozinhapratica"
+ },
+ "gerado_em": "2026-12-28T12:14:43.500441+00:00",
+ "threads": {
+  "gerado_em": "2026-12-28T12:14:43Z",
+  "seguidores": {
+   "now": 18,
+   "d1": 0,
+   "d7": -1
+  },
+  "perfil": {
+   "views_7d": 3287,
+   "views_30d": 13263,
+   "curtidas_7d": 1,
+   "curtidas_30d": 1,
+   "respostas_7d": 0,
+   "respostas_30d": 0
+  },
+  "serie": [
+   {
+    "data": "15/12",
+    "views": 1427
+   },
+   {
+    "data": "16/12",
+    "views": 4058
+   },
+   {
+    "data": "17/12",
+    "views": 533
+   },
+   {
+    "data": "18/12",
+    "views": 547
+   },
+   {
+    "data": "19/12",
+    "views": 329
+   },
+   {
+    "data": "20/12",
+    "views": 294
+   },
+   {
+    "data": "21/12",
+    "views": 440
+   },
+   {
+    "data": "22/12",
+    "views": 135
+   },
+   {
+    "data": "23/12",
+    "views": 696
+   },
+   {
+    "data": "24/12",
+    "views": 994
+   },
+   {
+    "data": "25/12",
+    "views": 605
+   },
+   {
+    "data": "26/12",
+    "views": 710
+   },
+   {
+    "data": "27/12",
+    "views": 145
+   },
+   {
+    "data": "28/12",
+    "views": 2
+   }
+  ],
+  "ult7": {
+   "posts": 26,
+   "views": 3175,
+   "curtidas": 0,
+   "respostas": 14,
+   "reposts": 0,
+   "engajamento": 0.4
+  },
+  "ult30": {
+   "posts": 112,
+   "views": 11714,
+   "curtidas": 86,
+   "respostas": 165,
+   "reposts": 0,
+   "engajamento": 2.2
+  },
+  "texto30": {
+   "posts": 59,
+   "views": 10767,
+   "curtidas": 59,
+   "respostas": 156,
+   "reposts": 0,
+   "engajamento": 2.0
+  },
+  "video30": {
+   "posts": 53,
+   "views": 947,
+   "curtidas": 27,
+   "respostas": 9,
+   "reposts": 0,
+   "engajamento": 4.0
+  },
+  "posts": [
+   {
+    "ts": "2026-12-28T08:48:19-03:00",
+    "data": "28/12",
+    "hora": "08:48",
+    "tipo": "Texto",
+    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-27T17:05:12-03:00",
+    "data": "27/12",
+    "hora": "17:05",
+    "tipo": "Vídeo",
+    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
+    "views": 10,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-27T12:32:46-03:00",
+    "data": "27/12",
+    "hora": "12:32",
+    "tipo": "Texto",
+    "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
+    "views": 16,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-27T11:03:58-03:00",
+    "data": "27/12",
+    "hora": "11:03",
+    "tipo": "Vídeo",
+    "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
+    "views": 5,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-27T08:38:55-03:00",
+    "data": "27/12",
+    "hora": "08:38",
+    "tipo": "Texto",
+    "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
+    "views": 26,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-26T17:03:33-03:00",
+    "data": "26/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
+    "views": 10,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-26T12:33:25-03:00",
+    "data": "26/12",
+    "hora": "12:33",
+    "tipo": "Texto",
+    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
+    "views": 625,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-26T11:03:54-03:00",
+    "data": "26/12",
+    "hora": "11:03",
+    "tipo": "Vídeo",
+    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
+    "views": 6,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-26T08:31:46-03:00",
+    "data": "26/12",
+    "hora": "08:31",
+    "tipo": "Texto",
+    "texto": "Depois da festa vem a louça. Você lava tudo na hora ou…",
+    "views": 63,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-25T17:02:18-03:00",
+    "data": "25/12",
+    "hora": "17:02",
+    "tipo": "Vídeo",
+    "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
+    "views": 4,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-25T12:41:33-03:00",
+    "data": "25/12",
+    "hora": "12:41",
+    "tipo": "Texto",
+    "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
+    "views": 495,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-25T10:05:56-03:00",
+    "data": "25/12",
+    "hora": "10:05",
+    "tipo": "Vídeo",
+    "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
+    "views": 23,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-25T08:39:57-03:00",
+    "data": "25/12",
+    "hora": "08:39",
+    "tipo": "Texto",
+    "texto": "Feliz Natal! Deixa aqui um feliz Natal para quem está lendo.",
+    "views": 78,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-24T17:03:50-03:00",
+    "data": "24/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Link da caixa: Caixa térmica 32 litros Cabem 45 latas de…",
+    "views": 19,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-24T12:47:57-03:00",
+    "data": "24/12",
+    "hora": "12:47",
+    "tipo": "Texto",
+    "texto": "Marca aqui quem vai passar a ceia com você.",
+    "views": 221,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-24T11:06:50-03:00",
+    "data": "24/12",
+    "hora": "11:06",
+    "tipo": "Vídeo",
+    "texto": "Link dos achadinhos: Feliz Natal! Da nossa casa pra sua:…",
+    "views": 3,
+    "curtidas": 0,
+    "respostas": 2
+   },
+   {
+    "ts": "2026-12-24T09:32:25-03:00",
+    "data": "24/12",
+    "hora": "09:32",
+    "tipo": "Imagem",
+    "texto": "Hoje é véspera de Natal e a gente só quer dizer uma coisa:…",
+    "views": 6,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-24T08:45:38-03:00",
+    "data": "24/12",
+    "hora": "08:45",
+    "tipo": "Texto",
+    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
+    "views": 644,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-23T17:03:55-03:00",
+    "data": "23/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Link do kit de facas: Kit de facas para churrasco 8 peças…",
+    "views": 3,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-23T12:47:27-03:00",
+    "data": "23/12",
+    "hora": "12:47",
+    "tipo": "Texto",
+    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
+    "views": 559,
+    "curtidas": 0,
+    "respostas": 8
+   },
+   {
+    "ts": "2026-12-23T11:06:56-03:00",
+    "data": "23/12",
+    "hora": "11:06",
+    "tipo": "Vídeo",
+    "texto": "Link do abajur: Abajur recarregável retrátil para mesa de…",
+    "views": 3,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-23T08:42:54-03:00",
+    "data": "23/12",
+    "hora": "08:42",
+    "tipo": "Texto",
+    "texto": "Dica para a ceia: deixe a mesa posta na noite anterior, com…",
+    "views": 228,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-22T17:03:52-03:00",
+    "data": "22/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Link do tapete: Tapete peludo felpudo para quarto 2,00 x…",
+    "views": 16,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-22T12:47:03-03:00",
+    "data": "22/12",
+    "hora": "12:47",
+    "tipo": "Texto",
+    "texto": "Comenta EU se você já comprou um utensílio de cozinha que…",
+    "views": 41,
+    "curtidas": 0,
+    "respostas": 2
+   },
+   {
+    "ts": "2026-12-22T11:02:37-03:00",
+    "data": "22/12",
+    "hora": "11:02",
+    "tipo": "Vídeo",
+    "texto": "Link da peseira: Kit peseira de tricô com almofadas para…",
+    "views": 4,
+    "curtidas": 0,
+    "respostas": 2
+   },
+   {
+    "ts": "2026-12-22T08:43:01-03:00",
+    "data": "22/12",
+    "hora": "08:43",
+    "tipo": "Texto",
+    "texto": "Ceia de Natal: você faz tudo em casa ou divide os pratos…",
+    "views": 66,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-21T17:03:46-03:00",
+    "data": "21/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Link da planta: Costela-de-adão artificial grande com vaso…",
+    "views": 8,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-21T12:49:02-03:00",
+    "data": "21/12",
+    "hora": "12:49",
+    "tipo": "Texto",
+    "texto": "Marca aqui uma amiga que sempre deixa a casa cheirosa…",
+    "views": 373,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-21T11:05:26-03:00",
+    "data": "21/12",
+    "hora": "11:05",
+    "tipo": "Vídeo",
+    "texto": "Link do painel: Painel ripado autocolante de MDF Parede sem…",
+    "views": 11,
+    "curtidas": 0,
+    "respostas": 2
+   },
+   {
+    "ts": "2026-12-21T08:46:35-03:00",
+    "data": "21/12",
+    "hora": "08:46",
+    "tipo": "Texto",
+    "texto": "Bom dia! Qual tarefa de casa você sempre deixa para depois?…",
+    "views": 24,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-21T08:04:22-03:00",
+    "data": "21/12",
+    "hora": "08:04",
+    "tipo": "Vídeo",
+    "texto": "Todos os achadinhos: Achadinhos para casa: 6 soluções 1.…",
+    "views": 16,
+    "curtidas": 0,
+    "respostas": 3
+   },
+   {
+    "ts": "2026-12-20T18:46:16-03:00",
+    "data": "20/12",
+    "hora": "18:46",
+    "tipo": "Texto",
+    "texto": "Semana de Natal chegando. Os achadinhos de casa e cozinha…",
+    "views": 7,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-20T17:02:17-03:00",
+    "data": "20/12",
+    "hora": "17:02",
+    "tipo": "Vídeo",
+    "texto": "Link da capa: Capa de sofá elástica de spandex com…",
+    "views": 15,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-20T12:37:01-03:00",
+    "data": "20/12",
+    "hora": "12:37",
+    "tipo": "Texto",
+    "texto": "Dica de Natal: guarde os enfeites e as luzes numa caixa só,…",
+    "views": 100,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-20T11:05:38-03:00",
+    "data": "20/12",
+    "hora": "11:05",
+    "tipo": "Vídeo",
+    "texto": "Link da cortina: Cortina blackout de tecido com ilhós…",
+    "views": 8,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-20T08:31:05-03:00",
+    "data": "20/12",
+    "hora": "08:31",
+    "tipo": "Texto",
+    "texto": "Domingo é dia de descansar, e a mulher que empreende também…",
+    "views": 155,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-19T19:47:48-03:00",
+    "data": "19/12",
+    "hora": "19:47",
+    "tipo": "Vídeo",
+    "texto": "Todos os achadinhos: Achadinhos para cozinha: 6 dicas 1.…",
+    "views": 17,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-19T18:29:33-03:00",
+    "data": "19/12",
+    "hora": "18:29",
+    "tipo": "Texto",
+    "texto": "Sábado à noite, casa arrumada e vitrine aberta: os produtos…",
+    "views": 89,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-19T12:32:23-03:00",
+    "data": "19/12",
+    "hora": "12:32",
+    "tipo": "Texto",
+    "texto": "Faxina de sábado rende mais com uma regra: um cômodo por…",
+    "views": 7,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-19T08:32:01-03:00",
+    "data": "19/12",
+    "hora": "08:32",
+    "tipo": "Texto",
+    "texto": "Bom dia, sábado! A Sertaneja Chic mostra achadinhos de casa…",
+    "views": 26,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-18T18:35:54-03:00",
+    "data": "18/12",
+    "hora": "18:35",
+    "tipo": "Texto",
+    "texto": "Fim de semana é bom para olhar produtos de casa com calma.…",
+    "views": 10,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-18T17:06:15-03:00",
+    "data": "18/12",
+    "hora": "17:06",
+    "tipo": "Vídeo",
+    "texto": "Link do kit de facas: Kit de facas Tefal com bloco de…",
+    "views": 18,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-18T12:38:15-03:00",
+    "data": "18/12",
+    "hora": "12:38",
+    "tipo": "Texto",
+    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
+    "views": 573,
+    "curtidas": 1,
+    "respostas": 9
+   },
+   {
+    "ts": "2026-12-18T11:02:53-03:00",
+    "data": "18/12",
+    "hora": "11:02",
+    "tipo": "Vídeo",
+    "texto": "Link do copo: Copo térmico 1200ml com alça e canudo: gelado…",
+    "views": 8,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-18T08:38:34-03:00",
+    "data": "18/12",
+    "hora": "08:38",
+    "tipo": "Texto",
+    "texto": "Sexta! A Sertaneja Chic começou pequena e segue assim, um…",
+    "views": 9,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-17T18:38:05-03:00",
+    "data": "17/12",
+    "hora": "18:38",
+    "tipo": "Texto",
+    "texto": "Um item de organização, um enfeite ou um utensílio de…",
+    "views": 6,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-17T17:03:37-03:00",
+    "data": "17/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Jogo de lençol 3 peças com elástico e fronhas ponto palito.…",
+    "views": 5,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-17T12:40:00-03:00",
+    "data": "17/12",
+    "hora": "12:40",
+    "tipo": "Texto",
+    "texto": "Pergunta de limpeza: qual é o canto da casa que mais junta…",
+    "views": 82,
+    "curtidas": 0,
+    "respostas": 2
+   },
+   {
+    "ts": "2026-12-17T11:06:13-03:00",
+    "data": "17/12",
+    "hora": "11:06",
+    "tipo": "Vídeo",
+    "texto": "Fatiador de legumes multifuncional Chorando pra picar…",
+    "views": 8,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-17T08:38:03-03:00",
+    "data": "17/12",
+    "hora": "08:38",
+    "tipo": "Texto",
+    "texto": "Bom dia! Cada mulher que começa um negócio em casa abre…",
+    "views": 15,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-16T18:38:21-03:00",
+    "data": "16/12",
+    "hora": "18:38",
+    "tipo": "Texto",
+    "texto": "Os produtos que aparecem nos vídeos da Sertaneja Chic ficam…",
+    "views": 6,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-16T17:03:54-03:00",
+    "data": "16/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Liquidificador Mondial Turbo Power Cansou de liquidificador…",
+    "views": 26,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-16T12:40:31-03:00",
+    "data": "16/12",
+    "hora": "12:40",
+    "tipo": "Texto",
+    "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
+    "views": 23,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-16T11:04:55-03:00",
+    "data": "16/12",
+    "hora": "11:04",
+    "tipo": "Vídeo",
+    "texto": "Air fryer Arno 6 litros Frita sem óleo e faz comida pra…",
+    "views": 25,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-16T08:45:14-03:00",
+    "data": "16/12",
+    "hora": "08:45",
+    "tipo": "Texto",
+    "texto": "Quem somos: uma página de achadinhos para casa, cozinha e…",
+    "views": 13,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-15T19:14:49-03:00",
+    "data": "15/12",
+    "hora": "19:14",
+    "tipo": "Texto",
+    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
+    "views": 23,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-15T17:06:15-03:00",
+    "data": "15/12",
+    "hora": "17:06",
+    "tipo": "Vídeo",
+    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
+    "views": 21,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-15T13:37:44-03:00",
+    "data": "15/12",
+    "hora": "13:37",
+    "tipo": "Texto",
+    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
+    "views": 4953,
+    "curtidas": 11,
+    "respostas": 127
+   },
+   {
+    "ts": "2026-12-15T11:04:05-03:00",
+    "data": "15/12",
+    "hora": "11:04",
+    "tipo": "Vídeo",
+    "texto": "Percarbonato de Sódio: tira mancha de suor, café e gordura…",
+    "views": 22,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-15T09:31:06-03:00",
+    "data": "15/12",
+    "hora": "09:31",
+    "tipo": "Texto",
+    "texto": "Mulher que empreende também cuida da casa, da família, das…",
+    "views": 47,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-14T19:03:04-03:00",
+    "data": "14/12",
+    "hora": "19:03",
+    "tipo": "Texto",
+    "texto": "A vitrine da Sertaneja Chic reúne os produtos de casa e…",
+    "views": 13,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-14T13:38:54-03:00",
+    "data": "14/12",
+    "hora": "13:38",
+    "tipo": "Texto",
+    "texto": "Pergunta da segunda: qual parte da casa você quer deixar…",
+    "views": 16,
+    "curtidas": 1,
+    "respostas": 1
+   },
+   {
+    "ts": "2026-12-14T11:03:23-03:00",
+    "data": "14/12",
+    "hora": "11:03",
+    "tipo": "Vídeo",
+    "texto": "Protetor de colchão impermeável: tem elástico em toda a…",
+    "views": 8,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-14T09:42:56-03:00",
+    "data": "14/12",
+    "hora": "09:42",
+    "tipo": "Texto",
+    "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de…",
+    "views": 5,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-13T19:04:34-03:00",
+    "data": "13/12",
+    "hora": "19:04",
+    "tipo": "Texto",
+    "texto": "Semana nova chegando. Se tem um achadinho de casa que você…",
+    "views": 33,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-13T17:02:19-03:00",
+    "data": "13/12",
+    "hora": "17:02",
+    "tipo": "Vídeo",
+    "texto": "Olha o que cabe na torneira da sua pia! Filtro para…",
+    "views": 17,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-13T13:04:57-03:00",
+    "data": "13/12",
+    "hora": "13:04",
+    "tipo": "Texto",
+    "texto": "Obrigada a você que acompanha a Sertaneja Chic, mesmo sendo…",
+    "views": 5,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-13T11:02:58-03:00",
+    "data": "13/12",
+    "hora": "11:02",
+    "tipo": "Vídeo",
+    "texto": "Sua máquina de lavar está limpa por dentro? Pastilha…",
+    "views": 6,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-13T09:05:39-03:00",
+    "data": "13/12",
+    "hora": "09:05",
+    "tipo": "Texto",
+    "texto": "Domingo é dia de descansar e também de planejar a semana da…",
+    "views": 94,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-12T19:11:30-03:00",
+    "data": "12/12",
+    "hora": "19:11",
+    "tipo": "Texto",
+    "texto": "Boa noite! A vitrine da Sertaneja Chic tem achadinhos de…",
+    "views": 8,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-12T17:02:21-03:00",
+    "data": "12/12",
+    "hora": "17:02",
+    "tipo": "Vídeo",
+    "texto": "Escova para limpar ventilador sem desmontar. A escova dobra…",
+    "views": 11,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-12T13:04:47-03:00",
+    "data": "12/12",
+    "hora": "13:04",
+    "tipo": "Texto",
+    "texto": "Cozinha organizada rende mais. Eu deixo à vista só o que…",
+    "views": 67,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-12T11:05:14-03:00",
+    "data": "12/12",
+    "hora": "11:05",
+    "tipo": "Vídeo",
+    "texto": "Air fryer Elgin Facilita Fry preta de 3,5 litros e 1.400 W,…",
+    "views": 5,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-12T09:07:17-03:00",
+    "data": "12/12",
+    "hora": "09:07",
+    "tipo": "Texto",
+    "texto": "Sábado de faxina leve: coloca uma música, escolhe um cômodo…",
+    "views": 21,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-11T19:07:39-03:00",
+    "data": "11/12",
+    "hora": "19:07",
+    "tipo": "Texto",
+    "texto": "O Natal está chegando e a casa pede um toque de decoração.…",
+    "views": 6,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-11T17:04:28-03:00",
+    "data": "11/12",
+    "hora": "17:04",
+    "tipo": "Vídeo",
+    "texto": "Régua de tomadas com 5 tomadas, 4 entradas USB, 1 entrada…",
+    "views": 13,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-11T13:34:08-03:00",
+    "data": "11/12",
+    "hora": "13:34",
+    "tipo": "Texto",
+    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
+    "views": 777,
+    "curtidas": 22,
+    "respostas": 6
+   },
+   {
+    "ts": "2026-12-11T11:04:54-03:00",
+    "data": "11/12",
+    "hora": "11:04",
+    "tipo": "Vídeo",
+    "texto": "Esse pão fresquinho saiu de dentro dessa máquina.…",
+    "views": 10,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-11T09:27:04-03:00",
+    "data": "11/12",
+    "hora": "09:27",
+    "tipo": "Texto",
+    "texto": "Sexta! Tem coisa que você deixa para arrumar no fim de…",
+    "views": 4,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-10T19:19:15-03:00",
+    "data": "10/12",
+    "hora": "19:19",
+    "tipo": "Texto",
+    "texto": "Casa, cozinha, decoração e organização reunidas num lugar…",
+    "views": 6,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-10T17:05:24-03:00",
+    "data": "10/12",
+    "hora": "17:05",
+    "tipo": "Vídeo",
+    "texto": "Caminho de mesa de Natal com a estampa Feliz Natal e…",
+    "views": 5,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-10T13:40:54-03:00",
+    "data": "10/12",
+    "hora": "13:40",
+    "tipo": "Texto",
+    "texto": "Limpeza do dia a dia rende mais quando o que você usa mais…",
+    "views": 6,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-10T11:03:52-03:00",
+    "data": "10/12",
+    "hora": "11:03",
+    "tipo": "Vídeo",
+    "texto": "Escuta esse barulho: é gelo sendo feito! Máquina de gelo…",
+    "views": 15,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-10T09:34:45-03:00",
+    "data": "10/12",
+    "hora": "09:34",
+    "tipo": "Texto",
+    "texto": "Quem somos: a Sertaneja Chic reúne achadinhos para casa,…",
+    "views": 2,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-09T19:12:35-03:00",
+    "data": "09/12",
+    "hora": "19:12",
+    "tipo": "Texto",
+    "texto": "Mulher que vende, cria ou presta serviço também precisa ser…",
+    "views": 17,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-09T17:04:11-03:00",
+    "data": "09/12",
+    "hora": "17:04",
+    "tipo": "Vídeo",
+    "texto": "Porta-temperos giratório com potes de vidro e tampas de…",
+    "views": 5,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-09T13:46:24-03:00",
+    "data": "09/12",
+    "hora": "13:46",
+    "tipo": "Texto",
+    "texto": "Decoração sem gastar muito: mude de lugar os objetos que…",
+    "views": 4,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-09T11:03:10-03:00",
+    "data": "09/12",
+    "hora": "11:03",
+    "tipo": "Vídeo",
+    "texto": "Panela elétrica de arroz Mondial Bianca Rice 5: cozinha…",
+    "views": 22,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-09T09:37:06-03:00",
+    "data": "09/12",
+    "hora": "09:37",
+    "tipo": "Texto",
+    "texto": "Bom dia! Casa arrumada começa com um gesto pequeno: guardar…",
+    "views": 4,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-08T18:57:36-03:00",
+    "data": "08/12",
+    "hora": "18:57",
+    "tipo": "Texto",
+    "texto": "Quem gosta de ver o produto funcionando antes de decidir…",
+    "views": 4,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-08T17:04:19-03:00",
+    "data": "08/12",
+    "hora": "17:04",
+    "tipo": "Vídeo",
+    "texto": "Gancho verde para pendurar guirlanda de Natal na porta:…",
+    "views": 325,
+    "curtidas": 5,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-08T14:12:53-03:00",
+    "data": "08/12",
+    "hora": "14:12",
+    "tipo": "Vídeo",
+    "texto": "Banco baú estofado terracota: a tampa abre e vira um baú,…",
+    "views": 9,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-08T13:04:37-03:00",
+    "data": "08/12",
+    "hora": "13:04",
+    "tipo": "Texto",
+    "texto": "Dica de organização: guarde cada pote junto com a própria…",
+    "views": 5,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-08T09:02:29-03:00",
+    "data": "08/12",
+    "hora": "09:02",
+    "tipo": "Texto",
+    "texto": "Bom dia, mulher que empreende! Começar pequeno também é…",
+    "views": 6,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-07T18:59:15-03:00",
+    "data": "07/12",
+    "hora": "18:59",
+    "tipo": "Texto",
+    "texto": "Você já conhece a vitrine da Sertaneja Chic? Reuni ali os…",
+    "views": 7,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-07T17:58:20-03:00",
+    "data": "07/12",
+    "hora": "17:58",
+    "tipo": "Vídeo",
+    "texto": "Tampa transparente para micro-ondas, com alça e respiro…",
+    "views": 9,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-07T13:08:40-03:00",
+    "data": "07/12",
+    "hora": "13:08",
+    "tipo": "Texto",
+    "texto": "Pergunta de meio-dia: o que mais bagunça a sua cozinha, a…",
+    "views": 15,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-07T11:10:12-03:00",
+    "data": "07/12",
+    "hora": "11:10",
+    "tipo": "Vídeo",
+    "texto": "Air fryer Elgin Facilita Fry de 3,5 litros e 1.400 W, com…",
+    "views": 5,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-07T08:59:23-03:00",
+    "data": "07/12",
+    "hora": "08:59",
+    "tipo": "Texto",
+    "texto": "Bom dia! Segunda-feira começou. Qual cômodo você quer…",
+    "views": 5,
+    "curtidas": 1,
+    "respostas": 1
+   },
+   {
+    "ts": "2026-12-06T18:49:16-03:00",
+    "data": "06/12",
+    "hora": "18:49",
+    "tipo": "Texto",
+    "texto": "Domingo à noite pede casa em ordem para começar a semana.…",
+    "views": 9,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-06T17:03:22-03:00",
+    "data": "06/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Pote organizador de geladeira com divisórias removíveis e…",
+    "views": 28,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-06T12:10:47-03:00",
+    "data": "06/12",
+    "hora": "12:10",
+    "tipo": "Texto",
+    "texto": "Olá! Aqui é a Sertaneja Chic. Eu garimpo achadinhos de…",
+    "views": 24,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-06T11:53:03-03:00",
+    "data": "06/12",
+    "hora": "11:53",
+    "tipo": "Vídeo",
+    "texto": "✨ Permanganato de Sódio ✨ Um produto químico de ação…",
+    "views": 23,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-05T18:10:22-03:00",
+    "data": "05/12",
+    "hora": "18:10",
+    "tipo": "Vídeo",
+    "texto": "🥩🔪 Churrasco perfeito começa com os utensílios certos! O…",
+    "views": 14,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-05T11:13:44-03:00",
+    "data": "05/12",
+    "hora": "11:13",
+    "tipo": "Vídeo",
+    "texto": "Mais proteção, conforto e cuidado para suas noites! 🛏️✨…",
+    "views": 25,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-04T17:15:13-03:00",
+    "data": "04/12",
+    "hora": "17:15",
+    "tipo": "Vídeo",
+    "texto": "✨ Mais organização e praticidade para o seu dia a dia! Com…",
+    "views": 12,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-04T08:12:03-03:00",
+    "data": "04/12",
+    "hora": "08:12",
+    "tipo": "Vídeo",
+    "texto": "Elegância e charme em cada detalhe! O garrafão decorativo é…",
+    "views": 9,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-03T17:24:28-03:00",
+    "data": "03/12",
+    "hora": "17:24",
+    "tipo": "Vídeo",
+    "texto": "✨ Limpeza prática e sem esforço! Com o Mop Rotatório,…",
+    "views": 9,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-02T18:11:43-03:00",
+    "data": "02/12",
+    "hora": "18:11",
+    "tipo": "Vídeo",
+    "texto": "Prepare sucos, vitaminas, molhos e diversas receitas com…",
+    "views": 8,
+    "curtidas": 1,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-12-01T18:57:09-03:00",
+    "data": "01/12",
+    "hora": "18:57",
+    "tipo": "Vídeo",
+    "texto": "💡✨ Ilumine seu cantinho com charme e praticidade! A…",
+    "views": 9,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-11-30T18:06:21-03:00",
+    "data": "30/11",
+    "hora": "18:06",
+    "tipo": "Vídeo",
+    "texto": "🎄✨ Deixe sua casa ainda mais encantadora neste Natal! Linda…",
+    "views": 9,
+    "curtidas": 0,
+    "respostas": 0
+   },
+   {
+    "ts": "2026-11-29T19:19:50-03:00",
+    "data": "29/11",
+    "hora": "19:19",
+    "tipo": "Vídeo",
+    "texto": "Mais praticidade e sabor para sua cozinha! Prepare…",
+    "views": 16,
+    "curtidas": 1,
+    "respostas": 0
+   }
+  ],
+  "melhores": [
+   {
+    "ts": "2026-12-15T13:37:44-03:00",
+    "data": "15/12",
+    "hora": "13:37",
+    "tipo": "Texto",
+    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
+    "views": 4953,
+    "curtidas": 11,
+    "respostas": 127,
+    "reposts": 0,
+    "compart": 1,
+    "link": "https://www.threads.com/@sertanejachic/post/Dg-eYXsjUZz"
+   },
+   {
+    "ts": "2026-12-11T13:34:08-03:00",
+    "data": "11/12",
+    "hora": "13:34",
+    "tipo": "Texto",
+    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
+    "views": 777,
+    "curtidas": 22,
+    "respostas": 6,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/Dg0KyHPCHlG"
+   },
+   {
+    "ts": "2026-12-24T08:45:38-03:00",
+    "data": "24/12",
+    "hora": "08:45",
+    "tipo": "Texto",
+    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
+    "views": 644,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhVIGt3jc-0"
+   },
+   {
+    "ts": "2026-12-26T12:33:25-03:00",
+    "data": "26/12",
+    "hora": "12:33",
+    "tipo": "Texto",
+    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
+    "views": 625,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DharwPNjVuR"
+   },
+   {
+    "ts": "2026-12-18T12:38:15-03:00",
+    "data": "18/12",
+    "hora": "12:38",
+    "tipo": "Texto",
+    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
+    "views": 573,
+    "curtidas": 1,
+    "respostas": 9,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhGF8oZjKSG"
+   }
+  ],
+  "recentes": [
+   {
+    "ts": "2026-12-28T08:48:19-03:00",
+    "data": "28/12",
+    "hora": "08:48",
+    "tipo": "Texto",
+    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
+    "views": 1,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhfblsRkflJ"
+   },
+   {
+    "ts": "2026-12-27T17:05:12-03:00",
+    "data": "27/12",
+    "hora": "17:05",
+    "tipo": "Vídeo",
+    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
+    "views": 10,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhdvnHbON44"
+   },
+   {
+    "ts": "2026-12-27T12:32:46-03:00",
+    "data": "27/12",
+    "hora": "12:32",
+    "tipo": "Texto",
+    "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
+    "views": 16,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhdQep1lB4Q"
+   },
+   {
+    "ts": "2026-12-27T11:03:58-03:00",
+    "data": "27/12",
+    "hora": "11:03",
+    "tipo": "Vídeo",
+    "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
+    "views": 5,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhdGRgIAp_Y"
+   },
+   {
+    "ts": "2026-12-27T08:38:55-03:00",
+    "data": "27/12",
+    "hora": "08:38",
+    "tipo": "Texto",
+    "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
+    "views": 26,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/Dhc1t4TnFND"
+   },
+   {
+    "ts": "2026-12-26T17:03:33-03:00",
+    "data": "26/12",
+    "hora": "17:03",
+    "tipo": "Vídeo",
+    "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
+    "views": 10,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhbKoQGhRkD"
+   },
+   {
+    "ts": "2026-12-26T12:33:25-03:00",
+    "data": "26/12",
+    "hora": "12:33",
+    "tipo": "Texto",
+    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
+    "views": 625,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DharwPNjVuR"
+   },
+   {
+    "ts": "2026-12-26T11:03:54-03:00",
+    "data": "26/12",
+    "hora": "11:03",
+    "tipo": "Vídeo",
+    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
+    "views": 6,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhaheB4sbXY"
+   },
+   {
+    "ts": "2026-12-26T08:31:46-03:00",
+    "data": "26/12",
+    "hora": "08:31",
+    "tipo": "Texto",
+    "texto": "Depois da festa vem a louça. Você lava tudo na hora ou…",
+    "views": 63,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhaQGerDNcR"
+   },
+   {
+    "ts": "2026-12-25T17:02:18-03:00",
+    "data": "25/12",
+    "hora": "17:02",
+    "tipo": "Vídeo",
+    "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
+    "views": 4,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhYlsPGBFNp"
+   },
+   {
+    "ts": "2026-12-25T12:41:33-03:00",
+    "data": "25/12",
+    "hora": "12:41",
+    "tipo": "Texto",
+    "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
+    "views": 495,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhYH5YdiBJq"
+   },
+   {
+    "ts": "2026-12-25T10:05:56-03:00",
+    "data": "25/12",
+    "hora": "10:05",
+    "tipo": "Vídeo",
+    "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
+    "views": 23,
+    "curtidas": 0,
+    "respostas": 0,
+    "reposts": 0,
+    "compart": 0,
+    "link": "https://www.threads.com/@sertanejachic/post/DhX2Cg-uTmq"
+   }
+  ]
+ }
+}

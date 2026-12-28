@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-28T07:34:01.691383-03:00",
- "data": "27/12/2026",
- "hora": "07:34",
+ "gerado_em": "2026-12-28T14:17:02.086079-03:00",
+ "data": "28/12/2026",
+ "hora": "14:17",
  "kpis": {
-  "seguidores": 2401,
-  "seguidores_semana": 0,
-  "views_semana": 1491,
+  "seguidores": 2402,
+  "seguidores_semana": 1,
+  "views_semana": 1503,
   "videos_semana": 7,
-  "cliques_7d": 227,
-  "cliques_dia": 37.8,
+  "cliques_7d": 234,
+  "cliques_dia": 33.4,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -25,18 +25,18 @@
   {
    "rede": "Instagram",
    "chave": "instagram",
-   "seguidores": 231,
-   "semana": 0,
-   "views": 484,
-   "cliques": 69
+   "seguidores": 232,
+   "semana": 1,
+   "views": 491,
+   "cliques": 71
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 217,
-   "cliques": 35
+   "views": 222,
+   "cliques": 37
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 21,
    "semana": null,
    "views": 6124,
-   "cliques": 43
+   "cliques": 44
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 3285,
-   "cliques": 43
+   "views": 3287,
+   "cliques": 45
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-28T07:33-03:00",
+   "atualizado": "2026-12-28T14:16-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -109,39 +109,39 @@
    "nome": "Garrafa térmica 1,7 L",
    "data": "25/12",
    "tiktok": 283,
-   "instagram": 57,
-   "youtube": 14,
+   "instagram": 58,
+   "youtube": 15,
    "facebook": null,
    "threads": 4,
    "pinterest": null,
-   "total": 358
+   "total": 360
   },
   {
    "nome": "Parafusadeira 12V",
    "data": "25/12",
    "tiktok": 92,
-   "instagram": 180,
+   "instagram": 182,
    "youtube": 21,
    "facebook": null,
    "threads": 23,
    "pinterest": null,
-   "total": 316
+   "total": 318
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
-   "instagram": 157,
+   "instagram": 158,
    "youtube": 56,
    "facebook": null,
    "threads": 19,
    "pinterest": null,
-   "total": 310
+   "total": 311
   }
  ],
  "resumo": {
-  "destaque": "Garrafa térmica lidera os 7 vídeos: 348 views (283 no TikTok); abajur é o mais fraco, 69 views.",
-  "atencao": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12; Shopee vende pote que não postamos.",
+  "destaque": "YouTube: 42 inscritos; mais visto: Kit decoração Ano Novo 2027 balões doura (197 views).",
+  "atencao": "Pinterest ainda não atualiza sozinho; número do último relatório.",
   "acao": "Hoje kit Ano Novo (10h e 11h) e torneira (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [

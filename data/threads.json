@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-28T13:50:32Z",
+ "gerado_em": "2026-12-28T17:16:04Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3727,
-  "views_30d": 13703,
+  "views_7d": 3751,
+  "views_30d": 13727,
   "curtidas_7d": 1,
   "curtidas_30d": 1,
   "respostas_7d": 0,
@@ -68,20 +68,20 @@
   },
   {
    "data": "28/12",
-   "views": 442
+   "views": 466
   }
  ],
  "ult7": {
-  "posts": 26,
-  "views": 3614,
+  "posts": 27,
+  "views": 3638,
   "curtidas": 0,
   "respostas": 14,
   "reposts": 0,
   "engajamento": 0.4
  },
  "ult30": {
-  "posts": 112,
-  "views": 12153,
+  "posts": 113,
+  "views": 12177,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -89,28 +89,38 @@
  },
  "texto30": {
   "posts": 59,
-  "views": 11205,
+  "views": 11213,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 1.9
  },
  "video30": {
-  "posts": 53,
-  "views": 948,
+  "posts": 54,
+  "views": 964,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
-  "engajamento": 4.0
+  "engajamento": 3.9
  },
  "posts": [
+  {
+   "ts": "2026-12-28T11:04:20-03:00",
+   "data": "28/12",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
+   "views": 16,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-28T08:48:19-03:00",
    "data": "28/12",
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 439,
+   "views": 447,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1294,12 +1304,25 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-28T11:04:20-03:00",
+   "data": "28/12",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
+   "views": 16,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhfrG2ttyMz"
+  },
+  {
    "ts": "2026-12-28T08:48:19-03:00",
    "data": "28/12",
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 439,
+   "views": 447,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1435,19 +1458,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhYH5YdiBJq"
-  },
-  {
-   "ts": "2026-12-25T10:05:56-03:00",
-   "data": "25/12",
-   "hora": "10:05",
-   "tipo": "Vídeo",
-   "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
-   "views": 23,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhX2Cg-uTmq"
   }
  ]
 }

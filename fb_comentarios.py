@@ -57,6 +57,27 @@ def anuncios(tk):
     return lista
 
 
+EXTRA = "data/facebook_resposta_extra.json"
+
+
+def extra(enviar):
+    """Segunda resposta pedida por ELA para um comentario especifico (ex.: 28/12/2026, resposta que saiu com a
+    vitrine em vez do link do produto). Cada item sai uma vez so: fica marcado como feito ANTES de enviar."""
+    d = carregar(EXTRA, {"itens": []})
+    pend = [i for i in d.get("itens", []) if not i.get("feito_em")]
+    for i in pend:
+        i["feito_em"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        json.dump(d, open(EXTRA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        try:
+            enviar({"id": i["comment_id"]}, i["texto"])
+            i["resultado"] = "enviada"
+            print("resposta extra enviada")
+        except Exception as e:
+            i["resultado"] = "erro: " + str(e)[:150]
+            print("resposta extra falhou:", str(e)[:150])
+        json.dump(d, open(EXTRA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
     if not TOKEN:
         print("Falta o segredo INSTAGRAM_TOKEN"); return
@@ -97,6 +118,7 @@ def main():
     def enviar(l, t):
         chamar(l["id"] + "/comments", dados={"message": t}, tk=tk)
 
+    extra(enviar)
     rodar({"nome": "facebook", "rede": "Facebook", "eu": "sertanejachic", "link": LINK, "linhas": linhas,
            "seen": "data/facebook_comentarios_vistos.json", "resp": "data/facebook_respondidos.json",
            "url_post": "https://www.facebook.com/SertanejaChic", "enviar": enviar,

@@ -160,6 +160,17 @@ def escolher(tipo, seed, link, recentes, limite=None):
 URL = re.compile(r"https?://[^\s<>\"')]+", re.I)
 
 
+# Link de PRODUTO do contador (Worker): /p/<codigo>/<rede>. Links da bio (tinyurl sertanejachic-ig etc.) nao contam.
+LINK_PRODUTO = re.compile(r"https://sertaneja-tiktok\.sertanejachic\.workers\.dev/p/[a-z0-9-]+/[a-z]+", re.I)
+
+
+def link_produto_do_post(texto):
+    """Link do produto que o proprio post divulga (legenda, ou 1o comentario no YouTube). So quando ha um unico
+    produto no texto; post com varios produtos (video de dicas) fica para achar_link pelo comentario."""
+    achados = list(dict.fromkeys(m.group(0) for m in LINK_PRODUTO.finditer(texto or "")))
+    return achados[0] if len(achados) == 1 else None
+
+
 def link_do_texto(texto):
     """Primeiro link do texto do post (o link do produto). None se o post nao tiver link."""
     m = URL.search(texto or "")
@@ -230,8 +241,11 @@ def rodar(cfg):
             da_pessoa = [x.get("resposta", "") for x in resp if (x.get("autor") or "").lower() == a and not a.startswith("pessoa-")]
             evitar = recentes_txt + da_pessoa
             prod = None
-            if novo_modo:  # banco de links (data/produtos_links.json): produto do post na rede certa
-                if cfg.get("rede_codigo"):
+            if novo_modo:
+                # 1o o link do produto que o proprio post divulga (correcao de 28/12/2026: produto novo ainda fora
+                # do banco recebia a vitrine); depois o banco de links (data/produtos_links.json) pela legenda.
+                prod = link_produto_do_post(tp)
+                if not prod and cfg.get("rede_codigo"):
                     prod = achar_link(cfg["rede_codigo"], tp, l["texto"] or "")
                 prod = prod or (cfg.get("link_do_post") or {}).get(l.get("video"))
             if novo_modo and tipo in ("pedido", "pergunta") and prod:

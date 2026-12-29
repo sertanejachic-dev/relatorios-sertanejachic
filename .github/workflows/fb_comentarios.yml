@@ -33,5 +33,5 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          for f in data/facebook_respondidos.json data/facebook_comentarios_vistos.json; do [ -f "$f" ] && git add "$f"; done
+          for f in data/facebook_respondidos.json data/facebook_comentarios_vistos.json data/facebook_resposta_extra.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || { git commit -q -m "Comentários Facebook vistos"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done; }

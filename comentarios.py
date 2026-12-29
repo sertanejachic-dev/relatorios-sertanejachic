@@ -156,6 +156,7 @@ def main():
     uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     vids = api("playlistItems", part="contentDetails", playlistId=uploads, maxResults=50)["items"]
     novos = []
+    textos_canal = {}  # video -> textos dos comentarios do proprio canal (onde vai o link do produto)
     for v in vids:
         vid = v["contentDetails"]["videoId"]
         try:
@@ -171,7 +172,10 @@ def main():
             cid = top["id"]
             sn = top["snippet"]
             author = sn.get("authorChannelId", {}).get("value")
-            if author == chan_id or cid in seen:
+            if author == chan_id:  # comentario nosso (1o comentario com o link do produto)
+                textos_canal.setdefault(vid, []).append(sn.get("textOriginal") or sn.get("textDisplay") or "")
+                continue
+            if cid in seen:
                 continue
             replied = any(r["snippet"].get("authorChannelId", {}).get("value") == chan_id
                           for r in it.get("replies", {}).get("comments", []))
@@ -186,7 +190,7 @@ def main():
            f"Modo: {'RESPONDE SOZINHO' if AUTO else 'só avisa (sem publicar)'}.")
         return
     token = None
-    from auto_comentarios import carregar, salvar, escolher, com_convite, _quando, _agora, _parece_pedido
+    from auto_comentarios import carregar, salvar, escolher, com_convite, _quando, _agora, _parece_pedido, link_produto_do_post
     import datetime
     RESP = "data/youtube_respondidos.json"
     reg = carregar(RESP, [])
@@ -203,8 +207,9 @@ def main():
             try:
                 sn = api("videos", part="snippet", id=vid)["items"][0]["snippet"]
                 textos_video[vid] = (sn.get("title") or "") + "\n" + (sn.get("description") or "")
+                textos_video[vid] += "\n" + "\n".join(textos_canal.get(vid, []))
             except Exception as e:
-                print("aviso: nao li o titulo do video", vid, descrever(e)); textos_video[vid] = ""
+                print("aviso: nao li o titulo do video", vid, descrever(e)); textos_video[vid] = "\n".join(textos_canal.get(vid, []))
         return textos_video[vid]
 
     feitas, adiados = 0, []
@@ -219,7 +224,9 @@ def main():
         if resp and cid in ja:
             resp = None  # nunca responde duas vezes o mesmo comentario
         elif resp:
-            prod = achar_link("yt", texto_do_video(vid), texto) if novo_modo and tipo in ("pedido", "pergunta") else None
+            prod = None
+            if novo_modo and tipo in ("pedido", "pergunta"):  # 1o o link que o proprio video divulga, depois o banco
+                prod = link_produto_do_post(texto_do_video(vid)) or achar_link("yt", texto_do_video(vid), texto)
             if prod:
                 resp = escolher("pedido_produto_copiar", cid, prod, evitar) or resp
             else:

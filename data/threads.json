@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-29T01:02:28Z",
+ "gerado_em": "2026-12-29T04:14:49Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3763,
-  "views_30d": 13739,
-  "curtidas_7d": 2,
-  "curtidas_30d": 2,
+  "views_7d": 3631,
+  "views_30d": 13733,
+  "curtidas_7d": 3,
+  "curtidas_30d": 3,
   "respostas_7d": 1,
   "respostas_30d": 1
  },
  "serie": [
-  {
-   "data": "15/12",
-   "views": 1427
-  },
   {
    "data": "16/12",
    "views": 4058
@@ -68,20 +64,24 @@
   },
   {
    "data": "28/12",
-   "views": 478
+   "views": 481
+  },
+  {
+   "data": "29/12",
+   "views": 0
   }
  ],
  "ult7": {
-  "posts": 28,
-  "views": 3643,
+  "posts": 24,
+  "views": 3517,
   "curtidas": 0,
-  "respostas": 14,
+  "respostas": 10,
   "reposts": 0,
-  "engajamento": 0.4
+  "engajamento": 0.3
  },
  "ult30": {
   "posts": 114,
-  "views": 12182,
+  "views": 12184,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 59,
-  "views": 11217,
+  "views": 11218,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 55,
-  "views": 965,
+  "views": 966,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 0
   },
@@ -700,7 +700,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4953,
+   "views": 4954,
    "curtidas": 11,
    "respostas": 127
   },
@@ -1252,7 +1252,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4953,
+   "views": 4954,
    "curtidas": 11,
    "respostas": 127,
    "reposts": 0,
@@ -1319,7 +1319,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-28T22:03:30.626305-03:00",
+ "gerado_em": "2026-12-29T01:15:45.261356-03:00",
  "data": "28/12/2026",
- "hora": "22:03",
+ "hora": "01:15",
  "kpis": {
   "seguidores": 2402,
   "seguidores_semana": 1,
-  "views_semana": 1526,
+  "views_semana": 1529,
   "videos_semana": 7,
-  "cliques_7d": 262,
-  "cliques_dia": 37.4,
+  "cliques_7d": 207,
+  "cliques_dia": 34.5,
   "pedidos": 24,
   "gmv": 930.51,
   "comissao": 59.91
@@ -28,15 +28,15 @@
    "seguidores": 232,
    "semana": 1,
    "views": 496,
-   "cliques": 79
+   "cliques": 59
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 240,
-   "cliques": 39
+   "views": 243,
+   "cliques": 29
   },
   {
    "rede": "Facebook",
@@ -44,7 +44,7 @@
    "seguidores": 21,
    "semana": null,
    "views": 6124,
-   "cliques": 58
+   "cliques": 52
   },
   {
    "rede": "Threads",
@@ -52,7 +52,7 @@
    "seguidores": 18,
    "semana": -1,
    "views": 3287,
-   "cliques": 49
+   "cliques": 37
   },
   {
    "rede": "Pinterest",
@@ -60,7 +60,7 @@
    "seguidores": 3,
    "semana": 0,
    "views": 3110,
-   "cliques": 3
+   "cliques": 2
   },
   {
    "rede": "Loja Arno (Awin)",
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 34,
+ "cliques_outros": 28,
  "vendas": {
   "pedidos": 24,
   "gmv": 930.51,
@@ -85,16 +85,16 @@
    "pedidos": 7,
    "gmv": 258.33,
    "comissao": 12.19,
-   "periodo": "23/11 a 28/12/2026"
+   "periodo": "24/11 a 29/12/2026"
   },
   "awin": {
-   "cliques_hoje": 2,
+   "cliques_hoje": 0,
    "cliques_7d": 20,
-   "cliques_30d": 76,
+   "cliques_30d": 68,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-28T22:03-03:00",
+   "atualizado": "2026-12-29T01:15-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -110,22 +110,22 @@
    "data": "25/12",
    "tiktok": 283,
    "instagram": 58,
-   "youtube": 15,
+   "youtube": 16,
    "facebook": null,
    "threads": 4,
    "pinterest": null,
-   "total": 360
+   "total": 361
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
    "instagram": 159,
-   "youtube": 72,
+   "youtube": 74,
    "facebook": null,
    "threads": 19,
    "pinterest": null,
-   "total": 328
+   "total": 330
   },
   {
    "nome": "Parafusadeira 12V",

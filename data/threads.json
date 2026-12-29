@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-29T05:27:03Z",
+ "gerado_em": "2026-12-29T07:34:50Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3631,
-  "views_30d": 13733,
+  "views_7d": 3635,
+  "views_30d": 13737,
   "curtidas_7d": 3,
   "curtidas_30d": 3,
   "respostas_7d": 1,
@@ -64,7 +64,7 @@
   },
   {
    "data": "28/12",
-   "views": 481
+   "views": 485
   },
   {
    "data": "29/12",
@@ -73,7 +73,7 @@
  ],
  "ult7": {
   "posts": 24,
-  "views": 3517,
+  "views": 3521,
   "curtidas": 0,
   "respostas": 10,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 114,
-  "views": 12184,
+  "views": 12188,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 59,
-  "views": 11218,
+  "views": 11222,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -130,7 +130,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 451,
+   "views": 455,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1345,7 +1345,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 451,
+   "views": 455,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

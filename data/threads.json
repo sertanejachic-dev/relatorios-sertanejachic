@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-29T07:34:50Z",
+ "gerado_em": "2026-12-29T10:57:45Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3635,
-  "views_30d": 13737,
-  "curtidas_7d": 3,
-  "curtidas_30d": 3,
-  "respostas_7d": 1,
-  "respostas_30d": 1
+  "views_7d": 3638,
+  "views_30d": 13740,
+  "curtidas_7d": 0,
+  "curtidas_30d": 0,
+  "respostas_7d": 0,
+  "respostas_30d": 0
  },
  "serie": [
   {
@@ -68,12 +68,12 @@
   },
   {
    "data": "29/12",
-   "views": 0
+   "views": 3
   }
  ],
  "ult7": {
   "posts": 24,
-  "views": 3521,
+  "views": 3524,
   "curtidas": 0,
   "respostas": 10,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 114,
-  "views": 12188,
+  "views": 12191,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 59,
-  "views": 11222,
+  "views": 11223,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 55,
-  "views": 966,
+  "views": 968,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
@@ -120,7 +120,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +130,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 455,
+   "views": 456,
    "curtidas": 0,
    "respostas": 0
   },
@@ -200,7 +200,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1332,7 +1332,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1345,7 +1345,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 455,
+   "views": 456,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1436,7 +1436,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

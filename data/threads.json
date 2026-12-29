@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-29T18:04:40Z",
+ "gerado_em": "2026-12-29T21:41:39Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3669,
-  "views_30d": 13771,
+  "views_7d": 4030,
+  "views_30d": 14132,
   "curtidas_7d": 3,
   "curtidas_30d": 3,
-  "respostas_7d": 0,
-  "respostas_30d": 0
+  "respostas_7d": 1,
+  "respostas_30d": 1
  },
  "serie": [
   {
@@ -68,42 +68,62 @@
   },
   {
    "data": "29/12",
-   "views": 34
+   "views": 395
   }
  ],
  "ult7": {
-  "posts": 25,
-  "views": 3551,
+  "posts": 27,
+  "views": 3908,
   "curtidas": 0,
-  "respostas": 10,
+  "respostas": 13,
   "reposts": 0,
   "engajamento": 0.3
  },
  "ult30": {
-  "posts": 115,
-  "views": 12218,
+  "posts": 117,
+  "views": 12575,
   "curtidas": 86,
-  "respostas": 165,
+  "respostas": 168,
   "reposts": 0,
-  "engajamento": 2.1
+  "engajamento": 2.0
  },
  "texto30": {
-  "posts": 59,
-  "views": 11235,
+  "posts": 60,
+  "views": 11585,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 1.9
  },
  "video30": {
-  "posts": 56,
-  "views": 983,
+  "posts": 57,
+  "views": 990,
   "curtidas": 27,
-  "respostas": 9,
+  "respostas": 12,
   "reposts": 0,
-  "engajamento": 3.9
+  "engajamento": 4.1
  },
  "posts": [
+  {
+   "ts": "2026-12-29T17:03:24-03:00",
+   "data": "29/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
+   "views": 7,
+   "curtidas": 0,
+   "respostas": 3
+  },
+  {
+   "ts": "2026-12-29T15:42:58-03:00",
+   "data": "29/12",
+   "hora": "15:42",
+   "tipo": "Texto",
+   "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
+   "views": 350,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-29T11:06:44-03:00",
    "data": "29/12",
@@ -1324,6 +1344,32 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-29T17:03:24-03:00",
+   "data": "29/12",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
+   "views": 7,
+   "curtidas": 0,
+   "respostas": 3,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dhi4_xVxoha"
+  },
+  {
+   "ts": "2026-12-29T15:42:58-03:00",
+   "data": "29/12",
+   "hora": "15:42",
+   "tipo": "Texto",
+   "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
+   "views": 350,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dhiv1hPGcKq"
+  },
+  {
    "ts": "2026-12-29T11:06:44-03:00",
    "data": "29/12",
    "hora": "11:06",
@@ -1452,32 +1498,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DharwPNjVuR"
-  },
-  {
-   "ts": "2026-12-26T11:03:54-03:00",
-   "data": "26/12",
-   "hora": "11:03",
-   "tipo": "Vídeo",
-   "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
-   "views": 8,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhaheB4sbXY"
-  },
-  {
-   "ts": "2026-12-26T08:31:46-03:00",
-   "data": "26/12",
-   "hora": "08:31",
-   "tipo": "Texto",
-   "texto": "Depois da festa vem a louça. Você lava tudo na hora ou…",
-   "views": 64,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhaQGerDNcR"
   }
  ]
 }

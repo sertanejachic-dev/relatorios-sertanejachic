@@ -32,4 +32,5 @@ jobs:
           git config user.email noreply@anthropic.com && git config user.name Claude
           git add data/cliques.json
           git diff --cached --quiet && { echo "Sem mudança"; exit 0; }
-          git commit -m "cliques atualizados" && git pull --rebase -q && git push -q
+          git commit -m "cliques atualizados"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep $((i*10)); done; exit 1

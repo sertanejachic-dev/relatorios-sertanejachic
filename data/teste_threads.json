@@ -1,69 +1,69 @@
 {
- "gerado_em": "2026-12-26T23:32:43.325488+00:00",
+ "gerado_em": "2026-12-29T00:24:45.123240+00:00",
  "tem_chave": true,
  "perfil": {
   "id": "29775521352060231",
   "username": "sertanejachic"
  },
- "posts_30d": 109,
+ "posts_30d": 114,
  "exemplo_posts": [
   {
-   "post_timestamp": "2026-12-26T20:03:33+0000",
+   "post_timestamp": "2026-12-28T20:06:13+0000",
    "post_media_type": "VIDEO",
-   "post_views": 5,
+   "post_views": 0,
    "post_likes": 0,
    "post_replies": 0
   },
   {
-   "post_timestamp": "2026-12-26T15:33:25+0000",
-   "post_media_type": "TEXT_POST",
-   "post_views": 609,
-   "post_likes": 0,
-   "post_replies": 0
-  },
-  {
-   "post_timestamp": "2026-12-26T14:03:54+0000",
+   "post_timestamp": "2026-12-28T14:04:20+0000",
    "post_media_type": "VIDEO",
-   "post_views": 3,
+   "post_views": 17,
    "post_likes": 0,
    "post_replies": 0
   },
   {
-   "post_timestamp": "2026-12-26T11:31:46+0000",
+   "post_timestamp": "2026-12-28T11:48:19+0000",
    "post_media_type": "TEXT_POST",
-   "post_views": 61,
+   "post_views": 451,
+   "post_likes": 0,
+   "post_replies": 0
+  },
+  {
+   "post_timestamp": "2026-12-27T20:05:12+0000",
+   "post_media_type": "VIDEO",
+   "post_views": 11,
    "post_likes": 0,
    "post_replies": 0
   }
  ],
  "perfil_dias": [
   {
-   "date": "2026-12-24",
-   "profile_views": 994
-  },
-  {
-   "date": "2026-12-25",
-   "profile_views": 605
-  },
-  {
    "date": "2026-12-26",
-   "profile_views": 691,
+   "profile_views": 710
+  },
+  {
+   "date": "2026-12-27",
+   "profile_views": 145
+  },
+  {
+   "date": "2026-12-28",
+   "profile_views": 478,
    "profile_likes": 2,
-   "profile_replies": 0,
+   "profile_replies": 1,
    "profile_reposts": 0,
    "profile_quotes": 0,
-   "profile_followers_count": 19
+   "profile_followers_count": 18
   }
  ],
  "respostas_10d": {
-  "posts_lidos": 50,
-  "respostas": 27,
-  "de_outros": 14,
-  "mais_nova": "2026-12-24T16:31:13+0000"
+  "posts_lidos": 47,
+  "respostas": 28,
+  "de_outros": 15,
+  "mais_nova": "2026-12-27T05:00:46+0000"
  },
  "simulacao": {
-  "comentarios_topo": 61,
-  "ja_vistos": 61,
+  "comentarios_topo": 63,
+  "ja_vistos": 63,
   "responderia_agora": 0
  }
 }

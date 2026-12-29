@@ -1,19 +1,18 @@
 == abandono.py
-fontes: instagram pela fonte gratis (68 linhas)
-fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/metricool/tiktok.json')
-aviso TikTok: RuntimeError
-IG: 59 TikTok: 53 {'ig_7d': 69.7, 'ig_30d': 64.5, 'tt_tempo_30d': 3.7}
+fontes: instagram pela fonte gratis (69 linhas)
+fontes: tiktok_organic pela fonte gratis (52 linhas)
+IG: 61 TikTok: 52 {'ig_7d': 63.6, 'ig_30d': 64.0, 'tt_tempo_30d': 3.3}
 == carrossel_dados.py
-fontes: instagram pela fonte gratis (63 linhas)
-Carrosséis: 8 | Reels: 55
+fontes: instagram pela fonte gratis (65 linhas)
+Carrosséis: 8 | Reels: 57
 == ao_vivo.py
-fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/metricool/tiktok.json')
+fontes: tiktok_organic pela fonte gratis (27 linhas)
 fontes: instagram pela fonte gratis (1 linhas)
-fontes: tiktok_organic fonte gratis falhou (FileNotFoundError: [Errno 2] No such file or directory: 'data/metricool/tiktok.json')
-fontes: instagram pela fonte gratis (63 linhas)
-fontes: youtube pela fonte gratis (54 linhas)
-ao_vivo: ['Instagram', 'views dos vídeos', 'YouTube inscritos', 'YouTube por vídeo'] ['Seguidores TikTok: RuntimeError', 'Vídeos TikTok: RuntimeError']
+fontes: tiktok_organic pela fonte gratis (51 linhas)
+fontes: instagram pela fonte gratis (65 linhas)
+fontes: youtube pela fonte gratis (56 linhas)
+ao_vivo: ['TikTok', 'Instagram', 'views dos vídeos', 'YouTube inscritos', 'YouTube por vídeo'] []
 == resumo dos arquivos
-abandono IG 59 TikTok 53 {'ig_7d': 69.7, 'ig_30d': 64.5, 'tt_tempo_30d': 3.7}
+abandono IG 61 TikTok 52 {'ig_7d': 63.6, 'ig_30d': 64.0, 'tt_tempo_30d': 3.3}
 carrosseis 8 views 208
-ao_vivo fontes ['Instagram', 'views dos vídeos', 'YouTube inscritos', 'YouTube por vídeo'] erros ['Seguidores TikTok: RuntimeError', 'Vídeos TikTok: RuntimeError'] videos 7 seguidores {'instagram': 231, 'youtube': 41}
+ao_vivo fontes ['TikTok', 'Instagram', 'views dos vídeos', 'YouTube inscritos', 'YouTube por vídeo'] erros [] videos 7 seguidores {'tiktok': 2086, 'instagram': 232, 'youtube': 42}

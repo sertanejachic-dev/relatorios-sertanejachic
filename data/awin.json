@@ -1,13 +1,24 @@
 {
- "atualizado": "2026-12-28T21:07-03:00",
+ "atualizado": "2026-12-28T22:03-03:00",
  "status": "ok",
- "hoje": [],
+ "hoje": [
+  {
+   "anunciante": "Kabum BR",
+   "id": 17729,
+   "cliques": 2,
+   "vendas": 0,
+   "valor_vendido": 0.0,
+   "comissao": 0.0,
+   "comissao_pendente": 0.0,
+   "comissao_confirmada": 0.0
+  }
+ ],
  "ontem": [],
  "ultimos_7_dias": [
   {
    "anunciante": "Kabum BR",
    "id": 17729,
-   "cliques": 15,
+   "cliques": 17,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,
@@ -39,7 +50,7 @@
   {
    "anunciante": "Kabum BR",
    "id": 17729,
-   "cliques": 47,
+   "cliques": 49,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,

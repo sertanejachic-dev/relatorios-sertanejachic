@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T00:07:34.425024+00:00",
+ "gerado_em": "2026-12-29T01:03:02.852771+00:00",
  "instagram": [
   {
    "data": "23/11",
@@ -469,24 +469,24 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 774,
-   "abandono": 55.0,
+   "views": 775,
+   "abandono": 55.1,
    "tempo": 5.5
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 35,
-   "abandono": 75.0,
-   "tempo": 11.3
+   "views": 37,
+   "abandono": 76.7,
+   "tempo": 10.3
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Espelho de LED corpo inteiro para sala, 170",
-   "views": 87,
-   "abandono": 82.5,
+   "views": 88,
+   "abandono": 84.0,
    "tempo": 3.0
   }
  ],
@@ -909,7 +909,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 63.5,
+  "ig_7d": 63.7,
   "ig_30d": 64.0,
   "tt_tempo_30d": 3.3
  }

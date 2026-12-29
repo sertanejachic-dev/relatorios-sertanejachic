@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-29T04:37:17.853224-03:00",
- "data": "28/12/2026",
- "hora": "04:37",
+ "gerado_em": "2026-12-29T06:45:13.842386-03:00",
+ "data": "29/12/2026",
+ "hora": "06:45",
  "kpis": {
-  "seguidores": 2402,
-  "seguidores_semana": 1,
-  "views_semana": 1530,
+  "seguidores": 2404,
+  "seguidores_semana": 3,
+  "views_semana": 1773,
   "videos_semana": 7,
   "cliques_7d": 208,
   "cliques_dia": 29.7,
@@ -17,9 +17,9 @@
   {
    "rede": "TikTok",
    "chave": "tiktok",
-   "seguidores": 2086,
-   "semana": -1,
-   "views": 790,
+   "seguidores": 2088,
+   "semana": 1,
+   "views": 1033,
    "cliques": 0
   },
   {
@@ -59,7 +59,7 @@
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 3110,
+   "views": 2229,
    "cliques": 2
   },
   {
@@ -108,13 +108,13 @@
   {
    "nome": "Garrafa térmica 1,7 L",
    "data": "25/12",
-   "tiktok": 283,
+   "tiktok": 522,
    "instagram": 58,
    "youtube": 16,
    "facebook": null,
    "threads": 4,
    "pinterest": null,
-   "total": 361
+   "total": 600
   },
   {
    "nome": "Caixa térmica 32 L",
@@ -140,11 +140,15 @@
   }
  ],
  "resumo": {
-  "destaque": "YouTube: 42 inscritos; mais visto: Kit decoração Ano Novo 2027 balões doura (197 views).",
-  "atencao": "Pinterest ainda não atualiza sozinho; número do último relatório.",
-  "acao": "Hoje kit Ano Novo (10h e 11h) e torneira (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
+  "destaque": "Garrafa térmica lidera: 596 views (522 no TikTok); abajur é o mais fraco, 73 views.",
+  "atencao": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12; Shopee vendeu garrafa e pote.",
+  "acao": "Hoje relógio 3D (10h e 11h) e robô aspirador (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "28/12 a 30/12: nada agendado no Metricool ainda"
+  "29/12 10:00 relógio 3D (YouTube)",
+  "29/12 11:00 relógio 3D (Instagram, Facebook, Threads, Pinterest)",
+  "29/12 16:00 robô aspirador (YouTube)",
+  "29/12 17:00 robô aspirador (Pinterest, Threads)",
+  "29/12 18:30 robô aspirador (Instagram, Facebook)"
  ]
 }

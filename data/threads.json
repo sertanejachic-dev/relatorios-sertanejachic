@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-29T10:57:45Z",
+ "gerado_em": "2026-12-29T14:20:15Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3638,
-  "views_30d": 13740,
-  "curtidas_7d": 0,
-  "curtidas_30d": 0,
+  "views_7d": 3665,
+  "views_30d": 13767,
+  "curtidas_7d": 3,
+  "curtidas_30d": 3,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
@@ -68,20 +68,20 @@
   },
   {
    "data": "29/12",
-   "views": 3
+   "views": 30
   }
  ],
  "ult7": {
-  "posts": 24,
-  "views": 3524,
+  "posts": 25,
+  "views": 3548,
   "curtidas": 0,
   "respostas": 10,
   "reposts": 0,
   "engajamento": 0.3
  },
  "ult30": {
-  "posts": 114,
-  "views": 12191,
+  "posts": 115,
+  "views": 12215,
   "curtidas": 86,
   "respostas": 165,
   "reposts": 0,
@@ -89,15 +89,15 @@
  },
  "texto30": {
   "posts": 59,
-  "views": 11223,
+  "views": 11235,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 1.9
  },
  "video30": {
-  "posts": 55,
-  "views": 968,
+  "posts": 56,
+  "views": 980,
   "curtidas": 27,
   "respostas": 9,
   "reposts": 0,
@@ -105,12 +105,22 @@
  },
  "posts": [
   {
+   "ts": "2026-12-29T11:06:44-03:00",
+   "data": "29/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Link do relógio: Relógio de parede 3D para sala, sem…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
    "ts": "2026-12-28T17:06:13-03:00",
    "data": "28/12",
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +130,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +140,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 456,
+   "views": 461,
    "curtidas": 0,
    "respostas": 0
   },
@@ -140,7 +150,7 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 11,
+   "views": 13,
    "curtidas": 0,
    "respostas": 0
   },
@@ -150,7 +160,7 @@
    "hora": "12:32",
    "tipo": "Texto",
    "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "respostas": 0
   },
@@ -160,7 +170,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "respostas": 0
   },
@@ -170,7 +180,7 @@
    "hora": "08:38",
    "tipo": "Texto",
    "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
-   "views": 26,
+   "views": 27,
    "curtidas": 0,
    "respostas": 0
   },
@@ -180,7 +190,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "respostas": 0
   },
@@ -190,7 +200,7 @@
    "hora": "12:33",
    "tipo": "Texto",
    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
-   "views": 625,
+   "views": 626,
    "curtidas": 0,
    "respostas": 0
   },
@@ -200,7 +210,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "respostas": 0
   },
@@ -210,7 +220,7 @@
    "hora": "08:31",
    "tipo": "Texto",
    "texto": "Depois da festa vem a louça. Você lava tudo na hora ou…",
-   "views": 63,
+   "views": 64,
    "curtidas": 0,
    "respostas": 0
   },
@@ -220,7 +230,7 @@
    "hora": "17:02",
    "tipo": "Vídeo",
    "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0
   },
@@ -230,7 +240,7 @@
    "hora": "12:41",
    "tipo": "Texto",
    "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
-   "views": 495,
+   "views": 496,
    "curtidas": 0,
    "respostas": 0
   },
@@ -240,7 +250,7 @@
    "hora": "10:05",
    "tipo": "Vídeo",
    "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "respostas": 0
   },
@@ -250,7 +260,7 @@
    "hora": "08:39",
    "tipo": "Texto",
    "texto": "Feliz Natal! Deixa aqui um feliz Natal para quem está lendo.",
-   "views": 78,
+   "views": 79,
    "curtidas": 0,
    "respostas": 0
   },
@@ -260,7 +270,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link da caixa: Caixa térmica 32 litros Cabem 45 latas de…",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "respostas": 0
   },
@@ -270,7 +280,7 @@
    "hora": "12:47",
    "tipo": "Texto",
    "texto": "Marca aqui quem vai passar a ceia com você.",
-   "views": 221,
+   "views": 222,
    "curtidas": 0,
    "respostas": 0
   },
@@ -280,7 +290,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link dos achadinhos: Feliz Natal! Da nossa casa pra sua:…",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "respostas": 2
   },
@@ -290,7 +300,7 @@
    "hora": "09:32",
    "tipo": "Imagem",
    "texto": "Hoje é véspera de Natal e a gente só quer dizer uma coisa:…",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1291,7 +1301,7 @@
    "hora": "12:33",
    "tipo": "Texto",
    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
-   "views": 625,
+   "views": 626,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1314,12 +1324,25 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-29T11:06:44-03:00",
+   "data": "29/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Link do relógio: Relógio de parede 3D para sala, sem…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhiQLefB2kh"
+  },
+  {
    "ts": "2026-12-28T17:06:13-03:00",
    "data": "28/12",
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1332,7 +1355,7 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1345,7 +1368,7 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 456,
+   "views": 461,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1358,7 +1381,7 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 11,
+   "views": 13,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1371,7 +1394,7 @@
    "hora": "12:32",
    "tipo": "Texto",
    "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1384,7 +1407,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1397,7 +1420,7 @@
    "hora": "08:38",
    "tipo": "Texto",
    "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
-   "views": 26,
+   "views": 27,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1410,7 +1433,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1423,7 +1446,7 @@
    "hora": "12:33",
    "tipo": "Texto",
    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
-   "views": 625,
+   "views": 626,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1436,7 +1459,7 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1449,25 +1472,12 @@
    "hora": "08:31",
    "tipo": "Texto",
    "texto": "Depois da festa vem a louça. Você lava tudo na hora ou…",
-   "views": 63,
+   "views": 64,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhaQGerDNcR"
-  },
-  {
-   "ts": "2026-12-25T17:02:18-03:00",
-   "data": "25/12",
-   "hora": "17:02",
-   "tipo": "Vídeo",
-   "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
-   "views": 4,
-   "curtidas": 0,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhYlsPGBFNp"
   }
  ]
 }

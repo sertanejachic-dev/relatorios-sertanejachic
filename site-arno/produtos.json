@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-29T11:59-03:00",
+ "atualizado": "2026-12-29T20:35-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 44,
- "fora_por_esgotado": 7,
+ "no_ar": 43,
+ "fora_por_esgotado": 8,
  "produtos": [
   {
    "id": "926",
@@ -1628,41 +1628,6 @@
     [
      "Diâmetro (em cm)",
      "50cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "990",
-   "nome": "Ventilador de Teto Arno Ultimate LED Bivolt Branco 3 Pás transparentes com Controle VL01",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-de-teto-arno-ultimate-led-bivolt-branco-3-pas-transparentes-com-controle-vl01-2720019384/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-teto-arno-ultimate-led-bivolt-branco-3-pas-transparentes-com-controle-vl01-2720019384%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184578/7895500768924_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184579/7895500768924_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184580/7895500768924_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184581/7895500768924_4.jpg"
-   ],
-   "resumo": "O Arno Ultimate LED Bivolt Branco com pás transparentes une conforto, design e eficiência. LED integrado em 3 temperaturas de cor, 2 níveis de ajuste de intensidade e até 2000 lúmens com 20.000 horas de durabilidade. 2x mais silencioso* (29Db(A)), refresca áre",
-   "destaques": [
-    "Alcance de vento para áreas de até 25 m²: refresca ambientes grandes de forma eficiente, proporcionando maior conforto térmico.",
-    "Instalação prática e segura, com apenas 2 fios: facilita a montagem, economizando tempo e esforço.",
-    "Máximas possibilidades de conforto"
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "55W"
     ]
    ],
    "disponivel": true

@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-29T21:41:39Z",
+ "gerado_em": "2026-12-29T22:18:16Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 4030,
-  "views_30d": 14132,
+  "views_7d": 4033,
+  "views_30d": 14135,
   "curtidas_7d": 3,
   "curtidas_30d": 3,
-  "respostas_7d": 1,
-  "respostas_30d": 1
+  "respostas_7d": 3,
+  "respostas_30d": 3
  },
  "serie": [
   {
@@ -68,12 +68,12 @@
   },
   {
    "data": "29/12",
-   "views": 395
+   "views": 398
   }
  ],
  "ult7": {
   "posts": 27,
-  "views": 3908,
+  "views": 3913,
   "curtidas": 0,
   "respostas": 13,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 117,
-  "views": 12575,
+  "views": 12580,
   "curtidas": 86,
   "respostas": 168,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 60,
-  "views": 11585,
+  "views": 11586,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 57,
-  "views": 990,
+  "views": 994,
   "curtidas": 27,
   "respostas": 12,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 7,
+   "views": 10,
    "curtidas": 0,
    "respostas": 3
   },
@@ -120,7 +120,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 350,
+   "views": 351,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +130,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do relógio: Relógio de parede 3D para sala, sem…",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1349,7 +1349,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 7,
+   "views": 10,
    "curtidas": 0,
    "respostas": 3,
    "reposts": 0,
@@ -1362,7 +1362,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 350,
+   "views": 351,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1375,7 +1375,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do relógio: Relógio de parede 3D para sala, sem…",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

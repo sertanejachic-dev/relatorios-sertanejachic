@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-29T15:05:47.351630-03:00",
+ "gerado_em": "2026-12-29T19:19:11.894874-03:00",
  "data": "29/12/2026",
- "hora": "15:05",
+ "hora": "19:19",
  "kpis": {
   "seguidores": 2404,
   "seguidores_semana": 3,
-  "views_semana": 1780,
+  "views_semana": 1791,
   "videos_semana": 7,
-  "cliques_7d": 217,
-  "cliques_dia": 31.0,
+  "cliques_7d": 228,
+  "cliques_dia": 32.6,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -27,16 +27,16 @@
    "chave": "instagram",
    "seguidores": 232,
    "semana": 1,
-   "views": 497,
-   "cliques": 65
+   "views": 499,
+   "cliques": 66
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 250,
-   "cliques": 30
+   "views": 259,
+   "cliques": 33
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 21,
    "semana": null,
    "views": 2813,
-   "cliques": 53
+   "cliques": 57
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 3669,
-   "cliques": 38
+   "views": 4033,
+   "cliques": 41
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-29T15:05-03:00",
+   "atualizado": "2026-12-29T19:19-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -109,34 +109,34 @@
    "nome": "Garrafa térmica 1,7 L",
    "data": "25/12",
    "tiktok": 522,
-   "instagram": 58,
+   "instagram": 59,
    "youtube": 17,
    "facebook": null,
    "threads": 5,
    "pinterest": null,
-   "total": 602
+   "total": 603
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
    "instagram": 159,
-   "youtube": 78,
+   "youtube": 84,
    "facebook": null,
    "threads": 20,
    "pinterest": null,
-   "total": 335
+   "total": 341
   },
   {
    "nome": "Parafusadeira 12V",
    "data": "25/12",
    "tiktok": 92,
-   "instagram": 182,
+   "instagram": 183,
    "youtube": 22,
    "facebook": null,
    "threads": 24,
    "pinterest": null,
-   "total": 320
+   "total": 321
   }
  ],
  "resumo": {
@@ -145,10 +145,9 @@
   "acao": "Hoje relógio 3D (10h e 11h) e robô aspirador (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
  },
  "proximos": [
-  "29/12 16:00 robô aspirador (YouTube)",
-  "29/12 17:00 robô aspirador (Pinterest, Threads)",
-  "29/12 18:30 robô aspirador (Instagram, Facebook)",
   "30/12 10:00 jogo americano bordado (YouTube)",
-  "30/12 11:00 jogo americano (Instagram, Facebook, Threads, Pinterest)"
+  "30/12 11:00 jogo americano (Instagram, Facebook, Threads, Pinterest)",
+  "30/12 16:00 prateleira flutuante (YouTube)",
+  "30/12 18:30 prateleira flutuante (Instagram, Facebook)"
  ]
 }

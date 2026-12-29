@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T18:19:21.751762+00:00",
+ "gerado_em": "2026-12-29T22:18:39.432948+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -421,17 +421,17 @@
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Garrafa térmica 1,7 L aço inox 316 com",
-   "views": 58,
-   "abandono": 84.9,
+   "views": 59,
+   "abandono": 85.2,
    "tempo": 2.1
   },
   {
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Parafusadeira e furadeira 12V com maleta",
-   "views": 182,
-   "abandono": 67.4,
-   "tempo": 3.6
+   "views": 183,
+   "abandono": 67.1,
+   "tempo": 3.7
   },
   {
    "data": "26/12",
@@ -461,33 +461,41 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 778,
-   "abandono": 55.2,
+   "views": 785,
+   "abandono": 55.1,
    "tempo": 5.5
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 243,
-   "abandono": 55.7,
-   "tempo": 6.3
+   "views": 311,
+   "abandono": 55.3,
+   "tempo": 6.4
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Espelho de LED corpo inteiro para sala, 170",
-   "views": 100,
-   "abandono": 83.9,
+   "views": 101,
+   "abandono": 84.0,
    "tempo": 2.8
   },
   {
    "data": "29/12",
    "iso": "2026-12-29",
+   "nome": "Robô aspirador inteligente que varre,",
+   "views": 0,
+   "abandono": 0.0,
+   "tempo": 8.5
+  },
+  {
+   "data": "29/12",
+   "iso": "2026-12-29",
    "nome": "Relógio de parede 3D para sala, sem moldura",
-   "views": 14,
-   "abandono": 62.5,
-   "tempo": 5.9
+   "views": 22,
+   "abandono": 78.6,
+   "tempo": 4.4
   }
  ],
  "tiktok": [
@@ -917,8 +925,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.5,
-  "ig_30d": 63.8,
+  "ig_7d": 62.3,
+  "ig_30d": 63.7,
   "tt_tempo_30d": 3.3
  }
 }

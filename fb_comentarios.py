@@ -83,8 +83,13 @@ def main():
         print("Falta o segredo INSTAGRAM_TOKEN"); return
     try:
         tk = chamar(PAGINA, fields="access_token").get("access_token") or TOKEN
-        posts = chamar(PAGINA + "/posts", tk=tk, fields="id,created_time,permalink_url,message", limit=30).get("data", [])
-        alvos = [(po["id"], po.get("message") or "") for po in posts]
+        # Ate 100 posts (antes 30: comentario novo em video com mais de ~2 semanas ficava de fora). A contagem de
+        # comentarios vem junto, e so os posts com comentario sao abertos (economiza chamadas a API).
+        posts = chamar(PAGINA + "/posts", tk=tk, limit=100,
+                       fields="id,created_time,permalink_url,message,comments.summary(true).limit(0)").get("data", [])
+        recente = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=3)).strftime("%Y-%m-%dT%H")
+        alvos = [(po["id"], po.get("message") or "") for po in posts
+                 if (po.get("comments") or {}).get("summary", {}).get("total_count", 1) or (po.get("created_time") or "") >= recente]
         ads = anuncios(tk)
         for vid, txt in ads.items():
             try:

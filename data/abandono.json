@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T23:42:17.133676+00:00",
+ "gerado_em": "2026-12-29T23:57:20.996455+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -293,8 +293,8 @@
    "data": "17/12",
    "iso": "2026-12-17",
    "nome": "Jogo de lençol 3 peças com elástico e",
-   "views": 14,
-   "abandono": 62.5,
+   "views": 15,
+   "abandono": 55.6,
    "tempo": 4.5
   },
   {
@@ -381,8 +381,8 @@
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Kit peseira de tricô com almofadas para",
-   "views": 21,
-   "abandono": 66.7,
+   "views": 22,
+   "abandono": 63.6,
    "tempo": 2.9
   },
   {
@@ -461,7 +461,7 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 785,
+   "views": 786,
    "abandono": 55.1,
    "tempo": 5.5
   },
@@ -469,8 +469,8 @@
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 312,
-   "abandono": 56.2,
+   "views": 315,
+   "abandono": 56.0,
    "tempo": 6.3
   },
   {
@@ -925,8 +925,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.5,
-  "ig_30d": 63.8,
+  "ig_7d": 62.4,
+  "ig_30d": 63.7,
   "tt_tempo_30d": 3.3
  }
 }

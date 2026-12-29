@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T23:51:34.178099+00:00",
+ "gerado_em": "2026-12-29T00:07:34.425024+00:00",
  "instagram": [
   {
    "data": "23/11",
@@ -478,16 +478,16 @@
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
    "views": 35,
-   "abandono": 57.1,
-   "tempo": 13.3
+   "abandono": 75.0,
+   "tempo": 11.3
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Espelho de LED corpo inteiro para sala, 170",
-   "views": 86,
-   "abandono": 81.0,
-   "tempo": 3.1
+   "views": 87,
+   "abandono": 82.5,
+   "tempo": 3.0
   }
  ],
  "tiktok": [
@@ -909,8 +909,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 63.1,
-  "ig_30d": 63.9,
+  "ig_7d": 63.5,
+  "ig_30d": 64.0,
   "tt_tempo_30d": 3.3
  }
 }

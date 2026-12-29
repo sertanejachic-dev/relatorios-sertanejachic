@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-28T20:52:04.003692-03:00",
+ "gerado_em": "2026-12-28T21:08:05.006975-03:00",
  "data": "28/12/2026",
- "hora": "20:52",
+ "hora": "21:08",
  "kpis": {
   "seguidores": 2402,
   "seguidores_semana": 1,
-  "views_semana": 1517,
+  "views_semana": 1526,
   "videos_semana": 7,
   "cliques_7d": 254,
   "cliques_dia": 36.3,
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 231,
+   "views": 240,
    "cliques": 39
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-28T20:51-03:00",
+   "atualizado": "2026-12-28T21:07-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -121,11 +121,11 @@
    "data": "24/12",
    "tiktok": 78,
    "instagram": 159,
-   "youtube": 64,
+   "youtube": 72,
    "facebook": null,
    "threads": 19,
    "pinterest": null,
-   "total": 320
+   "total": 328
   },
   {
    "nome": "Parafusadeira 12V",

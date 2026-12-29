@@ -1,0 +1,247 @@
+{
+ "date": "29/12/2026",
+ "resumo": [
+  "Garrafa térmica lidera: 596 views (522 no TikTok); abajur é o mais fraco, 73 views.",
+  "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12; Shopee vendeu garrafa e pote.",
+  "Hoje relógio 3D (10h e 11h) e robô aspirador (16h a 18:30); resultado no 1º segundo e peça A, B ou C."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2088,
+   "d1": 2,
+   "d7": 1
+  },
+  "instagram": {
+   "now": 232,
+   "d1": 0,
+   "d7": 1
+  },
+  "youtube": {
+   "now": 42,
+   "d1": 0,
+   "d7": 2
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Kit peseira de tricô",
+   "data": "22/12",
+   "tiktok": 84,
+   "instagram": 20,
+   "youtube": 30
+  },
+  {
+   "nome": "Kit de facas churrasco",
+   "data": "23/12",
+   "tiktok": 140,
+   "instagram": 38,
+   "youtube": 11
+  },
+  {
+   "nome": "Abajur recarregável",
+   "data": "23/12",
+   "tiktok": 39,
+   "instagram": 20,
+   "youtube": 14
+  },
+  {
+   "nome": "Mensagem de Natal",
+   "data": "24/12",
+   "tiktok": 78,
+   "instagram": 19,
+   "youtube": 77
+  },
+  {
+   "nome": "Caixa térmica 32 L",
+   "data": "24/12",
+   "tiktok": 78,
+   "instagram": 159,
+   "youtube": 75
+  },
+  {
+   "nome": "Garrafa térmica 1,7 L",
+   "data": "25/12",
+   "tiktok": 522,
+   "instagram": 58,
+   "youtube": 16
+  },
+  {
+   "nome": "Parafusadeira 12V",
+   "data": "25/12",
+   "tiktok": 92,
+   "instagram": 182,
+   "youtube": 21
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "29/11",
+   "views": 1388
+  },
+  {
+   "d": "05/12",
+   "views": 4068
+  },
+  {
+   "d": "06/12",
+   "views": 2472
+  },
+  {
+   "d": "21/12",
+   "views": 20643
+  },
+  {
+   "d": "22/12",
+   "views": 144
+  },
+  {
+   "d": "28/12",
+   "views": 949
+  }
+ ],
+ "youtube_nota": "Lido 29/12 06:50: Instagram e YouTube (inscritos, views) pela API Meta/Google (ao_vivo 04:33); TikTok pelo Metricool (atrasa ~1 dia, último ponto 28/12). YouTube por dia é de 28/12 (Google atrasa ~2 dias). Vídeos de 26 a 28/12 ainda sem Instagram/YouTube.",
+ "pinterest": {
+  "periodo": "21/12 a 27/12 (28 e 29/12 sem dado)",
+  "pins": 12,
+  "impressoes": 2229,
+  "saves": 3,
+  "cliques": 66,
+  "saida": 0,
+  "lista": [],
+  "nota": "Metricool: 3 seguidores, 0 novos. Sem lista de pins: o Metricool não traz dado por pin."
+ },
+ "facebook": {
+  "periodo": "7 dias (22/12 a 28/12)",
+  "seguidores": {
+   "now": 21,
+   "d1": 0
+  },
+  "posts": 23,
+  "alcance": 2813,
+  "reacoes": 8,
+  "comentarios": 0,
+  "nota": "Metricool até 28/12; hoje (29/12) ainda sem dado (pode atrasar 1 a 3 dias); alcance = visualizações da página; comentários sem dado."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; garrafa térmica vendeu na Shopee e rende no TikTok.",
+ "destaque": "Garrafa térmica lidera: 596 views (522 no TikTok); abajur é o mais fraco, 73 views.",
+ "alerta": "2 lojas: 24 pedidos, R$ 930,51, comissão R$ 59,91; TikTok Shop sem planilha desde 01/12; Shopee vendeu garrafa e pote.",
+ "acao": "Hoje relógio 3D (10h e 11h) e robô aspirador (16h a 18:30); resultado no 1º segundo e peça A, B ou C.",
+ "agenda": [
+  "29/12 10:00 relógio 3D (YouTube)",
+  "29/12 11:00 relógio 3D (Instagram, Facebook, Threads, Pinterest)",
+  "29/12 16:00 robô aspirador (YouTube)",
+  "29/12 17:00 robô aspirador (Pinterest, Threads)",
+  "29/12 18:30 robô aspirador (Instagram, Facebook)",
+  "30/12 10:00 jogo americano bordado (YouTube)",
+  "30/12 11:00 jogo americano (Instagram, Facebook, Threads, Pinterest)",
+  "30/12 16:00 prateleira flutuante (YouTube)",
+  "30/12 18:30 prateleira flutuante (Instagram, Facebook)"
+ ],
+ "influencers": [
+  {
+   "tema": "Utensílios de silicone para a ceia",
+   "criador": "@chefdornelles",
+   "views": "419 mil",
+   "gancho": "Abre com texto na tela sobre ser quem cozinha a ceia e já mostra o preparo, 11 s (hipótese: só pelo texto de abertura e resumo).",
+   "aplicar": "15 s: mostrar o utensílio resolvendo o problema no 1º segundo, texto de 4 a 6 palavras sem preço, fechar com A, B ou C.",
+   "link": "https://www.instagram.com/reel/DgNUHHRuvnv/"
+  },
+  {
+   "tema": "Cadeira que vira cama de solteiro com baú",
+   "criador": "@costcobestiee",
+   "views": "715 mil",
+   "gancho": "Abre com fala e texto 'cama escondida?' e mostra a cadeira virando cama, 20 s (hipótese: pelo texto e resumo).",
+   "aplicar": "15 s: mostrar o nosso móvel multiuso (banco baú ou cabeceira) mudando o espaço no 1º segundo, texto curto, fechar com A, B ou C.",
+   "link": "https://www.instagram.com/reel/DgjngzsuMpr/"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "Hashtags copiadas do relatório de 26/12 (sem leitura nova hoje). Vídeos: biblioteca de reels do Buzzfy, busca de 29/12 sem novos vídeos de casa; mantidos os de 28/12.",
+  "hashtags": [
+   {
+    "tag": "#howitsmade",
+    "views": "77,8 mi",
+    "cresc": "-11%"
+   },
+   {
+    "tag": "#gadget",
+    "views": "30,5 mi",
+    "cresc": "-18%"
+   },
+   {
+    "tag": "#photodump",
+    "views": "18,9 mi",
+    "cresc": "+6%"
+   },
+   {
+    "tag": "#bubblewrap",
+    "views": "13,3 mi",
+    "cresc": "+48%"
+   },
+   {
+    "tag": "#tiktokshopfinds",
+    "views": "13,1 mi",
+    "cresc": "+64%"
+   },
+   {
+    "tag": "#christmasoutfit",
+    "views": "2,9 mi",
+    "cresc": "+1399%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Utensílios de silicone para a ceia",
+    "criador": "@chefdornelles",
+    "views": "419 mil",
+    "porque": "Texto na tela com situação familiar e produto em ação em 11 s.",
+    "ideia": "Nosso: 15 s, produto resolvendo de cara e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DgNUHHRuvnv/"
+   },
+   {
+    "tema": "Cadeira que vira cama",
+    "criador": "@costcobestiee",
+    "views": "715 mil",
+    "porque": "Transformação visível e pergunta no título, 20 s.",
+    "ideia": "Nosso: móvel multiuso mudando o espaço no 1º segundo e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DgjngzsuMpr/"
+   }
+  ],
+  "sugeridas": "#publi #tiktokshopfinds #gadget #organizacaodecasa #cozinhapratica"
+ }
+}

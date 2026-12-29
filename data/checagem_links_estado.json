@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-27T00:06:39+00:00",
- "total": 223,
+ "conferido_em": "2026-12-29T00:27:29+00:00",
+ "total": 248,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -294,6 +294,21 @@
   "p:escumadeira:yt": {
    "situacao": "ok"
   },
+  "p:espelho-led-170x70-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:espelho-led-170x70-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:espelho-led-170x70-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:espelho-led-170x70-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:espelho-led-170x70-shopee:yt": {
+   "situacao": "ok"
+  },
   "p:fatiador-shopee:fb": {
    "situacao": "ok"
   },
@@ -364,6 +379,21 @@
    "situacao": "ok"
   },
   "p:garrafa-termica-vokru-shopee:yt": {
+   "situacao": "ok"
+  },
+  "p:jogo-americano-bordado-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:jogo-americano-bordado-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:jogo-americano-bordado-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:jogo-americano-bordado-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:jogo-americano-bordado-shopee:yt": {
    "situacao": "ok"
   },
   "p:kit-ano-novo-2027-shopee:fb": {
@@ -600,6 +630,21 @@
   "p:peseira:yt": {
    "situacao": "ok"
   },
+  "p:pillow-top-casal-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:pillow-top-casal-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:pillow-top-casal-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:pillow-top-casal-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:pillow-top-casal-shopee:yt": {
+   "situacao": "ok"
+  },
   "p:planta-grande-shopee:fb": {
    "situacao": "ok"
   },
@@ -628,6 +673,36 @@
    "situacao": "ok"
   },
   "p:planta-grande:yt": {
+   "situacao": "ok"
+  },
+  "p:relogio-parede-3d-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:relogio-parede-3d-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:relogio-parede-3d-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:relogio-parede-3d-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:relogio-parede-3d-shopee:yt": {
+   "situacao": "ok"
+  },
+  "p:robo-aspirador-idali-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:robo-aspirador-idali-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:robo-aspirador-idali-shopee:pin": {
+   "situacao": "ok"
+  },
+  "p:robo-aspirador-idali-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:robo-aspirador-idali-shopee:yt": {
    "situacao": "ok"
   },
   "p:tapete-peludo-shopee:fb": {

@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-28T22:52-03:00",
+ "atualizado": "2026-12-29T11:59-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 46,
- "fora_por_esgotado": 5,
+ "no_ar": 44,
+ "fora_por_esgotado": 7,
  "produtos": [
   {
    "id": "926",
@@ -1089,46 +1089,6 @@
    "disponivel": true
   },
   {
-   "id": "980",
-   "nome": "Purificador de Ar Arno HEPA Allergy+ PMA1",
-   "marca": "Arno",
-   "categoria": "Casa",
-   "url": "https://www.arno.com.br/purificador-de-ar-arno-hepa-allergy--pma1-1830009938/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fpurificador-de-ar-arno-hepa-allergy--pma1-1830009938%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184099/3121040099384_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184100/3121040099384_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184101/3121040099384_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184102/3121040099384_4.jpg"
-   ],
-   "resumo": "O Purificador de Ar Arno ajuda a melhorar a qualidade do ar e proporcionar um ambiente mais saudável e confortável em espaços de até 22m², com filtro HEPA Allergy+ e carvão ativado que auxiliam na captura de partículas finas e redução de odores. Silencioso e c",
-   "destaques": [
-    "Indicado para ambientes de até 22m², proporcionando uma purificação eficiente para o dia a dia em diferentes espaços da casa.",
-    "Funcionamento extremamente silencioso com apenas 21,5 dB(A) e modo noturno sem emissão de luz, garantindo mais conforto e um sono tranquilo.",
-    "Conta com modo Allergen Boost com programa dedicado de 8 horas, ideal para intensificar a captura de alérgenos em períodos críticos.",
-    "Design moderno e ultracompacto, fácil de integrar a qualquer ambiente, como quartos, salas, cozinhas ou escritórios."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "3W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "0,0098 kWh"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
    "id": "966",
    "nome": "Ferro a Vapor Arno Steamgliss, Base Antiaderente, Ed. Limitada, FSGE",
    "marca": "Arno",
@@ -1930,33 +1890,6 @@
     [
      "Altura (cm)",
      "22"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "1033",
-   "nome": "Filtro 3 em 1 Hepa Allergy+ para Mini Purificador de Ar Arno",
-   "marca": "Arno",
-   "categoria": "Acessórios",
-   "url": "https://www.arno.com.br/filtro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Ffiltro-3-em-1-hepa-allergy-para-mini-purificador-de-ar-arno-1830009841%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185941/3121040098417_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185942/3121040098417_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/185943/3121040098417_3.jpg"
-   ],
-   "resumo": "Filtro HEPA Allergy+, Filtro HEPA, Filtro para purificador de ar, Filtro de reposição, Filtro de carvão ativado, Filtragem de partículas finas, Filtragem de alérgenos, Redução de odores, Purificação do ar, Qualidade do ar, Ar mais puro, Retenção de partículas,",
-   "destaques": [
-    "Sistema de filtragem em 3 etapas: pré-filtro, filtro Allergy+ e filtro de carvão ativado",
-    "Pré-filtro: ajuda a reter pelos de animais e poeira",
-    "Filtro Allergy+: captura partículas finas (PM2.5), vírus e pólen",
-    "Filtro de carvão ativado: atua sobre fumaça, odores e formaldeído"
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
     ]
    ],
    "disponivel": true

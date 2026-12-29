@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-29T22:18:16Z",
+ "gerado_em": "2026-12-29T23:41:49Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 4033,
-  "views_30d": 14135,
+  "views_7d": 4037,
+  "views_30d": 14139,
   "curtidas_7d": 3,
   "curtidas_30d": 3,
   "respostas_7d": 3,
@@ -68,12 +68,12 @@
   },
   {
    "data": "29/12",
-   "views": 398
+   "views": 402
   }
  ],
  "ult7": {
   "posts": 27,
-  "views": 3913,
+  "views": 3914,
   "curtidas": 0,
   "respostas": 13,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 117,
-  "views": 12580,
+  "views": 12581,
   "curtidas": 86,
   "respostas": 168,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 57,
-  "views": 994,
+  "views": 995,
   "curtidas": 27,
   "respostas": 12,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "respostas": 3
   },
@@ -1349,7 +1349,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "respostas": 3,
    "reposts": 0,

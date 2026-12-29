@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T10:58:13.348100+00:00",
+ "gerado_em": "2026-12-29T18:05:17.769802+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -341,49 +341,49 @@
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Capa de sofá elástica de spandex com",
-   "views": 314,
-   "abandono": 72.8,
-   "tempo": 5.6
+   "views": 315,
+   "abandono": 72.9,
+   "tempo": 5.5
   },
   {
    "data": "20/12",
    "iso": "2026-12-20",
    "nome": "Cortina blackout de tecido com ilhós",
-   "views": 66,
-   "abandono": 83.1,
+   "views": 67,
+   "abandono": 83.3,
    "tempo": 2.4
   },
   {
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Costela-de-adão artificial grande com vaso",
-   "views": 199,
-   "abandono": 61.1,
-   "tempo": 4.9
+   "views": 200,
+   "abandono": 61.4,
+   "tempo": 4.8
   },
   {
    "data": "21/12",
    "iso": "2026-12-21",
    "nome": "Painel ripado autocolante de MDF Parede sem",
-   "views": 52,
-   "abandono": 75.0,
-   "tempo": 5.4
+   "views": 53,
+   "abandono": 75.6,
+   "tempo": 5.3
   },
   {
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Tapete peludo felpudo para quarto 2,00 x",
-   "views": 28,
-   "abandono": 59.3,
-   "tempo": 4.8
+   "views": 29,
+   "abandono": 60.7,
+   "tempo": 4.7
   },
   {
    "data": "22/12",
    "iso": "2026-12-22",
    "nome": "Kit peseira de tricô com almofadas para",
-   "views": 20,
-   "abandono": 70.0,
-   "tempo": 2.8
+   "views": 21,
+   "abandono": 66.7,
+   "tempo": 2.9
   },
   {
    "data": "23/12",
@@ -469,17 +469,25 @@
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 123,
-   "abandono": 57.3,
-   "tempo": 6.4
+   "views": 241,
+   "abandono": 55.7,
+   "tempo": 6.3
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Espelho de LED corpo inteiro para sala, 170",
-   "views": 96,
-   "abandono": 83.1,
-   "tempo": 2.9
+   "views": 100,
+   "abandono": 83.9,
+   "tempo": 2.8
+  },
+  {
+   "data": "29/12",
+   "iso": "2026-12-29",
+   "nome": "Relógio de parede 3D para sala, sem moldura",
+   "views": 14,
+   "abandono": 62.5,
+   "tempo": 5.9
   }
  ],
  "tiktok": [
@@ -909,8 +917,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 63.0,
-  "ig_30d": 63.9,
+  "ig_7d": 62.5,
+  "ig_30d": 63.8,
   "tt_tempo_30d": 3.3
  }
 }

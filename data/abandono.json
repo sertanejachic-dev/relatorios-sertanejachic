@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T21:41:30.681157+00:00",
+ "gerado_em": "2026-12-30T22:19:08.829968+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -437,8 +437,8 @@
    "data": "26/12",
    "iso": "2026-12-26",
    "nome": "Pendente borboleta LED dourado Eu não",
-   "views": 21,
-   "abandono": 93.3,
+   "views": 22,
+   "abandono": 87.5,
    "tempo": 3.3
   },
   {
@@ -453,8 +453,8 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Torneira gourmet preta monocomando com mola",
-   "views": 86,
-   "abandono": 76.8,
+   "views": 87,
+   "abandono": 75.9,
    "tempo": 2.7
   },
   {
@@ -469,48 +469,48 @@
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 319,
-   "abandono": 55.9,
-   "tempo": 6.6
+   "views": 320,
+   "abandono": 56.0,
+   "tempo": 6.5
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Espelho de LED corpo inteiro para sala, 170",
-   "views": 102,
-   "abandono": 83.2,
+   "views": 104,
+   "abandono": 82.3,
    "tempo": 2.9
   },
   {
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Robô aspirador inteligente que varre,",
-   "views": 7,
-   "abandono": 66.7,
-   "tempo": 4.1
+   "views": 8,
+   "abandono": 71.4,
+   "tempo": 3.9
   },
   {
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Relógio de parede 3D para sala, sem moldura",
-   "views": 28,
-   "abandono": 84.2,
+   "views": 30,
+   "abandono": 85.0,
    "tempo": 5.0
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Prateleira flutuante: kit com 3 prateleiras",
-   "views": 0,
-   "abandono": 0.0,
-   "tempo": 0.0
+   "views": 6,
+   "abandono": 40.0,
+   "tempo": 9.0
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Jogo americano bordado verde: mesa posta",
-   "views": 15,
-   "abandono": 42.9,
+   "views": 17,
+   "abandono": 33.3,
    "tempo": 8.0
   }
  ],
@@ -941,8 +941,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.5,
-  "ig_30d": 63.8,
+  "ig_7d": 62.2,
+  "ig_30d": 63.7,
   "tt_tempo_30d": 3.3
  }
 }

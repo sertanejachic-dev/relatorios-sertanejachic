@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-30T14:43:35.907955-03:00",
+ "gerado_em": "2026-12-30T19:19:43.916637-03:00",
  "data": "30/12/2026",
- "hora": "14:43",
+ "hora": "19:19",
  "kpis": {
   "seguidores": 2406,
   "seguidores_semana": 5,
-  "views_semana": 2550,
+  "views_semana": 2563,
   "videos_semana": 7,
-  "cliques_7d": 216,
-  "cliques_dia": 30.9,
+  "cliques_7d": 225,
+  "cliques_dia": 32.1,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -27,16 +27,16 @@
    "chave": "instagram",
    "seguidores": 233,
    "semana": 2,
-   "views": 1351,
-   "cliques": 65
+   "views": 1359,
+   "cliques": 67
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 447,
-   "cliques": 31
+   "views": 452,
+   "cliques": 33
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 21,
    "semana": null,
    "views": 2480,
-   "cliques": 50
+   "cliques": 54
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 3393,
-   "cliques": 43
+   "views": 3767,
+   "cliques": 44
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-30T14:43-03:00",
+   "atualizado": "2026-12-30T19:19-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -110,33 +110,33 @@
    "data": "27/12",
    "tiktok": 228,
    "instagram": 788,
-   "youtube": 364,
+   "youtube": 367,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 1386
+   "total": 1389
   },
   {
    "nome": "Pillow top casal",
    "data": "28/12",
    "tiktok": 98,
-   "instagram": 319,
+   "instagram": 320,
    "youtube": 10,
    "facebook": null,
    "threads": 4,
    "pinterest": null,
-   "total": 431
+   "total": 432
   },
   {
    "nome": "Torneira gourmet preta",
    "data": "27/12",
    "tiktok": 114,
-   "instagram": 86,
-   "youtube": 19,
+   "instagram": 87,
+   "youtube": 21,
    "facebook": null,
    "threads": 14,
    "pinterest": null,
-   "total": 233
+   "total": 236
   }
  ],
  "resumo": {
@@ -144,9 +144,5 @@
   "atencao": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12; Shopee vende itens que não postamos.",
   "acao": "Hoje jogo americano e prateleira vão ao ar; falta agendar de 31/12 em diante (fila vazia)."
  },
- "proximos": [
-  "30/12 16:00 prateleira flutuante (YouTube)",
-  "30/12 17:00 prateleira flutuante (Pinterest, Threads)",
-  "30/12 18:30 prateleira flutuante (Instagram, Facebook)"
- ]
+ "proximos": []
 }

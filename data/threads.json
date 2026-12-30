@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-30T18:13:00Z",
+ "gerado_em": "2026-12-30T22:18:29Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3393,
-  "views_30d": 14151,
+  "views_7d": 3767,
+  "views_30d": 14525,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,35 +68,35 @@
   },
   {
    "data": "30/12",
-   "views": 16
+   "views": 390
   }
  ],
  "ult7": {
-  "posts": 24,
-  "views": 3153,
+  "posts": 26,
+  "views": 3526,
   "curtidas": 25,
   "respostas": 5,
   "reposts": 0,
-  "engajamento": 1.0
+  "engajamento": 0.9
  },
  "ult30": {
-  "posts": 117,
-  "views": 12597,
+  "posts": 119,
+  "views": 12971,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
-  "engajamento": 2.9
+  "engajamento": 2.8
  },
  "texto30": {
-  "posts": 60,
-  "views": 11601,
+  "posts": 61,
+  "views": 11975,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 2.5
  },
  "video30": {
-  "posts": 57,
+  "posts": 58,
   "views": 996,
   "curtidas": 60,
   "respostas": 12,
@@ -104,6 +104,26 @@
   "engajamento": 7.4
  },
  "posts": [
+  {
+   "ts": "2026-12-30T17:05:56-03:00",
+   "data": "30/12",
+   "hora": "17:05",
+   "tipo": "Vídeo",
+   "texto": "Link da prateleira flutuante: São 3 prateleiras de MDF, de…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-30T15:23:10-03:00",
+   "data": "30/12",
+   "hora": "15:23",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que trabalha com faxina, organização…",
+   "views": 373,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-30T11:06:48-03:00",
    "data": "30/12",
@@ -740,7 +760,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4954,
+   "views": 4955,
    "curtidas": 40,
    "respostas": 127
   },
@@ -1282,7 +1302,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4954,
+   "views": 4955,
    "curtidas": 40,
    "respostas": 127,
    "reposts": 0,
@@ -1343,6 +1363,32 @@
   }
  ],
  "recentes": [
+  {
+   "ts": "2026-12-30T17:05:56-03:00",
+   "data": "30/12",
+   "hora": "17:05",
+   "tipo": "Vídeo",
+   "texto": "Link da prateleira flutuante: São 3 prateleiras de MDF, de…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhleFOtylkY"
+  },
+  {
+   "ts": "2026-12-30T15:23:10-03:00",
+   "data": "30/12",
+   "hora": "15:23",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que trabalha com faxina, organização…",
+   "views": 373,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhlSXU-iRqI"
+  },
   {
    "ts": "2026-12-30T11:06:48-03:00",
    "data": "30/12",
@@ -1472,32 +1518,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhdGRgIAp_Y"
-  },
-  {
-   "ts": "2026-12-27T08:38:55-03:00",
-   "data": "27/12",
-   "hora": "08:38",
-   "tipo": "Texto",
-   "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
-   "views": 27,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dhc1t4TnFND"
-  },
-  {
-   "ts": "2026-12-26T17:03:33-03:00",
-   "data": "26/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
-   "views": 11,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhbKoQGhRkD"
   }
  ]
 }

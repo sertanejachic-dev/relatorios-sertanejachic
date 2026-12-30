@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-29T23:41:49Z",
+ "gerado_em": "2026-12-30T01:56:40Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 4037,
-  "views_30d": 14139,
+  "views_7d": 4047,
+  "views_30d": 14149,
   "curtidas_7d": 3,
   "curtidas_30d": 3,
   "respostas_7d": 3,
@@ -68,12 +68,12 @@
   },
   {
    "data": "29/12",
-   "views": 402
+   "views": 412
   }
  ],
  "ult7": {
   "posts": 27,
-  "views": 3914,
+  "views": 3917,
   "curtidas": 0,
   "respostas": 13,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 117,
-  "views": 12581,
+  "views": 12584,
   "curtidas": 86,
   "respostas": 168,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 60,
-  "views": 11586,
+  "views": 11589,
   "curtidas": 59,
   "respostas": 156,
   "reposts": 0,
@@ -120,7 +120,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 351,
+   "views": 354,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1362,7 +1362,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 351,
+   "views": 354,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

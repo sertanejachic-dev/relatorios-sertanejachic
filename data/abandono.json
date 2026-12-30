@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T23:57:20.996455+00:00",
+ "gerado_em": "2026-12-30T01:57:13.171833+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -294,8 +294,8 @@
    "iso": "2026-12-17",
    "nome": "Jogo de lençol 3 peças com elástico e",
    "views": 15,
-   "abandono": 55.6,
-   "tempo": 4.5
+   "abandono": 66.7,
+   "tempo": 4.2
   },
   {
    "data": "17/12",
@@ -382,8 +382,8 @@
    "iso": "2026-12-22",
    "nome": "Kit peseira de tricô com almofadas para",
    "views": 22,
-   "abandono": 63.6,
-   "tempo": 2.9
+   "abandono": 68.2,
+   "tempo": 2.8
   },
   {
    "data": "23/12",
@@ -429,8 +429,8 @@
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Parafusadeira e furadeira 12V com maleta",
-   "views": 183,
-   "abandono": 67.1,
+   "views": 184,
+   "abandono": 66.7,
    "tempo": 3.7
   },
   {
@@ -462,7 +462,7 @@
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
    "views": 786,
-   "abandono": 55.1,
+   "abandono": 55.2,
    "tempo": 5.5
   },
   {
@@ -471,7 +471,7 @@
    "nome": "Pillow top casal para colchão duro Macio,",
    "views": 315,
    "abandono": 56.0,
-   "tempo": 6.3
+   "tempo": 6.5
   },
   {
    "data": "28/12",
@@ -485,17 +485,17 @@
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Robô aspirador inteligente que varre,",
-   "views": 0,
-   "abandono": 0.0,
-   "tempo": 8.5
+   "views": 2,
+   "abandono": 100.0,
+   "tempo": 3.9
   },
   {
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Relógio de parede 3D para sala, sem moldura",
-   "views": 23,
-   "abandono": 80.0,
-   "tempo": 4.2
+   "views": 24,
+   "abandono": 81.3,
+   "tempo": 4.0
   }
  ],
  "tiktok": [
@@ -925,8 +925,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.4,
-  "ig_30d": 63.7,
+  "ig_7d": 62.5,
+  "ig_30d": 63.8,
   "tt_tempo_30d": 3.3
  }
 }

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-30T10:36:04.682868-03:00",
+ "gerado_em": "2026-12-30T14:43:35.907955-03:00",
  "data": "30/12/2026",
- "hora": "10:36",
+ "hora": "14:43",
  "kpis": {
   "seguidores": 2406,
   "seguidores_semana": 5,
-  "views_semana": 2546,
+  "views_semana": 2550,
   "videos_semana": 7,
-  "cliques_7d": 207,
-  "cliques_dia": 29.6,
+  "cliques_7d": 216,
+  "cliques_dia": 30.9,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -27,8 +27,8 @@
    "chave": "instagram",
    "seguidores": 233,
    "semana": 2,
-   "views": 1347,
-   "cliques": 62
+   "views": 1351,
+   "cliques": 65
   },
   {
    "rede": "YouTube",
@@ -44,15 +44,15 @@
    "seguidores": 21,
    "semana": null,
    "views": 2480,
-   "cliques": 49
+   "cliques": 50
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 3384,
-   "cliques": 38
+   "views": 3393,
+   "cliques": 43
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-30T10:35-03:00",
+   "atualizado": "2026-12-30T14:43-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -120,12 +120,12 @@
    "nome": "Pillow top casal",
    "data": "28/12",
    "tiktok": 98,
-   "instagram": 318,
+   "instagram": 319,
    "youtube": 10,
    "facebook": null,
    "threads": 4,
    "pinterest": null,
-   "total": 430
+   "total": 431
   },
   {
    "nome": "Torneira gourmet preta",
@@ -145,7 +145,6 @@
   "acao": "Hoje jogo americano e prateleira vão ao ar; falta agendar de 31/12 em diante (fila vazia)."
  },
  "proximos": [
-  "30/12 11:00 jogo americano (Instagram, Facebook, Threads, Pinterest)",
   "30/12 16:00 prateleira flutuante (YouTube)",
   "30/12 17:00 prateleira flutuante (Pinterest, Threads)",
   "30/12 18:30 prateleira flutuante (Instagram, Facebook)"

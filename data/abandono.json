@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T15:36:38.861918+00:00",
+ "gerado_em": "2026-12-30T17:43:03.000687+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -197,9 +197,9 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Escuta esse barulho: é gelo sendo feito!",
-   "views": 136,
-   "abandono": 78.2,
-   "tempo": 3.1
+   "views": 137,
+   "abandono": 77.6,
+   "tempo": 3.2
   },
   {
    "data": "11/12",
@@ -469,9 +469,9 @@
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 318,
-   "abandono": 56.1,
-   "tempo": 6.5
+   "views": 319,
+   "abandono": 55.9,
+   "tempo": 6.6
   },
   {
    "data": "28/12",
@@ -485,9 +485,9 @@
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Robô aspirador inteligente que varre,",
-   "views": 5,
-   "abandono": 80.0,
-   "tempo": 4.0
+   "views": 7,
+   "abandono": 66.7,
+   "tempo": 4.1
   },
   {
    "data": "29/12",
@@ -501,9 +501,9 @@
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Jogo americano bordado verde: mesa posta",
-   "views": 2,
-   "abandono": 100.0,
-   "tempo": 3.4
+   "views": 7,
+   "abandono": 66.7,
+   "tempo": 8.5
   }
  ],
  "tiktok": [
@@ -933,7 +933,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.7,
+  "ig_7d": 62.6,
   "ig_30d": 63.8,
   "tt_tempo_30d": 3.3
  }

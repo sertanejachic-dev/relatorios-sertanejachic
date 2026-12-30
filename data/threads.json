@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-30T13:35:00Z",
+ "gerado_em": "2026-12-30T17:42:20Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3384,
-  "views_30d": 14142,
+  "views_7d": 3393,
+  "views_30d": 14151,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,20 +68,20 @@
   },
   {
    "data": "30/12",
-   "views": 7
+   "views": 16
   }
  ],
  "ult7": {
-  "posts": 23,
-  "views": 3147,
+  "posts": 24,
+  "views": 3153,
   "curtidas": 25,
   "respostas": 5,
   "reposts": 0,
   "engajamento": 1.0
  },
  "ult30": {
-  "posts": 116,
-  "views": 12591,
+  "posts": 117,
+  "views": 12597,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -89,21 +89,31 @@
  },
  "texto30": {
   "posts": 60,
-  "views": 11599,
+  "views": 11601,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 2.5
  },
  "video30": {
-  "posts": 56,
-  "views": 992,
+  "posts": 57,
+  "views": 996,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
-  "engajamento": 7.5
+  "engajamento": 7.4
  },
  "posts": [
+  {
+   "ts": "2026-12-30T11:06:48-03:00",
+   "data": "30/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Link do jogo americano: Jogo americano bordado verde para a…",
+   "views": 4,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-29T17:03:24-03:00",
    "data": "29/12",
@@ -120,7 +130,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 363,
+   "views": 365,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1334,6 +1344,19 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-30T11:06:48-03:00",
+   "data": "30/12",
+   "hora": "11:06",
+   "tipo": "Vídeo",
+   "texto": "Link do jogo americano: Jogo americano bordado verde para a…",
+   "views": 4,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dhk0-8iIJah"
+  },
+  {
    "ts": "2026-12-29T17:03:24-03:00",
    "data": "29/12",
    "hora": "17:03",
@@ -1352,7 +1375,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 363,
+   "views": 365,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
@@ -1475,19 +1498,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhbKoQGhRkD"
-  },
-  {
-   "ts": "2026-12-26T12:33:25-03:00",
-   "data": "26/12",
-   "hora": "12:33",
-   "tipo": "Texto",
-   "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
-   "views": 626,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DharwPNjVuR"
   }
  ]
 }

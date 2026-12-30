@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-30T07:00:41Z",
+ "gerado_em": "2026-12-30T10:09:50Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3375,
-  "views_30d": 14133,
-  "curtidas_7d": 6,
-  "curtidas_30d": 6,
-  "respostas_7d": 3,
-  "respostas_30d": 3
+  "views_7d": 3377,
+  "views_30d": 14135,
+  "curtidas_7d": 0,
+  "curtidas_30d": 0,
+  "respostas_7d": 0,
+  "respostas_30d": 0
  },
  "serie": [
   {
@@ -64,7 +64,7 @@
   },
   {
    "data": "29/12",
-   "views": 436
+   "views": 438
   },
   {
    "data": "30/12",
@@ -73,7 +73,7 @@
  ],
  "ult7": {
   "posts": 23,
-  "views": 3141,
+  "views": 3143,
   "curtidas": 25,
   "respostas": 5,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 116,
-  "views": 12585,
+  "views": 12587,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 60,
-  "views": 11594,
+  "views": 11595,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 56,
-  "views": 991,
+  "views": 992,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 14,
+   "views": 15,
    "curtidas": 1,
    "respostas": 3
   },
@@ -120,7 +120,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 358,
+   "views": 359,
    "curtidas": 1,
    "respostas": 0
   },
@@ -1339,7 +1339,7 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 14,
+   "views": 15,
    "curtidas": 1,
    "respostas": 3,
    "reposts": 0,
@@ -1352,7 +1352,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 358,
+   "views": 359,
    "curtidas": 1,
    "respostas": 0,
    "reposts": 0,

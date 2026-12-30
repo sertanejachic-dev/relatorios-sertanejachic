@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-30T02:21:55Z",
+ "gerado_em": "2026-12-30T06:34:14Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 4057,
-  "views_30d": 14159,
+  "views_7d": 3375,
+  "views_30d": 14133,
   "curtidas_7d": 6,
   "curtidas_30d": 6,
   "respostas_7d": 3,
   "respostas_30d": 3
  },
  "serie": [
-  {
-   "data": "16/12",
-   "views": 4058
-  },
   {
    "data": "17/12",
    "views": 533
@@ -68,40 +64,44 @@
   },
   {
    "data": "29/12",
-   "views": 422
+   "views": 436
+  },
+  {
+   "data": "30/12",
+   "views": 0
   }
  ],
  "ult7": {
-  "posts": 27,
-  "views": 3919,
-  "curtidas": 1,
-  "respostas": 13,
+  "posts": 23,
+  "views": 3141,
+  "curtidas": 25,
+  "respostas": 5,
   "reposts": 0,
-  "engajamento": 0.4
+  "engajamento": 1.0
  },
  "ult30": {
-  "posts": 117,
-  "views": 12586,
-  "curtidas": 90,
+  "posts": 116,
+  "views": 12585,
+  "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
-  "engajamento": 2.1
+  "engajamento": 2.9
  },
  "texto30": {
   "posts": 60,
-  "views": 11590,
-  "curtidas": 63,
+  "views": 11594,
+  "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
-  "engajamento": 1.9
+  "engajamento": 2.5
  },
  "video30": {
-  "posts": 57,
-  "views": 996,
-  "curtidas": 27,
+  "posts": 56,
+  "views": 991,
+  "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
-  "engajamento": 4.1
+  "engajamento": 7.5
  },
  "posts": [
   {
@@ -110,8 +110,8 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 11,
-   "curtidas": 0,
+   "views": 14,
+   "curtidas": 1,
    "respostas": 3
   },
   {
@@ -120,8 +120,8 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 355,
-   "curtidas": 0,
+   "views": 358,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -130,8 +130,8 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do relógio: Relógio de parede 3D para sala, sem…",
-   "views": 3,
-   "curtidas": 0,
+   "views": 5,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -140,8 +140,8 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 3,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -150,8 +150,8 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
-   "views": 20,
-   "curtidas": 0,
+   "views": 23,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -160,8 +160,8 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 461,
-   "curtidas": 0,
+   "views": 462,
+   "curtidas": 2,
    "respostas": 0
   },
   {
@@ -170,8 +170,8 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 13,
-   "curtidas": 0,
+   "views": 14,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -181,7 +181,7 @@
    "tipo": "Texto",
    "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
    "views": 17,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -191,7 +191,7 @@
    "tipo": "Vídeo",
    "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
    "views": 6,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -211,7 +211,7 @@
    "tipo": "Vídeo",
    "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
    "views": 11,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -221,7 +221,7 @@
    "tipo": "Texto",
    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
    "views": 626,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -230,8 +230,8 @@
    "hora": "11:03",
    "tipo": "Vídeo",
    "texto": "Link da cabeceira: Cabeceira modular estofada sem obra…",
-   "views": 8,
-   "curtidas": 0,
+   "views": 9,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -241,7 +241,7 @@
    "tipo": "Texto",
    "texto": "Depois da festa vem a louça. Você lava tudo na hora ou…",
    "views": 64,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -251,7 +251,7 @@
    "tipo": "Vídeo",
    "texto": "Link da garrafa: Garrafa térmica 1,7 L em aço inox 316, com…",
    "views": 5,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -261,7 +261,7 @@
    "tipo": "Texto",
    "texto": "Sobrou comida da ceia? Conta o que você faz com as sobras,…",
    "views": 496,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -271,7 +271,7 @@
    "tipo": "Vídeo",
    "texto": "Link da parafusadeira: Parafusadeira e furadeira 12V com…",
    "views": 24,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -281,7 +281,7 @@
    "tipo": "Texto",
    "texto": "Feliz Natal! Deixa aqui um feliz Natal para quem está lendo.",
    "views": 79,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -291,7 +291,7 @@
    "tipo": "Vídeo",
    "texto": "Link da caixa: Caixa térmica 32 litros Cabem 45 latas de…",
    "views": 20,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -301,7 +301,7 @@
    "tipo": "Texto",
    "texto": "Marca aqui quem vai passar a ceia com você.",
    "views": 222,
-   "curtidas": 0,
+   "curtidas": 2,
    "respostas": 0
   },
   {
@@ -311,7 +311,7 @@
    "tipo": "Vídeo",
    "texto": "Link dos achadinhos: Feliz Natal! Da nossa casa pra sua:…",
    "views": 4,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 2
   },
   {
@@ -321,7 +321,7 @@
    "tipo": "Imagem",
    "texto": "Hoje é véspera de Natal e a gente só quer dizer uma coisa:…",
    "views": 7,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -331,7 +331,7 @@
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
    "views": 644,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -341,7 +341,7 @@
    "tipo": "Vídeo",
    "texto": "Link do kit de facas: Kit de facas para churrasco 8 peças…",
    "views": 3,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -351,7 +351,7 @@
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece vender…",
    "views": 559,
-   "curtidas": 0,
+   "curtidas": 8,
    "respostas": 8
   },
   {
@@ -361,7 +361,7 @@
    "tipo": "Vídeo",
    "texto": "Link do abajur: Abajur recarregável retrátil para mesa de…",
    "views": 3,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -371,7 +371,7 @@
    "tipo": "Texto",
    "texto": "Dica para a ceia: deixe a mesa posta na noite anterior, com…",
    "views": 228,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -381,7 +381,7 @@
    "tipo": "Vídeo",
    "texto": "Link do tapete: Tapete peludo felpudo para quarto 2,00 x…",
    "views": 16,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -401,7 +401,7 @@
    "tipo": "Vídeo",
    "texto": "Link da peseira: Kit peseira de tricô com almofadas para…",
    "views": 4,
-   "curtidas": 0,
+   "curtidas": 2,
    "respostas": 2
   },
   {
@@ -411,7 +411,7 @@
    "tipo": "Texto",
    "texto": "Ceia de Natal: você faz tudo em casa ou divide os pratos…",
    "views": 66,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -421,7 +421,7 @@
    "tipo": "Vídeo",
    "texto": "Link da planta: Costela-de-adão artificial grande com vaso…",
    "views": 8,
-   "curtidas": 0,
+   "curtidas": 2,
    "respostas": 0
   },
   {
@@ -431,7 +431,7 @@
    "tipo": "Texto",
    "texto": "Marca aqui uma amiga que sempre deixa a casa cheirosa…",
    "views": 373,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -441,7 +441,7 @@
    "tipo": "Vídeo",
    "texto": "Link do painel: Painel ripado autocolante de MDF Parede sem…",
    "views": 11,
-   "curtidas": 0,
+   "curtidas": 2,
    "respostas": 2
   },
   {
@@ -451,7 +451,7 @@
    "tipo": "Texto",
    "texto": "Bom dia! Qual tarefa de casa você sempre deixa para depois?…",
    "views": 24,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -461,7 +461,7 @@
    "tipo": "Vídeo",
    "texto": "Todos os achadinhos: Achadinhos para casa: 6 soluções 1.…",
    "views": 16,
-   "curtidas": 0,
+   "curtidas": 2,
    "respostas": 3
   },
   {
@@ -481,7 +481,7 @@
    "tipo": "Vídeo",
    "texto": "Link da capa: Capa de sofá elástica de spandex com…",
    "views": 15,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -491,7 +491,7 @@
    "tipo": "Texto",
    "texto": "Dica de Natal: guarde os enfeites e as luzes numa caixa só,…",
    "views": 100,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -501,7 +501,7 @@
    "tipo": "Vídeo",
    "texto": "Link da cortina: Cortina blackout de tecido com ilhós…",
    "views": 8,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -511,7 +511,7 @@
    "tipo": "Texto",
    "texto": "Domingo é dia de descansar, e a mulher que empreende também…",
    "views": 155,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -521,7 +521,7 @@
    "tipo": "Vídeo",
    "texto": "Todos os achadinhos: Achadinhos para cozinha: 6 dicas 1.…",
    "views": 17,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -531,7 +531,7 @@
    "tipo": "Texto",
    "texto": "Sábado à noite, casa arrumada e vitrine aberta: os produtos…",
    "views": 89,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -541,7 +541,7 @@
    "tipo": "Texto",
    "texto": "Faxina de sábado rende mais com uma regra: um cômodo por…",
    "views": 7,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -551,7 +551,7 @@
    "tipo": "Texto",
    "texto": "Bom dia, sábado! A Sertaneja Chic mostra achadinhos de casa…",
    "views": 26,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -561,7 +561,7 @@
    "tipo": "Texto",
    "texto": "Fim de semana é bom para olhar produtos de casa com calma.…",
    "views": 10,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -571,7 +571,7 @@
    "tipo": "Vídeo",
    "texto": "Link do kit de facas: Kit de facas Tefal com bloco de…",
    "views": 18,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -581,7 +581,7 @@
    "tipo": "Texto",
    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
    "views": 573,
-   "curtidas": 1,
+   "curtidas": 8,
    "respostas": 9
   },
   {
@@ -591,7 +591,7 @@
    "tipo": "Vídeo",
    "texto": "Link do copo: Copo térmico 1200ml com alça e canudo: gelado…",
    "views": 8,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -601,7 +601,7 @@
    "tipo": "Texto",
    "texto": "Sexta! A Sertaneja Chic começou pequena e segue assim, um…",
    "views": 9,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -611,7 +611,7 @@
    "tipo": "Texto",
    "texto": "Um item de organização, um enfeite ou um utensílio de…",
    "views": 6,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -621,7 +621,7 @@
    "tipo": "Vídeo",
    "texto": "Jogo de lençol 3 peças com elástico e fronhas ponto palito.…",
    "views": 5,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -631,7 +631,7 @@
    "tipo": "Texto",
    "texto": "Pergunta de limpeza: qual é o canto da casa que mais junta…",
    "views": 82,
-   "curtidas": 0,
+   "curtidas": 2,
    "respostas": 2
   },
   {
@@ -641,7 +641,7 @@
    "tipo": "Vídeo",
    "texto": "Fatiador de legumes multifuncional Chorando pra picar…",
    "views": 8,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -651,7 +651,7 @@
    "tipo": "Texto",
    "texto": "Bom dia! Cada mulher que começa um negócio em casa abre…",
    "views": 15,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -661,7 +661,7 @@
    "tipo": "Texto",
    "texto": "Os produtos que aparecem nos vídeos da Sertaneja Chic ficam…",
    "views": 6,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -671,7 +671,7 @@
    "tipo": "Vídeo",
    "texto": "Liquidificador Mondial Turbo Power Cansou de liquidificador…",
    "views": 26,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -681,7 +681,7 @@
    "tipo": "Texto",
    "texto": "Dica de organização: coloque etiqueta nas prateleiras do…",
    "views": 23,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -691,7 +691,7 @@
    "tipo": "Vídeo",
    "texto": "Air fryer Arno 6 litros Frita sem óleo e faz comida pra…",
    "views": 25,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -701,7 +701,7 @@
    "tipo": "Texto",
    "texto": "Quem somos: uma página de achadinhos para casa, cozinha e…",
    "views": 13,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -711,7 +711,7 @@
    "tipo": "Texto",
    "texto": "Cozinha, organização e limpeza: a vitrine da Sertaneja Chic…",
    "views": 23,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -721,7 +721,7 @@
    "tipo": "Vídeo",
    "texto": "Escumadeira pegador inox: pega a fritura e já escorre. De…",
    "views": 21,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -731,7 +731,7 @@
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
    "views": 4954,
-   "curtidas": 11,
+   "curtidas": 40,
    "respostas": 127
   },
   {
@@ -791,7 +791,7 @@
    "tipo": "Texto",
    "texto": "Bom dia! A Sertaneja Chic é um perfil de achadinhos de…",
    "views": 5,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -1263,16 +1263,6 @@
    "views": 9,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-29T19:19:50-03:00",
-   "data": "29/11",
-   "hora": "19:19",
-   "tipo": "Vídeo",
-   "texto": "Mais praticidade e sabor para sua cozinha! Prepare…",
-   "views": 16,
-   "curtidas": 1,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -1283,7 +1273,7 @@
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
    "views": 4954,
-   "curtidas": 11,
+   "curtidas": 40,
    "respostas": 127,
    "reposts": 0,
    "compart": 1,
@@ -1309,7 +1299,7 @@
    "tipo": "Texto",
    "texto": "Véspera de Natal. O que não pode faltar na sua mesa hoje?…",
    "views": 644,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1322,7 +1312,7 @@
    "tipo": "Texto",
    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
    "views": 626,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1335,7 +1325,7 @@
    "tipo": "Texto",
    "texto": "Quem é a mulher empreendedora que mais te inspira? Marca…",
    "views": 573,
-   "curtidas": 1,
+   "curtidas": 8,
    "respostas": 9,
    "reposts": 0,
    "compart": 0,
@@ -1349,8 +1339,8 @@
    "hora": "17:03",
    "tipo": "Vídeo",
    "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 11,
-   "curtidas": 0,
+   "views": 14,
+   "curtidas": 1,
    "respostas": 3,
    "reposts": 0,
    "compart": 0,
@@ -1362,8 +1352,8 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 355,
-   "curtidas": 0,
+   "views": 358,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1375,8 +1365,8 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do relógio: Relógio de parede 3D para sala, sem…",
-   "views": 3,
-   "curtidas": 0,
+   "views": 5,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1388,8 +1378,8 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 3,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1401,8 +1391,8 @@
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
-   "views": 20,
-   "curtidas": 0,
+   "views": 23,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1414,8 +1404,8 @@
    "hora": "08:48",
    "tipo": "Texto",
    "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 461,
-   "curtidas": 0,
+   "views": 462,
+   "curtidas": 2,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1427,8 +1417,8 @@
    "hora": "17:05",
    "tipo": "Vídeo",
    "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 13,
-   "curtidas": 0,
+   "views": 14,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1441,7 +1431,7 @@
    "tipo": "Texto",
    "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
    "views": 17,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1454,7 +1444,7 @@
    "tipo": "Vídeo",
    "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
    "views": 6,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1480,7 +1470,7 @@
    "tipo": "Vídeo",
    "texto": "Pendente borboleta LED dourado: Eu não compraria isso...…",
    "views": 11,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,
@@ -1493,7 +1483,7 @@
    "tipo": "Texto",
    "texto": "Marca aqui uma amiga que sempre ajuda a arrumar a cozinha…",
    "views": 626,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,

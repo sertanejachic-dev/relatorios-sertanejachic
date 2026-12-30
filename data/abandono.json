@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T01:57:13.171833+00:00",
+ "gerado_em": "2026-12-30T06:34:54.645324+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -311,7 +311,7 @@
    "nome": "Kit de facas Tefal com bloco de madeira",
    "views": 29,
    "abandono": 71.4,
-   "tempo": 3.4
+   "tempo": 3.5
   },
   {
    "data": "18/12",
@@ -319,7 +319,7 @@
    "nome": "Copo térmico 1200ml com alça e canudo Copo",
    "views": 20,
    "abandono": 50.0,
-   "tempo": 5.7
+   "tempo": 5.6
   },
   {
    "data": "19/12",
@@ -343,7 +343,7 @@
    "nome": "Capa de sofá elástica de spandex com",
    "views": 315,
    "abandono": 72.9,
-   "tempo": 5.5
+   "tempo": 5.6
   },
   {
    "data": "20/12",
@@ -351,7 +351,7 @@
    "nome": "Cortina blackout de tecido com ilhós",
    "views": 67,
    "abandono": 83.3,
-   "tempo": 2.4
+   "tempo": 2.6
   },
   {
    "data": "21/12",
@@ -367,7 +367,7 @@
    "nome": "Painel ripado autocolante de MDF Parede sem",
    "views": 53,
    "abandono": 75.6,
-   "tempo": 5.3
+   "tempo": 5.2
   },
   {
    "data": "22/12",
@@ -375,7 +375,7 @@
    "nome": "Tapete peludo felpudo para quarto 2,00 x",
    "views": 29,
    "abandono": 60.7,
-   "tempo": 4.7
+   "tempo": 4.6
   },
   {
    "data": "22/12",
@@ -383,7 +383,7 @@
    "nome": "Kit peseira de tricô com almofadas para",
    "views": 22,
    "abandono": 68.2,
-   "tempo": 2.8
+   "tempo": 2.7
   },
   {
    "data": "23/12",
@@ -399,7 +399,7 @@
    "nome": "Abajur recarregável retrátil para mesa de",
    "views": 20,
    "abandono": 64.3,
-   "tempo": 4.2
+   "tempo": 4.0
   },
   {
    "data": "24/12",
@@ -407,7 +407,7 @@
    "nome": "Caixa térmica 32 litros Cabem 45 latas de",
    "views": 159,
    "abandono": 61.4,
-   "tempo": 4.7
+   "tempo": 4.6
   },
   {
    "data": "24/12",
@@ -415,15 +415,15 @@
    "nome": "Feliz Natal: mensagem de Natal da Sertaneja",
    "views": 19,
    "abandono": 70.0,
-   "tempo": 5.0
+   "tempo": 4.7
   },
   {
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Garrafa térmica 1,7 L aço inox 316 com",
-   "views": 59,
-   "abandono": 85.2,
-   "tempo": 2.1
+   "views": 64,
+   "abandono": 85.5,
+   "tempo": 2.4
   },
   {
    "data": "25/12",
@@ -439,7 +439,7 @@
    "nome": "Pendente borboleta LED dourado Eu não",
    "views": 21,
    "abandono": 93.3,
-   "tempo": 3.1
+   "tempo": 3.3
   },
   {
    "data": "26/12",
@@ -447,31 +447,31 @@
    "nome": "Cabeceira modular estofada sem obra Placas",
    "views": 33,
    "abandono": 77.8,
-   "tempo": 4.2
+   "tempo": 4.1
   },
   {
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Torneira gourmet preta monocomando com mola",
-   "views": 83,
-   "abandono": 76.5,
-   "tempo": 2.6
+   "views": 86,
+   "abandono": 76.8,
+   "tempo": 2.7
   },
   {
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 786,
-   "abandono": 55.2,
+   "views": 787,
+   "abandono": 55.1,
    "tempo": 5.5
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 315,
-   "abandono": 56.0,
-   "tempo": 6.5
+   "views": 316,
+   "abandono": 55.8,
+   "tempo": 6.6
   },
   {
    "data": "28/12",
@@ -487,15 +487,15 @@
    "nome": "Robô aspirador inteligente que varre,",
    "views": 2,
    "abandono": 100.0,
-   "tempo": 3.9
+   "tempo": 4.4
   },
   {
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Relógio de parede 3D para sala, sem moldura",
-   "views": 24,
-   "abandono": 81.3,
-   "tempo": 4.0
+   "views": 27,
+   "abandono": 83.3,
+   "tempo": 5.2
   }
  ],
  "tiktok": [
@@ -925,7 +925,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.5,
+  "ig_7d": 62.6,
   "ig_30d": 63.8,
   "tt_tempo_30d": 3.3
  }

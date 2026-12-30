@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-29T22:57:44.636138-03:00",
+ "gerado_em": "2026-12-30T03:35:28.111236-03:00",
  "data": "29/12/2026",
- "hora": "22:57",
+ "hora": "03:35",
  "kpis": {
   "seguidores": 2405,
-  "seguidores_semana": 4,
-  "views_semana": 1808,
+  "seguidores_semana": 3,
+  "views_semana": 1817,
   "videos_semana": 7,
-  "cliques_7d": 229,
-  "cliques_dia": 32.7,
+  "cliques_7d": 203,
+  "cliques_dia": 33.8,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -26,17 +26,17 @@
    "rede": "Instagram",
    "chave": "instagram",
    "seguidores": 233,
-   "semana": 2,
-   "views": 501,
-   "cliques": 67
+   "semana": 1,
+   "views": 506,
+   "cliques": 61
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 274,
-   "cliques": 33
+   "views": 278,
+   "cliques": 29
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 21,
    "semana": null,
    "views": 2813,
-   "cliques": 57
+   "cliques": 49
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 4047,
-   "cliques": 41
+   "views": 3375,
+   "cliques": 38
   },
   {
    "rede": "Pinterest",
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 29,
+ "cliques_outros": 24,
  "vendas": {
   "pedidos": 22,
   "gmv": 896.8399999999999,
@@ -85,16 +85,16 @@
    "pedidos": 5,
    "gmv": 224.66,
    "comissao": 11.18,
-   "periodo": "24/11 a 29/12/2026"
+   "periodo": "25/11 a 30/12/2026"
   },
   "awin": {
-   "cliques_hoje": 1,
+   "cliques_hoje": 0,
    "cliques_7d": 21,
-   "cliques_30d": 69,
+   "cliques_30d": 57,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-29T22:57-03:00",
+   "atualizado": "2026-12-30T03:35-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -109,23 +109,23 @@
    "nome": "Garrafa térmica 1,7 L",
    "data": "25/12",
    "tiktok": 522,
-   "instagram": 59,
+   "instagram": 64,
    "youtube": 19,
    "facebook": null,
    "threads": 5,
    "pinterest": null,
-   "total": 605
+   "total": 610
   },
   {
    "nome": "Caixa térmica 32 L",
    "data": "24/12",
    "tiktok": 78,
    "instagram": 159,
-   "youtube": 97,
+   "youtube": 101,
    "facebook": null,
    "threads": 20,
    "pinterest": null,
-   "total": 354
+   "total": 358
   },
   {
    "nome": "Parafusadeira 12V",

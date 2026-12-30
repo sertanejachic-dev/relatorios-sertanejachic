@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-30T04:01:44.664275-03:00",
+ "gerado_em": "2026-12-30T04:04:14.594346-03:00",
  "data": "29/12/2026",
- "hora": "04:01",
+ "hora": "04:04",
  "kpis": {
   "seguidores": 2405,
   "seguidores_semana": 3,
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 21,
    "semana": null,
-   "views": 2813,
+   "views": null,
    "cliques": 49
   },
   {
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 3375,
+   "views": 3376,
    "cliques": 38
   },
   {

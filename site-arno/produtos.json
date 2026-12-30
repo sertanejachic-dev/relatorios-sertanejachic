@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-30T03:22-03:00",
+ "atualizado": "2026-12-30T16:29-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 43,
- "fora_por_esgotado": 8,
+ "no_ar": 42,
+ "fora_por_esgotado": 9,
  "produtos": [
   {
    "id": "926",
@@ -1396,54 +1396,6 @@
     [
      "Velocidade de Rotação Máxima (rpm)",
      "3 velocidades (1- Sono Tranquilo, 2- Eco e 3- Potência Extrema)"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "596",
-   "nome": "Ventilador Arno X-treme 9 Mesa 40cm VE90",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-arno-x-treme-9-mesa-40cm-ve90-2720017485/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-arno-x-treme-9-mesa-40cm-ve90-2720017485%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/175565/7895500762953_0.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/175566/7895500762953_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/175567/7895500762953_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/175568/7895500762953_3.jpg"
-   ],
-   "resumo": "O Ventilador de Mesa 40cm Arno X-TREME 9, possui um longo alcance de ar de até 12m, suas 9 pás e potência de 160W garantem ótima performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de s",
-   "destaques": [
-    "Alcance de até 12 metros, distribuindo o ar para refrescar todo o ambiente.",
-    "Tecnologia XTREME exclusiva, oferecendo potência extrema e mais conforto sonoro.",
-    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
-    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Polipropileno (PP)"
-    ],
-    [
-     "Cor",
-     "Preto e Azul Escuro"
-    ],
-    [
-     "Potência (Watts)",
-     "160W"
-    ],
-    [
-     "Consumo (kW/h*/mês)",
-     "4,5 kW/h*/mês"
-    ],
-    [
-     "Número de Velocidades",
-     "3 Velocidades"
-    ],
-    [
-     "Vazão",
-     "1,35 m3/s"
     ]
    ],
    "disponivel": true

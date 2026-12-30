@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T13:35:31.372497+00:00",
+ "gerado_em": "2026-12-30T15:36:38.861918+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -197,8 +197,8 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Escuta esse barulho: é gelo sendo feito!",
-   "views": 135,
-   "abandono": 78.0,
+   "views": 136,
+   "abandono": 78.2,
    "tempo": 3.1
   },
   {
@@ -485,9 +485,9 @@
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Robô aspirador inteligente que varre,",
-   "views": 4,
-   "abandono": 100.0,
-   "tempo": 3.6
+   "views": 5,
+   "abandono": 80.0,
+   "tempo": 4.0
   },
   {
    "data": "29/12",
@@ -496,6 +496,14 @@
    "views": 28,
    "abandono": 84.2,
    "tempo": 5.0
+  },
+  {
+   "data": "30/12",
+   "iso": "2026-12-30",
+   "nome": "Jogo americano bordado verde: mesa posta",
+   "views": 2,
+   "abandono": 100.0,
+   "tempo": 3.4
   }
  ],
  "tiktok": [

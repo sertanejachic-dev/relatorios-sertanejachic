@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-30T01:56:40Z",
+ "gerado_em": "2026-12-30T02:21:55Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 4047,
-  "views_30d": 14149,
-  "curtidas_7d": 3,
-  "curtidas_30d": 3,
+  "views_7d": 4057,
+  "views_30d": 14159,
+  "curtidas_7d": 6,
+  "curtidas_30d": 6,
   "respostas_7d": 3,
   "respostas_30d": 3
  },
@@ -68,36 +68,36 @@
   },
   {
    "data": "29/12",
-   "views": 412
+   "views": 422
   }
  ],
  "ult7": {
   "posts": 27,
-  "views": 3917,
-  "curtidas": 0,
+  "views": 3919,
+  "curtidas": 1,
   "respostas": 13,
   "reposts": 0,
-  "engajamento": 0.3
+  "engajamento": 0.4
  },
  "ult30": {
   "posts": 117,
-  "views": 12584,
-  "curtidas": 86,
+  "views": 12586,
+  "curtidas": 90,
   "respostas": 168,
   "reposts": 0,
-  "engajamento": 2.0
+  "engajamento": 2.1
  },
  "texto30": {
   "posts": 60,
-  "views": 11589,
-  "curtidas": 59,
+  "views": 11590,
+  "curtidas": 63,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 1.9
  },
  "video30": {
   "posts": 57,
-  "views": 995,
+  "views": 996,
   "curtidas": 27,
   "respostas": 12,
   "reposts": 0,
@@ -120,7 +120,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 354,
+   "views": 355,
    "curtidas": 0,
    "respostas": 0
   },
@@ -140,7 +140,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0
   },
@@ -201,7 +201,7 @@
    "tipo": "Texto",
    "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
    "views": 27,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -391,7 +391,7 @@
    "tipo": "Texto",
    "texto": "Comenta EU se você já comprou um utensílio de cozinha que…",
    "views": 41,
-   "curtidas": 0,
+   "curtidas": 2,
    "respostas": 2
   },
   {
@@ -471,7 +471,7 @@
    "tipo": "Texto",
    "texto": "Semana de Natal chegando. Os achadinhos de casa e cozinha…",
    "views": 7,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0
   },
   {
@@ -1362,7 +1362,7 @@
    "hora": "15:42",
    "tipo": "Texto",
    "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 354,
+   "views": 355,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1388,7 +1388,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1467,7 +1467,7 @@
    "tipo": "Texto",
    "texto": "Na sua casa, a árvore de Natal sai quando? Logo depois do…",
    "views": 27,
-   "curtidas": 0,
+   "curtidas": 1,
    "respostas": 0,
    "reposts": 0,
    "compart": 0,

@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-30T22:18:29Z",
+ "gerado_em": "2026-12-30T23:40:50Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3767,
-  "views_30d": 14525,
+  "views_7d": 3771,
+  "views_30d": 14529,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,12 +68,12 @@
   },
   {
    "data": "30/12",
-   "views": 390
+   "views": 394
   }
  ],
  "ult7": {
   "posts": 26,
-  "views": 3526,
+  "views": 3529,
   "curtidas": 25,
   "respostas": 5,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 119,
-  "views": 12971,
+  "views": 12974,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 61,
-  "views": 11975,
+  "views": 11978,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
@@ -120,7 +120,7 @@
    "hora": "15:23",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que trabalha com faxina, organização…",
-   "views": 373,
+   "views": 376,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1382,7 +1382,7 @@
    "hora": "15:23",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que trabalha com faxina, organização…",
-   "views": 373,
+   "views": 376,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

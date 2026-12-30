@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-30T06:44:14.487735-03:00",
+ "gerado_em": "2026-12-30T10:36:04.682868-03:00",
  "data": "30/12/2026",
- "hora": "06:44",
+ "hora": "10:36",
  "kpis": {
-  "seguidores": 2405,
-  "seguidores_semana": 3,
-  "views_semana": 752,
+  "seguidores": 2406,
+  "seguidores_semana": 5,
+  "views_semana": 2546,
   "videos_semana": 7,
-  "cliques_7d": 203,
-  "cliques_dia": 33.8,
+  "cliques_7d": 207,
+  "cliques_dia": 29.6,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -17,8 +17,8 @@
   {
    "rede": "TikTok",
    "chave": "tiktok",
-   "seguidores": 2088,
-   "semana": 1,
+   "seguidores": 2089,
+   "semana": 2,
    "views": 752,
    "cliques": 0
   },
@@ -26,24 +26,24 @@
    "rede": "Instagram",
    "chave": "instagram",
    "seguidores": 233,
-   "semana": 1,
-   "views": 0,
-   "cliques": 61
+   "semana": 2,
+   "views": 1347,
+   "cliques": 62
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 0,
-   "cliques": 29
+   "views": 447,
+   "cliques": 31
   },
   {
    "rede": "Facebook",
    "chave": "facebook",
    "seguidores": 21,
    "semana": null,
-   "views": null,
+   "views": 2480,
    "cliques": 49
   },
   {
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 3377,
+   "views": 3384,
    "cliques": 38
   },
   {
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 24,
+ "cliques_outros": 25,
  "vendas": {
   "pedidos": 22,
   "gmv": 896.8399999999999,
@@ -88,13 +88,13 @@
    "periodo": "25/11 a 30/12/2026"
   },
   "awin": {
-   "cliques_hoje": 0,
-   "cliques_7d": 21,
-   "cliques_30d": 57,
+   "cliques_hoje": 2,
+   "cliques_7d": 23,
+   "cliques_30d": 59,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-30T04:01-03:00",
+   "atualizado": "2026-12-30T10:35-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -109,34 +109,34 @@
    "nome": "Kit Ano Novo 2027",
    "data": "27/12",
    "tiktok": 228,
-   "instagram": null,
-   "youtube": null,
+   "instagram": 788,
+   "youtube": 364,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 234
+   "total": 1386
   },
   {
-   "nome": "Relógio de parede 3D",
-   "data": "29/12",
-   "tiktok": 129,
-   "instagram": null,
-   "youtube": null,
+   "nome": "Pillow top casal",
+   "data": "28/12",
+   "tiktok": 98,
+   "instagram": 318,
+   "youtube": 10,
    "facebook": null,
-   "threads": 5,
+   "threads": 4,
    "pinterest": null,
-   "total": 134
+   "total": 430
   },
   {
    "nome": "Torneira gourmet preta",
    "data": "27/12",
    "tiktok": 114,
-   "instagram": null,
-   "youtube": null,
+   "instagram": 86,
+   "youtube": 19,
    "facebook": null,
    "threads": 14,
    "pinterest": null,
-   "total": 128
+   "total": 233
   }
  ],
  "resumo": {
@@ -145,7 +145,6 @@
   "acao": "Hoje jogo americano e prateleira vão ao ar; falta agendar de 31/12 em diante (fila vazia)."
  },
  "proximos": [
-  "30/12 10:00 jogo americano bordado (YouTube)",
   "30/12 11:00 jogo americano (Instagram, Facebook, Threads, Pinterest)",
   "30/12 16:00 prateleira flutuante (YouTube)",
   "30/12 17:00 prateleira flutuante (Pinterest, Threads)",

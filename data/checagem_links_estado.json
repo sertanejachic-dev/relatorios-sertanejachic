@@ -1,6 +1,6 @@
 {
- "conferido_em": "2026-12-29T00:27:29+00:00",
- "total": 248,
+ "conferido_em": "2026-12-30T23:08:34+00:00",
+ "total": 260,
  "quebrados": 0,
  "links": {
   "bio:fb": {
@@ -217,6 +217,18 @@
    "situacao": "ok"
   },
   "p:cortina-shopee:yt": {
+   "situacao": "ok"
+  },
+  "p:cortina-voil-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:cortina-voil-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:cortina-voil-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:cortina-voil-shopee:yt": {
    "situacao": "ok"
   },
   "p:cortina:fb": {
@@ -510,6 +522,18 @@
   "p:luminaria-borboleta-shopee:yt": {
    "situacao": "ok"
   },
+  "p:manta-sofa-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:manta-sofa-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:manta-sofa-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:manta-sofa-shopee:yt": {
+   "situacao": "ok"
+  },
   "p:painel-ripado:fb": {
    "situacao": "ok"
   },
@@ -673,6 +697,18 @@
    "situacao": "ok"
   },
   "p:planta-grande:yt": {
+   "situacao": "ok"
+  },
+  "p:prateleiras-flutuantes-shopee:fb": {
+   "situacao": "ok"
+  },
+  "p:prateleiras-flutuantes-shopee:ig": {
+   "situacao": "ok"
+  },
+  "p:prateleiras-flutuantes-shopee:th": {
+   "situacao": "ok"
+  },
+  "p:prateleiras-flutuantes-shopee:yt": {
    "situacao": "ok"
   },
   "p:relogio-parede-3d-shopee:fb": {

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T17:43:03.000687+00:00",
+ "gerado_em": "2026-12-30T21:41:30.681157+00:00",
  "instagram": [
   {
    "data": "25/11",
@@ -500,10 +500,18 @@
   {
    "data": "30/12",
    "iso": "2026-12-30",
+   "nome": "Prateleira flutuante: kit com 3 prateleiras",
+   "views": 0,
+   "abandono": 0.0,
+   "tempo": 0.0
+  },
+  {
+   "data": "30/12",
+   "iso": "2026-12-30",
    "nome": "Jogo americano bordado verde: mesa posta",
-   "views": 7,
-   "abandono": 66.7,
-   "tempo": 8.5
+   "views": 15,
+   "abandono": 42.9,
+   "tempo": 8.0
   }
  ],
  "tiktok": [
@@ -933,7 +941,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.6,
+  "ig_7d": 62.5,
   "ig_30d": 63.8,
   "tt_tempo_30d": 3.3
  }

@@ -185,8 +185,15 @@ def modo_link_produto(cfg):
 
 
 def _parece_pedido(comentario, texto_post):
-    """Comentario curto que cita o produto do post ("Copo.", "o fatiador") e pedido do link."""
+    """Comentario curto que cita o produto do post ("Copo.", "o fatiador") e pedido do link.
+    Tambem a palavra que o proprio post pede para comentar ("Comenta MANTA!", "Comenta KIT!"): pedido dela
+    em 30/12/2026 para o video da manta de sofa; vale para qualquer palavra nova sem mexer no robo."""
     from produtos import _norm
+    c = _norm(comentario).strip()
+    for m in re.finditer(r"coment[ae]r?\s*:?\s*[\"'“”]?([^\n!?.\"'“”]{1,30})", texto_post or "", re.I):
+        cta = _norm(m.group(1)).strip()
+        if cta and (c == cta or c.startswith(cta + " ") or c.endswith(" " + cta)):
+            return True
     palavras = [w for w in _norm(comentario).split() if len(w) >= 4]
     return bool(palavras) and len(palavras) <= 4 and any(" " + w + " " in _norm(texto_post) for w in palavras)
 

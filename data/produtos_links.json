@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29",
+ "atualizado_em": "2026-12-30",
  "fonte": "banco privado links-sertanejachic (so links curtos, sem links de afiliado)",
  "produtos": [
   {
@@ -465,6 +465,52 @@
     "fb": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/jogo-americano-bordado-shopee/fb",
     "th": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/jogo-americano-bordado-shopee/th",
     "yt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/jogo-americano-bordado-shopee/yt"
+   },
+   "so_shopee": true
+  },
+  {
+   "codigo": "prateleiras-flutuantes",
+   "nome": "Kit 3 prateleiras flutuantes de MDF 15 mm 30 40 e 60 cm (branca no vídeo)",
+   "termos": [
+    "kit prateleiras"
+   ],
+   "links": {
+    "ig": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/prateleiras-flutuantes-shopee/ig",
+    "fb": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/prateleiras-flutuantes-shopee/fb",
+    "th": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/prateleiras-flutuantes-shopee/th",
+    "yt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/prateleiras-flutuantes-shopee/yt"
+   },
+   "so_shopee": true
+  },
+  {
+   "codigo": "cortina-voil",
+   "nome": "Cortina voil gaze de linho com forro de microfibra (branca no vídeo)",
+   "termos": [
+    "cortina voil"
+   ],
+   "links": {
+    "ig": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina-voil-shopee/ig",
+    "fb": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina-voil-shopee/fb",
+    "th": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina-voil-shopee/th",
+    "yt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/cortina-voil-shopee/yt"
+   },
+   "so_shopee": true
+  },
+  {
+   "codigo": "manta-sofa",
+   "nome": "Manta para sofá gigante 300x180 cm macia capa protetora decorativa com franjas (bege no vídeo)",
+   "termos": [
+    "manta para sofa",
+    "manta de sofa",
+    "manta sofa",
+    "manta gigante",
+    "capa protetora para sofa"
+   ],
+   "links": {
+    "ig": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/manta-sofa-shopee/ig",
+    "fb": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/manta-sofa-shopee/fb",
+    "th": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/manta-sofa-shopee/th",
+    "yt": "https://sertaneja-tiktok.sertanejachic.workers.dev/p/manta-sofa-shopee/yt"
    },
    "so_shopee": true
   },

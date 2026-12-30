@@ -33,6 +33,7 @@ TERMOS_FIXOS = {
                           "decoracao de ano novo", "reveillon", "baloes 2027"],
     "torneira-gourmet-preta": ["torneira gourmet", "torneira monocomando", "torneira preta", "chuveirinho extensor",
                                "spray extensor"],
+    "manta-sofa": ["manta para sofa", "manta de sofa", "manta sofa", "manta gigante", "capa protetora para sofa"],
     "escova": ["limpa ventilador", "limpar ventilador", "escova de ventilador", "escova para ventilador"],
     "tapete-peludo": ["tapete", "tapete peludo", "tapete felpudo", "tapete de quarto"],
     "abajur-retratil": ["abajur", "abajur recarregavel", "abajur retratil", "luminaria de cabeceira"],

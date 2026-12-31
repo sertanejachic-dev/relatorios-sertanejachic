@@ -1,23 +1,19 @@
 {
- "gerado_em": "2026-12-31T00:15:39Z",
+ "gerado_em": "2026-12-31T06:26:33Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 3771,
-  "views_30d": 14529,
+  "views_7d": 2785,
+  "views_30d": 14531,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
  "serie": [
-  {
-   "data": "17/12",
-   "views": 533
-  },
   {
    "data": "18/12",
    "views": 547
@@ -68,20 +64,24 @@
   },
   {
    "data": "30/12",
-   "views": 394
+   "views": 402
+  },
+  {
+   "data": "31/12",
+   "views": 0
   }
  ],
  "ult7": {
-  "posts": 26,
-  "views": 3529,
-  "curtidas": 25,
-  "respostas": 5,
+  "posts": 21,
+  "views": 2640,
+  "curtidas": 19,
+  "respostas": 3,
   "reposts": 0,
-  "engajamento": 0.9
+  "engajamento": 0.8
  },
  "ult30": {
-  "posts": 119,
-  "views": 12974,
+  "posts": 118,
+  "views": 12973,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -89,19 +89,19 @@
  },
  "texto30": {
   "posts": 61,
-  "views": 11978,
+  "views": 11985,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 2.5
  },
  "video30": {
-  "posts": 58,
-  "views": 996,
+  "posts": 57,
+  "views": 988,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
-  "engajamento": 7.4
+  "engajamento": 7.5
  },
  "posts": [
   {
@@ -120,7 +120,7 @@
    "hora": "15:23",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que trabalha com faxina, organização…",
-   "views": 376,
+   "views": 383,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +130,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do jogo americano: Jogo americano bordado verde para a…",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1283,16 +1283,6 @@
    "views": 9,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-11-30T18:06:21-03:00",
-   "data": "30/11",
-   "hora": "18:06",
-   "tipo": "Vídeo",
-   "texto": "🎄✨ Deixe sua casa ainda mais encantadora neste Natal! Linda…",
-   "views": 9,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -1382,7 +1372,7 @@
    "hora": "15:23",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que trabalha com faxina, organização…",
-   "views": 376,
+   "views": 383,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1395,7 +1385,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do jogo americano: Jogo americano bordado verde para a…",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

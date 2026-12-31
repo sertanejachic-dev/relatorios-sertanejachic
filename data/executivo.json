@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-30T20:41:58.059746-03:00",
+ "gerado_em": "2026-12-31T03:28:07.470393-03:00",
  "data": "30/12/2026",
- "hora": "20:41",
+ "hora": "03:28",
  "kpis": {
   "seguidores": 2406,
   "seguidores_semana": 5,
-  "views_semana": 2568,
+  "views_semana": 2576,
   "videos_semana": 7,
-  "cliques_7d": 226,
-  "cliques_dia": 32.3,
+  "cliques_7d": 209,
+  "cliques_dia": 34.8,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -28,15 +28,15 @@
    "seguidores": 233,
    "semana": 2,
    "views": 1359,
-   "cliques": 68
+   "cliques": 62
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 457,
-   "cliques": 33
+   "views": 465,
+   "cliques": 28
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 21,
    "semana": null,
    "views": 2480,
-   "cliques": 54
+   "cliques": 52
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 3771,
-   "cliques": 44
+   "views": 2785,
+   "cliques": 43
   },
   {
    "rede": "Pinterest",
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 25,
+ "cliques_outros": 22,
  "vendas": {
   "pedidos": 22,
   "gmv": 896.8399999999999,
@@ -85,16 +85,16 @@
    "pedidos": 5,
    "gmv": 224.66,
    "comissao": 11.18,
-   "periodo": "25/11 a 30/12/2026"
+   "periodo": "26/11 a 31/12/2026"
   },
   "awin": {
-   "cliques_hoje": 2,
-   "cliques_7d": 23,
-   "cliques_30d": 59,
+   "cliques_hoje": 0,
+   "cliques_7d": 10,
+   "cliques_30d": 54,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-30T20:41-03:00",
+   "atualizado": "2026-12-31T03:27-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -110,11 +110,11 @@
    "data": "27/12",
    "tiktok": 228,
    "instagram": 788,
-   "youtube": 372,
+   "youtube": 380,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 1394
+   "total": 1402
   },
   {
    "nome": "Pillow top casal",

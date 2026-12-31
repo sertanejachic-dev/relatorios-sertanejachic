@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-31T01:59:23.314582+00:00",
+ "gerado_em": "2026-12-31T06:27:34.819912+00:00",
  "instagram": [
-  {
-   "data": "25/11",
-   "iso": "2026-11-25",
-   "nome": "Perfeita para decorar quartos, salas,",
-   "views": 13,
-   "abandono": 44.4,
-   "tempo": 7.1
-  },
   {
    "data": "26/11",
    "iso": "2026-11-26",
@@ -501,17 +493,17 @@
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Prateleira flutuante: kit com 3 prateleiras",
-   "views": 31,
-   "abandono": 59.3,
-   "tempo": 5.1
+   "views": 33,
+   "abandono": 58.6,
+   "tempo": 4.9
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Jogo americano bordado verde: mesa posta",
-   "views": 20,
-   "abandono": 33.3,
-   "tempo": 7.0
+   "views": 27,
+   "abandono": 42.1,
+   "tempo": 6.1
   }
  ],
  "tiktok": [
@@ -942,7 +934,7 @@
  ],
  "resumo": {
   "ig_7d": 62.0,
-  "ig_30d": 63.7,
+  "ig_30d": 63.8,
   "tt_tempo_30d": 3.3
  }
 }

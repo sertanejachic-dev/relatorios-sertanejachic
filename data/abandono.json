@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T12:01:38.352893+00:00",
+ "gerado_em": "2026-12-31T17:57:02.646890+00:00",
  "instagram": [
   {
    "data": "26/11",
@@ -453,8 +453,8 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 789,
-   "abandono": 55.1,
+   "views": 790,
+   "abandono": 55.2,
    "tempo": 5.5
   },
   {
@@ -487,23 +487,31 @@
    "nome": "Relógio de parede 3D para sala, sem moldura",
    "views": 31,
    "abandono": 85.7,
-   "tempo": 4.8
+   "tempo": 4.7
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Prateleira flutuante: kit com 3 prateleiras",
-   "views": 55,
-   "abandono": 63.0,
-   "tempo": 4.8
+   "views": 99,
+   "abandono": 55.8,
+   "tempo": 5.3
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Jogo americano bordado verde: mesa posta",
-   "views": 34,
-   "abandono": 45.8,
+   "views": 35,
+   "abandono": 44.0,
    "tempo": 5.8
+  },
+  {
+   "data": "31/12",
+   "iso": "2026-12-31",
+   "nome": "Cortina voil gaze de linho com forro de",
+   "views": 5,
+   "abandono": 50.0,
+   "tempo": 4.4
   }
  ],
  "tiktok": [
@@ -933,8 +941,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.2,
-  "ig_30d": 63.8,
+  "ig_7d": 61.8,
+  "ig_30d": 63.7,
   "tt_tempo_30d": 3.3
  }
 }

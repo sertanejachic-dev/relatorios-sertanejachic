@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-31T09:02:07.173862-03:00",
+ "gerado_em": "2026-12-31T14:57:39.966158-03:00",
  "data": "31/12/2026",
- "hora": "09:02",
+ "hora": "14:57",
  "kpis": {
   "seguidores": 2406,
   "seguidores_semana": 5,
-  "views_semana": 2602,
+  "views_semana": 2605,
   "videos_semana": 7,
-  "cliques_7d": 210,
-  "cliques_dia": 30.0,
+  "cliques_7d": 225,
+  "cliques_dia": 32.1,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -27,16 +27,16 @@
    "chave": "instagram",
    "seguidores": 233,
    "semana": 2,
-   "views": 1376,
-   "cliques": 62
+   "views": 1378,
+   "cliques": 65
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 441,
-   "cliques": 28
+   "views": 442,
+   "cliques": 30
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 21,
    "semana": null,
    "views": 2446,
-   "cliques": 52
+   "cliques": 58
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 2786,
-   "cliques": 43
+   "views": 2797,
+   "cliques": 46
   },
   {
    "rede": "Pinterest",
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 23,
+ "cliques_outros": 24,
  "vendas": {
   "pedidos": 22,
   "gmv": 896.8399999999999,
@@ -88,13 +88,13 @@
    "periodo": "26/11 a 31/12/2026"
   },
   "awin": {
-   "cliques_hoje": 0,
-   "cliques_7d": 10,
-   "cliques_30d": 54,
+   "cliques_hoje": 4,
+   "cliques_7d": 14,
+   "cliques_30d": 58,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-31T09:01-03:00",
+   "atualizado": "2026-12-31T14:57-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -109,12 +109,12 @@
    "nome": "Kit Ano Novo 2027",
    "data": "27/12",
    "tiktok": 234,
-   "instagram": 789,
-   "youtube": 383,
+   "instagram": 790,
+   "youtube": 384,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 1412
+   "total": 1414
   },
   {
    "nome": "Pillow top casal",
@@ -145,8 +145,6 @@
   "acao": "Hoje cortina voil e manta de sofá vão ao ar; falta agendar de 01/01 em diante (fila vazia)."
  },
  "proximos": [
-  "31/12 10:00 cortina voil (YouTube)",
-  "31/12 11:00 cortina voil (Instagram, Facebook, Threads, Pinterest)",
   "31/12 16:00 manta de sofá (YouTube)",
   "31/12 17:00 manta de sofá (Pinterest, Threads)",
   "31/12 18:30 manta de sofá (Instagram, Facebook)"

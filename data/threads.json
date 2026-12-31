@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-31T12:01:14Z",
+ "gerado_em": "2026-12-31T15:54:40Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 2786,
-  "views_30d": 14532,
-  "curtidas_7d": 0,
-  "curtidas_30d": 0,
+  "views_7d": 2797,
+  "views_30d": 14543,
+  "curtidas_7d": 1,
+  "curtidas_30d": 1,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
@@ -68,20 +68,20 @@
   },
   {
    "data": "31/12",
-   "views": 1
+   "views": 12
   }
  ],
  "ult7": {
-  "posts": 21,
-  "views": 2641,
+  "posts": 22,
+  "views": 2651,
   "curtidas": 19,
   "respostas": 3,
   "reposts": 0,
   "engajamento": 0.8
  },
  "ult30": {
-  "posts": 118,
-  "views": 12974,
+  "posts": 119,
+  "views": 12984,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -96,14 +96,24 @@
   "engajamento": 2.5
  },
  "video30": {
-  "posts": 57,
-  "views": 989,
+  "posts": 58,
+  "views": 999,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
-  "engajamento": 7.5
+  "engajamento": 7.4
  },
  "posts": [
+  {
+   "ts": "2026-12-31T11:08:09-03:00",
+   "data": "31/12",
+   "hora": "11:08",
+   "tipo": "Vídeo",
+   "texto": "Link: Cortina voil gaze de linho com forro de microfibra: o…",
+   "views": 9,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-30T17:05:56-03:00",
    "data": "30/12",
@@ -130,7 +140,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do jogo americano: Jogo americano bordado verde para a…",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1354,6 +1364,19 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-31T11:08:09-03:00",
+   "data": "31/12",
+   "hora": "11:08",
+   "tipo": "Vídeo",
+   "texto": "Link: Cortina voil gaze de linho com forro de microfibra: o…",
+   "views": 9,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhnZ7Z3hHr5"
+  },
+  {
    "ts": "2026-12-30T17:05:56-03:00",
    "data": "30/12",
    "hora": "17:05",
@@ -1385,7 +1408,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do jogo americano: Jogo americano bordado verde para a…",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1495,19 +1518,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhdQep1lB4Q"
-  },
-  {
-   "ts": "2026-12-27T11:03:58-03:00",
-   "data": "27/12",
-   "hora": "11:03",
-   "tipo": "Vídeo",
-   "texto": "Link do kit: Kit decoração Ano Novo 2027 com balões…",
-   "views": 6,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhdGRgIAp_Y"
   }
  ]
 }

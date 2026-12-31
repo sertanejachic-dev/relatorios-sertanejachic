@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-31T06:45:13.629643-03:00",
+ "gerado_em": "2026-12-31T09:02:07.173862-03:00",
  "data": "31/12/2026",
- "hora": "06:45",
+ "hora": "09:02",
  "kpis": {
   "seguidores": 2406,
   "seguidores_semana": 5,
-  "views_semana": 2543,
+  "views_semana": 2602,
   "videos_semana": 7,
-  "cliques_7d": 209,
-  "cliques_dia": 34.8,
+  "cliques_7d": 210,
+  "cliques_dia": 30.0,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2089,
    "semana": 2,
-   "views": 769,
+   "views": 785,
    "cliques": 0
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 233,
    "semana": 2,
-   "views": 1337,
+   "views": 1376,
    "cliques": 62
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 437,
+   "views": 441,
    "cliques": 28
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 21,
    "semana": null,
-   "views": null,
+   "views": 2446,
    "cliques": 52
   },
   {
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 22,
+ "cliques_outros": 23,
  "vendas": {
   "pedidos": 22,
   "gmv": 896.8399999999999,
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-31T04:07-03:00",
+   "atualizado": "2026-12-31T09:01-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -108,35 +108,35 @@
   {
    "nome": "Kit Ano Novo 2027",
    "data": "27/12",
-   "tiktok": 228,
-   "instagram": 788,
-   "youtube": 380,
+   "tiktok": 234,
+   "instagram": 789,
+   "youtube": 383,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 1402
+   "total": 1412
   },
   {
    "nome": "Pillow top casal",
    "data": "28/12",
-   "tiktok": 98,
-   "instagram": 320,
+   "tiktok": 99,
+   "instagram": 321,
    "youtube": 10,
    "facebook": null,
    "threads": 4,
    "pinterest": null,
-   "total": 432
+   "total": 434
   },
   {
    "nome": "Torneira gourmet preta",
    "data": "27/12",
    "tiktok": 114,
-   "instagram": 87,
+   "instagram": 88,
    "youtube": 21,
    "facebook": null,
    "threads": 14,
    "pinterest": null,
-   "total": 236
+   "total": 237
   }
  ],
  "resumo": {

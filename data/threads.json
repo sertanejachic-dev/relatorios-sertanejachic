@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-31T07:36:05Z",
+ "gerado_em": "2026-12-31T12:01:14Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 2785,
-  "views_30d": 14531,
+  "views_7d": 2786,
+  "views_30d": 14532,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,12 +68,12 @@
   },
   {
    "data": "31/12",
-   "views": 0
+   "views": 1
   }
  ],
  "ult7": {
   "posts": 21,
-  "views": 2640,
+  "views": 2641,
   "curtidas": 19,
   "respostas": 3,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 118,
-  "views": 12973,
+  "views": 12974,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 57,
-  "views": 988,
+  "views": 989,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
@@ -130,7 +130,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do jogo americano: Jogo americano bordado verde para a…",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1385,7 +1385,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do jogo americano: Jogo americano bordado verde para a…",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

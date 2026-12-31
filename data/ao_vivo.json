@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T07:05:14.522631+00:00",
+ "gerado_em": "2026-12-31T12:00:03.420208+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -11,7 +11,7 @@
  "followers": {
   "tiktok": {
    "now": 2089,
-   "d1": 1,
+   "d1": 0,
    "d7": 2
   },
   "instagram": {
@@ -27,53 +27,53 @@
  },
  "videos": [
   {
-   "nome": "Pendente borboleta LED",
-   "data": "26/12",
-   "tiktok": 66,
-   "instagram": 22,
-   "youtube": 28
-  },
-  {
    "nome": "Kit Ano Novo 2027",
    "data": "27/12",
-   "tiktok": 228,
-   "instagram": 788,
-   "youtube": 380
+   "tiktok": 234,
+   "instagram": 789,
+   "youtube": 383
   },
   {
    "nome": "Torneira gourmet preta",
    "data": "27/12",
    "tiktok": 114,
-   "instagram": 87,
+   "instagram": 88,
    "youtube": 21
   },
   {
    "nome": "Espelho de LED",
    "data": "28/12",
-   "tiktok": 55,
+   "tiktok": 62,
    "instagram": 104,
    "youtube": 5
   },
   {
    "nome": "Pillow top casal",
    "data": "28/12",
-   "tiktok": 98,
-   "instagram": 320,
+   "tiktok": 99,
+   "instagram": 321,
    "youtube": 10
   },
   {
    "nome": "Relógio de parede 3D",
    "data": "29/12",
-   "tiktok": 129,
-   "instagram": 30,
-   "youtube": 17
+   "tiktok": 131,
+   "instagram": 31,
+   "youtube": 18
   },
   {
    "nome": "Robô aspirador",
    "data": "29/12",
    "tiktok": 62,
-   "instagram": 8,
+   "instagram": 9,
    "youtube": 4
+  },
+  {
+   "nome": "Jogo americano bordado",
+   "data": "30/12",
+   "tiktok": 83,
+   "instagram": 34,
+   "youtube": 0
   }
  ]
 }

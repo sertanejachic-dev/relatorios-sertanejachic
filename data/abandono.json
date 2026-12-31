@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T09:54:04.861094+00:00",
+ "gerado_em": "2026-12-31T12:01:38.352893+00:00",
  "instagram": [
   {
    "data": "26/11",
@@ -453,16 +453,16 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Kit decoração Ano Novo 2027 com balões",
-   "views": 788,
-   "abandono": 55.2,
+   "views": 789,
+   "abandono": 55.1,
    "tempo": 5.5
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 320,
-   "abandono": 56.0,
+   "views": 321,
+   "abandono": 56.2,
    "tempo": 6.5
   },
   {
@@ -485,25 +485,25 @@
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Relógio de parede 3D para sala, sem moldura",
-   "views": 30,
-   "abandono": 85.0,
-   "tempo": 5.0
+   "views": 31,
+   "abandono": 85.7,
+   "tempo": 4.8
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Prateleira flutuante: kit com 3 prateleiras",
-   "views": 36,
-   "abandono": 62.5,
-   "tempo": 4.6
+   "views": 55,
+   "abandono": 63.0,
+   "tempo": 4.8
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Jogo americano bordado verde: mesa posta",
-   "views": 31,
-   "abandono": 42.9,
-   "tempo": 6.2
+   "views": 34,
+   "abandono": 45.8,
+   "tempo": 5.8
   }
  ],
  "tiktok": [
@@ -933,7 +933,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.1,
+  "ig_7d": 62.2,
   "ig_30d": 63.8,
   "tt_tempo_30d": 3.3
  }

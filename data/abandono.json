@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T22:04:04.064643+00:00",
+ "gerado_em": "2026-12-31T23:40:19.313726+00:00",
  "instagram": [
   {
    "data": "26/11",
@@ -493,8 +493,8 @@
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Prateleira flutuante: kit com 3 prateleiras",
-   "views": 150,
-   "abandono": 59.1,
+   "views": 152,
+   "abandono": 59.0,
    "tempo": 5.0
   },
   {
@@ -509,9 +509,9 @@
    "data": "31/12",
    "iso": "2026-12-31",
    "nome": "Manta para sofá gigante 300x180 cm Seu sofá",
-   "views": 7,
-   "abandono": 0.0,
-   "tempo": 18.9
+   "views": 17,
+   "abandono": 64.3,
+   "tempo": 5.1
   },
   {
    "data": "31/12",
@@ -519,7 +519,7 @@
    "nome": "Cortina voil gaze de linho com forro de",
    "views": 16,
    "abandono": 71.4,
-   "tempo": 2.9
+   "tempo": 2.7
   }
  ],
  "tiktok": [
@@ -949,7 +949,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 61.8,
+  "ig_7d": 62.0,
   "ig_30d": 63.7,
   "tt_tempo_30d": 3.3
  }

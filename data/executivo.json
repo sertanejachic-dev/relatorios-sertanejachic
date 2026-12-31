@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-31T14:57:39.966158-03:00",
+ "gerado_em": "2026-12-31T19:04:41.460846-03:00",
  "data": "31/12/2026",
- "hora": "14:57",
+ "hora": "19:04",
  "kpis": {
-  "seguidores": 2406,
+  "seguidores": 2407,
   "seguidores_semana": 5,
-  "views_semana": 2605,
+  "views_semana": 2624,
   "videos_semana": 7,
-  "cliques_7d": 225,
-  "cliques_dia": 32.1,
+  "cliques_7d": 233,
+  "cliques_dia": 33.3,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -25,18 +25,18 @@
   {
    "rede": "Instagram",
    "chave": "instagram",
-   "seguidores": 233,
+   "seguidores": 234,
    "semana": 2,
    "views": 1378,
-   "cliques": 65
+   "cliques": 69
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 442,
-   "cliques": 30
+   "views": 461,
+   "cliques": 32
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 21,
    "semana": null,
    "views": 2446,
-   "cliques": 58
+   "cliques": 59
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 2797,
-   "cliques": 46
+   "views": 2833,
+   "cliques": 47
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-31T14:57-03:00",
+   "atualizado": "2026-12-31T19:04-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -110,11 +110,11 @@
    "data": "27/12",
    "tiktok": 234,
    "instagram": 790,
-   "youtube": 384,
+   "youtube": 398,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 1414
+   "total": 1428
   },
   {
    "nome": "Pillow top casal",
@@ -144,9 +144,5 @@
   "atencao": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12; Shopee vende itens que não postamos.",
   "acao": "Hoje cortina voil e manta de sofá vão ao ar; falta agendar de 01/01 em diante (fila vazia)."
  },
- "proximos": [
-  "31/12 16:00 manta de sofá (YouTube)",
-  "31/12 17:00 manta de sofá (Pinterest, Threads)",
-  "31/12 18:30 manta de sofá (Instagram, Facebook)"
- ]
+ "proximos": []
 }

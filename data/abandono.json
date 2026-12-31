@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T18:15:45.667455+00:00",
+ "gerado_em": "2026-12-31T22:04:04.064643+00:00",
  "instagram": [
   {
    "data": "26/11",
@@ -413,8 +413,8 @@
    "data": "25/12",
    "iso": "2026-12-25",
    "nome": "Garrafa térmica 1,7 L aço inox 316 com",
-   "views": 64,
-   "abandono": 85.5,
+   "views": 65,
+   "abandono": 85.7,
    "tempo": 2.4
   },
   {
@@ -493,9 +493,9 @@
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Prateleira flutuante: kit com 3 prateleiras",
-   "views": 100,
-   "abandono": 56.3,
-   "tempo": 5.2
+   "views": 150,
+   "abandono": 59.1,
+   "tempo": 5.0
   },
   {
    "data": "30/12",
@@ -508,10 +508,18 @@
   {
    "data": "31/12",
    "iso": "2026-12-31",
+   "nome": "Manta para sofá gigante 300x180 cm Seu sofá",
+   "views": 7,
+   "abandono": 0.0,
+   "tempo": 18.9
+  },
+  {
+   "data": "31/12",
+   "iso": "2026-12-31",
    "nome": "Cortina voil gaze de linho com forro de",
-   "views": 8,
-   "abandono": 42.9,
-   "tempo": 3.9
+   "views": 16,
+   "abandono": 71.4,
+   "tempo": 2.9
   }
  ],
  "tiktok": [

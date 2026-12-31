@@ -20,7 +20,7 @@
     "dias": 29,
     "taxa": 2.73,
     "ultimo_dia": "2026-12-30",
-    "views": 9450
+    "views": 9451
    },
    {
     "chave": "youtube",
@@ -57,7 +57,7 @@
   ],
   "taxa": 1.05,
   "um_a_cada": 96,
-  "views": 85228
+  "views": 85229
  },
  "d7": {
   "cliques": 211,
@@ -80,7 +80,7 @@
     "dias": 7,
     "taxa": 3.26,
     "ultimo_dia": "2026-12-30",
-    "views": 2086
+    "views": 2087
    },
    {
     "chave": "youtube",
@@ -117,10 +117,10 @@
   ],
   "taxa": 1.79,
   "um_a_cada": 56,
-  "views": 11775
+  "views": 11776
  },
  "erros": [],
- "gerado_em": "2026-12-31T03:28:00.423458-03:00",
+ "gerado_em": "2026-12-31T04:07:05.947349-03:00",
  "meta": [
   {
    "ate": "03/01",

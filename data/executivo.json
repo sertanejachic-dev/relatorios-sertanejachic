@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-31T04:08:51.487186-03:00",
- "data": "30/12/2026",
- "hora": "04:08",
+ "gerado_em": "2026-12-31T06:45:13.629643-03:00",
+ "data": "31/12/2026",
+ "hora": "06:45",
  "kpis": {
   "seguidores": 2406,
   "seguidores_semana": 5,
-  "views_semana": 2576,
+  "views_semana": 2543,
   "videos_semana": 7,
   "cliques_7d": 209,
   "cliques_dia": 34.8,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2089,
    "semana": 2,
-   "views": 752,
+   "views": 769,
    "cliques": 0
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 233,
    "semana": 2,
-   "views": 1359,
+   "views": 1337,
    "cliques": 62
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 465,
+   "views": 437,
    "cliques": 28
   },
   {
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 2785,
+   "views": 2786,
    "cliques": 43
   },
   {
@@ -59,7 +59,7 @@
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 2229,
+   "views": 2103,
    "cliques": 2
   },
   {
@@ -140,9 +140,15 @@
   }
  ],
  "resumo": {
-  "destaque": "Kit Ano Novo lidera: 228 views no TikTok; espelho de LED é o mais fraco, 55 (vídeos de 26 a 29/12).",
+  "destaque": "Kit Ano Novo lidera: 234 views no TikTok; espelho de LED e robô aspirador são os mais fracos, 62 (27 a 30/12).",
   "atencao": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12; Shopee vende itens que não postamos.",
-  "acao": "Hoje jogo americano e prateleira vão ao ar; falta agendar de 31/12 em diante (fila vazia)."
+  "acao": "Hoje cortina voil e manta de sofá vão ao ar; falta agendar de 01/01 em diante (fila vazia)."
  },
- "proximos": []
+ "proximos": [
+  "31/12 10:00 cortina voil (YouTube)",
+  "31/12 11:00 cortina voil (Instagram, Facebook, Threads, Pinterest)",
+  "31/12 16:00 manta de sofá (YouTube)",
+  "31/12 17:00 manta de sofá (Pinterest, Threads)",
+  "31/12 18:30 manta de sofá (Instagram, Facebook)"
+ ]
 }

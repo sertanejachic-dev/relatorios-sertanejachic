@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-31T17:56:20Z",
+ "gerado_em": "2026-12-31T21:45:48Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 2797,
-  "views_30d": 14543,
+  "views_7d": 2833,
+  "views_30d": 14579,
   "curtidas_7d": 1,
   "curtidas_30d": 1,
   "respostas_7d": 0,
@@ -68,36 +68,36 @@
   },
   {
    "data": "31/12",
-   "views": 12
+   "views": 48
   }
  ],
  "ult7": {
-  "posts": 22,
-  "views": 2651,
+  "posts": 24,
+  "views": 2687,
   "curtidas": 19,
   "respostas": 3,
   "reposts": 0,
   "engajamento": 0.8
  },
  "ult30": {
-  "posts": 119,
-  "views": 12984,
+  "posts": 121,
+  "views": 13020,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
   "engajamento": 2.8
  },
  "texto30": {
-  "posts": 61,
-  "views": 11985,
+  "posts": 62,
+  "views": 12018,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 2.5
  },
  "video30": {
-  "posts": 58,
-  "views": 999,
+  "posts": 59,
+  "views": 1002,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
@@ -105,12 +105,32 @@
  },
  "posts": [
   {
+   "ts": "2026-12-31T17:06:12-03:00",
+   "data": "31/12",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Link da manta: Manta para sofá gigante 300x180 cm: é de…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2026-12-31T15:35:42-03:00",
+   "data": "31/12",
+   "hora": "15:35",
+   "tipo": "Texto",
+   "texto": "Na virada, você veste branco, pula sete ondas ou come…",
+   "views": 30,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
    "ts": "2026-12-31T11:08:09-03:00",
    "data": "31/12",
    "hora": "11:08",
    "tipo": "Vídeo",
    "texto": "Link: Cortina voil gaze de linho com forro de microfibra: o…",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +150,7 @@
    "hora": "15:23",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que trabalha com faxina, organização…",
-   "views": 383,
+   "views": 386,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1364,12 +1384,38 @@
  ],
  "recentes": [
   {
+   "ts": "2026-12-31T17:06:12-03:00",
+   "data": "31/12",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Link da manta: Manta para sofá gigante 300x180 cm: é de…",
+   "views": 2,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhoC6IAJ5WA"
+  },
+  {
+   "ts": "2026-12-31T15:35:42-03:00",
+   "data": "31/12",
+   "hora": "15:35",
+   "tipo": "Texto",
+   "texto": "Na virada, você veste branco, pula sete ondas ou come…",
+   "views": 30,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dhn4mDokbuP"
+  },
+  {
    "ts": "2026-12-31T11:08:09-03:00",
    "data": "31/12",
    "hora": "11:08",
    "tipo": "Vídeo",
    "texto": "Link: Cortina voil gaze de linho com forro de microfibra: o…",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1395,7 +1441,7 @@
    "hora": "15:23",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que trabalha com faxina, organização…",
-   "views": 383,
+   "views": 386,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1492,32 +1538,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhfblsRkflJ"
-  },
-  {
-   "ts": "2026-12-27T17:05:12-03:00",
-   "data": "27/12",
-   "hora": "17:05",
-   "tipo": "Vídeo",
-   "texto": "Link da torneira: Torneira gourmet preta monocomando com…",
-   "views": 14,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhdvnHbON44"
-  },
-  {
-   "ts": "2026-12-27T12:32:46-03:00",
-   "data": "27/12",
-   "hora": "12:32",
-   "tipo": "Texto",
-   "texto": "Em 2027, qual canto da casa você quer organizar primeiro?…",
-   "views": 17,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhdQep1lB4Q"
   }
  ]
 }

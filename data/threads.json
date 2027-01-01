@@ -1,13 +1,13 @@
 {
- "gerado_em": "2027-01-01T13:19:40Z",
+ "gerado_em": "2027-01-01T18:15:59Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 2234,
-  "views_30d": 14585,
+  "views_7d": 2258,
+  "views_30d": 14609,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,20 +68,20 @@
   },
   {
    "data": "01/01",
-   "views": 2
+   "views": 26
   }
  ],
  "ult7": {
-  "posts": 20,
-  "views": 2087,
+  "posts": 21,
+  "views": 2110,
   "curtidas": 15,
   "respostas": 3,
   "reposts": 0,
   "engajamento": 0.9
  },
  "ult30": {
-  "posts": 120,
-  "views": 13017,
+  "posts": 121,
+  "views": 13041,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -89,28 +89,38 @@
  },
  "texto30": {
   "posts": 62,
-  "views": 12021,
+  "views": 12022,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 2.5
  },
  "video30": {
-  "posts": 58,
-  "views": 996,
+  "posts": 59,
+  "views": 1019,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
-  "engajamento": 7.4
+  "engajamento": 7.3
  },
  "posts": [
+  {
+   "ts": "2027-01-01T11:04:22-03:00",
+   "data": "01/01",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Link do baú: Baú recamier 130 cm casal para o pé da cama,…",
+   "views": 21,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2026-12-31T17:06:12-03:00",
    "data": "31/12",
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link da manta: Manta para sofá gigante 300x180 cm: é de…",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0
   },
@@ -790,7 +800,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4955,
+   "views": 4956,
    "curtidas": 40,
    "respostas": 127
   },
@@ -1312,7 +1322,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4955,
+   "views": 4956,
    "curtidas": 40,
    "respostas": 127,
    "reposts": 0,
@@ -1374,12 +1384,25 @@
  ],
  "recentes": [
   {
+   "ts": "2027-01-01T11:04:22-03:00",
+   "data": "01/01",
+   "hora": "11:04",
+   "tipo": "Vídeo",
+   "texto": "Link do baú: Baú recamier 130 cm casal para o pé da cama,…",
+   "views": 21,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dhp-Su7Ihfa"
+  },
+  {
    "ts": "2026-12-31T17:06:12-03:00",
    "data": "31/12",
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link da manta: Manta para sofá gigante 300x180 cm: é de…",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1515,19 +1538,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhfrG2ttyMz"
-  },
-  {
-   "ts": "2026-12-28T08:48:19-03:00",
-   "data": "28/12",
-   "hora": "08:48",
-   "tipo": "Texto",
-   "texto": "Opinião sincera: tapete no banheiro dá mais trabalho do que…",
-   "views": 462,
-   "curtidas": 2,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhfblsRkflJ"
   }
  ]
 }

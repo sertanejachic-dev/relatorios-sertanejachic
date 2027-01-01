@@ -1,14 +1,14 @@
 {
- "gerado_em": "2027-01-01T04:32:16.441840-03:00",
- "data": "31/12/2026",
- "hora": "04:32",
+ "gerado_em": "2027-01-01T06:44:37.849685-03:00",
+ "data": "01/01/2027",
+ "hora": "06:44",
  "kpis": {
   "seguidores": 2408,
   "seguidores_semana": 5,
-  "views_semana": 2652,
+  "views_semana": 1098,
   "videos_semana": 7,
-  "cliques_7d": 200,
-  "cliques_dia": 33.3,
+  "cliques_7d": 202,
+  "cliques_dia": 28.9,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -19,15 +19,15 @@
    "chave": "tiktok",
    "seguidores": 2089,
    "semana": 2,
-   "views": 785,
-   "cliques": 0
+   "views": 553,
+   "cliques": 2
   },
   {
    "rede": "Instagram",
    "chave": "instagram",
    "seguidores": 234,
    "semana": 2,
-   "views": 1378,
+   "views": 500,
    "cliques": 55
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 489,
+   "views": 45,
    "cliques": 28
   },
   {
@@ -59,7 +59,7 @@
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 2103,
+   "views": 1251,
    "cliques": 2
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2027-01-01T04:29-03:00",
+   "atualizado": "2027-01-01T04:38-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -105,17 +105,6 @@
   }
  },
  "top": [
-  {
-   "nome": "Kit Ano Novo 2027",
-   "data": "27/12",
-   "tiktok": 234,
-   "instagram": 790,
-   "youtube": 421,
-   "facebook": null,
-   "threads": 6,
-   "pinterest": null,
-   "total": 1451
-  },
   {
    "nome": "Pillow top casal",
    "data": "28/12",
@@ -128,27 +117,38 @@
    "total": 434
   },
   {
-   "nome": "Torneira gourmet preta",
-   "data": "27/12",
-   "tiktok": 114,
-   "instagram": 88,
-   "youtube": 23,
+   "nome": "Espelho de LED",
+   "data": "28/12",
+   "tiktok": 62,
+   "instagram": 104,
+   "youtube": 5,
    "facebook": null,
-   "threads": 14,
+   "threads": 23,
    "pinterest": null,
-   "total": 239
+   "total": 194
+  },
+  {
+   "nome": "Relógio de parede 3D",
+   "data": "29/12",
+   "tiktok": 131,
+   "instagram": 31,
+   "youtube": 26,
+   "facebook": null,
+   "threads": 5,
+   "pinterest": null,
+   "total": 193
   }
  ],
  "resumo": {
-  "destaque": "Kit Ano Novo lidera: 234 views no TikTok; espelho de LED e robô aspirador são os mais fracos, 62 (27 a 30/12).",
-  "atencao": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12; Shopee vende itens que não postamos.",
-  "acao": "Hoje cortina voil e manta de sofá vão ao ar; falta agendar de 01/01 em diante (fila vazia)."
+  "destaque": "Relógio de parede 3D lidera: 188 views no TikTok; robô aspirador (62) e manta de sofá (42, postada ontem à noite) são os mais fracos.",
+  "atencao": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12 (envie nova); Shopee vende itens que não postamos.",
+  "acao": "Hoje baú recamier (11h) e mop giratório (18:30) vão ao ar; de 02/01 em diante a fila está vazia, agende."
  },
  "proximos": [
-  "31/12 10:00 cortina voil (YouTube)",
-  "31/12 11:00 cortina voil (Instagram, Facebook, Threads, Pinterest)",
-  "31/12 16:00 manta de sofá (YouTube)",
-  "31/12 17:00 manta de sofá (Pinterest, Threads)",
-  "31/12 18:30 manta de sofá (Instagram, Facebook)"
+  "01/01 10:00 baú recamier (YouTube)",
+  "01/01 11:00 baú recamier (Instagram, Facebook, Threads, Pinterest)",
+  "01/01 16:00 mop giratório (YouTube)",
+  "01/01 17:00 mop giratório (Pinterest, Threads)",
+  "01/01 18:30 mop giratório (Instagram, Facebook)"
  ]
 }

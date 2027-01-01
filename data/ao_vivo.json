@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T07:28:11.867928+00:00",
+ "gerado_em": "2027-01-01T13:18:16.309317+00:00",
  "fontes": [
   "TikTok",
   "Instagram",
@@ -10,9 +10,9 @@
  "erros": [],
  "followers": {
   "tiktok": {
-   "now": 2089,
-   "d1": 0,
-   "d7": 2
+   "now": 2090,
+   "d1": 1,
+   "d7": 3
   },
   "instagram": {
    "now": 234,
@@ -27,37 +27,23 @@
  },
  "videos": [
   {
-   "nome": "Kit Ano Novo 2027",
-   "data": "27/12",
-   "tiktok": 234,
-   "instagram": 790,
-   "youtube": 421
-  },
-  {
-   "nome": "Torneira gourmet preta",
-   "data": "27/12",
-   "tiktok": 114,
-   "instagram": 88,
-   "youtube": 23
-  },
-  {
    "nome": "Espelho de LED",
    "data": "28/12",
-   "tiktok": 62,
+   "tiktok": 67,
    "instagram": 104,
    "youtube": 5
   },
   {
    "nome": "Pillow top casal",
    "data": "28/12",
-   "tiktok": 99,
+   "tiktok": 118,
    "instagram": 321,
    "youtube": 10
   },
   {
    "nome": "Relógio de parede 3D",
    "data": "29/12",
-   "tiktok": 131,
+   "tiktok": 188,
    "instagram": 31,
    "youtube": 26
   },
@@ -71,8 +57,22 @@
   {
    "nome": "Jogo americano bordado",
    "data": "30/12",
-   "tiktok": 83,
+   "tiktok": 86,
    "instagram": 35,
+   "youtube": 0
+  },
+  {
+   "nome": "Cortina voil",
+   "data": "31/12",
+   "tiktok": 74,
+   "instagram": 32,
+   "youtube": 1
+  },
+  {
+   "nome": "Manta de sofá",
+   "data": "31/12",
+   "tiktok": 42,
+   "instagram": 57,
    "youtube": 0
   }
  ]

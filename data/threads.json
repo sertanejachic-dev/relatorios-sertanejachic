@@ -1,13 +1,13 @@
 {
- "gerado_em": "2027-01-01T10:31:51Z",
+ "gerado_em": "2027-01-01T13:19:40Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 2232,
-  "views_30d": 14583,
+  "views_7d": 2234,
+  "views_30d": 14585,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,12 +68,12 @@
   },
   {
    "data": "01/01",
-   "views": 0
+   "views": 2
   }
  ],
  "ult7": {
   "posts": 20,
-  "views": 2085,
+  "views": 2087,
   "curtidas": 15,
   "respostas": 3,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 120,
-  "views": 13015,
+  "views": 13017,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 62,
-  "views": 12020,
+  "views": 12021,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
@@ -97,7 +97,7 @@
  },
  "video30": {
   "posts": 58,
-  "views": 995,
+  "views": 996,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
@@ -120,7 +120,7 @@
    "hora": "15:35",
    "tipo": "Texto",
    "texto": "Na virada, você veste branco, pula sete ondas ou come…",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +130,7 @@
    "hora": "11:08",
    "tipo": "Vídeo",
    "texto": "Link: Cortina voil gaze de linho com forro de microfibra: o…",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1392,7 +1392,7 @@
    "hora": "15:35",
    "tipo": "Texto",
    "texto": "Na virada, você veste branco, pula sete ondas ou come…",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1405,7 +1405,7 @@
    "hora": "11:08",
    "tipo": "Vídeo",
    "texto": "Link: Cortina voil gaze de linho com forro de microfibra: o…",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

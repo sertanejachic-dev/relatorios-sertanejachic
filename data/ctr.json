@@ -18,9 +18,9 @@
     "chave": "instagram",
     "cliques": 267,
     "dias": 30,
-    "taxa": 2.77,
+    "taxa": 2.76,
     "ultimo_dia": "2026-12-31",
-    "views": 9656
+    "views": 9657
    },
    {
     "chave": "youtube",
@@ -44,7 +44,7 @@
     "dias": 30,
     "taxa": 1.47,
     "ultimo_dia": "2026-12-31",
-    "views": 14582
+    "views": 14583
    },
    {
     "chave": "pinterest",
@@ -57,7 +57,7 @@
   ],
   "taxa": 1.06,
   "um_a_cada": 94,
-  "views": 86515
+  "views": 86517
  },
  "d7": {
   "cliques": 222,
@@ -80,7 +80,7 @@
     "dias": 7,
     "taxa": 3.2,
     "ultimo_dia": "2026-12-31",
-    "views": 2216
+    "views": 2217
    },
    {
     "chave": "youtube",
@@ -104,7 +104,7 @@
     "dias": 7,
     "taxa": 1.66,
     "ultimo_dia": "2026-12-31",
-    "views": 2836
+    "views": 2837
    },
    {
     "chave": "pinterest",
@@ -117,10 +117,10 @@
   ],
   "taxa": 2.0,
   "um_a_cada": 50,
-  "views": 11099
+  "views": 11101
  },
  "erros": [],
- "gerado_em": "2027-01-01T03:59:14.456480-03:00",
+ "gerado_em": "2027-01-01T04:29:53.310200-03:00",
  "meta": [
   {
    "ate": "03/01",

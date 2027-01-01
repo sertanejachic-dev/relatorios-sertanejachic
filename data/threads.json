@@ -1,13 +1,13 @@
 {
- "gerado_em": "2027-01-01T18:41:11Z",
+ "gerado_em": "2027-01-01T22:23:48Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 2258,
-  "views_30d": 14609,
+  "views_7d": 2431,
+  "views_30d": 14782,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,49 +68,69 @@
   },
   {
    "data": "01/01",
-   "views": 26
+   "views": 199
   }
  ],
  "ult7": {
-  "posts": 21,
-  "views": 2110,
+  "posts": 23,
+  "views": 2282,
   "curtidas": 15,
   "respostas": 3,
   "reposts": 0,
-  "engajamento": 0.9
+  "engajamento": 0.8
  },
  "ult30": {
-  "posts": 121,
-  "views": 13041,
+  "posts": 123,
+  "views": 13214,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
   "engajamento": 2.8
  },
  "texto30": {
-  "posts": 62,
-  "views": 12022,
+  "posts": 63,
+  "views": 12177,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
-  "engajamento": 2.5
+  "engajamento": 2.4
  },
  "video30": {
-  "posts": 59,
-  "views": 1019,
+  "posts": 60,
+  "views": 1037,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
-  "engajamento": 7.3
+  "engajamento": 7.1
  },
  "posts": [
+  {
+   "ts": "2027-01-01T17:06:31-03:00",
+   "data": "01/01",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Link do mop: Mop giratório com cesto de inox para limpar o…",
+   "views": 15,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2027-01-01T15:49:06-03:00",
+   "data": "01/01",
+   "hora": "15:49",
+   "tipo": "Texto",
+   "texto": "Uma meta só para a casa em 2027. Qual é a sua? A minha é…",
+   "views": 154,
+   "curtidas": 0,
+   "respostas": 0
+  },
   {
    "ts": "2027-01-01T11:04:22-03:00",
    "data": "01/01",
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Link do baú: Baú recamier 130 cm casal para o pé da cama,…",
-   "views": 21,
+   "views": 23,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +140,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link da manta: Manta para sofá gigante 300x180 cm: é de…",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "respostas": 0
   },
@@ -990,7 +1010,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 778,
+   "views": 779,
    "curtidas": 22,
    "respostas": 6
   },
@@ -1335,7 +1355,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 778,
+   "views": 779,
    "curtidas": 22,
    "respostas": 6,
    "reposts": 0,
@@ -1384,12 +1404,38 @@
  ],
  "recentes": [
   {
+   "ts": "2027-01-01T17:06:31-03:00",
+   "data": "01/01",
+   "hora": "17:06",
+   "tipo": "Vídeo",
+   "texto": "Link do mop: Mop giratório com cesto de inox para limpar o…",
+   "views": 15,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhqnoENCczD"
+  },
+  {
+   "ts": "2027-01-01T15:49:06-03:00",
+   "data": "01/01",
+   "hora": "15:49",
+   "tipo": "Texto",
+   "texto": "Uma meta só para a casa em 2027. Qual é a sua? A minha é…",
+   "views": 154,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dhqe7KMlENw"
+  },
+  {
    "ts": "2027-01-01T11:04:22-03:00",
    "data": "01/01",
    "hora": "11:04",
    "tipo": "Vídeo",
    "texto": "Link do baú: Baú recamier 130 cm casal para o pé da cama,…",
-   "views": 21,
+   "views": 23,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1402,7 +1448,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link da manta: Manta para sofá gigante 300x180 cm: é de…",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1512,32 +1558,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/DhiQLefB2kh"
-  },
-  {
-   "ts": "2026-12-28T17:06:13-03:00",
-   "data": "28/12",
-   "hora": "17:06",
-   "tipo": "Vídeo",
-   "texto": "Link do pillow top: Pillow top casal para colchão duro:…",
-   "views": 4,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhgUh3KCQPE"
-  },
-  {
-   "ts": "2026-12-28T11:04:20-03:00",
-   "data": "28/12",
-   "hora": "11:04",
-   "tipo": "Vídeo",
-   "texto": "Link do espelho: Espelho de LED corpo inteiro para sala,…",
-   "views": 23,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/DhfrG2ttyMz"
   }
  ]
 }

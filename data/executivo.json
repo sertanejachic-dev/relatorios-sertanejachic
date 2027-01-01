@@ -1,14 +1,14 @@
 {
- "gerado_em": "2027-01-01T15:17:08.455929-03:00",
+ "gerado_em": "2027-01-01T19:24:46.489292-03:00",
  "data": "01/01/2027",
- "hora": "15:17",
+ "hora": "19:24",
  "kpis": {
   "seguidores": 2409,
   "seguidores_semana": 6,
-  "views_semana": 1290,
+  "views_semana": 1297,
   "videos_semana": 7,
-  "cliques_7d": 216,
-  "cliques_dia": 30.9,
+  "cliques_7d": 228,
+  "cliques_dia": 32.6,
   "pedidos": 21,
   "gmv": 881.9399999999999,
   "comissao": 58.45
@@ -27,8 +27,8 @@
    "chave": "instagram",
    "seguidores": 234,
    "semana": 2,
-   "views": 606,
-   "cliques": 59
+   "views": 613,
+   "cliques": 62
   },
   {
    "rede": "YouTube",
@@ -36,7 +36,7 @@
    "seguidores": 42,
    "semana": 2,
    "views": 47,
-   "cliques": 31
+   "cliques": 34
   },
   {
    "rede": "Facebook",
@@ -44,15 +44,15 @@
    "seguidores": 22,
    "semana": null,
    "views": 2721,
-   "cliques": 60
+   "cliques": 63
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 2258,
-   "cliques": 38
+   "views": 2431,
+   "cliques": 41
   },
   {
    "rede": "Pinterest",
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2027-01-01T15:16-03:00",
+   "atualizado": "2027-01-01T19:24-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -144,9 +144,5 @@
   "atencao": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12 (envie nova); Shopee vende itens que não postamos.",
   "acao": "Hoje baú recamier (11h) e mop giratório (18:30) vão ao ar; de 02/01 em diante a fila está vazia, agende."
  },
- "proximos": [
-  "01/01 16:00 mop giratório (YouTube)",
-  "01/01 17:00 mop giratório (Pinterest, Threads)",
-  "01/01 18:30 mop giratório (Instagram, Facebook)"
- ]
+ "proximos": []
 }

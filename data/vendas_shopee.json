@@ -1,16 +1,16 @@
 {
- "fonte": "API de afiliados da Shopee, lida em 01/01/2027 10:18",
+ "fonte": "API de afiliados da Shopee, lida em 01/01/2027 14:30",
  "periodo": "27/11 a 01/01/2027",
- "pedidos": 5,
- "gmv": 224.66,
- "comissao": 11.18,
- "comissao_concluida": 11.18,
+ "pedidos": 4,
+ "gmv": 209.76,
+ "comissao": 10.73,
+ "comissao_concluida": 10.73,
  "comissao_pendente": 0.0,
- "concluidos": 5,
+ "concluidos": 4,
  "pendentes": 0,
  "reembolsos": 0,
  "canais": {
-  "----": 5
+  "----": 4
  },
  "produtos": [
   {
@@ -36,12 +36,6 @@
    "pedidos": 1,
    "valor": 19.99,
    "comissao": 0.6
-  },
-  {
-   "nome": "Esponja Mágica Tira Manchas e Riscos Multiuso Melamina Branc",
-   "pedidos": 1,
-   "valor": 14.9,
-   "comissao": 0.45
   }
  ],
  "destaque": "Pote Decorativo Multiuso Com Tampa Em Cerâmica Design Rústic (R$ 116,96) rendeu R$ 7,02 de comissão"

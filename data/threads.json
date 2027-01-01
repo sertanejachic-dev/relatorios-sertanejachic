@@ -1,23 +1,19 @@
 {
- "gerado_em": "2027-01-01T02:21:25Z",
+ "gerado_em": "2027-01-01T06:58:21Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 2833,
-  "views_30d": 14579,
+  "views_7d": 2231,
+  "views_30d": 14582,
   "curtidas_7d": 1,
   "curtidas_30d": 1,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
  "serie": [
-  {
-   "data": "18/12",
-   "views": 547
-  },
   {
    "data": "19/12",
    "views": 329
@@ -68,20 +64,24 @@
   },
   {
    "data": "31/12",
-   "views": 48
+   "views": 51
+  },
+  {
+   "data": "01/01",
+   "views": 0
   }
  ],
  "ult7": {
-  "posts": 24,
-  "views": 2687,
-  "curtidas": 19,
+  "posts": 20,
+  "views": 2085,
+  "curtidas": 15,
   "respostas": 3,
   "reposts": 0,
-  "engajamento": 0.8
+  "engajamento": 0.9
  },
  "ult30": {
-  "posts": 121,
-  "views": 13020,
+  "posts": 120,
+  "views": 13014,
   "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
@@ -89,15 +89,15 @@
  },
  "texto30": {
   "posts": 62,
-  "views": 12018,
+  "views": 12019,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 2.5
  },
  "video30": {
-  "posts": 59,
-  "views": 1002,
+  "posts": 58,
+  "views": 995,
   "curtidas": 60,
   "respostas": 12,
   "reposts": 0,
@@ -110,7 +110,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link da manta: Manta para sofá gigante 300x180 cm: é de…",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +130,7 @@
    "hora": "11:08",
    "tipo": "Vídeo",
    "texto": "Link: Cortina voil gaze de linho com forro de microfibra: o…",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "respostas": 0
   },
@@ -980,7 +980,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 777,
+   "views": 778,
    "curtidas": 22,
    "respostas": 6
   },
@@ -1303,16 +1303,6 @@
    "views": 8,
    "curtidas": 1,
    "respostas": 0
-  },
-  {
-   "ts": "2026-12-01T18:57:09-03:00",
-   "data": "01/12",
-   "hora": "18:57",
-   "tipo": "Vídeo",
-   "texto": "💡✨ Ilumine seu cantinho com charme e praticidade! A…",
-   "views": 9,
-   "curtidas": 0,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -1335,7 +1325,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 777,
+   "views": 778,
    "curtidas": 22,
    "respostas": 6,
    "reposts": 0,
@@ -1389,7 +1379,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link da manta: Manta para sofá gigante 300x180 cm: é de…",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1415,7 +1405,7 @@
    "hora": "11:08",
    "tipo": "Vídeo",
    "texto": "Link: Cortina voil gaze de linho com forro de microfibra: o…",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

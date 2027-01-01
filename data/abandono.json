@@ -1,14 +1,6 @@
 {
- "gerado_em": "2026-12-31T23:55:14.973763+00:00",
+ "gerado_em": "2027-01-01T06:58:48.089192+00:00",
  "instagram": [
-  {
-   "data": "26/11",
-   "iso": "2026-11-26",
-   "nome": "A escova multiuso com cerdas duras é ideal",
-   "views": 24,
-   "abandono": 63.2,
-   "tempo": 4.0
-  },
   {
    "data": "27/11",
    "iso": "2026-11-27",
@@ -405,9 +397,9 @@
    "data": "24/12",
    "iso": "2026-12-24",
    "nome": "Feliz Natal: mensagem de Natal da Sertaneja",
-   "views": 19,
-   "abandono": 70.0,
-   "tempo": 4.7
+   "views": 20,
+   "abandono": 72.7,
+   "tempo": 4.4
   },
   {
    "data": "25/12",
@@ -493,8 +485,8 @@
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Prateleira flutuante: kit com 3 prateleiras",
-   "views": 152,
-   "abandono": 59.0,
+   "views": 153,
+   "abandono": 59.3,
    "tempo": 5.0
   },
   {
@@ -509,17 +501,17 @@
    "data": "31/12",
    "iso": "2026-12-31",
    "nome": "Manta para sofá gigante 300x180 cm Seu sofá",
-   "views": 18,
-   "abandono": 60.0,
-   "tempo": 5.1
+   "views": 28,
+   "abandono": 62.5,
+   "tempo": 4.1
   },
   {
    "data": "31/12",
    "iso": "2026-12-31",
    "nome": "Cortina voil gaze de linho com forro de",
-   "views": 16,
-   "abandono": 71.4,
-   "tempo": 2.7
+   "views": 23,
+   "abandono": 60.0,
+   "tempo": 3.6
   }
  ],
  "tiktok": [
@@ -949,7 +941,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.0,
+  "ig_7d": 61.9,
   "ig_30d": 63.7,
   "tt_tempo_30d": 3.3
  }

@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-31T20:40:54.956730-03:00",
+ "gerado_em": "2027-01-01T03:59:23.075913-03:00",
  "data": "31/12/2026",
- "hora": "20:40",
+ "hora": "03:59",
  "kpis": {
-  "seguidores": 2407,
+  "seguidores": 2408,
   "seguidores_semana": 5,
-  "views_semana": 2624,
+  "views_semana": 2652,
   "videos_semana": 7,
-  "cliques_7d": 236,
-  "cliques_dia": 33.7,
+  "cliques_7d": 200,
+  "cliques_dia": 33.3,
   "pedidos": 22,
   "gmv": 896.8399999999999,
   "comissao": 58.9
@@ -28,31 +28,31 @@
    "seguidores": 234,
    "semana": 2,
    "views": 1378,
-   "cliques": 71
+   "cliques": 55
   },
   {
    "rede": "YouTube",
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 461,
-   "cliques": 32
+   "views": 489,
+   "cliques": 28
   },
   {
    "rede": "Facebook",
    "chave": "facebook",
-   "seguidores": 21,
+   "seguidores": 22,
    "semana": null,
    "views": 2446,
-   "cliques": 59
+   "cliques": 54
   },
   {
    "rede": "Threads",
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 2833,
-   "cliques": 47
+   "views": 2231,
+   "cliques": 37
   },
   {
    "rede": "Pinterest",
@@ -70,7 +70,7 @@
    "cliques": 1
   }
  ],
- "cliques_outros": 25,
+ "cliques_outros": 24,
  "vendas": {
   "pedidos": 22,
   "gmv": 896.8399999999999,
@@ -85,16 +85,16 @@
    "pedidos": 5,
    "gmv": 224.66,
    "comissao": 11.18,
-   "periodo": "26/11 a 31/12/2026"
+   "periodo": "27/11 a 01/01/2027"
   },
   "awin": {
-   "cliques_hoje": 5,
-   "cliques_7d": 15,
-   "cliques_30d": 59,
+   "cliques_hoje": 0,
+   "cliques_7d": 14,
+   "cliques_30d": 57,
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2026-12-31T20:40-03:00",
+   "atualizado": "2027-01-01T03:59-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -110,11 +110,11 @@
    "data": "27/12",
    "tiktok": 234,
    "instagram": 790,
-   "youtube": 398,
+   "youtube": 421,
    "facebook": null,
    "threads": 6,
    "pinterest": null,
-   "total": 1428
+   "total": 1451
   },
   {
    "nome": "Pillow top casal",
@@ -132,11 +132,11 @@
    "data": "27/12",
    "tiktok": 114,
    "instagram": 88,
-   "youtube": 21,
+   "youtube": 23,
    "facebook": null,
    "threads": 14,
    "pinterest": null,
-   "total": 237
+   "total": 239
   }
  ],
  "resumo": {
@@ -144,5 +144,11 @@
   "atencao": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12; Shopee vende itens que não postamos.",
   "acao": "Hoje cortina voil e manta de sofá vão ao ar; falta agendar de 01/01 em diante (fila vazia)."
  },
- "proximos": []
+ "proximos": [
+  "31/12 10:00 cortina voil (YouTube)",
+  "31/12 11:00 cortina voil (Instagram, Facebook, Threads, Pinterest)",
+  "31/12 16:00 manta de sofá (YouTube)",
+  "31/12 17:00 manta de sofá (Pinterest, Threads)",
+  "31/12 18:30 manta de sofá (Instagram, Facebook)"
+ ]
 }

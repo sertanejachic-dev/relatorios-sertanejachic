@@ -1,0 +1,243 @@
+{
+ "date": "01/01/2027",
+ "resumo": [
+  "Relógio de parede 3D lidera: 188 views no TikTok; robô aspirador (62) e manta de sofá (42, postada ontem à noite) são os mais fracos.",
+  "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12 (envie nova); Shopee vende itens que não postamos.",
+  "Hoje baú recamier (11h) e mop giratório (18:30) vão ao ar; de 02/01 em diante a fila está vazia, agende."
+ ],
+ "followers": {
+  "tiktok": {
+   "now": 2090,
+   "d1": 1,
+   "d7": 3
+  },
+  "instagram": {
+   "now": 234,
+   "d1": 1,
+   "d7": 2
+  },
+  "youtube": {
+   "now": 42,
+   "d1": 0,
+   "d7": 2
+  },
+  "pinterest": {
+   "now": 3,
+   "d1": 0,
+   "d7": 0
+  }
+ },
+ "videos": [
+  {
+   "nome": "Espelho de LED",
+   "data": "28/12",
+   "tiktok": 67,
+   "instagram": 104,
+   "youtube": 5
+  },
+  {
+   "nome": "Pillow top casal",
+   "data": "28/12",
+   "tiktok": 118,
+   "instagram": 321,
+   "youtube": 10
+  },
+  {
+   "nome": "Relógio de parede 3D",
+   "data": "29/12",
+   "tiktok": 188,
+   "instagram": 31,
+   "youtube": 26
+  },
+  {
+   "nome": "Robô aspirador",
+   "data": "29/12",
+   "tiktok": 62,
+   "instagram": 9,
+   "youtube": 4
+  },
+  {
+   "nome": "Jogo americano bordado",
+   "data": "30/12",
+   "tiktok": 86,
+   "instagram": 35,
+   "youtube": 0
+  },
+  {
+   "nome": "Cortina voil",
+   "data": "31/12",
+   "tiktok": 74,
+   "instagram": null,
+   "youtube": null
+  },
+  {
+   "nome": "Manta de sofá",
+   "data": "31/12",
+   "tiktok": 42,
+   "instagram": null,
+   "youtube": null
+  }
+ ],
+ "youtube_dia": [
+  {
+   "d": "29/11",
+   "views": 1388
+  },
+  {
+   "d": "05/12",
+   "views": 4068
+  },
+  {
+   "d": "06/12",
+   "views": 2472
+  },
+  {
+   "d": "21/12",
+   "views": 20643
+  },
+  {
+   "d": "22/12",
+   "views": 144
+  },
+  {
+   "d": "28/12",
+   "views": 949
+  }
+ ],
+ "youtube_nota": "Lido 01/01 06:45: TikTok até 31/12 (Metricool atrasa ~1 dia); Instagram e YouTube do ao_vivo.json (04:28), sem cortina e manta. YouTube por dia sem dado novo (Google atrasa ~2 dias).",
+ "pinterest": {
+  "periodo": "25/12 a 31/12 (30 e 31/12 sem impressões)",
+  "pins": 14,
+  "impressoes": 1251,
+  "saves": 1,
+  "cliques": 44,
+  "saida": 0,
+  "lista": [],
+  "nota": "Metricool: 3 seguidores, 0 novos. Impressões só até 29/12; o Metricool não traz dado por pin."
+ },
+ "facebook": {
+  "periodo": "7 dias (25/12 a 31/12)",
+  "seguidores": {
+   "now": 22,
+   "d1": 1
+  },
+  "posts": 27,
+  "alcance": 2721,
+  "reacoes": 11,
+  "comentarios": 0,
+  "nota": "Metricool até 31/12 (pode atrasar 1 a 3 dias); alcance = visualizações da página; comentários sem dado."
+ },
+ "vendas": {
+  "fonte": "Planilha de pedidos de afiliado do TikTok Shop, enviada em 08/12/2026",
+  "periodo": "06/11 a 01/12/2026",
+  "pedidos": 17,
+  "itens": 17,
+  "reembolsos": 0,
+  "gmv": 672.18,
+  "comissao": 47.72,
+  "produtos": [
+   {
+    "nome": "Capa protetora de colchão",
+    "pedidos": 12,
+    "valor": 435.16,
+    "comissao": 39.39
+   },
+   {
+    "nome": "Pegador escumadeira com cesto",
+    "pedidos": 4,
+    "valor": 47.12,
+    "comissao": 4.48
+   },
+   {
+    "nome": "Fritadeira Air Fryer Mondial 3,6 L",
+    "pedidos": 1,
+    "valor": 189.9,
+    "comissao": 3.85
+   }
+  ],
+  "nota": "Todos os pedidos liquidados e sem reembolso. A planilha cobre 06/11 a 01/12 (só 1 pedido depois de 11/11); envie uma nova para atualizar."
+ },
+ "vendas_destaque": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; Shopee vende pote e garrafa, itens que não postamos.",
+ "destaque": "Relógio de parede 3D lidera: 188 views no TikTok; robô aspirador (62) e manta de sofá (42, postada ontem à noite) são os mais fracos.",
+ "alerta": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12 (envie nova); Shopee vende itens que não postamos.",
+ "acao": "Hoje baú recamier (11h) e mop giratório (18:30) vão ao ar; de 02/01 em diante a fila está vazia, agende.",
+ "agenda": [
+  "01/01 10:00 baú recamier (YouTube)",
+  "01/01 11:00 baú recamier (Instagram, Facebook, Threads, Pinterest)",
+  "01/01 16:00 mop giratório (YouTube)",
+  "01/01 17:00 mop giratório (Pinterest, Threads)",
+  "01/01 18:30 mop giratório (Instagram, Facebook)"
+ ],
+ "influencers": [
+  {
+   "tema": "Utensílios de silicone para a ceia",
+   "criador": "@chefdornelles",
+   "views": "419 mil",
+   "gancho": "Abre com texto na tela sobre ser quem cozinha a ceia e já mostra o preparo, 11 s (hipótese: só pelo texto de abertura e resumo).",
+   "aplicar": "15 s: mostrar o utensílio resolvendo o problema no 1º segundo, texto de 4 a 6 palavras sem preço, fechar com A, B ou C.",
+   "link": "https://www.instagram.com/reel/DgNUHHRuvnv/"
+  },
+  {
+   "tema": "Cadeira que vira cama de solteiro com baú",
+   "criador": "@costcobestiee",
+   "views": "715 mil",
+   "gancho": "Abre com fala e texto 'cama escondida?' e mostra a cadeira virando cama, 20 s (hipótese: pelo texto e resumo).",
+   "aplicar": "15 s: mostrar o nosso móvel multiuso (banco baú ou cabeceira) mudando o espaço no 1º segundo, texto curto, fechar com A, B ou C.",
+   "link": "https://www.instagram.com/reel/DgjngzsuMpr/"
+  }
+ ],
+ "inspiracao": {
+  "fonte": "Copiada do relatório de 31/12/2026 (de 30/12); hoje sem leitura nova (melhor esforço).",
+  "hashtags": [
+   {
+    "tag": "#tiktokmademebuyit",
+    "views": "114 mi",
+    "cresc": "+72%"
+   },
+   {
+    "tag": "#gadget",
+    "views": "30,5 mi",
+    "cresc": "-18%"
+   },
+   {
+    "tag": "#powertools",
+    "views": "15,5 mi",
+    "cresc": "+132%"
+   },
+   {
+    "tag": "#tiktokshopfinds",
+    "views": "13,1 mi",
+    "cresc": "+64%"
+   },
+   {
+    "tag": "#tools",
+    "views": "8,8 mi",
+    "cresc": "-24%"
+   },
+   {
+    "tag": "#tiktokshopholidayhaul",
+    "views": "2,4 mi",
+    "cresc": "-30%"
+   }
+  ],
+  "videos": [
+   {
+    "tema": "Utensílios de silicone para a ceia",
+    "criador": "@chefdornelles",
+    "views": "419 mil",
+    "porque": "Texto na tela com situação familiar e produto em ação em 11 s.",
+    "ideia": "Nosso: 15 s, produto resolvendo de cara e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DgNUHHRuvnv/"
+   },
+   {
+    "tema": "Cadeira que vira cama",
+    "criador": "@costcobestiee",
+    "views": "715 mil",
+    "porque": "Transformação visível e pergunta no título, 20 s.",
+    "ideia": "Nosso: móvel multiuso mudando o espaço no 1º segundo e A, B ou C.",
+    "link": "https://www.instagram.com/reel/DgjngzsuMpr/"
+   }
+  ],
+  "sugeridas": "#publi #tiktokmademebuyit #tiktokshopfinds #organizacaodecasa #cozinhapratica"
+ }
+}

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T22:28:49.758367+00:00",
+ "gerado_em": "2027-01-01T23:41:47.616399+00:00",
  "instagram": [
   {
    "data": "27/11",
@@ -517,17 +517,17 @@
    "data": "01/01",
    "iso": "2027-01-01",
    "nome": "Mop giratório com cesto de inox Limpa o",
-   "views": 1,
-   "abandono": 100.0,
-   "tempo": 6.4
+   "views": 9,
+   "abandono": 22.2,
+   "tempo": 3.1
   },
   {
    "data": "01/01",
    "iso": "2027-01-01",
    "nome": "Baú recamier 130 cm casal para o pé da cama",
-   "views": 136,
-   "abandono": 74.0,
-   "tempo": 3.3
+   "views": 142,
+   "abandono": 75.4,
+   "tempo": 3.2
   }
  ],
  "tiktok": [
@@ -965,7 +965,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.9,
+  "ig_7d": 62.8,
   "ig_30d": 63.9,
   "tt_tempo_30d": 3.1
  }

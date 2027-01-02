@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T23:41:47.616399+00:00",
+ "gerado_em": "2027-01-02T02:56:52.277769+00:00",
  "instagram": [
   {
    "data": "27/11",
@@ -181,9 +181,9 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Escuta esse barulho: é gelo sendo feito!",
-   "views": 137,
-   "abandono": 77.6,
-   "tempo": 3.2
+   "views": 139,
+   "abandono": 77.0,
+   "tempo": 3.3
   },
   {
    "data": "11/12",
@@ -437,9 +437,9 @@
    "data": "27/12",
    "iso": "2026-12-27",
    "nome": "Torneira gourmet preta monocomando com mola",
-   "views": 88,
-   "abandono": 77.4,
-   "tempo": 2.6
+   "views": 90,
+   "abandono": 77.6,
+   "tempo": 2.7
   },
   {
    "data": "27/12",
@@ -453,16 +453,16 @@
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Pillow top casal para colchão duro Macio,",
-   "views": 321,
-   "abandono": 56.2,
+   "views": 322,
+   "abandono": 56.0,
    "tempo": 6.5
   },
   {
    "data": "28/12",
    "iso": "2026-12-28",
    "nome": "Espelho de LED corpo inteiro para sala, 170",
-   "views": 104,
-   "abandono": 83.3,
+   "views": 105,
+   "abandono": 82.5,
    "tempo": 2.9
   },
   {
@@ -477,25 +477,25 @@
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Relógio de parede 3D para sala, sem moldura",
-   "views": 31,
-   "abandono": 85.7,
-   "tempo": 4.7
+   "views": 32,
+   "abandono": 81.8,
+   "tempo": 5.2
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Prateleira flutuante: kit com 3 prateleiras",
-   "views": 153,
-   "abandono": 59.3,
+   "views": 155,
+   "abandono": 58.8,
    "tempo": 5.0
   },
   {
    "data": "30/12",
    "iso": "2026-12-30",
    "nome": "Jogo americano bordado verde: mesa posta",
-   "views": 35,
-   "abandono": 44.0,
-   "tempo": 5.8
+   "views": 36,
+   "abandono": 42.3,
+   "tempo": 5.9
   },
   {
    "data": "31/12",
@@ -509,25 +509,25 @@
    "data": "31/12",
    "iso": "2026-12-31",
    "nome": "Cortina voil gaze de linho com forro de",
-   "views": 37,
-   "abandono": 54.5,
-   "tempo": 4.5
+   "views": 38,
+   "abandono": 55.9,
+   "tempo": 4.4
   },
   {
    "data": "01/01",
    "iso": "2027-01-01",
    "nome": "Mop giratório com cesto de inox Limpa o",
-   "views": 9,
-   "abandono": 22.2,
-   "tempo": 3.1
+   "views": 18,
+   "abandono": 71.4,
+   "tempo": 3.6
   },
   {
    "data": "01/01",
    "iso": "2027-01-01",
    "nome": "Baú recamier 130 cm casal para o pé da cama",
-   "views": 142,
-   "abandono": 75.4,
-   "tempo": 3.2
+   "views": 167,
+   "abandono": 73.5,
+   "tempo": 3.5
   }
  ],
  "tiktok": [
@@ -965,7 +965,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 62.8,
+  "ig_7d": 61.8,
   "ig_30d": 63.9,
   "tt_tempo_30d": 3.1
  }

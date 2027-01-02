@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T16:57:04.848363+00:00",
+ "gerado_em": "2027-01-02T17:34:40.717295+00:00",
  "instagram": [
   {
    "data": "28/11",
@@ -461,8 +461,8 @@
    "data": "29/12",
    "iso": "2026-12-29",
    "nome": "Robô aspirador inteligente que varre,",
-   "views": 9,
-   "abandono": 75.0,
+   "views": 10,
+   "abandono": 66.7,
    "tempo": 3.7
   },
   {
@@ -493,41 +493,41 @@
    "data": "31/12",
    "iso": "2026-12-31",
    "nome": "Manta para sofá gigante 300x180 cm Seu sofá",
-   "views": 77,
-   "abandono": 69.7,
+   "views": 79,
+   "abandono": 68.7,
    "tempo": 4.7
   },
   {
    "data": "31/12",
    "iso": "2026-12-31",
    "nome": "Cortina voil gaze de linho com forro de",
-   "views": 38,
-   "abandono": 55.9,
+   "views": 39,
+   "abandono": 54.3,
    "tempo": 4.4
   },
   {
    "data": "01/01",
    "iso": "2027-01-01",
    "nome": "Mop giratório com cesto de inox Limpa o",
-   "views": 46,
-   "abandono": 61.1,
-   "tempo": 5.8
+   "views": 48,
+   "abandono": 60.5,
+   "tempo": 5.9
   },
   {
    "data": "01/01",
    "iso": "2027-01-01",
    "nome": "Baú recamier 130 cm casal para o pé da cama",
-   "views": 247,
-   "abandono": 70.5,
+   "views": 249,
+   "abandono": 69.8,
    "tempo": 4.3
   },
   {
    "data": "02/01",
    "iso": "2027-01-02",
    "nome": "Ventilador de torre Arno Eole Ultra para o",
-   "views": 78,
-   "abandono": 63.2,
-   "tempo": 4.7
+   "views": 131,
+   "abandono": 61.3,
+   "tempo": 3.9
   }
  ],
  "tiktok": [
@@ -973,8 +973,8 @@
   }
  ],
  "resumo": {
-  "ig_7d": 61.8,
-  "ig_30d": 63.7,
+  "ig_7d": 61.5,
+  "ig_30d": 63.6,
   "tt_tempo_30d": 3.1
  }
 }

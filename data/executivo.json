@@ -1,12 +1,12 @@
 {
- "gerado_em": "2027-01-02T04:00:40.825570-03:00",
- "data": "01/01/2027",
- "hora": "04:00",
+ "gerado_em": "2027-01-02T06:43:34.152738-03:00",
+ "data": "02/01/2027",
+ "hora": "06:43",
  "kpis": {
   "seguidores": 2409,
   "seguidores_semana": 6,
-  "views_semana": 1304,
-  "videos_semana": 7,
+  "views_semana": 1285,
+  "videos_semana": 8,
   "cliques_7d": 195,
   "cliques_dia": 32.5,
   "pedidos": 21,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2090,
    "semana": 3,
-   "views": 637,
+   "views": 728,
    "cliques": 2
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 234,
    "semana": 2,
-   "views": 618,
+   "views": 513,
    "cliques": 53
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 49,
+   "views": 44,
    "cliques": 29
   },
   {
@@ -51,7 +51,7 @@
    "chave": "threads",
    "seguidores": 18,
    "semana": -1,
-   "views": 1727,
+   "views": 1729,
    "cliques": 36
   },
   {
@@ -59,7 +59,7 @@
    "chave": "pinterest",
    "seguidores": 3,
    "semana": 0,
-   "views": 1251,
+   "views": 1603,
    "cliques": 1
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2027-01-02T03:58-03:00",
+   "atualizado": "2027-01-02T04:08-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -128,21 +128,27 @@
    "total": 253
   },
   {
-   "nome": "Espelho de LED",
-   "data": "28/12",
-   "tiktok": 67,
-   "instagram": 105,
-   "youtube": 5,
+   "nome": "Jogo americano bordado",
+   "data": "30/12",
+   "tiktok": 86,
+   "instagram": 36,
+   "youtube": 0,
    "facebook": null,
-   "threads": 23,
+   "threads": 7,
    "pinterest": null,
-   "total": 200
+   "total": 129
   }
  ],
  "resumo": {
-  "destaque": "Relógio de parede 3D lidera: 188 views no TikTok; robô aspirador (62) e manta de sofá (42, postada ontem à noite) são os mais fracos.",
-  "atencao": "2 lojas: 22 pedidos, R$ 896,84, comissão R$ 58,90; TikTok Shop sem planilha desde 01/12 (envie nova); Shopee vende itens que não postamos.",
-  "acao": "Hoje baú recamier (11h) e mop giratório (18:30) vão ao ar; de 02/01 em diante a fila está vazia, agende."
+  "destaque": "Relógio de parede 3D segue líder (188 views no TikTok); manta de sofá é a pior (42) e baú e mop fazem 81 e 77.",
+  "atencao": "2 lojas: 21 pedidos, R$ 881,94, comissão R$ 58,45; TikTok Shop sem planilha desde 01/12 (envie nova); Shopee vende itens que não postamos.",
+  "acao": "Hoje o ventilador Arno (11h) e o mini climatizador (18:30) vão ao ar; de 03/01 em diante a fila está vazia, agende."
  },
- "proximos": []
+ "proximos": [
+  "02/01 10:00 ventilador Arno (YouTube)",
+  "02/01 11:00 ventilador Arno (Instagram, Facebook, Threads, Pinterest)",
+  "02/01 16:00 mini climatizador (YouTube)",
+  "02/01 17:00 mini climatizador (Pinterest, Threads)",
+  "02/01 18:30 mini climatizador (Instagram, Facebook)"
+ ]
 }

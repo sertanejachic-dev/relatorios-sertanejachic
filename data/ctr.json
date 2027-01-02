@@ -1,6 +1,6 @@
 {
  "d30": {
-  "cliques": 941,
+  "cliques": 950,
   "dias": 30,
   "fim": "2027-01-01",
   "inicio": "2026-12-03",
@@ -20,7 +20,7 @@
     "dias": 30,
     "taxa": 2.76,
     "ultimo_dia": "2027-01-01",
-    "views": 9928
+    "views": 9932
    },
    {
     "chave": "youtube",
@@ -32,11 +32,11 @@
    },
    {
     "chave": "facebook",
-    "cliques": 210,
-    "dias": 24,
-    "taxa": 1.17,
-    "ultimo_dia": "2026-12-31",
-    "views": 18010
+    "cliques": 219,
+    "dias": 25,
+    "taxa": 1.19,
+    "ultimo_dia": "2027-01-01",
+    "views": 18363
    },
    {
     "chave": "threads",
@@ -44,23 +44,23 @@
     "dias": 30,
     "taxa": 1.47,
     "ultimo_dia": "2027-01-01",
-    "views": 14788
+    "views": 14789
    },
    {
     "chave": "pinterest",
     "cliques": 20,
-    "dias": 27,
-    "taxa": 0.34,
-    "ultimo_dia": "2026-12-29",
-    "views": 5799
+    "dias": 29,
+    "taxa": 0.33,
+    "ultimo_dia": "2026-12-31",
+    "views": 6151
    }
   ],
   "taxa": 1.08,
   "um_a_cada": 93,
-  "views": 87510
+  "views": 88220
  },
  "d7": {
-  "cliques": 212,
+  "cliques": 221,
   "dias": 7,
   "fim": "2027-01-01",
   "inicio": "2026-12-26",
@@ -78,9 +78,9 @@
     "chave": "instagram",
     "cliques": 62,
     "dias": 7,
-    "taxa": 2.91,
+    "taxa": 2.9,
     "ultimo_dia": "2027-01-01",
-    "views": 2133
+    "views": 2137
    },
    {
     "chave": "youtube",
@@ -92,11 +92,11 @@
    },
    {
     "chave": "facebook",
-    "cliques": 54,
-    "dias": 6,
-    "taxa": 2.44,
-    "ultimo_dia": "2026-12-31",
-    "views": 2215
+    "cliques": 63,
+    "dias": 7,
+    "taxa": 2.45,
+    "ultimo_dia": "2027-01-01",
+    "views": 2568
    },
    {
     "chave": "threads",
@@ -104,23 +104,23 @@
     "dias": 7,
     "taxa": 1.68,
     "ultimo_dia": "2027-01-01",
-    "views": 2437
+    "views": 2438
    },
    {
     "chave": "pinterest",
     "cliques": 2,
-    "dias": 4,
-    "taxa": 0.18,
-    "ultimo_dia": "2026-12-29",
-    "views": 1083
+    "dias": 6,
+    "taxa": 0.14,
+    "ultimo_dia": "2026-12-31",
+    "views": 1435
    }
   ],
-  "taxa": 1.96,
-  "um_a_cada": 51,
-  "views": 10830
+  "taxa": 1.92,
+  "um_a_cada": 52,
+  "views": 11540
  },
  "erros": [],
- "gerado_em": "2027-01-02T04:00:40.793825-03:00",
+ "gerado_em": "2027-01-02T06:43:34.116133-03:00",
  "meta": [
   {
    "ate": "03/01",

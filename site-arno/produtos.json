@@ -1,10 +1,10 @@
 {
- "atualizado": "2027-01-01T16:50-03:00",
+ "atualizado": "2027-01-02T03:08-03:00",
  "colecoes": [
   "249"
  ],
- "no_ar": 42,
- "fora_por_esgotado": 9,
+ "no_ar": 41,
+ "fora_por_esgotado": 10,
  "produtos": [
   {
    "id": "926",
@@ -1436,54 +1436,6 @@
     [
      "Comp. Cabo (cm)",
      "160cm"
-    ]
-   ],
-   "disponivel": true
-  },
-  {
-   "id": "984",
-   "nome": "Ventilador de Coluna 50cm Arno Xtreme Maxx, 6 PÁS, 160W VE52",
-   "marca": "Arno",
-   "categoria": "Ventilação",
-   "url": "https://www.arno.com.br/ventilador-de-coluna-50cm-arno-xtreme-maxx-6-pas-160w-ve52-2720019547/p",
-   "link": "https://www.awin1.com/cread.php?awinmid=108626&awinaffid=1297829&clickref=pagina-arno&ued=https%3A%2F%2Fwww.arno.com.br%2Fventilador-de-coluna-50cm-arno-xtreme-maxx-6-pas-160w-ve52-2720019547%2Fp",
-   "imagens": [
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184400/7895500769723_1.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184401/7895500769723_2.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184402/7895500769723_3.jpg",
-    "https://lojaarno.vteximg.com.br/arquivos/ids/184403/7895500769723_4.jpg"
-   ],
-   "resumo": "O Ventilador de Mesa 50cm Arno Xtreme Maxx, possui alta vazão de ar, com 6 pás e potência de 160W garantem alta performance e conta a grade Chevron Zone que deixa o ventilador mais silencioso, trazendo muito mais conforto para suas noites de sono.",
-   "destaques": [
-    "Grande vazão de ar, distribuindo o ar para refrescar todo o ambiente, com 50 cm diâmetro",
-    "Power Zone, garante vento direcionado de alta intensidade, para o rápido refrescamento do ambiente.",
-    "Grade Chevron Zone, com design exclusivo que diminui o ruído, ideal para momentos de concentração e sono tranquilo.",
-    "Design moderno que combina com todos os ambientes, muito robusto e não trepida."
-   ],
-   "caracteristicas": [
-    [
-     "Tipo de Material",
-     "Plástico"
-    ],
-    [
-     "Cor",
-     "Preto e Azul Escuro"
-    ],
-    [
-     "Garantia",
-     "24 meses"
-    ],
-    [
-     "Potência (Watts)",
-     "160W"
-    ],
-    [
-     "Comp. Cabo (cm)",
-     "145cm"
-    ],
-    [
-     "Diâmetro (em cm)",
-     "50cm"
     ]
    ],
    "disponivel": true

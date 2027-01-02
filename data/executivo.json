@@ -1,11 +1,11 @@
 {
- "gerado_em": "2027-01-02T03:23:33.027248-03:00",
+ "gerado_em": "2027-01-02T03:59:07.356358-03:00",
  "data": "01/01/2027",
- "hora": "03:23",
+ "hora": "03:59",
  "kpis": {
   "seguidores": 2409,
   "seguidores_semana": 6,
-  "views_semana": 1303,
+  "views_semana": 1304,
   "videos_semana": 7,
   "cliques_7d": 195,
   "cliques_dia": 32.5,
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 48,
+   "views": 49,
    "cliques": 29
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2027-01-02T03:23-03:00",
+   "atualizado": "2027-01-02T03:58-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -110,11 +110,11 @@
    "data": "28/12",
    "tiktok": 118,
    "instagram": 322,
-   "youtube": 10,
+   "youtube": 11,
    "facebook": null,
    "threads": 4,
    "pinterest": null,
-   "total": 454
+   "total": 455
   },
   {
    "nome": "Relógio de parede 3D",

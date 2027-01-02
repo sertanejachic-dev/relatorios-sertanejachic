@@ -1,14 +1,14 @@
 {
- "dia": "2027-01-01",
+ "dia": "2027-01-02",
  "periodo": "7 dias",
  "seguidores": {
   "now": 22,
-  "d1": 1,
-  "base": 21
+  "d1": 0,
+  "base": 22
  },
  "posts": 15,
  "alcance": 0,
  "reacoes": 12,
  "comentarios": 1,
- "nota": "API da Meta 01/01 20:41; alcance indisponível (precisa da permissão de insights)."
+ "nota": "API da Meta 02/01 03:23; alcance indisponível (precisa da permissão de insights)."
 }

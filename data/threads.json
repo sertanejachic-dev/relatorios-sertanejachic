@@ -1,23 +1,19 @@
 {
- "gerado_em": "2027-01-02T00:24:39Z",
+ "gerado_em": "2027-01-02T06:22:32Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 2433,
-  "views_30d": 14784,
+  "views_7d": 1727,
+  "views_30d": 14787,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
  "serie": [
-  {
-   "data": "19/12",
-   "views": 329
-  },
   {
    "data": "20/12",
    "views": 294
@@ -68,37 +64,41 @@
   },
   {
    "data": "01/01",
-   "views": 201
+   "views": 205
+  },
+  {
+   "data": "02/01",
+   "views": 0
   }
  ],
  "ult7": {
-  "posts": 23,
-  "views": 2284,
-  "curtidas": 15,
+  "posts": 19,
+  "views": 1575,
+  "curtidas": 11,
   "respostas": 3,
   "reposts": 0,
-  "engajamento": 0.8
+  "engajamento": 0.9
  },
  "ult30": {
-  "posts": 123,
-  "views": 13216,
-  "curtidas": 198,
+  "posts": 122,
+  "views": 13211,
+  "curtidas": 197,
   "respostas": 168,
   "reposts": 0,
   "engajamento": 2.8
  },
  "texto30": {
   "posts": 63,
-  "views": 12179,
+  "views": 12181,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 2.4
  },
  "video30": {
-  "posts": 60,
-  "views": 1037,
-  "curtidas": 60,
+  "posts": 59,
+  "views": 1030,
+  "curtidas": 59,
   "respostas": 12,
   "reposts": 0,
   "engajamento": 7.1
@@ -110,7 +110,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do mop: Mop giratório com cesto de inox para limpar o…",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "respostas": 0
   },
@@ -820,7 +820,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4956,
+   "views": 4957,
    "curtidas": 40,
    "respostas": 127
   },
@@ -1010,7 +1010,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 779,
+   "views": 780,
    "curtidas": 22,
    "respostas": 6
   },
@@ -1323,16 +1323,6 @@
    "views": 9,
    "curtidas": 0,
    "respostas": 0
-  },
-  {
-   "ts": "2026-12-02T18:11:43-03:00",
-   "data": "02/12",
-   "hora": "18:11",
-   "tipo": "Vídeo",
-   "texto": "Prepare sucos, vitaminas, molhos e diversas receitas com…",
-   "views": 8,
-   "curtidas": 1,
-   "respostas": 0
   }
  ],
  "melhores": [
@@ -1342,7 +1332,7 @@
    "hora": "13:37",
    "tipo": "Texto",
    "texto": "Marca aqui uma mulher que tem um negócio e merece ser…",
-   "views": 4956,
+   "views": 4957,
    "curtidas": 40,
    "respostas": 127,
    "reposts": 0,
@@ -1355,7 +1345,7 @@
    "hora": "13:34",
    "tipo": "Texto",
    "texto": "Apoiar mulher empreendedora é simples: comprar da vizinha…",
-   "views": 779,
+   "views": 780,
    "curtidas": 22,
    "respostas": 6,
    "reposts": 0,
@@ -1409,7 +1399,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do mop: Mop giratório com cesto de inox para limpar o…",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

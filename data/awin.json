@@ -1,12 +1,12 @@
 {
- "atualizado": "2027-01-01T21:11-03:00",
+ "atualizado": "2027-01-02T03:23-03:00",
  "status": "ok",
  "hoje": [],
  "ontem": [
   {
-   "anunciante": "Kabum BR",
-   "id": 17729,
-   "cliques": 5,
+   "anunciante": "Arno BR",
+   "id": 108626,
+   "cliques": 1,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,
@@ -18,7 +18,7 @@
   {
    "anunciante": "Kabum BR",
    "id": 17729,
-   "cliques": 12,
+   "cliques": 9,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,
@@ -60,7 +60,7 @@
   {
    "anunciante": "Stanley BR",
    "id": 30599,
-   "cliques": 6,
+   "cliques": 5,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,
@@ -70,7 +70,7 @@
   {
    "anunciante": "Arno BR",
    "id": 108626,
-   "cliques": 18,
+   "cliques": 19,
    "vendas": 0,
    "valor_vendido": 0.0,
    "comissao": 0.0,

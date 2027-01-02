@@ -1,13 +1,13 @@
 {
- "gerado_em": "2027-01-02T14:57:32Z",
+ "gerado_em": "2027-01-02T16:56:26Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 1742,
-  "views_30d": 14802,
+  "views_7d": 1750,
+  "views_30d": 14810,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -68,12 +68,12 @@
   },
   {
    "data": "02/01",
-   "views": 14
+   "views": 22
   }
  ],
  "ult7": {
   "posts": 20,
-  "views": 1585,
+  "views": 1598,
   "curtidas": 11,
   "respostas": 3,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 123,
-  "views": 13221,
+  "views": 13234,
   "curtidas": 197,
   "respostas": 168,
   "reposts": 0,
@@ -97,11 +97,11 @@
  },
  "video30": {
   "posts": 60,
-  "views": 1038,
+  "views": 1051,
   "curtidas": 59,
   "respostas": 12,
   "reposts": 0,
-  "engajamento": 7.0
+  "engajamento": 6.9
  },
  "posts": [
   {
@@ -110,7 +110,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do ventilador: Ventilador de torre Arno Eole Ultra…",
-   "views": 7,
+   "views": 19,
    "curtidas": 0,
    "respostas": 0
   },
@@ -120,7 +120,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do mop: Mop giratório com cesto de inox para limpar o…",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1409,7 +1409,7 @@
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do ventilador: Ventilador de torre Arno Eole Ultra…",
-   "views": 7,
+   "views": 19,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1422,7 +1422,7 @@
    "hora": "17:06",
    "tipo": "Vídeo",
    "texto": "Link do mop: Mop giratório com cesto de inox para limpar o…",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

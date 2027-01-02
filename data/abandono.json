@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T14:58:04.363273+00:00",
+ "gerado_em": "2027-01-02T16:57:04.848363+00:00",
  "instagram": [
   {
    "data": "28/11",
@@ -173,8 +173,8 @@
    "data": "10/12",
    "iso": "2026-12-10",
    "nome": "Escuta esse barulho: é gelo sendo feito!",
-   "views": 139,
-   "abandono": 77.0,
+   "views": 140,
+   "abandono": 76.4,
    "tempo": 3.3
   },
   {
@@ -509,25 +509,25 @@
    "data": "01/01",
    "iso": "2027-01-01",
    "nome": "Mop giratório com cesto de inox Limpa o",
-   "views": 44,
-   "abandono": 64.7,
-   "tempo": 5.7
+   "views": 46,
+   "abandono": 61.1,
+   "tempo": 5.8
   },
   {
    "data": "01/01",
    "iso": "2027-01-01",
    "nome": "Baú recamier 130 cm casal para o pé da cama",
-   "views": 234,
-   "abandono": 71.0,
-   "tempo": 4.1
+   "views": 247,
+   "abandono": 70.5,
+   "tempo": 4.3
   },
   {
    "data": "02/01",
    "iso": "2027-01-02",
    "nome": "Ventilador de torre Arno Eole Ultra para o",
-   "views": 7,
-   "abandono": 33.3,
-   "tempo": 2.8
+   "views": 78,
+   "abandono": 63.2,
+   "tempo": 4.7
   }
  ],
  "tiktok": [
@@ -973,7 +973,7 @@
   }
  ],
  "resumo": {
-  "ig_7d": 61.7,
+  "ig_7d": 61.8,
   "ig_30d": 63.7,
   "tt_tempo_30d": 3.1
  }

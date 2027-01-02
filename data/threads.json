@@ -1,13 +1,13 @@
 {
- "gerado_em": "2027-01-02T07:25:11Z",
+ "gerado_em": "2027-01-02T11:23:24Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 1727,
-  "views_30d": 14787,
+  "views_7d": 1729,
+  "views_30d": 14789,
   "curtidas_7d": 0,
   "curtidas_30d": 0,
   "respostas_7d": 0,
@@ -64,16 +64,16 @@
   },
   {
    "data": "01/01",
-   "views": 205
+   "views": 206
   },
   {
    "data": "02/01",
-   "views": 0
+   "views": 1
   }
  ],
  "ult7": {
   "posts": 19,
-  "views": 1575,
+  "views": 1577,
   "curtidas": 11,
   "respostas": 3,
   "reposts": 0,
@@ -81,7 +81,7 @@
  },
  "ult30": {
   "posts": 122,
-  "views": 13211,
+  "views": 13213,
   "curtidas": 197,
   "respostas": 168,
   "reposts": 0,
@@ -89,7 +89,7 @@
  },
  "texto30": {
   "posts": 63,
-  "views": 12181,
+  "views": 12183,
   "curtidas": 138,
   "respostas": 156,
   "reposts": 0,
@@ -120,7 +120,7 @@
    "hora": "15:49",
    "tipo": "Texto",
    "texto": "Uma meta só para a casa em 2027. Qual é a sua? A minha é…",
-   "views": 156,
+   "views": 158,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1412,7 +1412,7 @@
    "hora": "15:49",
    "tipo": "Texto",
    "texto": "Uma meta só para a casa em 2027. Qual é a sua? A minha é…",
-   "views": 156,
+   "views": 158,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,

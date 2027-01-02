@@ -1,11 +1,11 @@
 {
- "gerado_em": "2027-01-02T06:43:34.152738-03:00",
+ "gerado_em": "2027-01-02T08:24:40.235572-03:00",
  "data": "02/01/2027",
- "hora": "06:43",
+ "hora": "08:24",
  "kpis": {
   "seguidores": 2409,
   "seguidores_semana": 6,
-  "views_semana": 1285,
+  "views_semana": 1675,
   "videos_semana": 8,
   "cliques_7d": 195,
   "cliques_dia": 32.5,
@@ -19,7 +19,7 @@
    "chave": "tiktok",
    "seguidores": 2090,
    "semana": 3,
-   "views": 728,
+   "views": 883,
    "cliques": 2
   },
   {
@@ -27,7 +27,7 @@
    "chave": "instagram",
    "seguidores": 234,
    "semana": 2,
-   "views": 513,
+   "views": 746,
    "cliques": 53
   },
   {
@@ -35,7 +35,7 @@
    "chave": "youtube",
    "seguidores": 42,
    "semana": 2,
-   "views": 44,
+   "views": 46,
    "cliques": 29
   },
   {
@@ -43,7 +43,7 @@
    "chave": "facebook",
    "seguidores": 22,
    "semana": null,
-   "views": null,
+   "views": 2568,
    "cliques": 52
   },
   {
@@ -94,7 +94,7 @@
    "vendas_30d": 0,
    "valor_30d": 0,
    "comissao_30d": 0,
-   "atualizado": "2027-01-02T04:08-03:00",
+   "atualizado": "2027-01-02T08:24-03:00",
    "arno": {
     "cliques_hoje": 0,
     "cliques_7d": 1,
@@ -108,35 +108,35 @@
   {
    "nome": "Pillow top casal",
    "data": "28/12",
-   "tiktok": 118,
-   "instagram": 322,
+   "tiktok": 146,
+   "instagram": 323,
    "youtube": 11,
    "facebook": null,
    "threads": 4,
    "pinterest": null,
-   "total": 455
+   "total": 484
   },
   {
    "nome": "Relógio de parede 3D",
    "data": "29/12",
-   "tiktok": 188,
+   "tiktok": 252,
    "instagram": 32,
    "youtube": 28,
    "facebook": null,
    "threads": 5,
    "pinterest": null,
-   "total": 253
+   "total": 317
   },
   {
-   "nome": "Jogo americano bordado",
-   "data": "30/12",
-   "tiktok": 86,
-   "instagram": 36,
-   "youtube": 0,
+   "nome": "Baú recamier",
+   "data": "01/01",
+   "tiktok": 81,
+   "instagram": 202,
+   "youtube": 2,
    "facebook": null,
-   "threads": 7,
+   "threads": 23,
    "pinterest": null,
-   "total": 129
+   "total": 308
   }
  ],
  "resumo": {

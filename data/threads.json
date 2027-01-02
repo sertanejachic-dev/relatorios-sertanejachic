@@ -1,15 +1,15 @@
 {
- "gerado_em": "2027-01-02T16:56:26Z",
+ "gerado_em": "2027-01-02T20:26:36Z",
  "seguidores": {
   "now": 18,
   "d1": 0,
   "d7": -1
  },
  "perfil": {
-  "views_7d": 1750,
-  "views_30d": 14810,
-  "curtidas_7d": 0,
-  "curtidas_30d": 0,
+  "views_7d": 1784,
+  "views_30d": 14844,
+  "curtidas_7d": 1,
+  "curtidas_30d": 1,
   "respostas_7d": 0,
   "respostas_30d": 0
  },
@@ -68,36 +68,36 @@
   },
   {
    "data": "02/01",
-   "views": 22
+   "views": 56
   }
  ],
  "ult7": {
-  "posts": 20,
-  "views": 1598,
-  "curtidas": 11,
+  "posts": 22,
+  "views": 1630,
+  "curtidas": 12,
   "respostas": 3,
   "reposts": 0,
   "engajamento": 0.9
  },
  "ult30": {
-  "posts": 123,
-  "views": 13234,
-  "curtidas": 197,
+  "posts": 125,
+  "views": 13266,
+  "curtidas": 198,
   "respostas": 168,
   "reposts": 0,
   "engajamento": 2.8
  },
  "texto30": {
-  "posts": 63,
-  "views": 12183,
-  "curtidas": 138,
+  "posts": 64,
+  "views": 12213,
+  "curtidas": 139,
   "respostas": 156,
   "reposts": 0,
   "engajamento": 2.4
  },
  "video30": {
-  "posts": 60,
-  "views": 1051,
+  "posts": 61,
+  "views": 1053,
   "curtidas": 59,
   "respostas": 12,
   "reposts": 0,
@@ -105,12 +105,32 @@
  },
  "posts": [
   {
+   "ts": "2027-01-02T17:03:57-03:00",
+   "data": "02/01",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link do mini climatizador: Mini climatizador umidificador…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0
+  },
+  {
+   "ts": "2027-01-02T14:21:17-03:00",
+   "data": "02/01",
+   "hora": "14:21",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que faz artesanato para casa, como…",
+   "views": 29,
+   "curtidas": 1,
+   "respostas": 0
+  },
+  {
    "ts": "2027-01-02T11:06:12-03:00",
    "data": "02/01",
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do ventilador: Ventilador de torre Arno Eole Ultra…",
-   "views": 19,
+   "views": 21,
    "curtidas": 0,
    "respostas": 0
   },
@@ -130,7 +150,7 @@
    "hora": "15:49",
    "tipo": "Texto",
    "texto": "Uma meta só para a casa em 2027. Qual é a sua? A minha é…",
-   "views": 158,
+   "views": 159,
    "curtidas": 0,
    "respostas": 0
   },
@@ -1404,12 +1424,38 @@
  ],
  "recentes": [
   {
+   "ts": "2027-01-02T17:03:57-03:00",
+   "data": "02/01",
+   "hora": "17:03",
+   "tipo": "Vídeo",
+   "texto": "Link do mini climatizador: Mini climatizador umidificador…",
+   "views": 0,
+   "curtidas": 0,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/DhtMPXvBzbr"
+  },
+  {
+   "ts": "2027-01-02T14:21:17-03:00",
+   "data": "02/01",
+   "hora": "14:21",
+   "tipo": "Texto",
+   "texto": "Marca aqui uma mulher que faz artesanato para casa, como…",
+   "views": 29,
+   "curtidas": 1,
+   "respostas": 0,
+   "reposts": 0,
+   "compart": 0,
+   "link": "https://www.threads.com/@sertanejachic/post/Dhs5qxpm_PE"
+  },
+  {
    "ts": "2027-01-02T11:06:12-03:00",
    "data": "02/01",
    "hora": "11:06",
    "tipo": "Vídeo",
    "texto": "Link do ventilador: Ventilador de torre Arno Eole Ultra…",
-   "views": 19,
+   "views": 21,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1435,7 +1481,7 @@
    "hora": "15:49",
    "tipo": "Texto",
    "texto": "Uma meta só para a casa em 2027. Qual é a sua? A minha é…",
-   "views": 158,
+   "views": 159,
    "curtidas": 0,
    "respostas": 0,
    "reposts": 0,
@@ -1532,32 +1578,6 @@
    "reposts": 0,
    "compart": 0,
    "link": "https://www.threads.com/@sertanejachic/post/Dhk0-8iIJah"
-  },
-  {
-   "ts": "2026-12-29T17:03:24-03:00",
-   "data": "29/12",
-   "hora": "17:03",
-   "tipo": "Vídeo",
-   "texto": "Link do robô aspirador: Ele varre, aspira e passa pano, e…",
-   "views": 15,
-   "curtidas": 1,
-   "respostas": 3,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dhi4_xVxoha"
-  },
-  {
-   "ts": "2026-12-29T15:42:58-03:00",
-   "data": "29/12",
-   "hora": "15:42",
-   "tipo": "Texto",
-   "texto": "Qual cômodo dá mais trabalho na sua casa? Os mais citados…",
-   "views": 365,
-   "curtidas": 1,
-   "respostas": 0,
-   "reposts": 0,
-   "compart": 0,
-   "link": "https://www.threads.com/@sertanejachic/post/Dhiv1hPGcKq"
   }
  ]
 }
